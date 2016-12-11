@@ -1,0 +1,81 @@
+[[Home]]    
+* **hb_CDay(`<nDay>`) -> cDayName**           
+returns the name of day specified by `<nDay>`. Valid range [ 1 ... 7 ]. Returns empty string if `<nDay>` is out of valid range. RTE occurs if `<nDay>` is NIL (i.e. not passed).    
+Worth noting that the returned value is identical to that of `CDoW()` but the later accepts a date value as parameter.
+
+* **hb_cdpCharMax(`[<cCPID>]`) -> nChars**           
+returns the total characters included in current or given `<cCPID>` code-page character table. Basically, `65535` for Unicode or `255` for non-Unicode code-pages.
+
+* **hb_cdpExists(`<cCPID>`) -> lExists**    
+returns .T. if given `<cCPID>` exists, otherwise .F..
+
+* **hb_cdpInfo(`[<cCPID>]`) -> cInfo**  
+returns a short description about the current or the given `<cCPID>` code-page.
+
+* **hb_cdpIsCharIdx(`[<cCdpID>] [,<lNewMode>]`) -> lPrevMode**      
+It returns .T. when given code-page uses custom character indexes instead of byte indexes. If `<cCdpID>` is not specified then current `HVM` code-page is used. Optional logical parameter `<lNewMode>` allows to enable/disable custom character indexes in code-pages which have such functionality, i.e. UTF8, BIG5, CP950.
+
+* **hb_cdpIsUTF8(`[<cCPID>]`) -> .T.|.F.**     
+returns .T. if the current or the given `<cCPID>` code page is UTF8 otherwise returns .F.
+
+* **hb_cdpList() -> aCodePages**        
+returns an array with all supported code-pages.
+
+* **hb_cdpOS() -> cCPID**        
+returns O/S code-page ID.
+
+* **hb_cdpSelect(`[<cNewCPID>]`) -> cOldCPID**        
+Set/get current code-page. `<cNewCPID>` (must be in uppercase!) is an optional code-page ID to become current.      Before invoking the function, you must have REQUESTed the relevant code-page module you intend to use, e.g.: `REQUEST HB_CODEPAGE_RU866` for russian "RU866" code page.
+
+* **hb_cdpTerm() -> cCPID**         
+returns terminal's code-page ID.
+
+* **hb_cdpUniID(`[<cCPID>]`) -> cID**         
+returns code-page identifier in the form `cp<NNN[N]>`, that is, the code-page number prefixed by `cp`.
+
+* **hb_Clocks2Secs(`<nClocks>`) -> nSecs**     
+returns CPU clocks converted to seconds.
+
+* **hb_CmdLine() -> cString**        
+returns the full command line, i.e.: all command line arguments (parameters).
+
+* **hb_compile(` "harbour", <cFileName>, [<cSwitches>...] `) -> nRetCode**     
+compiles the file `cFileName` with compiler switches passed. The result of compilation is a `.c` file.
+
+* **hb_compileBuf(` "harbour", <cFileName>, [<cSwitches>...] `) -> cP-Code**       
+compiles `<cFileName>` into pre-compiled harbour binary (p-code) and returns it, to be used by 'hb_hbr*()' functions and can be saved as `.hrb` file.
+
+* **hb_compileFromBuff(` <cHrbCode>, "harbour", [<cSwitches>...]`) -> cP-Code**       
+compiles `<cHrbCode>` into pre-compiled harbour binary (p-code) and returns it, to be used by 'hb_hbr*()' functions and be can saved as `.hrb` file. Parameter `<cHrbCode>` must be a string buffer of plain harbour code.
+
+* **hb_Compiler() -> cCCompiler**        
+returns the `C` compiler, f.e. `MinGW GNU C 5.3 (32-bit)`, used to build Harbour executable binaries.
+
+* **hb_CRC(`<cValue> [, <nStart> ] [, <nPolynomial>]`) -> nCRC8**          
+returns the checksum of a string using the `CRC-8` algorithm. 
+
+* **hb_CRC16(`<cValue> [, <nStart> ]`) -> nCRC16**         
+returns the checksum of a string using the `CRC-16` algorithm.
+
+* **hb_CRC32(`<cValue> [, <nStart> ]`) -> nCRC32**      
+returns the checksum of a string using the `CRC-32` algorithm.
+
+* **hb_CRCCT(`<cValue> [, <nStart> ] [, <nPolynomial>`) -> nCRCCT**         
+returns the checksum of a string using CRC-8?, cl*pper tools compatible? or what? (clarification needed...). Anyhow, Przemek suggests to not use it.
+
+* **hb_CStr(`xVal`) -> cExp**     
+Converts a value of any type into a string expression. Complex types are converted into a descriptive text.
+
+* **hb_CtoD(`<cDate> [, <cDateFormat>]`) -> dDate**        
+Harbour extension to the CtoD() function. It converts a string `<cDate>` representing a date to a DATE type value. Additionally, the date format used in `<cDate>` can be supplied in `<cDateFormat>`, otherwise the `_SET_DATEFORMAT` format will be used.
+
+* **hb_CtoT(`<cTimeStamp> [, <cDateFormat>, <cTimeFormat>]`) -> tTimeStamp**      
+converts a timestamp string to timestamp value (valtype=T). By default it uses the `_SET_DATEFORMAT` and `_SET_TIMEFORMAT` format strings to do the conversion, but you can specify other formats using `<cDateFormat>` and `<cTimeFormat>`.
+
+* **hb_CurDrive(`[<cNewDrive>]`) -> cCurrentDrive**         
+returns the current working disk drive as a single capital letter (e.g. `C` ) and optionally changes it to `<cNewDrive>`.
+
+* **hb_CWD(`[<cNewDir>]`) -> cCurrentDir**    
+returns the full current working directory (including the drive letter and a trailing path separator) and optionally changes it to `<cNewDir>`.
+
+[[Home]]    
