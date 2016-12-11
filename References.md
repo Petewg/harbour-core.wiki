@@ -17,7 +17,7 @@ See also:
 
 And don't miss this:
  * [The Oasis! (the legendary repository of Phil Barnett (r.i.p.), from early Cl*pper times)] (https://harbour.github.io/the-oasis/)    
-(transferred into harbour's github repository, thanks to Viktor!)
+(transferred, by Viktor, into harbour's github repository!)
 
 
  * \[more to come...\]   
