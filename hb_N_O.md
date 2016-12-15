@@ -10,7 +10,7 @@ Returns converted value or `null` string, if the nValue passed is not numeric (o
 * **hb_NToSec ( `<nTimeDiff>` ) -> nSeconds**   
 * **hb_NToMSec( `<nTimeDiff>` ) -> nMilliseconds**   
 The above four functions convert the `<nTimeDiff>` time difference to hours, minutes, seconds and milliseconds respectively.   
-The returned value is a **floating point** number with fractional part representing the rest (remainder) of conversion, except of `hb_NToMSec()` function which returns milliseconds as an **integer** value.   
+The returned value is a **floating point** number with fractional part representing the rest (decimal remainder) of conversion, except of `hb_NToMSec()` function which returns milliseconds as an **integer** value.   
 *NOTE:* **new functions,** available after [2016-12-15 commit, revision: 19549](https://github.com/harbour/core/commit/a52a2e57a46325c3eddec0dc3e83f6262e89ba66) (they are not available in earlier versions).
 
 * **hb_ntos(` <nValue> `) -> cSstring**      
