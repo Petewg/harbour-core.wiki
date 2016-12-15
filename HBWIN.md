@@ -94,7 +94,7 @@ Use `win_P2N( hWnd )`, if needed, to convert it to a usable (numeric) handler. T
 * **wapi_GetLastError() -> nErrorCode**      
 returns the calling thread's last-error code value. 
  As stated [by MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms679360(v=vs.85).aspx) "The last-error code is maintained on a per-thread basis. Multiple threads do not overwrite each other's last-error code." 
-<a href="https://msdn.microsoft.com/en-us/library/windows/desktop/ms679360(v=vs.85).aspx" target="_blank">MS-site</a>
+
 * **wapi_SetLastError(`<nErrorCode>`) -> NIL**   
 Sets the last-error code for the calling thread.
 
