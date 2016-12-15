@@ -3,7 +3,18 @@
 * **hb_ntoc( `<nValue>, [nDecs]` ) -> cValue**     
 it converts numeric value to string trying to keep all (or at least `nDecs`) significant digits in double numbers.      
 Returns converted value or `null` string, if the nValue passed is not numeric (or not passed).       
-(**new function**, available after [2016-06-20 commit, revision: 19525](https://github.com/harbour/core/commit/6df7fc613290427f49d24f08fef6836d374e9eb4))
+(**new function**, available after [2016-06-20 commit, revision: 19525](https://github.com/harbour/core/commit/6df7fc613290427f49d24f08fef6836d374e9eb4))   
+
+* **hb_NToHour( `<nTimeDiff>` ) -> nHours**   
+* **hb_NToMin ( `<nTimeDiff>` ) -> nMinutes**   
+* **hb_NToSec ( `<nTimeDiff>` ) -> nSeconds**   
+* **hb_NToMSec( `<nTimeDiff>` ) -> nMilliseconds**   
+Above four functions convert time difference to hours, minutes, seconds and milliseconds. 
+The returned value is a floating point number with fractional part representing the rest (remainder) of conversion
+except milliseconds (`hb_NToMSec()`) which is integer.   
+*NOTE:* **new functions,** available after [2016-12-15 commit](https://github.com/harbour/core/commit/a52a2e57a46325c3eddec0dc3e83f6262e89ba66)
+
+
 
 * **hb_ntos(` <nValue> `) -> cSstring**      
 converts any numeric value to a string, trimming all the surplus spaces, equivalent to 'LTrim(Str( nNumber ))'.   
