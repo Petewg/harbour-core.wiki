@@ -15,6 +15,6 @@
 
 | | | | | | | | |
 |:---|:---|:---|:---|:---|:---|:---|:---|
-[[Statements]] | [[APIs]] (Contribs) | | | | | | [[et cetera]] |
+[[Statements]] | [[APIs]] & contribs | | | | | | [[et cetera]] |
 
 See Also:  [**Documents of interest and References(links)**](./References/)
