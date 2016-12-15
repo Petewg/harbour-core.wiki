@@ -28,6 +28,14 @@ extracts date and time information from a `timestamp` or `date` value. It return
 converts a date or timestamp value to numeric value. The integer part of returned `<nValue>` is the date part represented as a `Julian` date value, and the decimal part is the time part represented as milliseconds from midnight.
 
 * **hb_TtoS( `<dDate>|<tTimeStamp>` ) -> cDateTime**      
-converts a date or timestamp value to string formated as `YYYYMMDDHHMMSSFFF`.
+converts a date or timestamp value to string formated as `YYYYMMDDHHMMSSFFF`.   
+* **hb_TToHour( `<tTimeStamp>` ) -> nHours**   
+* **hb_TToMin ( `<tTimeStamp>` ) -> nMinutes**   
+* **hb_TToSec ( `<tTimeStamp>` ) -> nSeconds**   
+* **hb_TToMSec( `<tTimeStamp>` ) -> nMilliseconds**   
+The above four functions convert the `<tTimeStamp>` *timestamp* value to hours,
+minutes, seconds and milliseconds respectively.   
+The value returned is a **floating** point number with fractional part representing the
+rest (decimal remainder) of conversion, except of `hb_TToMSec()` function which return milliseconds as an **integer** value.
 
 [[Home]]    
