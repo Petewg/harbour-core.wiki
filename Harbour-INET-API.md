@@ -2,6 +2,15 @@ Back To [[APIs]]
 
 ###Documentation for Harbour INET API
 
+
+Syntax
+
+* **hb_inetAccept( `<socket>` ) → SOCKET**   
+Arguments:  `<socket>` An INET socket.   
+Waits until a connection is available on a socket created with hb_inetServer(), returns a socket that can be used to communicate with the incoming client.
+On error, NIL is returned and error code sets in the passed SOCKET.
+This error can be accessed using hb_inetErrorCode() function.
+
 * **hb_inetInit() -> lResult**         
    Returns .T. or .F. whether the internal INET system was successfully initialized
    Activate Harbour INET support; mainly used for winsock start up at the moment, but
