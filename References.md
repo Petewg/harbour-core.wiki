@@ -2,12 +2,12 @@
 ###<u>**Must visit** sites</u>  with valuable Harbour documentation
 
  * [**Harbour Reference Guide**](https://harbour.github.io/doc/)    
-   Recently greatly overhauled by Viktor Szakats. --seems that finally, *"Habemus Docs!"* :-)  
+   Greatly overhauled, recently, by Viktor Szakats. --seems that finally, *"Habemus Docs!"* :-)  
 
  ------   
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html#Doc)
  * [Juan Luis Gamero's sandbox](https://github.com/zgamero/sandbox/wiki)
- * [Viktor's **Welcome to Harbour** (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#welcome-to-harbour)
+ * [Viktor's **"Welcome to Harbour"** (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#welcome-to-harbour)
 
 See also: 
  * [Harbour Reference Guide (by Giovanni Di Maria)](http://www.elektrosoft.it/tutorials/Harbour-Reference-Guide/harbour-reference-guide.htm)
