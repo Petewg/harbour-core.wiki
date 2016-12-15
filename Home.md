@@ -17,4 +17,4 @@
 |:---|:---|:---|:---|:---|:---|:---|:---|
 [[Statements]] | [[APIs]] (Contribs) | | | | | | [[et cetera]] |
 
-See Also:  [**Documents of interest and references (links)**](https://github.com/Petewg/harbour-core/wiki/References)
+See Also:  [**Documents of interest and references (links)**]([[References]])
