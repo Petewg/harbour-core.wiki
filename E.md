@@ -1,4 +1,4 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
+Back to [[Home]]   
 * **ElapTime(`<cStartTime>, <cEndTime>`) -> cDiference**         
 returns a time-formatted character string holding the duration of the time interval in the format `hh:mm:ss`. 
 
@@ -30,4 +30,4 @@ Evaluates a code block and returns the resulting value of the last expression wi
 returns a numeric value that is equivalent to the value of `e` raised to the specified power. 
 The maximum value of `<nExponent>` is `46` otherwise a numeric overflow occurs. It's the inverse function of 'LOG()'.
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)   
+Back to [[Home]]   

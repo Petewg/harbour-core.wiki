@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 * **Val(`<cNumber>`) -> nNumber**         
 returns the numeric value of `<cNumber>`. If <cNumber> does not represent a number, the return value is `0` zero.
 

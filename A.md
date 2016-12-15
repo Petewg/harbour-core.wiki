@@ -1,4 +1,4 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              <a name="Top"></a>
+Back To [[Home]]              <a name="Top"></a>
 * **AAdd( `<aArray>, <xValue>` ) -> xValue**     
 adds an element to the end of `<aArray>` and assigns the value `<xValue>` to this new element.
 
@@ -86,5 +86,5 @@ returns the position in `<cIntoString>` where `<cSearchFor>` is found or `0` (ze
 * **ATail(`<aArray>`) -> xValue**       
 returns the value stored in the last element of `<aArray>`.    
 [Back to top](#Top)         
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+Back to [[Home]]              
 

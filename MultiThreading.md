@@ -1,3 +1,5 @@
+Back To [[APIs]]   
+
 ### Multi threading
 *for a quite detailed reference about Harbour multi thread programming, see* <u>[Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)</u> Also refer to <u>Harbour/doc/xhb-diff.txt,</u> (section *MULTI THREAD SUPPORT* and followings).       
 
@@ -65,3 +67,4 @@ unlocks a previously locked mutex. Returns .T. on successful unlocking, .F. othe
 checks if the application is multi-thread ready, which, btw, can be achieved by compiling with `-mt` switch.
 
 
+Back To [[APIs]]   

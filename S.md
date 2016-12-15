@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 * **SaveScreen(`[<nTop>], [<nLeft>], [<nBottom>], [<nRight>]`) -> cScreen**         
 saves portion or entire screen.
 

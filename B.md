@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)              
+Back to [[Home]]              
 
 * **Bin2I( `<cSignedInt>` ) -> nNumber**     
 Converts a two byte binary number (Valtype()=="C") to a numeric value (Valtype()=="N").
@@ -28,4 +28,4 @@ Branch out of a BEGIN SEQUENCE...END construct. `<exp>` is the value passed to t
 * **Browse( `[<nTop>], [<nLeft>], [<nBottom>], [<nRight>]` ) -> lSuccess**            
 Compatibility function, use `DBEDIT()` or `TBROWSE()` instead.
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)              
+Back to [[Home]]              

@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 * **NetErr( `<lNewError>` ) -> lError**       
 checks if a database command (f.e.; 'use' or 'append') has failed in a network operation and optionally sets new error status.
 

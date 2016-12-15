@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 
 * **XtoC( `<expValue>` ) -> cValue**         
 converts `<expValue>` to string.

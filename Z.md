@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 
 (no core-functions beginning by Z)
 

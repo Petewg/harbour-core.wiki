@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 * **W2Bin( `<nNumber>` ) -> cBuffer**      
 returns two bytes character string that contain `16-bit` encoded unsigned short integer (least significant byte first).
 
@@ -29,4 +29,4 @@ returns the week number of the year for a given date. It returns ISO-based week 
 
 
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    

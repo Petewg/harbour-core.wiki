@@ -1,3 +1,5 @@
+Back To [[APIs]]   
+
 ###Documentation for Harbour INET API
 
 * **hb_inetInit() -> lResult**         
@@ -106,3 +108,5 @@
 * **hb_inetGetRcvBufSize( `<socket>` ) -> nResult**            
    `<socket>` a socket previously created  / opened.
    Returns the socket receive buffer size or `-1` if the socket is closed or an error occurs.
+
+Back To [[APIs]]   

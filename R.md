@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 * **RAt(`<cSearch>, <cTarget>`) -> nPosition**     
 searches the string `<cString>` from right to left for the character string `<cSearch>` - NOTE: it is *case-sensitive*.
 
@@ -47,4 +47,4 @@ returns the current screen row.
 * **RTrim(<cString>) -> cTrimString**        
 removes all trailing spaces from a string.
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    

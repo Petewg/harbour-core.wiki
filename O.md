@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 * **OrdCondSet( `[<cForCondition>], [<bForCondition>], [<lAllRecords>], [<bWhileCondition>], [<bEval>], [<nInterval>], [<nStart>], [<nNext>], [<nRecord>], [<lRest>], [<lDescend>], [<reserved>], [<lAdditive>], [<lCurrent>], [<lCustom>], [<lNoOptimize>], [<cWhileCondition>], [<lTemporary>], [<lUseFilter>], [<lExclusive>]`) -> lSucces**     
 set the condition and scope for an order and returns true on success, false on error. 
 
@@ -59,4 +59,4 @@ writes a list of values to the standard error device
 * **OutStd( `<exp list>` ) -> NIL**      
 writes a list of values to the standard output device 
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    

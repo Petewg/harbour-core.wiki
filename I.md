@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 * **I2Bin(`<nInteger>`) -> cBinaryInteger** 
 
 * **IIf(`<lCondition>, <expTrue>, <expFalse>`) -> Value**     
@@ -57,4 +57,4 @@ checks if `LPT1` is available for printing operations.
 * **IsUpper(`<cString>`) -> lBoolean**          
 returns TRUE if leftmost char of `<cString>` is upper-cased.
 
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    

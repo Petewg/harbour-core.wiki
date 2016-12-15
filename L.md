@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 * **L2Bin(`<nExp>' ) -> cBinaryInteger**     
 returns a four-byte character string formatted as a 32-bit binary integer.
 
@@ -30,4 +30,4 @@ removes all leading spaces of `<cString>`. If the string contains spaces only, a
 * **LUpdate() -> dModification**         
 returns the date of the last change to the open database file in the current work area. If no database is in use, returns a blank date.
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+Back to [[Home]]              

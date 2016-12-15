@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 * **U2Bin( `<nNumber>` ) -> cBuffer**     
 returns four bytes character string that contain `32-bit` encoded unsigned long integer (least significant byte first).
 

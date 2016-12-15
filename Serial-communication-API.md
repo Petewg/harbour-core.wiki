@@ -1,4 +1,4 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+Back To [[APIs]]                 
 * **hb_comClose(`<nPort>`)  -> lSuccess**     
 
 * **hb_comDiscardChar(`nPort, nChar|cChar`) -> lSuccess**     
@@ -53,4 +53,4 @@
 
 * **hb_comSetError(`nPort, nError`) -> NIL**           
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)           
+Back To [[APIs]]              

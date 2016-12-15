@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/Petewg/harbour-core/wiki)    
+Back to [[Home]]    
 * **Max(`<xExp1>, <xExp2>`) -> xLarger**      
 returns the larger numeric, date, datetime or logic value. On logic value larger is .T.
 
@@ -55,4 +55,4 @@ returns the mouse cursor's screen row position.
 * **MRightDown() -> lIsPressed**
 returns true if the mouse's right button is currently pressed, otherwise, false.
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)              
+Back to [[Home]]              

@@ -1,4 +1,4 @@
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)     
+Back to [[Home]]     
 * **CDoW( `<dDate>` ) -> cDayName**         
 returns the name of a week day from a date. If `<dDate>` is an empty date, the function returns a null string ("").
 
@@ -27,4 +27,4 @@ converts name of month to its ordinal number.
 * **CurDir( `[<cDrive>]` ) -> cDirectory**          
 returns the name of the current directory of a drive. If the drive `<cDrive>` does not exist or the root directory is current, CurDir() returns a null string ("").
 
-[Back To Home](https://github.com/Petewg/harbour-core/wiki)     
+Back to [[Home]]     
