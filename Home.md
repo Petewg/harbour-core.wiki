@@ -17,4 +17,4 @@
 |:---|:---|:---|:---|:---|:---|:---|:---|
 [[Statements]] | [[APIs]] (Contribs) | | | | | | [[et cetera]] |
 
-See Also:  [**Documents of interest and references (links)**](/References)
+See Also:  [**Documents of interest and [[References]] (links)**]
