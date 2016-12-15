@@ -27,6 +27,7 @@ extracts date and time information from a `timestamp` or `date` value. It return
 * **hb_TtoN( `<dDate>|<tTimeStamp>` ) -> nValue**        
 converts a date or timestamp value to numeric value. The integer part of returned `<nValue>` is the date part represented as a `Julian` date value, and the decimal part is the time part represented as milliseconds from midnight.
 
+
 * **hb_TtoS( `<dDate>|<tTimeStamp>` ) -> cDateTime**      
 converts a date or timestamp value to string formated as `YYYYMMDDHHMMSSFFF`.   
 * **hb_TToHour( `<tTimeStamp>` ) -> nHours**   
@@ -36,6 +37,6 @@ converts a date or timestamp value to string formated as `YYYYMMDDHHMMSSFFF`.
 The above four functions convert the `<tTimeStamp>` *timestamp* value to hours,
 minutes, seconds and milliseconds respectively.   
 The value returned is a **floating** point number with fractional part representing the
-rest (decimal remainder) of conversion, except of `hb_TToMSec()` function which return milliseconds as an **integer** value.
-
+rest (decimal remainder) of conversion, except of `hb_TToMSec()` function which return milliseconds as an **integer** value.   
+*NOTE:* **new functions,** available after [2016-12-15 commit, revision: 19549](https://github.com/harbour/core/commit/a52a2e57a46325c3eddec0dc3e83f6262e89ba66) (they are not available in earlier versions).   
 [[Home]]    
