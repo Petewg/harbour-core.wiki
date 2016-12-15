@@ -1,19 +1,19 @@
 Back to [[Home]]    
-* **Pad(`<exp>, <nLength>, [<cFillChar>]`) -> cPaddedString**      
+* **Pad(`<exp>, <nLength>, [<cFillChar>]`) → cPaddedString**      
 
-* **PadC(`<exp>, <nLength>, [<cFillChar>]`) -> cPaddedString**       
+* **PadC(`<exp>, <nLength>, [<cFillChar>]`) → cPaddedString**       
 
-* **PadL(`<exp>, <nLength>, [<cFillChar>]`) -> cPaddedString**         
+* **PadL(`<exp>, <nLength>, [<cFillChar>]`) → cPaddedString**         
 
-* **PadR(`<exp>, <nLength>, [<cFillChar>]`) -> cPaddedString**       
+* **PadR(`<exp>, <nLength>, [<cFillChar>]`) → cPaddedString**       
 
-* **PCol() -> nColumn**         
+* **PCol() → nColumn**         
 
-* **PCount() -> nArgs**      
+* **PCount() → nArgs**      
 retrieves the number of arguments passed to a function.
 
-* **ProcLine(`<nLevel>`) -> nSourceLine**      
+* **ProcLine(`<nLevel>`) → nSourceLine**      
 
-* **ProcName(`<nLevel>`) -> cProcedureName**         
+* **ProcName(`<nLevel>`) → cProcedureName**         
 
-* **PRow() -> nRow**     
+* **PRow() → nRow**     

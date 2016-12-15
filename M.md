@@ -1,58 +1,58 @@
 Back to [[Home]]    
-* **Max(`<xExp1>, <xExp2>`) -> xLarger**      
+* **Max(`<xExp1>, <xExp2>`) → xLarger**      
 returns the larger numeric, date, datetime or logic value. On logic value larger is .T.
 
-* **MaxCol() -> nColumn**        
+* **MaxCol() → nColumn**        
 
-* **MaxRow() -> nRow**       
+* **MaxRow() → nRow**       
 
-* **MCol() -> nMouseColumn**      
+* **MCol() → nMouseColumn**      
 returns the mouse cursor's screen column position.
 
-* **MDY( `[<dDate>]` ) -> cDateString***   
+* **MDY( `[<dDate>]` ) → cDateString***   
 returns the date as a string in `Month DD, YY` or `Month DD, YYYY`. If `<dDate>` is NULL, the system date is used.
 
-* **MemoEdit(`<cString>, [<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<lEditMode>], [<cUserFunction>], [<nLineLength>], [<nTabSize>], [<TextBufferRow>], [<nTextBufferColumn>], [<nWindowRow>], [<nWindowColumn>]`) -> cTextBuffer**        
+* **MemoEdit(`<cString>, [<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<lEditMode>], [<cUserFunction>], [<nLineLength>], [<nTabSize>], [<TextBufferRow>], [<nTextBufferColumn>], [<nWindowRow>], [<nWindowColumn>]`) → cTextBuffer**        
 
-* **MemoLine(`<cString>, [<nLineLength>], [<nLineNumber>], [<nTabSize>], [<lWrap>]`) -> cLine**      
+* **MemoLine(`<cString>, [<nLineLength>], [<nLineNumber>], [<nTabSize>], [<lWrap>]`) → cLine**      
 
-* **MemoRead( <cFileName> ) -> cString**       
+* **MemoRead( <cFileName> ) → cString**       
 Returns the contents of `<cFileName>` (file of any size limited only by system memory rersouces) as a character string or empty string if `<cFileName>` not found. If `<cFileName>` does not contain a path, **only** the current directory is searched, (SET DEFAULT or SET PATH are ignored).
 
-* **Memory( `<nType>` ) -> nKBytes**     
+* **Memory( `<nType>` ) → nKBytes**     
 returns an integer value representing (in Kbytes) the amount of memory used/available. The returned memory type, is determined by `<nType>`. Constants for various memory types, are  defined into `hbmem.ch` header file. Note that some of the defined types, may not supported on all platforms.
 
-* **MemoTran(`<cString>, [<cReplaceHardCR>], [<cReplaceSoftCR>]`) -> cNewString**     
+* **MemoTran(`<cString>, [<cReplaceHardCR>], [<cReplaceSoftCR>]`) → cNewString**     
 returns a copy of `<cString>` where all `CR/LF` (carriage return / line feed) pairs are replaced. If `<cReplaceHardCR>` not specified defaults to semicolon. If `<cReplaceSoftCR>` not specified, defaults to single space.
 
-* **MemoWrit( `<cFileName>, <cString>` ) -> lSuccess**      
+* **MemoWrit( `<cFileName>, <cString>` ) → lSuccess**      
 writes (or save) a memo field or character string to a text file on disk. If not specified a path, `<cFileName>` is  written to the current directory (ignores SET DEFAULT). If `<cFileName>` already exists, it is overwritten. *NOTE: this function* **always** *adds an EOF `Chr( 26 )` character at the end of the created file.*
 
-* **MemvarBlock(`<cMemvarName>`) -> bMemvarBlock**       
+* **MemvarBlock(`<cMemvarName>`) → bMemvarBlock**       
 returns a set-get code block for a given memory variable.
 
-* **MLCount(`<cString>, [<nLineLength>], [<nTabSize>], [<lWrap>]`) -> nLines**    
+* **MLCount(`<cString>, [<nLineLength>], [<nTabSize>], [<lWrap>]`) → nLines**    
 
-* **MLCToPos(`<cText>, <nWidth>, <nLine>, <nCol>, [<nTabSize>], [<lWrap>]`) -> nPosition**      
+* **MLCToPos(`<cText>, <nWidth>, <nLine>, <nCol>, [<nTabSize>], [<lWrap>]`) → nPosition**      
 
-* **MLPos(`<cString>, <nLineLenght>, <nLine>, [<nTabSize>], [<lWrap>]`) -> nPosition**        
+* **MLPos(`<cString>, <nLineLenght>, <nLine>, [<nTabSize>], [<lWrap>]`) → nPosition**        
 
-* **MPresent() --> lIsPresent**      
+* **MPresent() -→ lIsPresent**      
 returns true if a mouse is present; otherwise, blame cat..
 
-* **Mod( `<nNumber1>, <nNumber2>` ) -> nRemainder**       
+* **Mod( `<nNumber1>, <nNumber2>` ) → nRemainder**       
 returns the remainder of the division of `<nNumber1>` by `<nNumber2>`. possible values range: `-1 < nRemainder < 1`.
 
-* **Month(`<dDate>`) -> nMonth**     
+* **Month(`<dDate>`) → nMonth**     
 returns an integer numeric value in the range of zero to 12. A null `<dDate>` returns zero.
 
-* **MPosToLC(`<cText>, <nWidth>, <nPos>, [<nTabSize>], [<lWrap>]`) -> aLineColumn**   
+* **MPosToLC(`<cText>, <nWidth>, <nPos>, [<nTabSize>], [<lWrap>]`) → aLineColumn**   
 returns an array containing the line and the column values for the specified `<nPos>` byte position.
      
-* **MRow() -> nMouseRow**       
+* **MRow() → nMouseRow**       
 returns the mouse cursor's screen row position.
 
-* **MRightDown() -> lIsPressed**
+* **MRightDown() → lIsPressed**
 returns true if the mouse's right button is currently pressed, otherwise, false.
 
 Back to [[Home]]              

@@ -1,89 +1,89 @@
 Back To [[Home]]              <a name="Top"></a>
-* **AAdd( `<aArray>, <xValue>` ) -> xValue**     
+* **AAdd( `<aArray>, <xValue>` ) → xValue**     
 adds an element to the end of `<aArray>` and assigns the value `<xValue>` to this new element.
 
-* **Abs( `<nExp>` ) -> nPositive**       
+* **Abs( `<nExp>` ) → nPositive**       
 returns the absolute value of the passed argument. The result is always greater than or equal to `0` (zero).
 
-* **AChoice(`<nTop>, <nLeft>, <nBottom>, <nRight>, <acMenuItems>, [<alSelectableItems>/<lSelectableItems>], [<cUserFunction>/<bUserBlock>], [<nInitialItem>], [<nWindowRow>]`) -> nItemSelected**       
+* **AChoice(`<nTop>, <nLeft>, <nBottom>, <nRight>, <acMenuItems>, [<alSelectableItems>/<lSelectableItems>], [<cUserFunction>/<bUserBlock>], [<nInitialItem>], [<nWindowRow>]`) → nItemSelected**       
 displays a pop-up menu with selectable menu-items. Returns the n-MenuItem selected, or `0` (zero) if no selection  made (e.g. the `Esc` key pressed).
 
 
-* **AClone( `<aSource>` ) -> aDuplicate**       
+* **AClone( `<aSource>` ) → aDuplicate**       
 duplicates an array. Works with multidimensional arrays.
 
-* **ACopy(`<aSource>, <aTarget>, [<nStart>], [<nCount>], [<nTagetPos>]`) -> aTarget**       
+* **ACopy(`<aSource>, <aTarget>, [<nStart>], [<nCount>], [<nTagetPos>]`) → aTarget**       
 copy elements from a source array into a target array. Operates only on one-dimensional arrays.
 
-* **ADays() -> aDays**       
+* **ADays() → aDays**       
 returns an array with all the days names in the selected current language.
 
-* **ADel(`<aArray>, <nPosition>`) -> aArray**       
+* **ADel(`<aArray>, <nPosition>`) → aArray**       
 deletes the element at position `<nPosition>` from the array `<aArray>`. All subsequent elements are shifted up by one position so that the last element contains the value `NIL`.
 
-* **ADir(`[<cFileSpec>], [<aFilenames>], [<aSizes>], [<aDates>], [<aTimes>], [<aAttributes>]`) -> nFiles**       
+* **ADir(`[<cFileSpec>], [<aFilenames>], [<aSizes>], [<aDates>], [<aTimes>], [<aAttributes>]`) → nFiles**       
 depreciated compatibility function! use `Directory()` or `hb_Directory()` instead.
 
-* **AddMonth(`[<dDate>,] <nMonths>`) -> dShiftedDate**       
+* **AddMonth(`[<dDate>,] <nMonths>`) → dShiftedDate**       
 
-* **AEval(`<aArray>, <bBlock>, [<nStart>], [<nCount>]`) -> aArray**       
+* **AEval(`<aArray>, <bBlock>, [<nStart>], [<nCount>]`) → aArray**       
 Evaluates the `<bBlock>` for each `<aArray>` element, starting from `<nStart>` until `<nCount>` elements have been reached. Default values: nStart=1, nCount=all elements.
 
-* **AFields(`[<aFieldsnames>], [<aTypes>], [<aWidths>], [<aDecimals>], [<aFlags>]`) -> nFields**       
+* **AFields(`[<aFieldsnames>], [<aTypes>], [<aWidths>], [<aDecimals>], [<aFlags>]`) → nFields**       
 depreciated compatibility function! use 'DbSTruct()' which retrieves all structural information in a multi-dimensional array.
 
-* **AFill(`<aArray>, <xValue>, [<nStart>], [<nCount>]`) -> aArray**       
+* **AFill(`<aArray>, <xValue>, [<nStart>], [<nCount>]`) → aArray**       
 assigns the value of `<xValue>` to the `<nCount>` elements, beginning at position `<nStart>`. Multi-dimensional arrays cannot be filled using 'AFill()'. Default values: nStart=1, nCount=all elements.
 
-* **AIns( `<aArray>, <nPosition>` ) -> aArray**       
+* **AIns( `<aArray>, <nPosition>` ) → aArray**       
 Inserts a new element at `<nPosition>` into the array `<aArray>`. All subsequent elements are shifted down by one position so that the last element is lost. The number of elements remain unchanged. See `hb_AIns()` which allows auto-sizing of array.
 
-* **Alert(`<cMessage>, [<aOptions>]`) -> nChoice**       
+* **Alert(`<cMessage>, [<aOptions>]`) → nChoice**       
 displays a simple modal dialog box with a message and one or more options the user can select.
 `<cMessage>` is the message text displayed. If it contains one or more semicolons `;` the text after each semicolon is displayed at the next (new) line.
 `<aOptions>` defines a list of up to 4 possible options.
 the function returns a numeric value indicating which option was chosen. If the `Esc` key was pressed, returns `0` (zero).
 
-* **Alias(`[<nWorkarea>]`) -> cAlias | ""**       
+* **Alias(`[<nWorkarea>]`) → cAlias | ""**       
 returns the alias of the `<nWorkArea>` or the alias of the current work area if `<nWorkArea>` is not provided.
 If no database file is opened in current or given work area, it returns `null` string.
 
-* **AllTrim( `<cString>` ) -> cTrimString**       
+* **AllTrim( `<cString>` ) → cTrimString**       
 removes leading and trailing spaces from `<cString>`.
 
-* **AltD( `[<nAction>]` ) -> NIL**       
+* **AltD( `[<nAction>]` ) → NIL**       
 Invokes debugger.
 
-* **AMPM(`[<cTime>]`) -> cTime**       
+* **AMPM(`[<cTime>]`) → cTime**       
 returns the `[<cTime>]` time string in 12-hour format (`HH:MM:SS pm/am`), that is, the hour (`HH`) part is displayed as  a `<=` `12` value and an added suffix which is either ` am` if `[<cTime>]` is an 'ante meridiem' (before midday) hour or ` pm` if it is 'post meridiem' (after midday). If `[<cTime>]` is not given the function returns `12 am`.
 
-* **AMonths() -> aMonths**       
+* **AMonths() → aMonths**       
 returns an array with all the months names in the selected current language.
 
-* **Array( `<nDim1> [, <nDimN,...>]` ) -> aArray**       
+* **Array( `<nDim1> [, <nDimN,...>]` ) → aArray**       
 returns an array dimensioned according to the passed parameters. All elements of the array contain the value `NIL`.
 
-* **Asc( `<cExp>` ) -> nCode**       
+* **Asc( `<cExp>` ) → nCode**       
 returns the `ASCII` value of the leftmost character of any character expression. 
 
-* **AScan( `<aArray>, <xSearch>, [<nStart>], [<nCount>]` ) -> nStoppedAt**       
+* **AScan( `<aArray>, <xSearch>, [<nStart>], [<nCount>]` ) → nStoppedAt**       
 search into `<aArray>` for `<xSearch>` value starting from `<nStart>` up to `<nCount>]`. (default values are: `nStart=1`, `nCount=All elements`).      
 returns the position of element that matches the searched value or `0` if no match is found. 
 
 
-* **ASize(`<aArray>, <nLength>`) -> aArray**       
+* **ASize(`<aArray>, <nLength>`) → aArray**       
 dynamically increases or decreases the size of `<aArray>` to `<nLength>` elements. 
 When the array is enlarged, new elements are added to the end of `<aArray>` and are initialized with `NIL`. 
 When the number of elements is decreased, elements are removed from the end of `<aArray` and their values are lost.
 returns reference to sized array.
 
-* **ASort( `<aArray>, [<nStart>], [<nCount>], [<bSort>]` ) -> aArray**       
+* **ASort( `<aArray>, [<nStart>], [<nCount>], [<bSort>]` ) → aArray**       
 sorts an array entirely or partially. If the code block `<bSort>` is omitted, the function expects `<aArray>` to be a one dimensional array containing simple data types.
 
-* **At( `<cSearchFor>, <cIntoString>` ) -> nPosition**       
+* **At( `<cSearchFor>, <cIntoString>` ) → nPosition**       
 returns the position in `<cIntoString>` where `<cSearchFor>` is found or `0` (zero) when `<cSearchFor>` is not found. NOTE: Search is *case sensitive!*
 
-* **ATail(`<aArray>`) -> xValue**       
+* **ATail(`<aArray>`) → xValue**       
 returns the value stored in the last element of `<aArray>`.    
 [Back to top](#Top)         
 Back to [[Home]]              

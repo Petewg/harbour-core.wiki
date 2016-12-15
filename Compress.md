@@ -2,14 +2,14 @@ Back To [[APIs]]
 
 ### hbmzip library
 
-* **hb_zipOpen( `<cArchive>, [ nMode ],  [ @cGlobalComment ]` ) -> hZip**      
+* **hb_zipOpen( `<cArchive>, [ nMode ],  [ @cGlobalComment ]` ) → hZip**      
 creates or opens a `cArchive` for further archiving operations. Whether it will be created or opened, depends on `nMode` value.         
 If `nMode=HB_ZIP_CREATE` (value:1), `cArchive` will be created (if it exists it will overwritten!).      
 If `nMode=HB_ZIP_OPEN_ADDINZIP` (value:3), `cArchive` will be opened. In this case, if `cArcive` does not exist or is invalid, function, evidently, will fail. Default value for `nMode` is `HB_ZIP_CREATE`.        
 `<cGlobalComment>` is a general comment that will be applied to `cArchive` and must be passed by reference, in order to obtain an already existing comment (in the case of opening existing cArchive).     
 Function returns a `hanlde` to created/opened `cArchive`.       
 
-* **hb_zipFileCreate(`<hZip>, <cFileName> [, dDate] [, cTime] [, nInternalAttr, nExternalAttr] [, nMethod ] [, nLevel ] [, cPassword, ulFileCRC32] [, cComment]`) -> nError**     
+* **hb_zipFileCreate(`<hZip>, <cFileName> [, dDate] [, cTime] [, nInternalAttr, nExternalAttr] [, nMethod ] [, nLevel ] [, cPassword, ulFileCRC32] [, cComment]`) → nError**     
 Creates `<cFileName>` placeholder into `<hZip>` Archive, to be used subsequently by 'hb_zipFileWrite()' for writing the compressed data of that file.
 The optional `[dDate] [cTime] [nInternalAttr, nExternalAttr]` file properties will be applied, if specified.    
 `<nMethod>` is the compression method. Supported methods: `HB_ZLIB_METHOD_STORE, HB_ZLIB_METHOD_DEFLATED`. Default: `HB_ZLIB_METHOD_DEFLATED`.       
@@ -18,17 +18,17 @@ The optional `[dDate] [cTime] [nInternalAttr, nExternalAttr]` file properties wi
 `<cComment>` is comment to applied for the compressed and encrypted data. It's meaningful only if `[<cPassword>, <ulFileCRC32>`] have used.          
 The function returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
-* **hb_zipFileWrite( `<hZip>, <cData> [, <nLen>]` ) -> nError**     
+* **hb_zipFileWrite( `<hZip>, <cData> [, <nLen>]` ) → nError**     
 compresses and writes (adds) `<cData>` into currently processed file, created by last 'hb_zipFileCreate()' invocation.
 `<hZip>` is the handler of Archive. `<nLen>` is the length of `<cData>` to be compressed/written.
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
-* **hb_zipFileClose( <hZip> ) -> nError**       
+* **hb_zipFileClose( <hZip> ) → nError**       
 closes the current already compressed/stored file (not the Archive!), created by last 'hb_zipFileCreate()' invocation.    
 `<hZip>` is the handler of Archive, into which has been stored the file that is being closed.
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
-* **hb_zipStoreFile(`<hZip>, <cFileName>, [ cZipedName ], [ cPassword, cComment ]`) -> nError**     
+* **hb_zipStoreFile(`<hZip>, <cFileName>, [ cZipedName ], [ cPassword, cComment ]`) → nError**     
 directly compresses and stores entire content of `<cFileName>` file into opened Archive.
 `<hZip>` is handle to Archive.       
 `<cFileName>` is the name of file to be compressed/stored.       
@@ -36,7 +36,7 @@ directly compresses and stores entire content of `<cFileName>` file into opened 
 `<cPassword>` is optional password used to encrypt compressed file while `<cComment>` is optional comment for that specific file (comment ignored (i.e. not stored) if no password used).
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
-* **hb_zipStoreFileHandle(`<hZip>, <hFhandle>, <cZipedName> [, cPassword, cComment]`) -> nError**        
+* **hb_zipStoreFileHandle(`<hZip>, <hFhandle>, <cZipedName> [, cPassword, cComment]`) → nError**        
 directly compresses and stores into Archive, entire content of an **opened** file.
 `<hZip>` is handle of Archive.      
 `<hFhandle>` is the handle of an opened (by FOpen()) file that will be compressed / stored.          
@@ -44,45 +44,45 @@ directly compresses and stores into Archive, entire content of an **opened** fil
 `<cPassword>` is optional password used to encrypt compressed file while `<cComment>` is optional comment for that specific file (comment ignored (i.e. not stored) if no password used).           
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
-* **hb_zipClose( `<hZip> [, cGlobalComment ]` ) -> nError**         
+* **hb_zipClose( `<hZip> [, cGlobalComment ]` ) → nError**         
 closes an already created/opened Archive after archiving operations have finished.
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 'hb_zipErrorStr( nError )' can be used to get a clue about error happened (if any).
 
-* **hb_zipDeleteFile( `<cZipFile>, <cFileMask>` ) -> nError**          
+* **hb_zipDeleteFile( `<cZipFile>, <cFileMask>` ) → nError**          
 removes compressed files from an Archive.     
 `<cZipFile>` is the Archive filename from which files will be removed (e.g. "test.zip" ).       
 `<cFileMask>` is the file or group of files that will be removed. Wildcards are supported (e.g. "*.prg").         
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 'hb_zipErrorStr( nError )' can be used to get 
 
-* **hb_zipFileCRC32( `<cFileName>` ) -> CRC32 | 0**        
+* **hb_zipFileCRC32( `<cFileName>` ) → CRC32 | 0**        
 calculates and returns `CRC32` checksum for `<cFileName>` or `0` on error.
 can be used in 'hb_zipFileCreate()' to calculate, *on the fly*, checksum of file being compressed.
 
-* **hb_unzipClose( `hUnzip` ) -> nError**        
+* **hb_unzipClose( `hUnzip` ) → nError**        
 
-* **hb_unzipExtractCurrentFile( `hUnzip, [ cFileName ], [ cPassword ]` ) -> nError**         
+* **hb_unzipExtractCurrentFile( `hUnzip, [ cFileName ], [ cPassword ]` ) → nError**         
 
-* **hb_unzipExtractCurrentFileToHandle( `hZip, fhnd, [ cPassword ]` ) -> nError**         
+* **hb_unzipExtractCurrentFileToHandle( `hZip, fhnd, [ cPassword ]` ) → nError**         
 
-* **hb_unzipFileClose( `hUnzip` ) -> nError**   
+* **hb_unzipFileClose( `hUnzip` ) → nError**   
 
-* **hb_unzipFileFirst( `hUnzip` ) -> nError**       
+* **hb_unzipFileFirst( `hUnzip` ) → nError**       
 
-* **hb_unzipFileGoto( `hUnzip, nPosition` ) -> nError**         
+* **hb_unzipFileGoto( `hUnzip, nPosition` ) → nError**         
 
-* **hb_unzipFileInfo(`hUnzip, @cZipName, @tDateTime, @cTime, @nInternalAttr, @nExternalAttr,  @nMethod, @nSize, @nCompressedSize, @lCrypted, @cComment`) -> nError**           
+* **hb_unzipFileInfo(`hUnzip, @cZipName, @tDateTime, @cTime, @nInternalAttr, @nExternalAttr,  @nMethod, @nSize, @nCompressedSize, @lCrypted, @cComment`) → nError**           
 
-* **hb_unzipFileNext( `hUnzip` ) -> nError**           
+* **hb_unzipFileNext( `hUnzip` ) → nError**           
 
-* **hb_unzipFileOpen( `hUnzip, [ cPassword ]` ) -> nError**             
+* **hb_unzipFileOpen( `hUnzip, [ cPassword ]` ) → nError**             
 
-* **hb_unzipFilePos( `hUnzip` ) -> nPosition**         
+* **hb_unzipFilePos( `hUnzip` ) → nPosition**         
 
-* **hb_unzipFileRead( `hUnzip, @cBuf [, nLen ]` ) -> nRead**         
+* **hb_unzipFileRead( `hUnzip, @cBuf [, nLen ]` ) → nRead**         
 
-* **hb_unzipGlobalInfo( `hUnzip, @nEntries, @cGlobalComment` ) -> nError**          
+* **hb_unzipGlobalInfo( `hUnzip, @nEntries, @cGlobalComment` ) → nError**          
 
-* **hb_unzipOpen( `cFileName` ) -> hUnzip**        
+* **hb_unzipOpen( `cFileName` ) → hUnzip**        
 
 Back To [[APIs]]   
 
@@ -91,49 +91,49 @@ Back To [[APIs]]
 
 ###Harbour-core compress functions
 
-* **hb_gzClearErr(`<pGZipStream>`) -> NIL**       
+* **hb_gzClearErr(`<pGZipStream>`) → NIL**       
 
-* **hb_gzClose(`<pGZipStream>`) -> nResult**       
+* **hb_gzClose(`<pGZipStream>`) → nResult**       
 
-* **hb_gzCompress(`<cData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>], [<nLevel>]` ) -> cCompressedData|NIL**     
+* **hb_gzCompress(`<cData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>], [<nLevel>]` ) → cCompressedData|NIL**     
 compress `cData`. returns compressed data or NIL on Error.
 
-* **hb_gzCompressBound(`<cData>|<nDataLen>`) -> nMaxCompressLen**     
+* **hb_gzCompressBound(`<cData>|<nDataLen>`) → nMaxCompressLen**     
 
-* **hb_gzDirect(`pGZipStream`) -> lResult**      
+* **hb_gzDirect(`pGZipStream`) → lResult**      
 
-* **hb_gzDOpen(`<hFile>, <cMode>`) -> pGZipStream**     
+* **hb_gzDOpen(`<hFile>, <cMode>`) → pGZipStream**     
 returns pointer to `<hFile>` or NIL on Error.
 
-* **hb_gzEof(`<pGZipStream>`) -> lResult**    
+* **hb_gzEof(`<pGZipStream>`) → lResult**    
 
-* **hb_gzError(`<pGZipStream>, [<@nError>]`) -> cError**     
+* **hb_gzError(`<pGZipStream>, [<@nError>]`) → cError**     
 
-* **hb_gzFlush(`<pGZipStream>, [<nFlush>]` ) -> nResult**      
+* **hb_gzFlush(`<pGZipStream>, [<nFlush>]` ) → nResult**      
 
-* **hb_gzGetC(`<pGZipStream>`) -> nByte**     
+* **hb_gzGetC(`<pGZipStream>`) → nByte**     
 
-* **hb_gzGetS(`<pGZipStream>, <nMaxBytes>`) -> cLine or NIL on error**     
+* **hb_gzGetS(`<pGZipStream>, <nMaxBytes>`) → cLine or NIL on error**     
 
-* **hb_gzOpen(`<cFile>, <cMode>`) -> pGZipStream or NIL on Error**       
+* **hb_gzOpen(`<cFile>, <cMode>`) → pGZipStream or NIL on Error**       
 
-* **hb_gzPutC(`<pGZipStream>, <nByte>`) -> nResult**        
+* **hb_gzPutC(`<pGZipStream>, <nByte>`) → nResult**        
 
-* **hb_gzPutS(`<pGZipStream>, <cData>`) -> nResult**        
+* **hb_gzPutS(`<pGZipStream>, <cData>`) → nResult**        
 
-* **hb_gzRead(`<pGZipStream>, <@cData>, [<nLen>]`) -> nResult**       
+* **hb_gzRead(`<pGZipStream>, <@cData>, [<nLen>]`) → nResult**       
 
-* **hb_gzRewind(`<pGZipStream>`) -> nResult**        
+* **hb_gzRewind(`<pGZipStream>`) → nResult**        
 
-* **hb_gzSeek(`<pGZipStream>, <nOffset>, [<nWhence>]`) -> nOffset**           
+* **hb_gzSeek(`<pGZipStream>, <nOffset>, [<nWhence>]`) → nOffset**           
 
-* **hb_gzSetParams(`<pGZipStream>, <nLevel>, <nStrategy>`) -> nResult**           
+* **hb_gzSetParams(`<pGZipStream>, <nLevel>, <nStrategy>`) → nResult**           
 
-* **hb_gzTell(`<pGZipStream>`) -> nResult**         
+* **hb_gzTell(`<pGZipStream>`) → nResult**         
 
-* **hb_gzUnGetC(`<nByte>, <pGZipStream>`) -> nByte**         
+* **hb_gzUnGetC(`<nByte>, <pGZipStream>`) → nByte**         
 
-* **hb_gzWrite(`<pGZipStream>, <cData>, [<nLen>]`) -> nResult**           
+* **hb_gzWrite(`<pGZipStream>, <cData>, [<nLen>]`) → nResult**           
 
 
 Back To [[APIs]]   
@@ -142,20 +142,20 @@ Back To [[APIs]]
 
 
 
-* **hb_ZLibVersion( `[<nType>]` ) -> <ZlibVersion**        
+* **hb_ZLibVersion( `[<nType>]` ) → <ZlibVersion**        
 
-* **hb_ZUncompress(`<cCompressedData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>]`) -> cUnCompressedData**       
+* **hb_ZUncompress(`<cCompressedData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>]`) → cUnCompressedData**       
 returns uncompressed data or NIL on error.
 
-* **hb_ZUncompressLen( `<cCompressedData>, [<@nResult>]` ) -> nLen**        
+* **hb_ZUncompressLen( `<cCompressedData>, [<@nResult>]` ) → nLen**        
 returns the length of uncompressed data or `-1` on error.
 
-* **hb_ZCompress(`<cData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>], [<nLevel>]`) -> cCompressedData** 
+* **hb_ZCompress(`<cData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>], [<nLevel>]`) → cCompressedData** 
 returns compressed data or NIL on Error.
 
-* **hb_ZCompressBound( `<cData>|<nDataLen>` ) -> nMaxCompressLen**       
+* **hb_ZCompressBound( `<cData>|<nDataLen>` ) → nMaxCompressLen**       
 
-* **hb_ZError( `<nError>` ) -> cErrorDescription**    
+* **hb_ZError( `<nError>` ) → cErrorDescription**    
 
 
 Back To [[APIs]]   
@@ -166,7 +166,7 @@ Back To [[APIs]]
 
 ### hbziparc library
 (The use of this library is not highly recommended, due to some reported glitches..)
-* **hb_ZipFile(`<cFile>, <cFileToCompress>|<aFiles>, <nLevel>, <bBlock>, <lOverWrite>, <cPassword>, <lWithPath>, <lWithDrive>, <bFileProgress>`) -> lSuccess**       
+* **hb_ZipFile(`<cFile>, <cFileToCompress>|<aFiles>, <nLevel>, <bBlock>, <lOverWrite>, <cPassword>, <lWithPath>, <lWithDrive>, <bFileProgress>`) → lSuccess**       
 creates a zip file and returns .T. on success, .F. on failure.    
 <u>ARGUMENTS</u>       
 `<cFile>` : name of the zip file to create. If the extension is omitted, `.zip` will be assumed.;        
@@ -179,13 +179,13 @@ creates a zip file and returns .T. on success, .F. on failure.
 `<lWithDrive>` : toggle to store the Drive letter and path or not (default: .F.);            
 `<bFileProgress>` : code block for each File Progress. parameters passed to block are `nPos` and `nTotal` e.g.: `{|nPos,nTotal| GaugeUpdate( aGauge1, nPos / nTotal ) }`.        
 
-* **hb_GetFileCount(`<cZipFile>`) -> nFiles**        
+* **hb_GetFileCount(`<cZipFile>`) → nFiles**        
 return number of files in `<cZipFile>` or `0` (zero) on error (e.g.: when `<cZipFile>` cannot be opened et.c).
 
-* **hb_GetFilesInZip(`<cZipFile>, [<lVerbose>]`) -> aFiles**        
+* **hb_GetFilesInZip(`<cZipFile>, [<lVerbose>]`) → aFiles**        
 return array with filenames in `<cZipFile>`. If `<lVerbose>`=.T. then each element of array returned is a (sub)array with elements: `{ cFileName, nSize, nMethod, nCompSize, nRatio, dDate, cTime, hb_NumToHex( nCRC, 8 ), nInternalAttr /* cAttr */, lCrypted, cComment }`
 
-* **hb_SetBuffer( `[<nWriteBuffer>], [<nExtractBuffer>], [<nReadBuffer>]` ) -> NIL**       
+* **hb_SetBuffer( `[<nWriteBuffer>], [<nExtractBuffer>], [<nReadBuffer>]` ) → NIL**       
 sets the size of the internal buffers for write/extract/read operation. If the sizes is smaller than the default, the function will automatically use the default values, (65535/16384/32768). This function be called before any of the compression/decompression hbziparc function.
 
 ---    

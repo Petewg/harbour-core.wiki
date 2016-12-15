@@ -1,19 +1,19 @@
 Back to [[Home]]    
-* **TBrowseDB( `[<nTop>], [<nLeft>], [<nBottom>], [<nRight>]` ) -> oBrowse**
+* **TBrowseDB( `[<nTop>], [<nLeft>], [<nBottom>], [<nRight>]` ) → oBrowse**
 
-* **TFileRead() -> oFileToRead**            
+* **TFileRead() → oFileToRead**            
 returns an instance of the File Reader class. See `/contrib/hbmisc/doc/en/ht_class.txt` for more..
 
-* **Time() -> cTimeString**           
+* **Time() → cTimeString**           
 returns system time.
 
-* **TimeValid( `<cTime>` ) -> lValid**     
+* **TimeValid( `<cTime>` ) → lValid**     
  returns .T. when `<cTime>` is a valid time or .F. otehrwise.
 
-* **Tone(`<nFrequency>, <nDuration>`) -> NIL**  
+* **Tone(`<nFrequency>, <nDuration>`) → NIL**  
 
-* **Transform(`<xExpression>, <cSayPicture>`) -> cFormattedString** 
+* **Transform(`<xExpression>, <cSayPicture>`) → cFormattedString** 
 
-* **Trim(`<cString>`) -> cTrimString**       
+* **Trim(`<cString>`) → cTrimString**       
 
-* **Type(`<cExp>) -> cType**    
+* **Type(`<cExp>) → cType**    
