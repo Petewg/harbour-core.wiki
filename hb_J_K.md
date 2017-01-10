@@ -1,7 +1,10 @@
 [[Home]]    
 
-* **hb_jsonDecode(`<cJSON>, <@xValue>` ) → nLengthDecoded**     
-decodes the `<cJSON>` encoded string into the `<xValue>` variable, passed by reference. Returns the number of processed symbols. 
+* **hb_jsonDecode(`<cJSON>, [<@hHash>]` ) → nLengthDecoded**     
+decodes the `<cJSON>` encoded string into the `<hHash>` variable, if passed by reference.    
+returns:
+   - when the optional `<hHash>` is passed, the function returns the number of processed symbols.   
+   - when the optional `<hHash>` is NOT passed, the function returns a hash table with decoded json values. 
 
 * **hb_jsonEncode(`<xValue> [, <lHuman>]` ) → cJSON**          
 encodes `<xValue>` to JSON format. `<lHuman>` if set to .T., makes the output string more human-readable, (default is .F.). Code-blocks are stored as "null", object as arrays (methods are not recorded). 
