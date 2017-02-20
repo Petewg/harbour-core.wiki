@@ -1,8 +1,8 @@
 [[Home]]    
 * **hb_Date(`[<nYear>, <nMonth>, <nDay>]`) → dDate**    
 Harbour extension to the Date() function that returns a date value from the supplied day, month and year values.   
-If \<arguments> are given and **some** of them are invalid or missing, an empty date is returned.   
-Calling the function with **no** arguments, the current date is returned.
+If \<arguments> are given and <em>**some**</em> of them are invalid or missing, an empty date is returned.   
+Calling the function with <em>**no**</em> arguments, the current date is returned.
 
 * **hb_DateTime(`[<nYear>, <nMonth>, <nDay>, <nHour>, <nMinute>, <nSecond>, <nFragment>]`) → tTimeStamp**     
 Returns a timestamp value from the supplied day, month, year, hour, minute, second and second-fragment values. If none of them is supplied, the current date and time is returned.
