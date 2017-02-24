@@ -57,11 +57,17 @@ converts socket created by socket open into TCPIP virtual file which works just 
 
 * **hb_vfHandle( `<pHandle>` ) → nOsHandle**         
 
-* **hb_vfLink( `<cExistingFileName>, <cNewFileName>` ) → nSuccess**         
+* **hb_vfLink( `<cExistingFileName>, <cNewFileName>` ) → nSuccess**   
+Creates a [Hard Link](https://en.wikipedia.org/wiki/Hard_link) between an existing file and a new file. Under MS Windows, is only supported on the NTFS file system, and only for files, not directories.
+      
 
 * **hb_vfLinkRead( `<cFileName>` ) → cDestFileName> | "" (empty string)**        
 
 * **hb_vfLinkSym( `<cTargetFileName>, <cNewFileName>` ) → nSuccess**         
+Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" rel="noopener">Symbolic Link</a> with the name `<cNewFileName>`, that points to `<cTargetFileName>`    
+**NOTE 1:** Symbolic Link creation under MS Windows OS, is supported only on Vista and later versions.    
+**NOTE 2:** Application must be run with *Administrator* privileges, otherwise the function will fail to create symbolic link.   
+
 
 * **hb_vfLoad( `<cFileName>, [ <nMaxSize> ]` ) → cFileBody | NIL**        
 

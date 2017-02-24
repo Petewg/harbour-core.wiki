@@ -1,8 +1,88 @@
 [[Home]]
 <a name="Top"></a>
+* [Extended Literals](#literals)
+* [Dynamically created CONSTANTS](#dynamic_constants)
 * [Harbour compiler options (switches)](#Switches)
-* [Dynamicaly created #defines](#defines)
-* [Dos Error Codes](#DosCodes)
+* [System Error Codes](#DosCodes) (win)
+
+---------------------------   
+
+### Extended Literals<a name="literals"></a>
+* **Escaped Strings**   
+Harbour supports extended strings with C-like escaped values as `e"..."`           
+
+   > example:   
+   > ? e"Helow nWorld\x21\n\Harbour extended string\x2e\nLorem ipsum\x2e\x2e\x2e"    
+   > prints (3 lines):   
+   > Helow nWorld!   
+   > Harbour extended string.   
+   > Lorem ipsum...
+
+   They works in compiler and macrocompiler.  
+
+* **Literal DATE and TIMESTAMP values**
+   1. **DATE** constant in the form **d"YYYY-MM-DD"**
+      
+      > example:   
+      > dDate := d"2017-02-20"
+
+         Also the `"/"` or `"."` delimeters can be used instead of `"-"`.
+
+   2. **DATE** constant in the form **0dYYYYMMDD**
+      
+      > example:   
+      > dDate := d20170220
+   
+   3. **TIMESTAMP** constant in the form **t"YYYY-MM-DD HH:MM:SS.fff"**   
+      The exact accepted timestamp pattern is:   
+       ➡️  YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]    
+      where an emtpy space is used as delimiter of date and time parts.
+
+      > example:   
+      >  tValue := t"2009-03-21 5:31:45.437 PM"
+
+   4. **TIMESTAMP** constant in the form **t"YYYY-MM-DDTHH:MM:SS.fff"**   
+      The exact accepted timestamp pattern is:   
+      ➡️  YYYY-MM-DD**T**[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]    
+      where the literal "T" is used as delimiter of date and time parts (*XML timestamp format*).
+
+      > example:   
+      > tValue := t"2009-03-21T17:31:45.437"
+
+   Characters that can be used as **date** delimiters are: `"-", "/", "."`   
+   Characters that can be used as **time** delimiters are: `":"` for HH, MM, SS and `"."` for SS fractions (MS etc)   
+   If `PM` or `AM` is used then `HH` is in range `< 1 : 12 >` otherwise in range `< 0 : 23 >`
+
+[Back to Top](#Top)   
+
+---------------------------   
+### Dynamicaly created CONSTANTS<a name="dynamic_constants"></a>
+
+Harbour preprocessor recognizes several dynamically created constants which <q>hold</q> special internal information about code being executed, the compilation environment and such.
+These constants can then used inside user code by their literal <s>definitions</s> identifiers.   
+Some of the most common of them are:
+
+
+**\_\_FILE__** and **\_\_LINE__**    
+The full pathname of compiled source file as well as the line into that source where the \__LINE__ identifier *is encountered*.     
+f.e.: `? __FILE__ , __LINE__` --> `C:\dev\myapp\main.prg           32`      
+(can be particularly useful f.e. in debugging)
+(*see also: ProcName() & ProcLine() functions*)
+
+**\_\_DATE_\_** and  **\_\_TIME__**      
+the build date and time, that is, the date-time when the particular .prg file (into which the \_\_DATE_\_ and/or \_\_TIME__ literals are encountered), was compiled, in the form: **`YYYYMMDD`** and **`HH:MM:SS`** respectively.       
+f.e.: `? __DATE__ , __TIME__` -->  `20160824 12:27:30`    
+(potentially useful f.e. in application versioning). 
+
+**\_\_HARBOUR__**  
+the *decimal* representation of the *hexadecimal* harbour version used to compile the source. (Three bytes: Major + Minor + Release). For example:    
+`? __HARBOUR__` --> `197120`      
+for `harbour 3.2` it will return `197120` which is `0x030200` in Hexadecimal notation,       
+"deciphered" as: MajorVersion =`03` MinorVersion =`02` Release =`00`      
+whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in Hexadecimal.     
+(*see also hb_Version() & Version() functions*)
+
+[Back to Top](#Top)   
 
 ----             
 ### Harbour compiler options (switches)<a name="Switches"></a>
@@ -109,37 +189,9 @@ Options:
 
 [Back to Top](#Top)
 
----------------------------   
-### Dynamicaly created #defines<a name="defines"></a>
-
-Harbour preprocessor recognizes several dynamically created #defines which <q>hold</q> special internal information about code being executed, the compilation environment and such.
-These #defines can then used inside user code by their literal <s>definitions</s> identifiers.   
-Some of the most common of them are:
-
-
-**\_\_FILE__** and **\_\_LINE__**    
-The full pathname of compiled source file as well as the line into that source where the \__LINE__ identifier *is encountered*.     
-f.e.: `? __FILE__ , __LINE__` --> `C:\dev\myapp\main.prg           32`      
-(can be particularly useful f.e. in debugging)
-(*see also: ProcName() & ProcLine() functions*)
-
-**\_\_DATE_\_** and  **\_\_TIME__**      
-the build date and time, that is, the date-time when the particular .prg file (into which the \_\_DATE_\_ and/or \_\_TIME__ literals are encountered), was compiled, in the form: **`YYYYMMDD`** and **`HH:MM:SS`** respectively.       
-f.e.: `? __DATE__ , __TIME__` -->  `20160824 12:27:30`    
-(potentially useful f.e. in application versioning). 
-
-**\_\_HARBOUR__**  
-the *decimal* representation of the *hexadecimal* harbour version used to compile the source. (Three bytes: Major + Minor + Release). For example:    
-`? __HARBOUR__` --> `197120`      
-for `harbour 3.2` it will return `197120` which is `0x030200` in Hexadecimal notation,       
-"deciphered" as: MajorVersion =`03` MinorVersion =`02` Release =`00`      
-whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in Hexadecimal.     
-(*see also hb_Version() & Version() functions*)
-
-[Back to Top](#Top)   
-
 ---------------
-###Dos Error Codes <a name="DosCodes"></a>
+###System Error Codes <a name="DosCodes"></a>
+(for a complete list see [here](https://msdn.microsoft.com/en-us/library/windows/desktop/ms681382(v=vs.85).aspx))
 
 |Code|Description|Code|Description|  
 |:-----|:-------------------------------|:-----|:-------------------------------|   

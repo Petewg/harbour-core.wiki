@@ -89,7 +89,7 @@ Back To [[APIs]]
 ---   
 
 
-###Harbour-core compress functions
+###Harbour-core compress (zlib) functions
 
 * **hb_gzClearErr(`<pGZipStream>`) → NIL**       
 

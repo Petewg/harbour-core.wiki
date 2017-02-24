@@ -87,9 +87,18 @@ attempts to remove `<cDir>` and all subdirectories inside it.
 the operation acts down-to-top, i.e. at first, attempts to delete the lowermost subdirectory. If succeeds, will continue deleting upper directories until either all subdirectories (including topmost) have been deleted, in which case it will return `.T.`, or until a subdirectory cannot be deleted, for some reason (e.g. because it is not empty or is read-only et.c.) and hence it will return `.F.`      
 (might be seen as the inverse of hb_DirBuild())
 
-* **hb_DiskSpace(`[<cDrive>] [, <nType>]`) → nDiskbytes**       
-returns the free space (in bytes) of `current` or `<cDrive>` or the type of space specified by `<nType>`. Supported types: `HB_FS_AVAIL` → available space, `HB_FS_FREE` → free space, `HB_FS_USED` → used space, `HB_FS_TOTAL` → total space.      
-(See *fileio.ch* header file).
+* **hb_DiskSpace([`<cDrive>`] [,`<nType>`]) → nDiskbytes**       
+returns the free space (in bytes) of `<cDrive>` (default: current working drive) or **the type** of space specified by `<nType>`.   
+Supported types:    
+>
+|nType|Returned value|   
+|:---:|:---|   
+|HB_DISK_AVAIL| → available disk space|
+|HB_DISK_FREE| → free space (similar to above)|
+|HB_DISK_USED| → used disk space|
+|HB_DISK_TOTAL| → total disk space|     
+          
+   >See *fileio.ch* header file. See also: hb_vfDirSpace() with similar syntax.
 
 * **hb_DispBox(`<nTop>, <nLeft>, <nBottom>, <nRight>, [<cBoxChars>], [<cColor>]`) → NIL**         
 displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars>` or defaults box-chars and optionally colored with `<cColor>`.

@@ -1,3 +1,5 @@
+[Back to start page]( ../wiki/Home/)     
+
 * [[HBWIN]] (Windows API)
 
 * [[Compress]]           
@@ -14,7 +16,7 @@
 
 * [[Symbols]]
 
-Back to [[Home]]     
+[Back to start page]( ../wiki/Home/)   
 
 
 
