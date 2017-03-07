@@ -34,7 +34,8 @@ The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for cod
 
        
 
-* **hb_SetCodepage()**   :-1: depreciated! use **hb_cdpSelect()** instead.
+* **hb_SetCodepage( `[<cCodepageID>]` )** → cOldCodepageID   
+ - :x: depreciated! use **hb_cdpSelect()** instead.
 
 * **hb_setEnv( `<cEnvName>, [<cNewVal>]`) → lOK**    
 sets or deletes (when `<cNewVal>` is NIL) <u>process</u> environment variable `<cEnvName>`.
@@ -75,7 +76,7 @@ It is like the `printf()` function in `C` language, but stripped down to fit the
  check if a string contains UTF8 characters(?).
 
 * **hb_StrReplace( `<cString>, [<cSource>|<acSource>|<hReplace>, [<cDest>|<acDest>]` ) → cResult**      
-replaces different sub-strings in given string. If 2nd parameter is *string* then each character in `<cString>` which exists in `<cSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If 2nd parameter is *array* then each `<cString>` sub-string which exists in <acSource> at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If `<n>` is longer then LEN() of `<cDest>` or `<acDest>` then given character/sub-string is removed from result.
+replaces different sub-strings in given string. If 2nd parameter is *string* then each character in `<cString>` which exists in `<cSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If 2nd parameter is *array* then each `<cString>` sub-string which exists in `<acSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If `<n>` is longer then LEN() of `<cDest>` or `<acDest>` then given character/sub-string is removed from result.
 
 * **hb_StrShrink( `<cString> [, <nCount>]` ) → cNewString**        
 Shrinks the string by 'eating' `<nCount>` characters from right side of the string. Alike to `Left( cString, Len( cString ) - nCount )`.

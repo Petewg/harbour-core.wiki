@@ -1,16 +1,24 @@
 [[Home]]    
 
-* **hb_TokenCount( `<cString> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly> ]` ) → nTokens**       
-returns the number of tokens in the string. See hb_Atokens().
+* **hb_TokenCount( `<cString> [, <cDelimiter>, <lSkipStrings>, <lDoubleQuoteOnly> ]` ) → nTokens**       
+returns the number of tokens in the string.   
+NOTE: If `<cDelimiter>` specified and `<cDelimiter>` not found in `<cString>` this function returns `1`.   
+See also: [hb_Atokens()](./hb_A/#atoken) for more detailed info about parameters and default values.
 
-* **hb_TokenGet( `<cString>, <nToken> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly>]` ) → cToken**         
-returns the `<nToken>`'th token in the string.
+* **hb_TokenGet( `<cString>, <nToken> [, <cDelimiter>, <lSkipStrings>, <lDoubleQuoteOnly>]` ) → cToken**         
+returns the `<nToken>`'th token in the string.   
+If there is no `<nToken>` it returns null string. It will also return a null string if `<nToken>` == `NIL` or `0`.   
+See also: [hb_Atokens()](./hb_A/#atoken) for more detailed info about parameters and default values.
 
 * **hb_TokenPtr( `<cString>, [@]<nPos> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly>]` ) → cToken**        
-returns the first token found in a string. First, it will search for a token separator starting from `<nPos>` character and will return the following token (or portion of it). It is `0-based`, which means you have to pass `<nPos>=0` to get the 1st token. If `<nPos>` is passed by `@reference`, it will hold the position from which will start the next token.
+returns the first token found in a string. First, it will search for a token separator starting from `<nPos>` character and will return the following token (or portion of it). It is `0-based`, which means you have to pass `<nPos>=0` to get the 1st token. If `<nPos>` is passed by `@reference`, it will hold the position from where the next token search will start.
 
-* **hb_Translate( `<cString>, <cCodePageID_From>, <cCodePageID_To>` ) → cConvertedString**        
-converts a string from one code page to the other. Before invoking the function, you must REQUEST both code page modules needed for conversion.
+* **<a name="translate"></a>hb_Translate( `<cString>, <cCodePageID_From>, <cCodePageID_To>` ) → cConvertedString**        
+converts a string from one code page to the other. Before invoking the function, you must have REQUESTed both code page modules needed for conversion.   
+> example:   
+> REQUEST hb_codepage_elwin, hb_codepage_el737  
+> hb_Translate( "τα πάντα ρεί", "ELWIN", "EL737" ) // -->  converts from codepage `ansi 1253` to `OEM 737`
+
 
 * **hb_TSToStr( `<tTimeStamp> [, <lPacked>]` ) → cTimeStamp**          
 returns `<cTimeStamp>` with the format `YYYY-MM-DD hh:mm:ss.fff`. If `<lPacked>` is .T. empty elements of the timestamp will be stripped out. 

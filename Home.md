@@ -1,7 +1,7 @@
 # ![id0](https://harbour.github.io/art/harbour-button.png) [**Harbour**](https://github.com/harbour/core) functions dictionary
 
-<u>**Functions indexed alphabetically**</u> along with a *short* syntax description,   
-mainly intended as a **quick reference**. It's a [work][id1] in progress and always... *"under construction".*        
+**This is an alphabetical index of Harbour Functions,** along with a *short* syntax description,   
+created for the sole purpose to be used as a **quick reference**. It's a [work][id1] in progress and always... *"under construction".*        
 
 ---
 * **Harbour specific core functions**
@@ -67,7 +67,7 @@ mainly intended as a **quick reference**. It's a [work][id1] in progress and alw
 * **Harbour contrib libraries etc.**
 <table>
   <tr>
-    <td>[[HBWIN]] (Windows API) 🚩 </td>
+    <td>[[HBWIN]] (Windows API) `🚩` </td>
     <td>[[Compress]] 🗜️ </td>
     <td>[[Harbour Socket API]]</td>
   </tr>
@@ -77,9 +77,12 @@ mainly intended as a **quick reference**. It's a [work][id1] in progress and alw
     <td>[[MultiThreading]]</td>
   </tr>
   <tr>
-    <td>[[Statements]] ✍️ </td>
+    <td>[[Statements]] 🔁 </td>
     <td>[[Symbols]] 💫  </td>
     <td>[Misc - tips etc. 🕵️](https://github.com/Petewg/V-harbour-core/wiki/et-cetera)</td>
+  </tr>
+  <tr>
+   <td>**[Harbour make tool \(hbmk2\)](./hbmk2)** 🛠 </td>
   </tr>
 </table>
 * **Don't miss the [[References]] (links)**
