@@ -31,7 +31,8 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
     <td>[[hb_W]]</td>
   </tr>
 </table>
-* **Cl*pper compatibility functions**
+
+* **Cl\*pper compatibility functions**   
 <table>
   <tr>
     <td>[[A]]</td>
@@ -64,6 +65,7 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
     <td><s>[[Z]]</s></td>
   </tr>
 </table>
+
 * **Harbour contrib libraries etc.**
 <table>
   <tr>
@@ -79,13 +81,14 @@ created for the sole purpose to be used as a **quick reference**. It's a [work][
   <tr>
     <td>[[Statements]] 🔁 </td>
     <td>[[Symbols]] 💫  </td>
-    <td>[Misc - tips etc. 🕵️](https://github.com/Petewg/V-harbour-core/wiki/et-cetera)</td>
+    <td> Misc, tips, [[et-cetera]]. 🕵️</td> 
   </tr>
   <tr>
-   <td>**[Harbour make tool \(hbmk2\)](./hbmk2)** 🛠 </td>
+    <td> [[hbmk2]] Harbour make 🛠</td>
   </tr>
 </table>
-* **Don't miss the [[References]] (links)**
+
+* **Don't miss the [[References]] (several links worth to visit)**
 
 [id1]: https://github.com/Petewg/V-harbour-core/wiki#harbour-functions-dictionary "Most of the herein entries have been “mined” out of various sources (see References), and some of them have been written from scratch. - Pete D. 2016-2017"
 

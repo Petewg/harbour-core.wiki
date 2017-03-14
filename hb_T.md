@@ -33,7 +33,9 @@ converts date or timestamp values to timestamp formatted strings.
 extracts date and time information from a `timestamp` or `date` value. It returns the date part as a date value. If `<@nSeconds>` or `@<cTime>` parameter is passed by reference then it obtains either the number of seconds in given day specified by `timestamp` value or the time as time string. If no `<cTimeFormat>` passed, then `_SET_TIMEFORMAT` is used.
 
 * **hb_TtoN( `<dDate>|<tTimeStamp>` ) → nValue**        
-converts a date or timestamp value to numeric value. The integer part of returned `<nValue>` is the date part represented as a `Julian` date value, and the decimal part is the time part represented as milliseconds from midnight.
+converts a date or timestamp value to numeric value. The integer part of returned `<nValue>` is the date part represented as a `Julian` date value, and the decimal part is the time part represented as milliseconds 
+from midnight.   
+<u>**NOTE:**</u> the returned `nValue` must not be confused with [Unix time number](https://en.wikipedia.org/wiki/Unix_time#Representing_the_number), since they're totally different!
 
 
 * **hb_TtoS( `<dDate>|<tTimeStamp>` ) → cDateTime**      
