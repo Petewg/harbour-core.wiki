@@ -1,11 +1,11 @@
-[[Home]]    
+[**:back:  Home**](./Home)   
 
-* **hb_Scroll( `nTop, nLeft, nBottom, nRight, cnColor, cFillChar` ) → NIL**     
+* **hb_Scroll( `nTop, nLeft, nBottom, nRight, cnColor, cFillChar` ) *➜* NIL**     
 
-* **hb_Sec(`<tTimeStamp>`) → nSecond**      
-returns the second (ss) "member" of a tTimeStamp.
+* **hb_Sec(`<tTimeStamp>`) *➜* nSecond**      
+returns the seconds (ss) "member" of a `tTimeStamp`. The returned value is a *floating point* number (`ss.mmm`) where the integer part is seconds while the decimal (fraction) part of it represents milliseconds.
 
-* **hb_SecondsCPU( `[<n>]` ) → nTime**       
+* **hb_SecondsCPU( `[<n>]` ) *➜* nTime**       
 reports how many CPU and/or System seconds have elapsed since the beginning of the program execution. See the table for possible value of `<n>` and the returned values:
 
    |Value of \<n>|Returned Value|
@@ -18,85 +18,81 @@ reports how many CPU and/or System seconds have elapsed since the beginning of t
    |13 | Sum of (11+12)|
             
          
-* **hb_SecToT( `<nSeconds>` ) → tTime**    
+* **hb_SecToT( `<nSeconds>` ) *➜* tTime**    
 converts `<nSeconds>` seconds to tTimestamp value.   
 
-
-* **hb_Serialize(`<xValue>, [<lNumSize>], [<cCdpIN>], [<cCdpOUT>]`) → cSerialized**   :gem:   
+* **hb_Serialize(`<xValue>, [<lNumSize>], [<cCdpIN>], [<cCdpOUT>]`) *➜* cSerialized**   :gem:   
 converts `<xValue>` into a **sequence of bytes** that can be used in various ways, (e.g.: save to disk, transmit across a network et.c.).     
 `<xValue>` can be a set of data of different types like an *array* or *object* or a complex type like *timestamp*.   
 The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.    
 The serialized data can be **rebuilt**, later, to **its original form** using the supplementary function _hb_Deserialize()_ . :point_down:   
 
-* **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) → xValue**          :gem:   
+* **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) *➜* xValue**          :gem:   
 reconstructs the `<cSerialized>` byte sequence, previously created (serialized) by 'hb_Serialize()', and returns the data in their original structure, (f.e. array, timestamp, object etc).
 The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.   
 
-       
+* **hb_SetCodepage( `[<cCodepageID>]` )** *➜* cOldCodepageID   
+   :x: depreciated! use [**hb_cdpSelect()**](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hb_cdpSelect) instead of this function.
 
-* **hb_SetCodepage( `[<cCodepageID>]` )** → cOldCodepageID   
- - :x: depreciated! use **hb_cdpSelect()** instead.
-
-* **hb_setEnv( `<cEnvName>, [<cNewVal>]`) → lOK**    
+* **hb_setEnv( `<cEnvName>, [<cNewVal>]`) *➜* lOK**    
 sets or deletes (when `<cNewVal>` is NIL) <u>process</u> environment variable `<cEnvName>`.
 
-   -
+
 * **hb_SetKeyCP(`<cTermCP> [, <cHostCP>]`)**    
 set automatic input character translation. (see params description below).
 * **hb_SetDispCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
 set automatic output character translation.(see params description below).
 * **hb_SetTermCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
-set both, input and output automatic character translation.    
-  
-   <u>PARAMS</u> of above:point_up: three hb_Set*CP functions:    
-`<cTermCP>` is encoding used on external (terminal) side.            
-`<cHostCP>` is encoding used internally, if not given then current code page is used.
-some of GTs which uses unicode output may ignore `<cTermCP>`.     
-`<lBoxChar>` is optional parameter which interacts with dispbox() output disabling switching to alternate character
-set in some GTs. It effectively causes that if internal (host) code page contains some letters on the box char
-positions then they will be shown also by box drawing functions like dispbox() instead of CP437 characters.
+set both, input and output automatic character translation.  
+
+   <u>PARAMS</u> of the above:point_up: three **hb_Set\*CP** functions:    
+    - **`<cTermCP>`** is the encoding used on external (terminal) side.   
+    - **`<cHostCP>`** is the encoding used internally; if not given, then the current code page is used. Some of `GTs` which uses unicode output may ignore `<cTermCP>`.     
+    - **`<lBoxChar>`** is an optional parameter which interacts with dispbox() output disabling switching to alternate character set in some `GTs`. It effectively causes that if internal (host) code page contains some letters on the box char positions then they will be shown also by box drawing functions like dispbox() instead of CP437 characters.
 In some cases it could be useful. By default `lBoxChar` is not set and GTs which can switch between standard
 and alternate character set (GTCRS, GTSLN) will try to use alternate character set for box drawing functions.    
 
-   -
-* **hb_StoD( `[ <cDate> ]` ) → dDate**      
+     
+* **hb_StoD( `[ <cDate> ]` ) *➜* dDate**      
 converts a string representing a date with the format `YYYYMMDD` to a date value. If no `<cDate>` is supplied, an empty date string will be returned. (counterpart of the standard DtoS() function).
 
-* **hb_StoT( `<cDateTime>` ) → tTimeStamp**       
+* **hb_StoT( `<cDateTime>` ) *➜* tTimeStamp**       
 converts a datetime string to timestamp value (T).
 
-* **hb_StrClear( `@<cVar>` ) → lResult**        
+* **hb_StrClear( `@<cVar>` ) *➜* lResult**        
 safely erases the content of a string variable, replacing every byte of it with `Chr(0)`.
 
-* **hb_StrFormat( `<%cFormat1...%cFormatX>, <nParam1, ..., nParamN>` ) → cString**        
+* **hb_StrFormat( `<%cFormat1...%cFormatX>, <nParam1, ..., nParamN>` ) *➜* cString**        
 returns a string with the values of the `nParam1, ..., nParamN` embedded and formatted according to `<%cFormat1...%cFormatX>` [format specifiers.](https://en.wikipedia.org/wiki/Printf_format_string)
 It is like the `printf()` function in `C` language, but stripped down to fit the Harbour data types.
 
-* **hb_StrIsUTF8( `<cString>` ) → .T|.F.**      
+* **hb_StrIsUTF8( `<cString>` ) *➜* .T|.F.**      
  check if a string contains UTF8 characters(?).
 
-* **hb_StrReplace( `<cString>, [<cSource>|<acSource>|<hReplace>, [<cDest>|<acDest>]` ) → cResult**      
+* **hb_StrReplace( `<cString>, [<cSource>|<acSource>|<hReplace>, [<cDest>|<acDest>]` ) *➜* cResult**      
 replaces different sub-strings in given string. If 2nd parameter is *string* then each character in `<cString>` which exists in `<cSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If 2nd parameter is *array* then each `<cString>` sub-string which exists in `<acSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If `<n>` is longer then LEN() of `<cDest>` or `<acDest>` then given character/sub-string is removed from result.
 
-* **hb_StrShrink( `<cString> [, <nCount>]` ) → cNewString**        
+* **hb_StrShrink( `<cString> [, <nCount>]` ) *➜* cNewString**        
 Shrinks the string by 'eating' `<nCount>` characters from right side of the string. Alike to `Left( cString, Len( cString ) - nCount )`.
 
-* **hb_StrToExp( `<cString> [, <lEscaped>]` ) → cExpression**         
+* **hb_StrToExp( `<cString> [, <lEscaped>]` ) *➜* cExpression**         
 converts string item to valid expression which can be compiled by macro compiler. String may contain any characters. However, if `<lEscaped>` passed as .T., the string returned will be prefixed by the escape literal 'e' (e.g.: e"String").
 
-* **hb_StrToHex( `<cString> [, <cSeparator> ]` ) → cHexValues**        
+* **hb_StrToHex( `<cString> [, <cSeparator> ]` ) *➜* cHexValues**        
 converts a string (or buffer) into a string of it's corresponding hexadecimal values optionally separated by `<cSeparator>`. f.e.: `hb_StrToHex( "harbour", ":" )` => `"68:61:72:62:6F:75:72"` or => `"686172626F7572"` when no `":"` separator given.
 
-* **hb_StrToTS( `<cTimeStamp>` ) → tTimeStamp**        
+* **hb_StrToTS( `<cTimeStamp>` ) *➜* tTimeStamp**        
 converts a string `cTimeStamp` to `tTimeStamp` timestamp value. The `<cTimeStamp>` must have the format: `YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]` or `YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`. See also the  inverse 'hb_TSToStr()' function.
 
-* **hb_strToUTF8( `<cStr> [, <cCPID> ]` ) → cUTF8Str**     
+* **hb_strToUTF8( `<cStr> [, <cCPID> ]` ) *➜* cUTF8Str**     
 converts ("translate") `<cStr>` to UTF-8. It's similar to 'hb_Translate( cStr, cFromCPID, cToCPID )'.
 `<cCPID>` is Harbour codepage id, f.e.: "EN", "ES", "ESWIN" in which `<cStr>` is currently encoded and will be used as basis for translation and if not given then default HVM codepage (set by hb_cdpSelect()) is used.
 
-* **hb_StrXor( `<cString>, <cnBytes>` ) → cResult**      
+* **hb_StrXor( `<cString>, <cnBytes>` ) *➜* cResult**      
 Performs a XOR operation in each character of `<cString>` with the string or number supplied in `<cnBytes>`.
 
-NOTE: there exist (in harbour-core library) a hb_socket* family of functions. See [Harbour Socket API](https://github.com/Petewg/V-harbour-core/wiki/%C2%A0Harbour-Socket-API)
+---
+NOTE: there exist (in harbour-core library) a hb_socket* family of functions. See [Harbour Socket API](https://github.com/Petewg/V-harbour-core/wiki/Harbour-Socket-API)
 
-[[Home]]    
+
+[**:back:  Home**](./Home)   

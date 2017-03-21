@@ -1,95 +1,97 @@
-Back To [[APIs]]   
+[**:back:  Home**](./Home)   
 
-###Harbour Socket API
 
-TODO: Add brief descriptions. -little to nothing docs have been found so far- (*help is needed...*)
+### Harbour Socket API
 
-* **hb_socketGetError() → nSocketError**     
+(TODO: Add brief descriptions; --little to nothing docs have been found so far- (*help is needed...*)
 
-* **hb_socketGetOSError() → nOSError**     
+* **hb_socketGetError() *➜* nSocketError**     
 
-* **hb_socketErrorString(`[nSocketErrror = hb_socketGetError()], [hSocket]`) → cError**     
+* **hb_socketGetOSError() *➜* nOSError**     
 
-* **hb_socketGetSockName(`hSocket`) → aAddr | NIL**     
+* **hb_socketErrorString(`[nSocketErrror = hb_socketGetError()], [hSocket]`) *➜* cError**     
 
-* **hb_socketGetPeerName(`hSocket`) → aAddr | NIL**     
+* **hb_socketGetSockName(`hSocket`) *➜* aAddr | NIL**     
 
-* **hb_socketOpen(`[nDomain = HB_SOCKET_AF_INET], [nType = HB_SOCKET_PT_STREAM], [nProtocol = 0]`) → hSocket**     
+* **hb_socketGetPeerName(`hSocket`) *➜* aAddr | NIL**     
 
-* **hb_socketClose(`hSocket`) → lSuccess**     
+* **hb_socketOpen(`[nDomain = HB_SOCKET_AF_INET], [nType = HB_SOCKET_PT_STREAM], [nProtocol = 0]`) *➜* hSocket**     
 
-* **hb_socketShutdown(`hSocket, [nMode = HB_SOCKET_SHUT_RDWR]`) → lSuccess**     
+* **hb_socketClose(`hSocket`) *➜* lSuccess**     
 
-* **hb_socketBind(`hSocket, aAddr`) → lSuccess**     
+* **hb_socketShutdown(`hSocket, [nMode = HB_SOCKET_SHUT_RDWR]`) *➜* lSuccess**     
 
-* **hb_socketListen(`hSocket, [iQueueLen = 10]`) → lSuccess**     
+* **hb_socketBind(`hSocket, aAddr`) *➜* lSuccess**     
 
-* **hb_socketAccept(`hSocket, [@aAddr], [nTimeout = FOREVER]`) → hConnectionSocket**     
+* **hb_socketListen(`hSocket, [iQueueLen = 10]`) *➜* lSuccess**     
 
-* **hb_socketConnect(`hSocket, aAddr, [nTimeout = FOREVER]`) → lSuccess**     
+* **hb_socketAccept(`hSocket, [@aAddr], [nTimeout = FOREVER]`) *➜* hConnectionSocket**     
 
-* **hb_socketSend(`hSocket, cBuffer, [nLen = Len( cBuffer )], [nFlags = 0], [nTimeout = FOREVER]`) → nBytesSent**     
+* **hb_socketConnect(`hSocket, aAddr, [nTimeout = FOREVER]`) *➜* lSuccess**     
 
-* **hb_socketSendTo(`hSocket, cBuffer, [nLen = Len( cBuffer )], [nFlags = 0], aAddr, [nTimeout = FOREVER]`) → nBytesSent**     
+* **hb_socketSend(`hSocket, cBuffer, [nLen = Len( cBuffer )], [nFlags = 0], [nTimeout = FOREVER]`) *➜* nBytesSent**     
 
-* **hb_socketRecv(`hSocket, @cBuffer, [nLen = Len( cBuffer )], [nFlags = 0], [nTimeout = FOREVER]`) → nBytesRecv**     
+* **hb_socketSendTo(`hSocket, cBuffer, [nLen = Len( cBuffer )], [nFlags = 0], aAddr, [nTimeout = FOREVER]`) *➜* nBytesSent**     
 
-* **hb_socketRecvFrom(`hSocket, @cBuffer, [nLen = Len( cBuffer )], [nFlags = 0], @aAddr, [nTimeout = FOREVER]`) → nBytesRecv**     
+* **hb_socketRecv(`hSocket, @cBuffer, [nLen = Len( cBuffer )], [nFlags = 0], [nTimeout = FOREVER]`) *➜* nBytesRecv**     
 
-* **hb_socketSetBlockingIO(`hSocket, lValue`) → nSuccess**     
+* **hb_socketRecvFrom(`hSocket, @cBuffer, [nLen = Len( cBuffer )], [nFlags = 0], @aAddr, [nTimeout = FOREVER]`) *➜* nBytesRecv**     
 
-* **hb_socketSetNoDelay(`hSocket, lValue`) → lSuccess**     
+* **hb_socketSetBlockingIO(`hSocket, lValue`) *➜* nSuccess**     
 
-* **hb_socketSetExclusiveAddr(`hSocket, lValue`) → lSuccess**     
+* **hb_socketSetNoDelay(`hSocket, lValue`) *➜* lSuccess**     
 
-* **hb_socketSetReuseAddr(`hSocket, lValue`) → lSuccess**     
+* **hb_socketSetExclusiveAddr(`hSocket, lValue`) *➜* lSuccess**     
 
-* **hb_socketSetKeepAlive(`hSocket, lValue`) → lSuccess**     
+* **hb_socketSetReuseAddr(`hSocket, lValue`) *➜* lSuccess**     
 
-* **hb_socketSetBroadcast(`hSocket, lValue`) → lSuccess**     
+* **hb_socketSetKeepAlive(`hSocket, lValue`) *➜* lSuccess**     
 
-* **hb_socketSetSndBufSize(`hSocket, nValue`) → lSuccess**     
+* **hb_socketSetBroadcast(`hSocket, lValue`) *➜* lSuccess**     
 
-* **hb_socketSetRcvBufSize(`hSocket, nValue`) → lSuccess**     
+* **hb_socketSetSndBufSize(`hSocket, nValue`) *➜* lSuccess**     
 
-* **hb_socketGetSndBufSize(`hSocket, @nValue`) → lSuccess**     
+* **hb_socketSetRcvBufSize(`hSocket, nValue`) *➜* lSuccess**     
 
-* **hb_socketGetRcvBufSize(`hSocket, @nValue`) → lSuccess**     
+* **hb_socketGetSndBufSize(`hSocket, @nValue`) *➜* lSuccess**     
 
-* **hb_socketSetMulticast(`hSocket, [nFamily = HB_SOCKET_AF_INET], cAddr`) → lSuccess**     
+* **hb_socketGetRcvBufSize(`hSocket, @nValue`) *➜* lSuccess**     
 
-* **hb_socketSelectRead(`hSocket, [nTimeout = FOREVER]`) → nRet**     
+* **hb_socketSetMulticast(`hSocket, [nFamily = HB_SOCKET_AF_INET], cAddr`) *➜* lSuccess**     
 
-* **hb_socketSelectWrite(`hSocket, [nTimeout = FOREVER]`) → nRet**     
+* **hb_socketSelectRead(`hSocket, [nTimeout = FOREVER]`) *➜* nRet**     
 
-* **hb_socketSelectWriteEx(`hSocket, [nTimeout = FOREVER]`) → nRet**     
+* **hb_socketSelectWrite(`hSocket, [nTimeout = FOREVER]`) *➜* nRet**     
 
-* **hb_socketSelect(`aRead, lSetRead, aWrite, lSetWrite, aExcep, lSetExcep, [nTimeout = FOREVER]`) → nRet**     
+* **hb_socketSelectWriteEx(`hSocket, [nTimeout = FOREVER]`) *➜* nRet**     
 
-* **hb_socketResolveINetAddr(`cAddr, nPort`) → aAddr | NIL**     
+* **hb_socketSelect(`aRead, lSetRead, aWrite, lSetWrite, aExcep, lSetExcep, [nTimeout = FOREVER]`) *➜* nRet**     
 
-* **hb_socketResolveAddr(`cAddr, [nFamily = HB_SOCKET_AF_INET]`) → cResolved**     
+* **hb_socketResolveINetAddr(`cAddr, nPort`) *➜* aAddr | NIL**     
 
-* **hb_socketGetHostName(`aAddr`) → cHostName**     
+* **hb_socketResolveAddr(`cAddr, [nFamily = HB_SOCKET_AF_INET]`) *➜* cResolved**     
 
-* **hb_socketGetHosts(`cAddr, [nFamily = HB_SOCKET_AF_INET]`) → aHosts**     
+* **hb_socketGetHostName(`aAddr`) *➜* cHostName**     
 
-* **hb_socketGetIFaces(`[nFamily], [lNoAliases]`) → aIfaces**     
+* **hb_socketGetHosts(`cAddr, [nFamily = HB_SOCKET_AF_INET]`) *➜* aHosts**     
 
-* **hb_socketGetFD(`hSocket`) → nFD**     
+* **hb_socketGetIFaces(`[nFamily], [lNoAliases]`) *➜* aIfaces**     
 
-* **hb_socketSetFilter(`hSocket, cFilterName, [hSockParams]`) → hSocket**     
+* **hb_socketGetFD(`hSocket`) *➜* nFD**     
 
-* **hb_socketGetFilter(`hSocket`) → cFilterName**     
+* **hb_socketSetFilter(`hSocket, cFilterName, [hSockParams]`) *➜* hSocket**     
 
-* **hb_socketRead(`hSocket, @cBuffer, [nLen = Len( cBuffer )], [nTimeout = FOREVER]`) → nBytesRead**     
+* **hb_socketGetFilter(`hSocket`) *➜* cFilterName**     
 
-* **hb_socketWrite(`hSocket, cBuffer, [nLen = Len( cBuffer )], [nTimeout = FOREVER]`) → nBytesWritten**     
+* **hb_socketRead(`hSocket, @cBuffer, [nLen = Len( cBuffer )], [nTimeout = FOREVER]`) *➜* nBytesRead**     
 
-* **hb_socketFlush(`hSocket, [nTimeout = FOREVER], [lSync]`) → nBytesLeft**     
+* **hb_socketWrite(`hSocket, cBuffer, [nLen = Len( cBuffer )], [nTimeout = FOREVER]`) *➜* nBytesWritten**     
 
-* **hb_socketAutoFlush(`hSocket, [nNewSetting]`) → nPrevSetting**     
+* **hb_socketFlush(`hSocket, [nTimeout = FOREVER], [lSync]`) *➜* nBytesLeft**     
 
-* **hb_socketAutoShutdown(`hSocket, [lNewSetting]`) → lPrevSetting**     
+* **hb_socketAutoFlush(`hSocket, [nNewSetting]`) *➜* nPrevSetting**     
 
-Back To [[APIs]]    
+* **hb_socketAutoShutdown(`hSocket, [lNewSetting]`) *➜* lPrevSetting**     
+
+
+[**:back:  Home**](./Home)   

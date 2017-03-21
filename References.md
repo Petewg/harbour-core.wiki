@@ -1,31 +1,29 @@
-[Back to Home](../wiki)
-###<u>**Must visit** sites</u>  with valuable Harbour documentation
+:back: [[Home]]
 
- * [**Harbour Reference Guide**](https://harbour.github.io/doc/)    
-  
+### <u>**_Must visit_**</u> sites with valuable Harbour documentation</u>
 
- ------   
+ * [Harbour Reference Guide!](https://harbour.github.io/doc/)
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html#Doc)
  * [Juan Luis Gamero's sandbox](https://github.com/zgamero/sandbox/wiki)
- * [Viktor's *"Welcome to Harbour"* (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#welcome-to-harbour)   
+ * [Viktor's *"Welcome to Harbour"* (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#how-to-build)   
    (although, some of the info in there, might not apply to official Harbour (3.2) version)
-
+   
 See also: 
  * [Harbour Reference Guide (by Giovanni Di Maria)](http://www.elektrosoft.it/tutorials/Harbour-Reference-Guide/harbour-reference-guide.htm)
- * [A starters guide to Harbour (by gTxBase)] (http://www.gtxbase.org/index.php/en/harbour-project-en/19-hrg-es-es)
- * [Harbour Manual (by marinas-gui)] (http://www.marinas-gui.org/projects/harbour_manual/)
+ * [A starters guide to Harbour (by gTxBase)](http://www.gtxbase.org/index.php/en/harbour-project-en/19-hrg-es-es)
+ * [Harbour Manual (by marinas-gui)](http://www.marinas-gui.org/projects/harbour_manual/)
  * [Harbourdoc (by José Quintas)](http://www.harbourdoc.com.br/)   
-
-And don't miss this:
- * [The Oasis! (the legendary repository of Phil Barnett (r.i.p.), from early Cl*pper times)] (https://harbour.github.io/the-oasis/)    
+   
+#### And don't miss this:
+ * [**The Oasis!** (legendary Clipper repository of Phil Barnett (r.i.p.), from the old good times)](https://harbour.github.io/the-oasis/)    
 (transferred, by Viktor, into harbour's github repository!)
 
 
- * \[more to come...\]   
+ * [more to come...]   
 
 ***
 
-###<u>**Must read** documents</u> found into Harbour repository
+### <u>**_Must read_**</u> documents found into Harbour repository
  * **ChangeLog.txt**    
 More than 16 years of harbour development have yielded a huge logging file (9+ MiB) of text.
 [(try to read the on-line version in Harbour repository at GitHub)](https://raw.githubusercontent.com/harbour/core/master/ChangeLog.txt)
@@ -38,4 +36,4 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
 
 ***
 
-[Back to Home](../wiki)
+:back: [[Home]]

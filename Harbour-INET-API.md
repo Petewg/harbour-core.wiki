@@ -1,9 +1,6 @@
-Back To [[APIs]]   
+:back: **[[Home]]**
 
-###Documentation for Harbour INET API
-
-
-Syntax
+### Harbour INET API functions
 
 * **hb_inetAccept( `<socket>` ) → SOCKET**   
 Arguments:  `<socket>` An INET socket.   
@@ -20,7 +17,6 @@ This error can be accessed using hb_inetErrorCode() function.
 * **hb_inetCleanup() → NIL ?**        
    Terminate Harbour INET support; mainly used for Windows. Put it at the end of any program
       using Inet functions, just before the program exits.
-
 
 * **hb_inetCreate( `[ <nTimeout> ]` ) → SOCKET**          
    RETURNS An INET socket.
@@ -59,7 +55,6 @@ This error can be accessed using hb_inetErrorCode() function.
    Error codes are the ones used for winsock or UnixSockets (they are the same); 1 is reserved for 
    "connection closed" message.
 
-
 * **hb_inetErrorDesc( `<socket>` ) → cResult**            
    `<socket>` a socket previously created  / opened
     Returns System-dependant error string, describing the last error that occurred in the socket;
@@ -68,7 +63,6 @@ This error can be accessed using hb_inetErrorCode() function.
 
 * **hb_inetClearError( `<socket>` ) → NIL ?**             
    Clear the socket error value. `<socket>` a socket previously created  / opened
-
 
 * **hb_inetCount( `<socket>` ) → nResult**            
    `<socket>` a socket previously created  / opened.
@@ -81,8 +75,8 @@ This error can be accessed using hb_inetErrorCode() function.
 
 * **hb_inetPort( `<socket>` ) → cResult**              
    `<socket>` a socket previously created  / opened
-   Returns the port name to which this socket is bound, or the remote port if this socket is connected with a remote host or client
-
+   Returns the port name to which this socket is bound, or the remote port if this socket is connected with a remote
+   host or client
 
 * **hb_inetTimeout( `<socket> [, <nTimeout> ]` ) → nPreviousTimeout**         
    `<socket>` a socket previously created  / opened.
@@ -93,7 +87,7 @@ This error can be accessed using hb_inetErrorCode() function.
 * **hb_inetClearTimeout( `<socket>` )**          
    `<socket>` a socket previously created  / opened.
    Clears the default timeout of the given socket. Default timeout is used in all
-      blocking operations.
+   blocking operations.
 
 * **hb_inetTimeLimit( `<socket> [, <nTimeLimit>]` ) → NIL**             
   `<socket>` a socket previously created  / opened. `<nTimeLimit>` new time limit value to set.
@@ -118,4 +112,4 @@ This error can be accessed using hb_inetErrorCode() function.
    `<socket>` a socket previously created  / opened.
    Returns the socket receive buffer size or `-1` if the socket is closed or an error occurs.
 
-Back To [[APIs]]   
+:back: **[[Home]]**

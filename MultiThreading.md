@@ -1,4 +1,4 @@
-Back To [[APIs]]   
+:back: **[[Home]]**
 
 ### Multi threading
 *for a quite detailed reference about Harbour multi thread programming, see* <u>[Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)</u> Also refer to <u>Harbour/doc/xhb-diff.txt,</u> (section *MULTI THREAD SUPPORT* and followings).       
@@ -27,7 +27,6 @@ sends to all threads a request to complete (terminate) their running and waits u
 
 * **hb_threadWaitForAll() → NIL**     
 waits until all the threads have finished running. 
-
 
 * **hb_threadWait(`<pThreadID>|<apThreadID>, [<nTimeOut>] [, <lAll>]`) → `nThreadNo | nThreadCount | 0`**     
 suspends execution of the current thread for `<nTimeOut>` seconds (or forever, if no time-out specified), waiting for the completion of either the `<pThreadID>` thread, or `one` of the threads in the array of pointers `<apThreadID>`, or `all` the threads of that array when `<lAll>` passed as `.T.`.   
@@ -66,5 +65,4 @@ unlocks a previously locked mutex. Returns .T. on successful unlocking, .F. othe
 * **hb_mtvm() → lMultiThreadVM**  
 checks if the application is multi-thread ready, which, btw, can be achieved by compiling with `-mt` switch.
 
-
-Back To [[APIs]]   
+:back: **[[Home]]**

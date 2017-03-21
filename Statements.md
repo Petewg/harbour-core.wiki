@@ -1,4 +1,4 @@
-Back to [[Home]]  
+:back: **[[Home]]**
 
 FOR EACH  ...  NEXT
 =========
@@ -99,6 +99,7 @@ FOR EACH  ...  NEXT
            ? (a):__enumindex // sends '__enumindex' message to the current value
         NEXT
 
+:back: **[[Home]]**
 
 SWITCH  ...  ENDSWITCH
 =======
@@ -163,6 +164,7 @@ As CASE values Harbour supports numeric (integer) and string **constants**, f.e.
                 ...
           ENDSWITCH
 
+:back: **[[Home]]**
 
 WITH OBJECT  ...  ENDWITH
 ===========
@@ -205,7 +207,6 @@ You can use the syntax:
 
  Example usage:
 
-
         CREATE CLASS foo
            VAR name INIT 'FOO'
         ENDCLASS
@@ -221,6 +222,7 @@ You can use the syntax:
            ? :name                 // prints 'BAR'
         ENDWITH
 
+:back: **[[Home]]**
 
 BEGIN SEQUENCE  ...  END [SEQUENCE]   
 ==============   
@@ -284,3 +286,5 @@ BEGIN SEQUENCE  ...  END [SEQUENCE]
  If both exceptions have the same priority and contain additional value
       (error object in BREAK or return value in RETURN) then the recently set
       one is restored. It's similar behavior to destructor code.
+
+:back: **[[Home]]**

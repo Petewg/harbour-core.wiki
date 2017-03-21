@@ -1,4 +1,5 @@
-Back To [[APIs]]                 
+:back: **[[Home]]**
+
 * **hb_comClose(`<nPort>`)  → lSuccess**     
 
 * **hb_comDiscardChar(`nPort, nChar|cChar`) → lSuccess**     
@@ -53,4 +54,4 @@ Back To [[APIs]]
 
 * **hb_comSetError(`nPort, nError`) → NIL**           
 
-Back To [[APIs]]              
+:back: **[[Home]]**

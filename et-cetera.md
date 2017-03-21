@@ -1,4 +1,5 @@
-[[Home]]
+:back: **[[Home]]**
+
 <a name="Top"></a>
 * [Extended Literals](#literals)
 * [Dynamically created CONSTANTS](#dynamic_constants)
@@ -194,7 +195,7 @@ Options:
 [Back to Top](#Top)
 
 ---------------
-###System Error Codes (win)<a name="DosCodes"></a>
+### System Error Codes (win)<a name="DosCodes"></a>
 (for a complete list see [here](https://msdn.microsoft.com/en-us/library/windows/desktop/ms681382(v=vs.85).aspx))
 
 |Code|Description|Code|Description|  
@@ -236,4 +237,4 @@ Options:
 |87| Invalid parameter|88| Net write fault|
 
 [Back to Top](#Top)    
-[[Home]]
+:back: **[[Home]]**

@@ -1,4 +1,4 @@
-Back To [[APIs]]
+:back: **[[Home]]**   
 
 * **win_bitmapIsSupported(`<hDC>, <cBMPbuffer>`) → nRetval**    
     returns `0` if supported, `< 0` otherwise.
@@ -87,8 +87,8 @@ checks if UNICODE encoding is in use or not.
 
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) → hWnd**    
  returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
-<u><em>**IMPORTANT NOTE:**</em></u> The `hWnd` returned by this function is actually a pointer (valtype==`P`).   
-Use `win_P2N( hWnd )`, if needed, to convert it to a usable (numeric) handler. The same apply for all the hbwin functions that return a `hWnd`.
+   - <u>**IMPORTANT NOTE:**</u> The `hWnd` returned by this function is a pointer (valtype==`P`).   
+Use `win_P2N( hWnd )`, **if needed**, to convert it to a usable numeric handler. The same apply for all the hbwin functions that return a `hWnd`.
 
 
 * **wapi_GetACP() → nCodePage**    
@@ -155,4 +155,4 @@ suspends the execution of the current thread until the time-out interval <nMilli
 
 
 
-Back To [[APIs]]
+:back: **[[Home]]**   

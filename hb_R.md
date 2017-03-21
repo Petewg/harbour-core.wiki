@@ -1,37 +1,38 @@
-[[Home]]    
+[**:back:  Home**](./Home)   
 
-* **hb_Rand32() → nRandomInt**      
+* **hb_Rand32() *➜* nRandomInt**      
 returns a randomly grabbed integer between `0` and `0xFFFFFFFF` inclusive. - (0xFFFFFFFF = 4.294.967.295)
 
-* **hb_Random( `[<x> [, <y>]]` ) → nRandomReal**      
-returns a real number `<n>` so that: `0 <= n < 1` (if no params passed), or `0 <= n < x` (if `<x>` passed), or `x <= n < y` (if `x,y` passed). Note: value of `<y>` (if any), is NOT included in values returned.
+* **hb_Random( `[<x> [, <y>]]` ) *➜* nRandomReal**      
+returns a real number `<n>` so that: `0 <= n < 1` (if no params passed), or `0 <= n < x` (if only `<x>` passed), or `x <= n < y` (if `<x>, <y>` passed). **Note:** value of `<y>` (if any), is **NOT** included in values returned.
 
-* **hb_RandomInt( `[<x> [, <y>]]` ) → nRandomInt**      
+* **hb_RandomInt( `[<x> [, <y>]]` ) *➜* nRandomInt**      
 returns an integer number `<n>` so that: `1 <= n <= x` (when only `x` passed), or `x <= n <= y` (when `x` and `y` passed), or `0s` and `1s` almost evenly distributed (when no params passed). Note: values of `x,y` (if any), are INCLUDED in values returned.
 
-* **hb_RandomIntMax() → 2147483645** 
+* **hb_RandomIntMax() *➜* 2147483645** 
 
-* **hb_RandomSeed( <nSeed> ) → NIL**       
-seeds (i.e. initializes) the random number generator used by `hb_Rand*` family functions. Should be invoked once before calling a 'randomizer' function. If the parameter nSeed is 0, then first call to hb_Random() or hb_RandomInt() activates initialization which generates new seed using current time in milliseconds and HVM stack address (for MT modes). If repeatable results needed from hb_Random() and hb_RandomInt() then the seed should be initialized for each thread with some fixed value i.e. hb_RandomSeed( 123456789 )
+* **hb_RandomSeed( `<nSeed>` ) *➜* NIL**       
+seeds (i.e. initializes) the random number generator used by `hb_Rand*` family functions. It may be invoked **once,** before calling a 'randomizer' function. If the parameter `nSeed` is `0`, then first call to hb_Random() or hb_RandomInt() activates initialization which generates new seed using *current time in milliseconds* and *HVM stack address* (for MT modes). If repeatable results needed from hb_Random() and hb_RandomInt() then the seed should be initialized for each thread with some fixed value i.e. hb_RandomSeed( 123456789 )
 
-* **hb_RandStr( `<n>` ) → cRandChars**     
-returns a string of `<n>` random characters.
+* **hb_RandStr( `<nChars>` ) *➜* cRandChars**     
+returns a string of `<nChars>` random characters.
 
-* **hb_RAScan( `<aArray>, <uValue> [, <nStart>, <nCount>, <lExact>]` ) → nPosition**     
+* **hb_RAScan( `<aArray>, <uValue> [, <nStart>, <nCount>, <lExact>]` ) *➜* nPosition**     
 scans (right to left) for `<uValue>` into `<aArray>` and returns `<nPosition>` of found or `<zero>` if nothing found.
 
-* **hb_RAt( `<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]` ) → nPosition**       
+* **hb_RAt( `<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]` ) *➜* nPosition**       
 It finds the last (rightmost) match of `<cSearchFor>` into `<cIntoString>` in the range `<nStart>`-`<nEnd>`. IOW, the search is performed from the right to left.
 
-* **hb_rddInfo( `<nConstandIndex>, [<xNewSetting>], [<xcRDDName>], [<nConnection>]` ) → xCurrentSetting**     
+* **hb_rddInfo( `<nConstandIndex>, [<xNewSetting>], [<xcRDDName>], [<nConnection>]` ) *➜* xCurrentSetting**     
 retrieves and optionally sets configuration settings for RDD used.    
-For a complete list of settings refer to `dbinfo.ch`. Not all settings are supported by all RDDs.        
+For a complete list of settings refer to [`dbinfo.ch`](https://github.com/harbour/core/blob/master/include/dbinfo.ch) header file. Not all settings are supported by all RDDs.        
 Returns the current setting, i.e. the value which is / was current, *before* the new setting (if any) applied.
 
-* **hb_releaseCPU() → NIL**        
+* **hb_releaseCPU() *➜* NIL**        
 releases a CPU time slice, that is, causes current thread (or application) to relinquish the remainder of its time slice, becoming un-runnable (stop running) for about 20 milliseconds (32 on OS/2).
 
-* **hb_Run( `<cCommand>` ) → nErrorLevel**     
+* **hb_Run( `<cCommand>` ) *➜* nErrorLevel**     
 returns the exit-code (or OS errorlevel) that results by executing (running) of `<cCommand>`.
 
-[[Home]]    
+
+[**:back:  Home**](./Home)   

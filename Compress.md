@@ -1,4 +1,4 @@
-Back To [[APIs]]    
+:back: **[[Home]]**
 
 ### hbmzip library
 
@@ -84,12 +84,11 @@ can be used in 'hb_zipFileCreate()' to calculate, *on the fly*, checksum of file
 
 * **hb_unzipOpen( `cFileName` ) → hUnzip**        
 
-Back To [[APIs]]   
+:back: **[[Home]]**
 
 ---   
 
-
-###Harbour-core compress (zlib) functions
+### Harbour-core compress (zlib) functions
 
 * **hb_gzClearErr(`<pGZipStream>`) → NIL**       
 
@@ -135,12 +134,9 @@ returns pointer to `<hFile>` or NIL on Error.
 
 * **hb_gzWrite(`<pGZipStream>, <cData>, [<nLen>]`) → nResult**           
 
-
-Back To [[APIs]]   
+:back: **[[Home]]**
 
 ---   
-
-
 
 * **hb_ZLibVersion( `[<nType>]` ) → <ZlibVersion**        
 
@@ -157,14 +153,11 @@ returns compressed data or NIL on Error.
 
 * **hb_ZError( `<nError>` ) → cErrorDescription**    
 
-
-Back To [[APIs]]   
+:back: **[[Home]]**
 
 ---   
 
-
-
-### hbziparc library
+### hbZiparc library
 (The use of this library is not highly recommended, due to some reported glitches..)
 * **hb_ZipFile(`<cFile>, <cFileToCompress>|<aFiles>, <nLevel>, <bBlock>, <lOverWrite>, <cPassword>, <lWithPath>, <lWithDrive>, <bFileProgress>`) → lSuccess**       
 creates a zip file and returns .T. on success, .F. on failure.    
@@ -188,10 +181,4 @@ return array with filenames in `<cZipFile>`. If `<lVerbose>`=.T. then each eleme
 * **hb_SetBuffer( `[<nWriteBuffer>], [<nExtractBuffer>], [<nReadBuffer>]` ) → NIL**       
 sets the size of the internal buffers for write/extract/read operation. If the sizes is smaller than the default, the function will automatically use the default values, (65535/16384/32768). This function be called before any of the compression/decompression hbziparc function.
 
----    
-
-Back To [[APIs]]   
-
-
-
-
+:back: **[[Home]]**

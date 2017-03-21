@@ -1,8 +1,8 @@
-Back To [[APIs]]   
+:back: **[[Home]]**
 
-###Harbour Regular Expressions <a name="TopOfPage"></a>
+### Harbour Regular Expressions <a name="TopOfPage"></a>
 
-Note: functions found below, is a synoptic list, picked out from [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) and is cited here for a quick reference. For an extensive documentation about Harbour Regular Expressions please visit his site (click the above link.)
+Note: functions found below, (condensed as a synoptic list), are "borrowed" from [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) and are cited here **just for a quick reference.** For an extensive documentation about Harbour Regular Expressions, it is preferable (and strongly recommended) to pay a visit [at his site!](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions)
 
 * **hb_RegExComp( `<cPattern> [, <lCaseSensitive>, <lMultiLine>]` ) → pCompRegex**     
 compiles a regular expression pattern.    
@@ -11,7 +11,7 @@ compiles a regular expression pattern.
 `<lMultiLine>` specifies wheter the compiled reg-expression will use the multi-line mode for matching. (default `.F.`)   
 returns `POINTER` to regex-code.
 
-* **hb_IsRegEx( `<uExp>` ) → <lIsCompRegEx>**        
+* **hb_IsRegEx( `<uExp>` ) → lIsCompRegEx**        
 returns `.T.` if `<uExp>` is a *compiled* regular expression, otherwise `.F.`
 
 * **hb_RegEx(`<hRegEx>|<cRegEx>, <cText> [ , <lCaseSensitive>, <lMultiLine> ]`) → aMatch**       
@@ -30,7 +30,7 @@ If no match found, returned array will be empty. (for details about optional par
 returns .T. if a compiled (`<hRegEx>`) or a raw (`<cRegEx>`) regular expression matches the complete content 
 of `<cText>`.
 
-* **hb_RegExHas(`<hRegEx>|<cRegEx>, <cText> [, <lCaseSensitive>] [, <lMultiLine>]`) → <lMatches**      
+* **hb_RegExHas(`<hRegEx>|<cRegEx>, <cText> [, <lCaseSensitive>] [, <lMultiLine>]`) → lMatches**      
 returns .T. if a compiled (`<hRegEx>`) or a raw (`<cRegEx>`) regular expression is found in `<cText>`.
 
 * **hb_RegExSplit(`<hRegEx>|<cRegEx>, <cText> [, <lCaseSensitive>] [, <lMultiLine>] [, <nMaxMatches>]`) → aChunks**   
@@ -48,6 +48,6 @@ and ending position of each one (absolute positions in `<cText>`).
 searches within `<cString>` string for a sub-string matching with `<cRegEx>` regular expression.
 Returns `cFoundString` if found, otherwise `NIL`
 
-[Back to top](#Top)        
-Back To [[APIs]]    
-Back to [[Home]]              
+[Back to top](#Top)
+        
+:back: **[[Home]]**

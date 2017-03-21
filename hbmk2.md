@@ -1,4 +1,5 @@
-[[Home]]
+:back: **[[Home]]**
+
 # Harbour Make Tool \(hbmk2\) 3\.2\.0dev \(r2013\-04\-03 03:33\)  
 
 ### Description:  
@@ -11,13 +12,12 @@
 In order to achieve above goals, hbmk2 will autodetect Harbour, C compiler and other required tools, then configure and call them appropriately\. hbmk2 allows to extend the types of supported source files via plugins\.  
 Besides building executables, hbmk2 is able to run Harbour scripts \(both source and precompiled\) directly, and it also features an interactive shell prompt\.
 
-###Syntax:  
+### Syntax:  
   
   **hbmk2 \[options\] \[&lt;script\[s\]&gt;\] &lt;src\[s\]\[\.prg|\.c|\.obj|\.o|\.rc|\.res|\.def|\.po|\.pot|\.hbl|@\.clp|\.d|\.ch\]&gt;**  
     
 
-###Options:  
-
+### Options:  
 
  - **\-o&lt;outname&gt;** output file name
  - **\-l&lt;libname&gt;** link with &lt;libname&gt; library\. &lt;libname&gt; should be without path, extension and 'lib' prefix \(unless part of the name\)\. Do not add core Harbour libraries, they are automatically added as needed\. If &lt;libname&gt; starts with a '\-' character, the library will be removed from the list of libraries at link time\.
@@ -30,7 +30,6 @@ Besides building executables, hbmk2 is able to run Harbour scripts \(both source
  - **\-hblib** create static library
  - **\-hbdyn** create dynamic library \(without linked Harbour VM\)
  - **\-hbdynvm** create dynamic library \(with linked Harbour VM\)
-
 
  - **\-mt|\-st** link with multi/single\-thread Harbour VM
  - **\-gui|\-std** create GUI/console executable
@@ -236,8 +235,7 @@ You can sym\-link/copy/rename hbmk2 to the following names to alter default mode
  - **hblib\*|\*hblib** mode \-hblib
  - **hbdyn\*|\*hbdyn** mode \-hbdyn
   
-###Files:  
-
+### Files:  
 
  - **\*\.hbp** project file\. Can contain any number of command\-line options, which are expected to create an output\. Lines beginning with '\#' character are ignored, otherwise newline is optional and options are space separated, just like on the command\-line\. You must enclose option containing space in double quotes\. Each \.hbp file reference will be executed as a sub\-project\.
  - **\*\.hbm** collection of options\. Can be used to collect common ones into a file and include that into project files\. Uses same format as \.hbp files\.
@@ -256,7 +254,7 @@ You can sym\-link/copy/rename hbmk2 to the following names to alter default mode
  - **\.hb\_history** stores command history for interactive Harbour shell\. You can disable history by making the first line 'no' \(without quotes and with newline\)\. Resides in \[\*\]: %APPDATA%\\\.harbour\\
  - **hb\_extension** list of extensions to load in interactive Harbour shell\. One extension per line, part of line beyond a '\#' character is ignored\. Alternate filename on MS\-DOS: hb\_ext\.ini\. Resides in \[\*\]: %APPDATA%\\\.harbour\\
   
-###Macro variables:  
+### Macro variables:  
 
 
  - **$\{hb\_root\}** directory of hbmk2
@@ -300,8 +298,7 @@ You can sym\-link/copy/rename hbmk2 to the following names to alter default mode
  - **$\{&lt;depname&gt;\}** returns the header directory of dependency &lt;depname&gt;, or '1' if it is not detected
  - **$\{&lt;envvar&gt;\}** returns the value of the environment variable &lt;envvar&gt;
   
-###Filters \(you can combine and/or negate them\):  
-
+### Filters \(you can combine and/or negate them\):  
 
  - **\{&lt;platform&gt;\}** target platform\. Where &lt;platform&gt; can be any value accepted by \-plat= option\.
  - **\{&lt;compiler&gt;\}** target C compiler\. Where &lt;compiler&gt; can be any value accepted by \-comp= option\.
@@ -338,8 +335,7 @@ You can sym\-link/copy/rename hbmk2 to the following names to alter default mode
  - **\{MACRO&lt;'&lt;value&gt;'\}** filter will pass if $\{MACRO\} value is smaller than &lt;value&gt; \(case insensitive\)\.
 
 
-###Predefined constants in sources:
-
+### Predefined constants in sources:
 
  - **\_\_HBSCRIPT\_\_HBMK\_PLUGIN** when an \.hb script is compiled as hbmk2 plugin
  - **\_\_HBEXTREQ\_\_** when an \.hbx source file is present in a project \(available in Harbour sources\)
@@ -358,7 +354,7 @@ Predefined constants in build files \(they are available after '\-depfinish=&lt;
  - **HBMK\_DIR\_&lt;depname&gt;** return the header directory where &lt;depname&gt; was detected, or empty if it was not\.
  - **HBMK\_HAS\_&lt;depname&gt;\_LOCAL** when &lt;depname&gt; dependency was detected in a location configured by \-depincpathlocal= option
   
-###Environment variables:  
+### Environment variables:  
 
  - **HBMK\_OPTIONS** accepts any options as if they were passed in the beginning of the command\-line
  - **HB\_PLATFORM** accepts same values as \-plat= option
@@ -384,7 +380,7 @@ Predefined constants in build files \(they are available after '\-depfinish=&lt;
 
  - **HB\_EXTENSION** space separated list of extensions to load in interactive Harbour shell
   
-###\.hbc directives \(they should be written in separate lines\):  
+### \.hbc directives \(they should be written in separate lines\):  
 
 
  - **echo=&lt;msg&gt;** display &lt;msg&gt;
@@ -455,7 +451,7 @@ Predefined constants in build files \(they are available after '\-depfinish=&lt;
  - **repository=** space separated list of source repository references
 
 
-###Plugin API:  
+### Plugin API:  
 \('hbmk' is the context variable received by the plugin entry function\)
 
 
@@ -502,8 +498,7 @@ Strip double quote enclosure from a string\.
  - **hbmk\_ArrayToList\( &lt;aList&gt;, \[&lt;cSeparator&gt;\] \) \-&gt; &lt;cList&gt;**  
 Convert array of strings to a string\. Default separator is a single space\.
 
-
-###Plugin variables:  
+### Plugin variables:  
 \('hbmk' context hash items, case\-sensitive, read\-only unless marked otherwise\)
 
  - **"apiver"** API version as an integer
@@ -538,8 +533,7 @@ Convert array of strings to a string\. Default separator is a single space\.
  - **"cWorkDir"** \-workdir= value
  - **"nExitCode"** Current exit code
   
-###Shell API available in Harbour scripts:  
-
+### Shell API available in Harbour scripts:  
 
  - **hbshell\_gtSelect\( \[&lt;cGT&gt;\] \) \-&gt; NIL**  
 Switch GT\. Default \[\*\]: 'gtwin'
@@ -562,9 +556,7 @@ hb\_DirBase\(\) not mapped to script\.
  - **hbshell\_ProgName\(\) \-&gt; &lt;cPath&gt;**  
 hb\_ProgName\(\) not mapped to script\.
 
-
-###Examples to start with hbmk2:
-
+### Examples to start with hbmk2:
 
  - **To run the interactive shell \('dot' prompt\)**  
 $ hbmk2 \.
@@ -572,8 +564,7 @@ $ hbmk2 \.
 $ hbmk2 myscript\.hb \[&lt;parameter\[s\]&gt;\]
 
 
-###Examples to build and run Harbour portable binary \(aka precompiled Harbour script\):
-
+### Examples to build and run Harbour portable binary \(aka precompiled Harbour script\):
 
  - **To build**  
 $ hbmk2 \-gh myscript\.hb
@@ -581,7 +572,7 @@ $ hbmk2 \-gh myscript\.hb
 $ hbmk2 myscript\.hrb \[&lt;parameter\[s\]&gt;\]
 
 
-###Examples to build a Harbour application:
+### Examples to build a Harbour application:
 
 
  - **To build one simple \.prg**  
@@ -604,16 +595,14 @@ $ hbmk2 \-shared myapp\.prg
 $ hbmk2 \-omyapp src/\*\.prg src/\*\.c
 
 
-###Examples to build a Harbour static library:
-
+### Examples to build a Harbour static library:
 
  - **To build library 'mylib' from sources**  
 $ hbmk2 \-hblib mylibsrc\.prg \-omylib
  - **To build library 'mylib' from sources using incremental mode**  
 $ hbmk2 \-hblib mylibsrc\.prg \-omylib \-inc
   
-###Exit codes \("errorlevels"\):  
-
+### Exit codes \("errorlevels"\):  
 
  - **0** no error
  - **1** unknown platform
@@ -631,8 +620,7 @@ $ hbmk2 \-hblib mylibsrc\.prg \-omylib \-inc
  - **50** stop requested
  - **&lt;other&gt;** when \-run option is used, the exit code will be the one returned by the target executable
   
-###Notes:  
-
+### Notes:  
 
   - &lt;script&gt; can be:  
   &lt;@script&gt; or &lt;script\.hbm&gt;: command\-line options in file  
@@ -661,8 +649,7 @@ Filters can be combined using '&amp;' \(and\), '|' \(or\) operators, negated by 
   - Values marked with \[\*\] may be host platform and/or configuration dependent\. This help was generated on 'win' host platform\.
 
 
-###Supported &lt;compiler&gt; values for each supported &lt;platform&gt; value:
-
+### Supported &lt;compiler&gt; values for each supported &lt;platform&gt; value:
 
  - **linux** gcc, clang, icc, watcom, sunpro, open64
  - **darwin** gcc, clang, icc
@@ -682,8 +669,7 @@ Filters can be combined using '&amp;' \(and\), '|' \(or\) operators, negated by 
  - **aix** gcc
  - **sunos** gcc, sunpro
   
-###License:  
-
+### License:  
 
   This program is free software; you can redistribute it and/or modify  
 it under the terms of the GNU General Public License as published by  
@@ -717,5 +703,5 @@ License extensions:
   
 Author:  Viktor Szakáts \(vszakats\.net/harbour\)  
 
-[[Home]]
+:back: **[[Home]]**
 
