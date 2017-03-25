@@ -1,6 +1,6 @@
 :back: [[Home]]
 
-### <u>**_Must visit_**</u> sites with valuable Harbour documentation</u>
+### <u>**_Must visit_**</u> sites with valuable Harbour docs and more...</u>
 
  * [Harbour Reference Guide!](https://harbour.github.io/doc/)   
     ▸  *though far from being complete, it's finally there, (and open to your contribution...)* 📝📝 
