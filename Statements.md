@@ -1,5 +1,17 @@
 :back: **[[Home]]**
 
+### Harbour Statements
+
+* **[FOR EACH ... NEXT](#for-each--next)**
+
+* **[SWITCH ... ENDSWITCH](#switch----endswitch)**
+
+* **[BEGIN SEQUENCE ... ENDSEQUENCE](#begin-sequence----end-sequence)**
+
+* **[WITH OBJECT ... END](#with-object----endwith)**
+
+---
+
 FOR EACH  ...  NEXT
 =========
 - Harbour supports `For Each ... Next` enumeration loop with the following syntax:
@@ -166,64 +178,6 @@ As CASE values Harbour supports numeric (integer) and string **constants**, f.e.
 
 :back: **[[Home]]**
 
-WITH OBJECT  ...  ENDWITH
-===========
-Harbour supports the following statement:
-
-
-          WITH OBJECT <object>
-            ...
-          ENDWITH
-
-- Inside this WITH OBJECT ... END enclosure you can use the simplified form of sending messages to the object.  
-You can use the syntax:
-
-        :message( [params] )
-        :property
-
- to send messages to the object specified by `<object>`, for example:
-
-
-       WITH OBJECT myobj:a[ 1 ]:myitem
-          :message( 1 )
-          :value := 9
-       ENDWITH
-
- The above code is equivalent to:
-
-
-       myobj:a[ 1 ]:myitem:message( 1 )
-       myobj:a[ 1 ]:myitem:value := 9
-
-
-- Inside WITH OBJECT/END you can access (or even assign a new object) using a special reserved property:   
-
-
-        :__withobject
-
-- Note:
-  A runtime error will be generated at the time of message sending (or property access/assign) if <object>
-  is not a value of type object.
-
- Example usage:
-
-        CREATE CLASS foo
-           VAR name INIT 'FOO'
-        ENDCLASS
-
-        CREATE CLASS bar
-           VAR name INIT 'BAR'
-        ENDCLASS
-
-        WITH OBJECT foo():new()
-           ? :name                 // prints 'FOO'
-           ? :__withobject:name    // also prints 'FOO'
-           ? :__withobject := bar():new()
-           ? :name                 // prints 'BAR'
-        ENDWITH
-
-:back: **[[Home]]**
-
 BEGIN SEQUENCE  ...  END [SEQUENCE]   
 ==============   
    The syntax is:   
@@ -288,3 +242,63 @@ BEGIN SEQUENCE  ...  END [SEQUENCE]
       one is restored. It's similar behavior to destructor code.
 
 :back: **[[Home]]**
+
+WITH OBJECT  ...  ENDWITH
+===========
+Harbour supports the following statement:
+
+
+          WITH OBJECT <object>
+            ...
+          ENDWITH
+
+- Inside this WITH OBJECT ... END enclosure you can use the simplified form of sending messages to the object.  
+You can use the syntax:
+
+        :message( [params] )
+        :property
+
+ to send messages to the object specified by `<object>`, for example:
+
+
+       WITH OBJECT myobj:a[ 1 ]:myitem
+          :message( 1 )
+          :value := 9
+       ENDWITH
+
+ The above code is equivalent to:
+
+
+       myobj:a[ 1 ]:myitem:message( 1 )
+       myobj:a[ 1 ]:myitem:value := 9
+
+
+- Inside WITH OBJECT/END you can access (or even assign a new object) using a special reserved property:   
+
+
+        :__withobject
+
+- Note:
+  A runtime error will be generated at the time of message sending (or property access/assign) if <object>
+  is not a value of type object.
+
+ Example usage:
+
+        CREATE CLASS foo
+           VAR name INIT 'FOO'
+        ENDCLASS
+
+        CREATE CLASS bar
+           VAR name INIT 'BAR'
+        ENDCLASS
+
+        WITH OBJECT foo():new()
+           ? :name                 // prints 'FOO'
+           ? :__withobject:name    // also prints 'FOO'
+           ? :__withobject := bar():new()
+           ? :name                 // prints 'BAR'
+        ENDWITH
+
+
+:back: **[[Home]]**
+

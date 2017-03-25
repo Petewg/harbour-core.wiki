@@ -1,7 +1,7 @@
 :back: **[[Home]]**
 
-### Multi threading
-*for a quite detailed reference about Harbour multi thread programming, see* <u>[Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)</u> Also refer to <u>Harbour/doc/xhb-diff.txt,</u> (section *MULTI THREAD SUPPORT* and followings).       
+### [Multiple Threads and Mutexes](https://github.com/harbour/core/blob/master/src/vm/thread.c)
+*For a quite detailed reference about Harbour multi thread programming, see* <u>[Alexander's Kresin pages.](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)</u> *Also refer to* <u>[Harbour/doc/xhb-diff.txt](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)</u>  *(scroll down to reach* MULTI THREAD SUPPORT *section)*.       
 
 * **hb_threadStart(`[<nThreadAttrs>,] <@sStart()>|<bStart>|<cStart> [, <params,...>]` ) → pThreadID|NIL**     
 attempts to create a new thread and start executing the code specified by `<@sStart()>|<bStart>|<cStart>` which can be a function Symbol or a code-Block or a function Name. `<params,...>` is an optional list of parameters passed to the function or code-block. `[<nThreadAttrs>]`, if passed, specifies the attributes of thread, as defined into *hbthread.ch*   
@@ -39,8 +39,10 @@ Returns the `ID` number of the thread completed, or the total number of the thre
 * **__vmCountThreads(`[@<nStacks>], [@<nThreads>]`) → nThreads**     
 returns the number of active threads.
 
+---
+
 * **hb_mutexCreate() → pMutex**       
-creates [<u>a mutex</u>](http://stackoverflow.com/questions/34524/what-is-a-mutex) and returns its handle (pointer).    
+creates [<u><strong>a mutex</strong></u>](http://stackoverflow.com/a/34558) and returns its handle (pointer).    
 In general, a *mutex* is a kind of a *flag* visible and respected by all running threads. It is used by a thread (which can hold the mutex by locking it) to "inform" the other threads, that it is entering into a critical stage during which it will use and probably alter(!) some shared resources (usually variables with application-wide scope) and because of this, they do not permitted accessing/utilizing of those resources; therefore, they have to wait until the mutex be unlocked. This mechanism prevents the so called ["race conditions"](http://stackoverflow.com/questions/34510/what-is-a-race-condition) that may happen in a multi-threading application.
 
 * **hb_mutexLock(`<pMutex> [, <nTimeOut>]`) → lLocked**      
@@ -63,6 +65,6 @@ unlocks a previously locked mutex. Returns .T. on successful unlocking, .F. othe
 * **hb_mutexQueueInfo(`<pMutex>, [ @<nWaitersCount>] [, @<nQueueLength>]`) → .T.**      
 
 * **hb_mtvm() → lMultiThreadVM**  
-checks if the application is multi-thread ready, which, btw, can be achieved by compiling with `-mt` switch.
+checks if the application is multi-thread ready, which, by the way, can be enabled by compiling the application with `-mt` Harbour switch.
 
 :back: **[[Home]]**

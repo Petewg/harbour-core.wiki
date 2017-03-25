@@ -57,11 +57,10 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
 [Back to Top](#Top)   
 
 ---------------------------   
-### Dynamicaly created CONSTANTS<a name="dynamic_constants"></a>
+### Dynamic Definitions<a name="dynamic_constants"></a>
 
-Harbour preprocessor recognizes several dynamically created constants which are <q>evaluated</q> (at preprocessing time) to special internal information about code being executed, e.g. the compilation date/time, compiler version, environment used and such.
-These constants can be used inside user code by referencing their literal <s>definitions</s> identifiers.   
-Some of the most common of them are:
+Harbour preprocessor recognizes and dynamically initializes several definitions, which are evaluated (during preprocessing) and be substituted by specific internal information about code being processed, e.g. filename and line, the compilation date/time, as well as, harbour  version, environment platform, architecture, endianness and such.
+These definitions can be referenced inside user code using their literal identifiers; some of the most common of them are:   
 
 
 **\_\_FILE__** and **\_\_LINE__**    
