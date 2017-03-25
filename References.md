@@ -11,8 +11,11 @@
  * [Juan Luis Gamero's `Sandbox`](https://github.com/zgamero/sandbox/wiki)    
     ▸ *full of valuable docs, highly recommended!* 😎
 
- * [Viktor's *"Welcome to Harbour"* (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#how-to-build)   
+ * [Viktor's *"Welcome to Harbour"* (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#how-to-build)    
     ▸ *although, some of the info in there, might not apply to official Harbour (3.2) version* 😑   
+
+  * [Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
+    ▸ *got questions? try to post 'em out there; chances are you get one or more good answers.* 🤓   
 
 #### See also: 
  * [Harbour Reference Guide (by Giovanni Di Maria)](http://www.elektrosoft.it/tutorials/Harbour-Reference-Guide/harbour-reference-guide.htm)
