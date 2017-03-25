@@ -6,7 +6,7 @@
     ▸  *far from being complete, but it's there, open to your contribution...* 📝📝 
 
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html)   
-    ▸ *well, not for newbies, actually!* 😉
+    ▸ *well, not for newbies actually, yet an essential "Must-Read!"* 😉
 
  * [Juan Luis Gamero's `Sandbox`](https://github.com/zgamero/sandbox/wiki)    
     ▸ *full of <s>sand</s> valuable docs!* 😎
