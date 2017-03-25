@@ -3,13 +3,13 @@
 ### <u>**_Must visit_**</u> sites with valuable Harbour documentation</u>
 
  * [Harbour Reference Guide!](https://harbour.github.io/doc/)   
-    ▸  *far from being complete, but it's there, open to your contribution...* 📝📝 
+    ▸  *though far from being complete, it's finally there, (and open to your contribution...)* 📝📝 
 
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html)   
     ▸ *well, not for newbies actually, yet an essential "Must-Read!"* 😉
 
  * [Juan Luis Gamero's `Sandbox`](https://github.com/zgamero/sandbox/wiki)    
-    ▸ *full of <s>sand</s> valuable docs!* 😎
+    ▸ *full of valuable docs, highly recommended!* 😎
 
  * [Viktor's *"Welcome to Harbour"* (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#how-to-build)   
     ▸ *although, some of the info in there, might not apply to official Harbour (3.2) version* 😑   
