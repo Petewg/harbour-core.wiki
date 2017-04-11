@@ -3,13 +3,13 @@
 |---|---|
 |**Datatype**|**Description**|
 |APIENTRY|The calling convention for system functions. Header file: **WinDef.h** -->  `#define APIENTRY WINAPI`|
-|ATOM|An atom. For more information, see About Atom Tables. Header file: **WinDef.h** -->  `typedef WORD ATOM;`|
+|ATOM|An atom. For more information, see [About Atom Tables](https://msdn.microsoft.com/en-us/library/ms649053(v=vs.85).aspx). Header file: **WinDef.h** -->  `typedef WORD ATOM;`|
 |BOOL|A Boolean variable (should be TRUE or FALSE). Header file: **WinDef.h** -->  `typedef int BOOL;`|
 |BOOLEAN|A Boolean variable (should be TRUE or FALSE). Header file: **WinNT.h** -->  `typedef BYTE BOOLEAN;`|
 |BYTE|A byte (8 bits). Header file: **WinDef.h** -->  `typedef unsigned char BYTE;`|
 |CALLBACK|The calling convention for callback functions. Header file: **WinDef.h** -->  `#define CALLBACK __stdcallCALLBACK, WINAPI, and APIENTRY are all used to define functions with the __stdcall calling convention. Most functions in the Windows API are declared using WINAPI. You may wish to use CALLBACK for the callback functions that you implement to help identify the function as a callback function.`|
 |CCHAR|An 8-bit Windows (ANSI) character. Header file: **WinNT.h** -->  `typedef char CCHAR;`|
-|CHAR|An 8-bit Windows (ANSI) character. For more information, see Character Sets Used By Fonts. Header file: **WinNT.h** -->  `typedef char CHAR;`|
+|CHAR|An 8-bit Windows (ANSI) character. For more information, [see Character Sets Used By Fonts](https://msdn.microsoft.com/en-us/library/dd183415(v=vs.85).aspx). Header file: **WinNT.h** -->  `typedef char CHAR;`|
 |COLORREF|The red, green, blue (RGB) color value (32 bits). See [COLORREF](https://msdn.microsoft.com/en-us/library/dd183449(v=vs.85).aspx) for information on this type. Header file: **WinDef.h** -->  `typedef DWORD COLORREF;`|
 |CONST|A variable whose value is to remain constant during execution. Header file: **WinDef.h** -->  `#define CONST const`|
 |DWORD|A 32-bit unsigned integer. The range is 0 through 4294967295 decimal. Header file: **IntSafe.h** -->  `typedef unsigned long DWORD;`|
@@ -49,7 +49,7 @@
 |HMONITOR|A handle to a display monitor. Header file: **WinDef.h** -->  `if(WINVER >= 0x0500) typedef HANDLE HMONITOR;`|
 |HPALETTE|A handle to a palette. Header file: **WinDef.h** -->  `typedef HANDLE HPALETTE;`|
 |HPEN|A handle to a pen. Header file: **WinDef.h** -->  `typedef HANDLE HPEN;`|
-|HRESULT|The return codes used by COM interfaces. For more information, see Structure of the COM Error Codes. To test an HRESULT value, use the FAILED and SUCCEEDED macros. Header file: **WinNT.h** -->  `typedef LONG HRESULT;`|
+|HRESULT|The return codes used by COM interfaces. For more information, see [Structure of the COM Error Codes](https://msdn.microsoft.com/en-us/library/ms690088(v=vs.85).aspx). To test an HRESULT value, use the FAILED and SUCCEEDED macros. Header file: **WinNT.h** -->  `typedef LONG HRESULT;`|
 |HRGN|A handle to a region. Header file: **WinDef.h** -->  `typedef HANDLE HRGN;`|
 |HRSRC|A handle to a resource. Header file: **WinDef.h** -->  `typedef HANDLE HRSRC;`|
 |HSZ|A handle to a DDE string. Header file: **Ddeml.h** -->  `typedef HANDLE HSZ;`|
@@ -61,10 +61,10 @@
 |INT16|A 16-bit signed integer. Header file: **BaseTsd.h** -->  `typedef signed short INT16;`|
 |INT32|A 32-bit signed integer. The range is -2147483648 through 2147483647 decimal. Header file: **BaseTsd.h** -->  `typedef signed int INT32;`|
 |INT64|A 64-bit signed integer. The range is –9223372036854775808 through 9223372036854775807 decimal. Header file: **BaseTsd.h** -->  `typedef signed __int64 INT64;`|
-|LANGID|A language identifier. For more information, see Language Identifiers. Header file: **WinNT.h** -->  `typedef WORD LANGID;`|
-|LCID|A locale identifier. For more information, see Locale Identifiers. Header file: **WinNT.h** -->  `typedef DWORD LCID;`|
-|LCTYPE|A locale information type. For a list, see Locale Information Constants. Header file: **WinNls.h** -->  `typedef DWORD LCTYPE;`|
-|LGRPID|A language group identifier. For a list, see EnumLanguageGroupLocales. Header file: **WinNls.h** -->  `typedef DWORD LGRPID;`|
+|LANGID|A language identifier. For more information, see [Language Identifiers](https://msdn.microsoft.com/en-us/library/dd318691(v=vs.85).aspx). Header file: **WinNT.h** -->  `typedef WORD LANGID;`|
+|LCID|A locale identifier. For more information, see [Locale Identifiers](https://msdn.microsoft.com/en-us/library/dd373763(v=vs.85).aspx). Header file: **WinNT.h** -->  `typedef DWORD LCID;`|
+|LCTYPE|A locale information type. For a list, see [Locale Information Constants](https://msdn.microsoft.com/en-us/library/dd464799(v=vs.85).aspx). Header file: **WinNls.h** -->  `typedef DWORD LCTYPE;`|
+|LGRPID|A language group identifier. For a list, see [EnumLanguageGroupLocales](https://msdn.microsoft.com/en-us/library/dd317819(v=vs.85).aspx). Header file: **WinNls.h** -->  `typedef DWORD LGRPID;`|
 |LONG|A 32-bit signed integer. The range is –2147483648 through 2147483647 decimal. Header file: **WinNT.h** -->  `typedef long LONG;`|
 |LONGLONG|A 64-bit signed integer. The range is –9223372036854775808 through 9223372036854775807 decimal. Header file: **WinNT.h** -->  `C++ #if !defined(_M_IX86)typedef __int64 LONGLONG; #elsetypedef double LONGLONG;#endif`|
 |LONG_PTR|A signed long type for pointer precision. Use when casting a pointer to a long to perform pointer arithmetic. Header file: **BaseTsd.h** -->  `C++ #if defined(_WIN64)typedef __int64 LONG_PTR; #elsetypedef long LONG_PTR;#endif`|
@@ -74,27 +74,27 @@
 |LPBOOL|A pointer to a BOOL. Header file: **WinDef.h** -->  `typedef BOOL far *LPBOOL;`|
 |LPBYTE|A pointer to a BYTE. Header file: **WinDef.h** -->  `typedef BYTE far *LPBYTE;`|
 |LPCOLORREF|A pointer to a COLORREF value. Header file: **WinDef.h** -->  `typedef DWORD *LPCOLORREF;`|
-|LPCSTR|A pointer to a constant null-terminated string of 8-bit Windows (ANSI) characters. For more information, see Character Sets Used By Fonts. Header file: **WinNT.h** -->  `typedef __nullterminated CONST CHAR *LPCSTR;`|
-|LPCTSTR|An LPCWSTR if UNICODE is defined, an LPCSTR otherwise. For more information, see Windows Data Types for Strings. Header file: **WinNT.h** -->  `C++ #ifdef UNICODEtypedef LPCWSTR LPCTSTR; #elsetypedef LPCSTR LPCTSTR;#endif`|
+|LPCSTR|A pointer to a constant null-terminated string of 8-bit Windows (ANSI) characters. For more information, see [Character Sets Used By Fonts](https://msdn.microsoft.com/en-us/library/dd183415(v=vs.85).aspx). Header file: **WinNT.h** -->  `typedef __nullterminated CONST CHAR *LPCSTR;`|
+|LPCTSTR|An LPCWSTR if UNICODE is defined, an LPCSTR otherwise. For more information, see [Windows Data Types for Strings](https://msdn.microsoft.com/en-us/library/dd374131(v=vs.85).aspx). Header file: **WinNT.h** -->  `C++ #ifdef UNICODEtypedef LPCWSTR LPCTSTR; #elsetypedef LPCSTR LPCTSTR;#endif`|
 |LPCVOID|A pointer to a constant of any type. Header file: **WinDef.h** -->  `typedef CONST void *LPCVOID;`|
-|LPCWSTR|A pointer to a constant null-terminated string of 16-bit Unicode characters. For more information, see Character Sets Used By Fonts. Header file: **WinNT.h** -->  `typedef CONST WCHAR *LPCWSTR;`|
+|LPCWSTR|A pointer to a constant null-terminated string of 16-bit Unicode characters. For more information, see [Character Sets Used By Fonts](https://msdn.microsoft.com/en-us/library/dd183415(v=vs.85).aspx). Header file: **WinNT.h** -->  `typedef CONST WCHAR *LPCWSTR;`|
 |LPDWORD|A pointer to a DWORD. Header file: **WinDef.h** -->  `typedef DWORD *LPDWORD;`|
 |LPHANDLE|A pointer to a HANDLE. Header file: **WinDef.h** -->  `typedef HANDLE *LPHANDLE;`|
 |LPINT|A pointer to an INT. Header file: **WinDef.h** -->  `typedef int *LPINT;`|
 |LPLONG|A pointer to a LONG. Header file: **WinDef.h** -->  `typedef long *LPLONG;`|
-|LPSTR|A pointer to a null-terminated string of 8-bit Windows (ANSI) characters. For more information, see Character Sets Used By Fonts. Header file: **WinNT.h** -->  `typedef CHAR *LPSTR;`|
-|LPTSTR|An LPWSTR if UNICODE is defined, an LPSTR otherwise. For more information, see Windows Data Types for Strings. Header file: **WinNT.h** -->  `C++ #ifdef UNICODEtypedef LPWSTR LPTSTR;#elsetypedef LPSTR LPTSTR;#endif`|
+|LPSTR|A pointer to a null-terminated string of 8-bit Windows (ANSI) characters. For more information, see [Character Sets Used By Fonts](https://msdn.microsoft.com/en-us/library/dd183415(v=vs.85).aspx). Header file: **WinNT.h** -->  `typedef CHAR *LPSTR;`|
+|LPTSTR|An LPWSTR if UNICODE is defined, an LPSTR otherwise. For more information, see [Windows Data Types for Strings](see). Header file: **WinNT.h** -->  `C++ #ifdef UNICODEtypedef LPWSTR LPTSTR;#elsetypedef LPSTR LPTSTR;#endif`|
 |LPVOID|A pointer to any type. Header file: **WinDef.h** -->  `typedef void *LPVOID;`|
 |LPWORD|A pointer to a WORD. Header file: **WinDef.h** -->  `typedef WORD *LPWORD;`|
-|LPWSTR|A pointer to a null-terminated string of 16-bit Unicode characters. For more information, see Character Sets Used By Fonts. Header file: **WinNT.h** -->  `typedef WCHAR *LPWSTR;`|
+|LPWSTR|A pointer to a null-terminated string of 16-bit Unicode characters. For more information, see [Character Sets Used By Fonts](https://msdn.microsoft.com/en-us/library/dd183415(v=vs.85).aspx). Header file: **WinNT.h** -->  `typedef WCHAR *LPWSTR;`|
 |LRESULT|Signed result of message processing. Header file: **WinDef.h** -->  `typedef LONG_PTR LRESULT;`|
 |PBOOL|A pointer to a BOOL. Header file: **WinDef.h** -->  `typedef BOOL *PBOOL;`|
 |PBOOLEAN|A pointer to a BOOLEAN. Header file: **WinNT.h** -->  `typedef BOOLEAN *PBOOLEAN;`|
 |PBYTE|A pointer to a BYTE. Header file: **WinDef.h** -->  `typedef BYTE *PBYTE;`|
 |PCHAR|A pointer to a CHAR. Header file: **WinNT.h** -->  `typedef CHAR *PCHAR;`|
-|PCSTR|A pointer to a constant null-terminated string of 8-bit Windows (ANSI) characters. For more information, see Character Sets Used By Fonts. Header file: **WinNT.h** -->  `typedef CONST CHAR *PCSTR;`|
-|PCTSTR|A PCWSTR if UNICODE is defined, a PCSTR otherwise. For more information, see Windows Data Types for Strings. Header file: **WinNT.h** -->  `C++ #ifdef UNICODEtypedef LPCWSTR PCTSTR;#elsetypedef LPCSTR PCTSTR;#endif`|
-|PCWSTR|A pointer to a constant null-terminated string of 16-bit Unicode characters. For more information, see Character Sets Used By Fonts. Header file: **WinNT.h** -->  `typedef CONST WCHAR *PCWSTR;`|
+|PCSTR|A pointer to a constant null-terminated string of 8-bit Windows (ANSI) characters. For more information, see [Character Sets Used By Fonts](https://msdn.microsoft.com/en-us/library/dd183415(v=vs.85).aspx). Header file: **WinNT.h** -->  `typedef CONST CHAR *PCSTR;`|
+|PCTSTR|A PCWSTR if UNICODE is defined, a PCSTR otherwise. For more information, see [Windows Data Types for Strings](https://msdn.microsoft.com/en-us/library/dd374131(v=vs.85).aspx). Header file: **WinNT.h** -->  `C++ #ifdef UNICODEtypedef LPCWSTR PCTSTR;#elsetypedef LPCSTR PCTSTR;#endif`|
+|PCWSTR|A pointer to a constant null-terminated string of 16-bit Unicode characters. For more information, see [Character Sets Used By Fonts](https://msdn.microsoft.com/en-us/library/dd183415(v=vs.85).aspx). Header file: **WinNT.h** -->  `typedef CONST WCHAR *PCWSTR;`|
 |PDWORD|A pointer to a DWORD. Header file: **WinDef.h** -->  `typedef DWORD *PDWORD;`|
 |PDWORDLONG|A pointer to a DWORDLONG. Header file: **WinNT.h** -->  `typedef DWORDLONG *PDWORDLONG;`|
 |PDWORD_PTR|A pointer to a DWORD_PTR. Header file: **BaseTsd.h** -->  `typedef DWORD_PTR *PDWORD_PTR;`|
