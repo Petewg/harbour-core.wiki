@@ -1,7 +1,5 @@
-
-|   |   |
-|---|---|
-|**Datatype**|**Description**|
+|*Data type* |*Description*|
+|:-------------|:-------------|
 |APIENTRY|The calling convention for system functions. Header file: **WinDef.h** -->  `#define APIENTRY WINAPI`|
 |ATOM|An atom. For more information, see [About Atom Tables](https://msdn.microsoft.com/en-us/library/ms649053(v=vs.85).aspx). Header file: **WinDef.h** -->  `typedef WORD ATOM;`|
 |BOOL|A Boolean variable (should be TRUE or FALSE). Header file: **WinDef.h** -->  `typedef int BOOL;`|
@@ -175,3 +173,5 @@
 |WINAPI|The calling convention for system functions. Header file: **WinDef.h** -->  `#define WINAPI __stdcallCALLBACK, WINAPI, and APIENTRY are all used to define functions with the __stdcall calling convention. Most functions in the Windows API are declared using WINAPI. You may wish to use CALLBACK for the callback functions that you implement to help identify the function as a callback function.`|
 |WORD|A 16-bit unsigned integer. The range is 0 through 65535 decimal. Header file: **WinDef.h** -->  `typedef unsigned short WORD;`|
 |WPARAM|A message parameter. Header file: **WinDef.h** -->  `typedef UINT_PTR WPARAM;`|
+   
+   - See allso [The New Data Types](https://msdn.microsoft.com/en-us/library/windows/desktop/aa384264(v=vs.85).aspx)
