@@ -10,7 +10,7 @@
 |CALLBACK|The calling convention for callback functions. Header file: **WinDef.h** -->  `#define CALLBACK __stdcallCALLBACK, WINAPI, and APIENTRY are all used to define functions with the __stdcall calling convention. Most functions in the Windows API are declared using WINAPI. You may wish to use CALLBACK for the callback functions that you implement to help identify the function as a callback function.`|
 |CCHAR|An 8-bit Windows (ANSI) character. Header file: **WinNT.h** -->  `typedef char CCHAR;`|
 |CHAR|An 8-bit Windows (ANSI) character. For more information, see Character Sets Used By Fonts. Header file: **WinNT.h** -->  `typedef char CHAR;`|
-|COLORREF|The red, green, blue (RGB) color value (32 bits). See COLORREF for information on this type. Header file: **WinDef.h** -->  `typedef DWORD COLORREF;`|
+|COLORREF|The red, green, blue (RGB) color value (32 bits). See [COLORREF](https://msdn.microsoft.com/en-us/library/dd183449(v=vs.85).aspx) for information on this type. Header file: **WinDef.h** -->  `typedef DWORD COLORREF;`|
 |CONST|A variable whose value is to remain constant during execution. Header file: **WinDef.h** -->  `#define CONST const`|
 |DWORD|A 32-bit unsigned integer. The range is 0 through 4294967295 decimal. Header file: **IntSafe.h** -->  `typedef unsigned long DWORD;`|
 |DWORDLONG|A 64-bit unsigned integer. The range is 0 through 18446744073709551615 decimal. Header file: **IntSafe.h** -->  `typedef unsigned __int64 DWORDLONG;`|
