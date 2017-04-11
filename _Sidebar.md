@@ -23,6 +23,6 @@
 [[hb_W]]**      
    - Contrib libs   
 [[HBWIN]]
-[[WindowsDataTypes (new!)]]
+[[WindowsDataTypes]] :new:
 
 
