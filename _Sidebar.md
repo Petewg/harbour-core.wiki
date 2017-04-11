@@ -24,6 +24,6 @@
    - Contrib libs   
 [[HBWIN]]
 [[WindowsDataTypes]] :new:
-[[Compress]]
+[[Compress]] *(hbmzip etc)*
 
 
