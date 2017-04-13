@@ -113,7 +113,7 @@ Creates and opens a temporary file. The file name of the newly created file is u
 similar to 'hb_FTempCreate()'. Main differences are:    
    - convenient recomposition of arguments.   
    - added the `<cExtension>` parameter, so no default `.tmp` extension  
-     - NOTE: when `<cExtension>` it's passed, in order to make sense, it must include a leading extension separator (f.e.: a dot character `.`)  otherwise `<cExtension>` will be concatenated with filename. (for example a meaningful extension could be: `".temp"`)
+     - NOTE: when `<cExtension>` it's passed, in order to make sense, it must include a leading extension separator (f.e.: a dot character `.`)  otherwise `<cExtension>` will be shown concatenated with filename. (a meaningful extension could be: `".temp"` while a 'fuzzy' one just "temp")
 
 * **hb_FUnlock(`<nHandle>, <nOffset>, <nBytes>`) *➜* lSuccess**     
 Unlocks part or all of a file with `<nHandle>` handler.   
