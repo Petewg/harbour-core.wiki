@@ -178,7 +178,10 @@ returns an inverted expression of the same data type as the `<exp>`, except for 
 Change the current DOS directory. `<cDir>` is the name of the directory to change to, including the drive. Returns `0` if successful or `-1` if there is an argument error or the `DOS error` code otherwise.
 
 * <a name="directory"></a>**Directory(`<cDirSpec> [, <cAttributes>]`) → aDirectory**         
-returns an array of subarrays; each subarray refers to each file matching `<cDirSpec>` and has the struct: `{nF_NAME, nF_SIZE, dF_DATE, cF_TIME, cF_ATTR}`. Wildcards are allowed in `<cDirSpec>`. If `<cDirSpec>` is omitted, the default value is `*.*`.   
+returns an array of subarrays with filenames matching to `<cDirSpec>` filter.   
+Each subarray has the structure: `{cF_NAME, nF_SIZE, dF_DATE, cF_TIME, cF_ATTR}`.   
+Wildcards are allowed in `<cDirSpec>`, e.g: `"*.txt"` or `"*.tx?"`.   
+If `<cDirSpec>` is omitted, the default value is `"*.*"` (all files).   
 See also: [hb_Directory()](./hb_D/#directory)
 
 * **DirRemove(`<cDirName>`) → nSuccess**         
