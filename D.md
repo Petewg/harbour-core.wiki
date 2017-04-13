@@ -177,8 +177,9 @@ returns an inverted expression of the same data type as the `<exp>`, except for 
 * **DirChange(`<cDir>`) → nResult**         
 Change the current DOS directory. `<cDir>` is the name of the directory to change to, including the drive. Returns `0` if successful or `-1` if there is an argument error or the `DOS error` code otherwise.
 
-* **Directory(`<cDirSpec> [, <cAttributes>]`) → aDirectory**         
-returns an array of subarrays; each subarray refers to each file matching `<cDirSpec>` and has the struct: `{nF_NAME, nF_SIZE, dF_DATE, cF_TIME, cF_ATTR}`. Wildcards are allowed in `<cDirSpec>`. If `<cDirSpec>` is omitted, the default value is `*.*`.
+* <a name="directory"></a>**Directory(`<cDirSpec> [, <cAttributes>]`) → aDirectory**         
+returns an array of subarrays; each subarray refers to each file matching `<cDirSpec>` and has the struct: `{nF_NAME, nF_SIZE, dF_DATE, cF_TIME, cF_ATTR}`. Wildcards are allowed in `<cDirSpec>`. If `<cDirSpec>` is omitted, the default value is `*.*`.   
+See also: [hb_Directory()](./hb_D/#directory)
 
 * **DirRemove(`<cDirName>`) → nSuccess**         
 removes a specified directory. Returns `0` if successful or `-1` if there is an argument error. Otherwise, the `DOS error` code. Note that you must have sufficient rights to delete a directory. A directory must be empty in order to be deleted.
