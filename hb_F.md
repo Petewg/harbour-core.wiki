@@ -110,7 +110,10 @@ returns the size of `<cFileName>` in bytes.
 Creates and opens a temporary file. The file name of the newly created file is unique with a default `.tmp` extension. To obtain the file name of the temporary file, parameter `<cFileName>` must be passed by reference and it can be used to remove the temporary file from disk when it is no longer needed.
 
 * **hb_FTempCreateEx(`[@<cFileName>], [<cTempDir>], [<cPrefix>], [<cExtension>], [<nFileAttr>]`) *➜* nFileHandle**    
-similar to 'hb_FTempCreate()'. Main differences are: added the `<cExtension>` parameter, so no default `.tmp` extension, and convenient alteration of position of arguments. NOTE: extension separator (i.e.: `.` (dot)) is not added by default, so it must be included in the beginning of `<cExtension>` when passed, e.g.: `".temp"`, otherwise it will be concatenated with filename.
+similar to 'hb_FTempCreate()'. Main differences are:    
+   - convenient recomposition of arguments.   
+   - added the `<cExtension>` parameter, so no default `.tmp` extension  
+     - NOTE: when `<cExtension>` it's passed, in order to make sense, it must include a leading extension separator (f.e.: a dot character `.`)  otherwise `<cExtension>` will be concatenated with filename. (for example a meaningful extension could be: `".temp"`)
 
 * **hb_FUnlock(`<nHandle>, <nOffset>, <nBytes>`) *➜* lSuccess**     
 Unlocks part or all of a file with `<nHandle>` handler.   
