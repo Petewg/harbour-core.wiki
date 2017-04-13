@@ -31,10 +31,12 @@ returns the length of `<cFieldName>` or 0 for non-existent/empty `<cFieldName>`.
 returns a single character indicating the data type of the specified field, or a null string `""` for non-existent/empty `<cFieldName>`.
 
 * **<a name="filedelete"></a>hb_FileDelete(`<cFileMask> [,<cAttr>]`) *➜* lResult**        
-removes files which match given `<cFileMask>` (it may contain path) and returns `.T.` if at least one file was deleted. Optional `<cAttr>` parameter can be used to include system `"S"` and hidden `"H"` files. If `<cAttr>` contains `"R"` letter then before deleting READONLY attribute is removed. See also: [hb_vfErase()](./hb_V/#vfErase)
+removes files which match given `<cFileMask>` (it may contain path) and returns `.T.` if at least one file was deleted. Optional `<cAttr>` parameter can be used to include system `"S"` and hidden `"H"` files. If `<cAttr>` contains `"R"` letter then before deleting READONLY attribute is removed.   
+See also: [hb_vfErase()](./hb_V/#vfErase)
 
 * <a name="fileexist"></a>**hb_FileExists(`<cFileName>`) *➜* lExists**        
-Checks if `cFileName` exists. Wildcards NOT supported. It does recognize (i.e.: finds) hidden and/or system files. If `<cFileName>` does not include a path, then it searches ONLY into current working directory (i.e.: ignores any `SET DEFAULT` and `SET PATH` setting). See also: [hb_vfExists()](./hb_V/#vfExist)
+Checks if `cFileName` exists. Wildcards NOT supported. It does recognize (i.e.: finds) hidden and/or system files. If `<cFileName>` does not include a path, then it searches ONLY into current working directory (i.e.: ignores any `SET DEFAULT` and `SET PATH` setting).   
+See also: [hb_vfExists()](./hb_V/#vfExist)
 
 * **hb_FileMatch(`<cFileName>, <cPattern>`) *➜* lMatch**    
 returns `.T.` if `<cPattern>` matches to `<cFileName>`, otherwise returns `.F.`     
