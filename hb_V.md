@@ -51,8 +51,8 @@ attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1`. If `<
 
 * **hb_vfEof( `<pHandle>` ) *➜* lEOF**        
 
-* **hb_vfErase( `<cFileName>` ) *➜* nResult**      
-returns 0 (zero) on success, -1 on failure.
+* <a name="vfErase"></a>**hb_vfErase( `<cFileName>` ) *➜* nResult**      
+returns 0 (zero) on success, -1 on failure. See also: [hb_FileDelete()](./hb_F/#filedelete)
 
 * <a name="vfExist"></a>**hb_vfExists( `<cFileName> [, @<cDestFileName>]` ) *➜* lExists**       
 checks if `<cFileName>` exists. Wildcards are NOT supported, recognizes hidden and/or system files. If `<cFileName>` does not include a path, then it searches (with this order): the current directory, the directory set by SET DEFAULT, the directories listed in the SET PATH setting.   
