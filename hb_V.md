@@ -42,7 +42,9 @@ returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if an
 
 * **hb_vfDirExists( `<cDirName>` ) *➜* lExists**       
 
-* **hb_vfDirMake( `<cDirName>` ) *➜* nSuccess**      
+* <a name="vfDirmake"></a>**hb_vfDirMake( `<cDirName>` ) *➜* nSuccess**      
+attempts to create `<cDirName>`. It returns `0` on success otherwise `-1`.   
+See also: [hb_DirCreate()](./hb_D/#dircreate)
 
 * **hb_vfDirRemove( `<cDirName>` ) *➜* nSuccess**        
 attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1`. If `<cDirName>` is in use by other application or it is not empty hb_vfDirRemove() will fail with `-1`.
