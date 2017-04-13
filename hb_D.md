@@ -56,8 +56,8 @@ See also: [hb_vfDirMake()](./hb_V/#vfDirmake)
 * **hb_DirDelete(`<cDir>`) *➜* nSuccess**         
 attempt to delete `<cDir>`. returns `0` on success, or a `nFError` code on failure.
 
-* **hb_Directory(`<cDirSpec>, [<cAttributes>]`) *➜* aDirectory**      
-Returns an array of files matching the `<cDirspec>` and `<cAttributes>` (if any) filters. The structure of array is identical to that of *'Directory()'* except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in *'Directory()'* it is a date (`D`).
+* <a name="directory"></a>**hb_Directory(`<cDirSpec>, [<cAttributes>]`) *➜* aDirectory**      
+Returns an array of files matching the `<cDirspec>` and `<cAttributes>` (if any) filters. The structure of array is identical to that of [*'Directory()'*](./D/#directory) except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in *'Directory()'* it is a date (`D`).
 
 * **hb_DirExists(`<cDir>`) *➜* lExists**          
 checks if `<cDir>` exists. Note: it won't work with wild-cards.       
