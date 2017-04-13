@@ -51,7 +51,7 @@ It returns `.T.` when the directory hierarchy, either exists or was successfully
 
 * <a name="dircreate"></a>**hb_DirCreate(`<cDir>`) *➜* nSuccess**     
 attempts to create `<cDir>`. returns `0` on success, or a `nFError` code on failure.   
-See also: [hb_vfDirMake()](./hb_V/#dirmake)
+See also: [hb_vfDirMake()](./hb_V/#vfDirmake)
 
 * **hb_DirDelete(`<cDir>`) *➜* nSuccess**         
 attempt to delete `<cDir>`. returns `0` on success, or a `nFError` code on failure.
