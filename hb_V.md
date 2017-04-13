@@ -52,10 +52,11 @@ attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1`. If `<
 * **hb_vfEof( `<pHandle>` ) *➜* lEOF**        
 
 * <a name="vfErase"></a>**hb_vfErase( `<cFileName>` ) *➜* nResult**      
-returns 0 (zero) on success, -1 on failure. See also: [hb_FileDelete()](./hb_F/#filedelete)
+attempts to remove (delete) file `<cFileName>` from disk.   
+returns zero `0` on success, `-1` on failure. See also: [hb_FileDelete()](./hb_F/#filedelete)
 
 * <a name="vfExist"></a>**hb_vfExists( `<cFileName> [, @<cDestFileName>]` ) *➜* lExists**       
-checks if `<cFileName>` exists. Wildcards are NOT supported, recognizes hidden and/or system files. If `<cFileName>` does not include a path, then it searches (with this order): the current directory, the directory set by SET DEFAULT, the directories listed in the SET PATH setting.   
+checks if `<cFileName>` exists. Wildcards are NOT supported, recognizes hidden and/or system files. If `<cFileName>` does not include a path, then it searches (with this order): **1st)** the current directory, **2nd)** the directory set by `SET DEFAULT` setting, **3rd)** the directories listed in the `SET PATH` *Harbour* setting (not to be confused with `PATH` envar).   
 See also: [hb_FileExists()](./hb_F/#fileexist)
 
 * **hb_vfFlush( `<pHandle>, [<lDirtyOnly>]` ) *➜* NIL**       
