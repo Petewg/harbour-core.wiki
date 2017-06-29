@@ -88,14 +88,18 @@ After execution and provided that relevant parameters have been passed by refere
    NOTE: The validity of `<cFileName>` is not checked, which means incorrectly formed or invalid filenames will give   invalid results (effect mainly seen in cFullPathWithDrive content).
 
 * **hb_ForNext(`[<nStart>], <nEnd>|<bEnd>, <bCode> [, nStep ]`) *➜* NIL|nEnd**        
-It's similar to `for()` function in C language. Executes (evaluates) iteratively `<bCode>` code-block until iteration counter reach `<nEnd>`, starting from `<nStart>`. `<bCode>` receives the `nCounter` of the For...Next loop as a parameter. If, instead of `nEnd`, `bEnd` code-block passed as 2nd parameter, it is evaluated first and the value returned by evaluation is used as `<nEnd>`. This means that `bEnd` should return numeric value, otherwise the function will exit immediately, without neither warning or error. When needed, the value returned by hb_ForNext() can be examined to identify the result of `bEnd`.             
-NOTES:        
-(1) when 2nd parameter is not code-block hb_ForNext() returns NIL.       
-(2) If `<nStart>` is NIL or non-numeric, defaults to 0 (zero).         
-Example usage: 
+It's similar to `for(initStatement; testExpression; updateStatement)` loop in **C-language**.    
+Executes (evaluates) iteratively the `<bCode>` code-block until the iteration counter reaches the `<nEnd>` value, starting from `<nStart>`. The `<bCode>` code-block receives iteratively the successive value of the internal iteration counter as a parameter. If a `bEnd` code-block (instead of `nEnd`) is passed as 2nd parameter, it is evaluated first and the value returned by evaluation is used as `<nEnd>`. This means that `<bEnd>` should return numeric value, otherwise the function will break-exit immediately, without neither warning or error. When needed, the value returned by `hb_ForNext()` can be examined to identify the result of `<bEnd>`.   
+NOTES:
+    1. when the 2nd parameter is numeric (and not a code-block) the hb_ForNext() returns NIL.       
+    2. If `<nStart>` is NIL or non-numeric, defaults to 0 (zero).
+   
+   Example usage: 
 ````Harbour 
-? hb_ForNext( 1, { || Iif( .T., 10, 0 ) }, { | i | Qout( i^2 ) }, 1 ) // prints the squares of numbers 1...10
-? hb_ForNext( , 255, { | i | QQout( Chr( i ) ) } ) // prints all extended ASCII characters (codes 0...255)
+// print the squares of numbers 1...10 , using <bEnd> code-block
+? hb_ForNext( 1, { || Iif( .T., 10, 0 ) }, { | i | Qout( i^2 ) }, 1 ) 
+// print all extended ASCII characters (codes 0...255) 
+? hb_ForNext( , 255, { | i | QQout( Chr( i ) ) } ) 
 ````
 
 * **hb_FReadLen(`<nFHandle>, <nBytesToRead>`) *➜* cBytesRead**          
