@@ -42,7 +42,7 @@ converts array into list of items which can be used as function parameters, arra
 * **hb_AScan(`<aArray>, <uValue> [, <nStart>, <nCount>, <lExact> ]`) *➜* nPosition**     
 Scans (left to right) for `<uValue>` into `<aArray>` and returns `nPosition` of found or `zero` if nothing found. If `<lExact>` is given, overrides the `_SET_EXACT` setting.
 
-* **hb_ascii..()** family functions  
+* **hb_ascii...() family functions**   
 Bellow functions (except of `hb_asciiIsDigit`) work exclusively with **seven-bit** ASCII encoded strings (characters from capital `A` up to lower `z`), which means that aren't suitable for strings containing characters above ASCII code 127 (practically, only strings encoded in 437 codepage are usable, while extended ASCII **eight-bit** character sets are not supported!)
    * **hb_asciiIsAlpha( `<cString>` ) *➜* .T.|.F.**   
      returns .T. if the **1rst** character of `<cString>` is an alphabet character (in the range of `A`...`z`)
