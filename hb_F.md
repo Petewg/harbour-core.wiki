@@ -92,9 +92,11 @@ It's similar to `for()` function in C language. Executes (evaluates) iteratively
 NOTES:        
 (1) when 2nd parameter is not code-block hb_ForNext() returns NIL.       
 (2) If `<nStart>` is NIL or non-numeric, defaults to 0 (zero).         
-Example usage:        
-`? hb_ForNext( 1, { || Iif( .T., 15, 0 ) }, { | i | Qout( i^i ) }, 2 )`       
-`? hb_ForNext( 1, 10, { | i | Qout( Sqrt( i ) ) }, 1 )`
+Example usage: 
+````Harbour 
+? hb_ForNext( 1, { || Iif( .T., 10, 0 ) }, { | i | Qout( i^2 ) }, 1 ) // prints the squares of numbers 1...10
+? hb_ForNext( , 255, { | i | QQout( Chr( i ) ) } ) // prints all extended ASCII characters (codes 0...255)
+````
 
 * **hb_FReadLen(`<nFHandle>, <nBytesToRead>`) *➜* cBytesRead**          
 returns a string with length equal or less than `<nBytesToRead>` or null string if invalid parameters have been passed.
