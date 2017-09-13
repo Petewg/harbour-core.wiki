@@ -94,7 +94,7 @@ C-source code snipets etc.
 
 :back: [[References]]
 
-[id1]: https://github.com/Petewg/V-harbour-core/wiki/Learn-C "and... probably the \"after next\" step might be to learn LISP :-)"
+[id1]: https://github.com/Petewg/harbour-core/wiki/Learn-C "and... probably the \"after next\" step might be to learn LISP :-)"
 
 ----------------
      <sub><sub>[*«... intuitively speaking, **`C`** might be regarded as being for the programming languages, what the **`ancient Greek`** is for most human (western) languages: vigorously concise,</sub></sub>  
