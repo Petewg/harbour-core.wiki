@@ -72,7 +72,7 @@ C-source code snipets etc.
   * [The ternary (conditional) operator in C](https://stackoverflow.com/questions/758849/the-ternary-conditional-operator-in-c)
 
 ---
-
+## Not C-connected topics
   * [(Do you ever wondered) what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
    <sup>(sort answers below:)</sup>   
      - Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
