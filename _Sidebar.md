@@ -1,6 +1,6 @@
 
 * [[Home]]  
-   - Harbour core functions       
+   - **Harbour core functions**   
 **[[hb_A]]   
 [[hb_B]]   
 [[hb_C]]   
@@ -21,9 +21,11 @@
 [[hb_U]]      
 [[hb_V]]      
 [[hb_W]]**      
-   - Contrib libs   
+   - **Contrib libs**   
 **[[HBWIN]]**   
-[[WindowsDataTypes]] :new:   
-**[[Compress]]** *(hbmzip etc)*
+**[[Compress]]** *(hbmzip etc)*   
+   - **praeterea lectio...**   
+     **[[Learn C]]**   
+
 
 
