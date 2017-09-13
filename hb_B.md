@@ -5,13 +5,15 @@ decodes and returns a BASE64 encoded binary or string.
 * **hb_base64Encode(`<cData>, [<nLineLength>]`) *➜* cBase64Encoded**     
 encodes data into BASE64-encoded format.
 
-* **hb_BAt(`<cSubString>, <cString>, [<nFrom>], [<nTo>]`) *➜* nPosition**        
+* **hb_BAt(`<cSubString>, <cString>, [<nFrom>], [<nTo>]`) *➜* nPosition**  
+returns the position number into `<cString>` where the `<cSubString>` is found, or zero if it is not found.   
+works like hb_At() but operates on byte/binary strings and is Code-Page independent.      
 
 * **hb_BChar(`<nCode>`) *➜* cText**    
-return 1 byte string with `<nCode>` value.
+returns an *1 byte* string with `<nCode>` value.
 
 * **hb_BCode(`<cText>`) *➜* nCode**      
-returns value of 1-st byte in given string.
+returns the value of the **1-st byte** in a given `<cText>` string. (code-page independent byte/binary operation)
 
 * **hb_BitAnd(`<nVal1>, <nVal2> [, <nVal3>, ... ]`) *➜* nResult**    
 performs a bitwise AND operation, same as `&` operator in `C language`.
@@ -65,10 +67,10 @@ same as 'PadC()', but binary (byte) oriented.
 same as 'PadL()' (binary (byte) oriented).
 
 * **hb_BPadR(`<exp>, <nLength>, [<cFillChar>]`) *➜* cPaddedString**     
-same as 'PadR()' (binary (byte) oriented).
+same as 'PadR()' (binary (byte) operation).
 
 * **hb_BPeek(`<cText>, <n>`) *➜* nCode**       
-return value of n-th byte in given string.
+return value of `n-th` byte in given string.
 
 * **hb_BPoke(`[@]<cText>, <n>, <nVal>`) *➜* cText**       
 change n-th byte in given string to `<nVal>` and return modified text.

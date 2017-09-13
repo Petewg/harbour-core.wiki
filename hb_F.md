@@ -13,7 +13,11 @@ attempts to create `cFile`. returns handle to created file on success or nFError
 File opening flags can be defined with `<nOpenFlags>`.
 
 * **hb_FEof(`<nHandle>`) *➜* lEof**            
-returns .T. if the end of file `(EOF)` has been reached, otherwise .F.
+returns `.T.` if the file handle is at end-of-file, otherwise `.F.`   
+`<nHandle>` is the handle of an opened file (*see FOpen()*).   
+If the file handle is missing, not numeric, or not open, then function returns `.T.` 
+and sets the value returned by *FERROR()* to `-1` or a C-compiler dependent errno value (EBADF or EINVAL). (On a MinGW/Windows build/platform errorcode returned is `6` meaning `Invalid Handle`.)
+
 
 * **hb_FGetAttr(`<cFileName>, @<nAttr>`) *➜* lSuccess**      
 retrieves attributes of a file.
@@ -45,7 +49,7 @@ returns `.T.` if `<cPattern>` matches to `<cFileName>`, otherwise returns `.F.`
 * **hb_FLock(`<nHandle>, <nOffset>, <nBytes> [, <nType ]`) *➜* lSuccess**         
 Locks part or all of a file with `<nHandle>` handler.
 
-* **hb_FNameDir(`<cFileName>`) // ➜ cDir**        
+* **hb_FNameDir(`<cFileName>`) *➜* cDir**        
 returns full-path-name of `<cFileName>`including drive letter and trailing path-separator.   
 f.e.:
 ```Harbour 
@@ -55,7 +59,7 @@ f.e.:
 ```
 
 * **hb_FNameExists(`<cFileName>`) *➜* lExists**          
-return true if **any kind** of directory entry exists with the given name. It doesn't matter if it's regular file, directory, device, symbolic link or whatever is considered as directory entry, in the file system of current OS. It is somehow similar to *hb_FileExists()*, which however doesn't take into account directories.
+return true if **any kind** of *directory entry* exists with the given name. It doesn't matter if it's a regular file, directory, device, symbolic link or whatever is considered as directory entry, in the file system of host OS. It is somehow similar to *hb_FileExists()*, which however doesn't take into account directories.
 
 * **hb_FNameExt(`<cFileName>`) *➜* cExt**     
 returns the extension of `<cFileName>`, if any, including a leading dot separator. e.g. `.txt`        
@@ -113,8 +117,9 @@ sets `<nAttr>` to `<cFileName>`.
 * **hb_FSetDateTime(`<cFileName>, [<dDate>], [<cTime HH;MM;SS>]`) *➜* lSuccess**     
 apply a new date/time to `<cFileName>`. If invalid date passed, the current system date/time will be used/set.
 
-* **hb_FSize(`<cFileName>`) *➜* nBytes**       
-returns the size of `<cFileName>` in bytes.
+* **hb_FSize(`<cFileName>, [<lUseDirEntry>]`) *➜* nBytes**       
+returns the size of `<cFileName>` in bytes. If the specified file does not exist or is empty, returned value is `0` (zero).   
+If optional `<lUseDirEntry>` parameter is `.F.`, then the file size is determined using internal harbour low-level file access mechanism, otherwise if it's `.T.` or omitted (in which case it defaults to `.T.`) the returned file size is that as it's reported by OS's file system (directory entry).
 
 * **hb_FTempCreate(`[<cTempDir>], [<cPrefix>], [<nFileAttr>], [@<cFileName>]`) *➜* nFileHandle**       
 Creates and opens a temporary file. The file name of the newly created file is unique with a default `.tmp` extension. To obtain the file name of the temporary file, parameter `<cFileName>` must be passed by reference and it can be used to remove the temporary file from disk when it is no longer needed.

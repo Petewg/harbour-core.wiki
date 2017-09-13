@@ -1,24 +1,24 @@
 Back to [[Home]]   
-* **FClose(`<nHandle>`) → lError** 
+* **FClose(`<nHandle>`) *➜* lError** 
 returns true (.T.) or (.F.) if an error occured (e.g.: when an invalid handle used).
 `<nHandle>` is the file handle obtained previously from 'FOpen() or 'FCreate()'.
         
-* **FCount() → nFields**         
+* **FCount() *➜* nFields**         
 Returns the number of fields in the current work area.
 
-* **FCreate(`<cFile, [<nAttibute>]`) → nHandle**         
+* **FCreate(`<cFile, [<nAttibute>]`) *➜* nHandle**         
 attempts to create a new binary file. returns the file handle number if succesful or -1 on failure and FError() is set to indicate an error code. `<cFile>` is the name of the file to create. If the file already exists, its length is truncated to zero without warning. `<nAttribute>` is one of the binary file attributes and can be: 0=Create normal read/write file (default), 1=Create read-only file, 2=Create hidden file, 4=Create system file.
 (refer to 'Fileio.ch' for defined constants).
 
-* **FErase(`<cFile>`) → nSuccess**         
+* **FErase(`<cFile>`) *➜* nSuccess**         
 returns 0 on success or -1 on failure. FError() can be used to determine the nature of the error.
 `<cFile>` is the name of the file to be deleted from disk, including extension, optionally preceded by a drive and/or path specification. The function does not use either SET DEFAULT or SET PATH to locate `<cFile>`.
 **Warning!** Files must be CLOSEd before removing them with FErase().
 
-* **FError() → nErrorCode**         
+* **FError() *➜* nErrorCode**         
 returns the DOS error from the last file operation as an integer numeric value. If there is no error, returns zero.
 
-* **FieldBlock(`<cFieldName>`) → bFieldBlock**         
+* **FieldBlock(`<cFieldName>`) *➜* bFieldBlock**         
 returns a code block that, when evaluated, sets or gets the value of the given field. If `<cFieldName>` does
 not exist in the specified work area, it returns an empty block.
 
@@ -26,49 +26,49 @@ not exist in the specified work area, it returns an empty block.
 * **FieldDec()**         
 see hb_FieldDec()
 
-* **FieldGet(`<nFieldPos>`) → xFieldValue|NIL**         
+* **FieldGet(`<nFieldPos>`) *➜* xFieldValue|NIL**         
 returns the value of the field in the `<nFieldPos>` position or NIL for invalid <nFieldPos>. 
 
 * **FieldLen()**         
 see hb_FieldLen()
 
-* **FieldName(`<nFieldPos>`) → cFieldName**         
+* **FieldName(`<nFieldPos>`) *➜* cFieldName**         
 returns the name of the field in the <nFieldPos> position as a character string, or a null string ("") for invalid `<nFieldPos>`. 
 
-* **FieldPos(`<cFieldName>`) → nFieldPos**         
+* **FieldPos(`<cFieldName>`) *➜* nFieldPos**         
 returns the ordinal position of the field `<cFieldName>` in the work area. If there is no field with this name returns `0`.
 
-* **FieldPut(`<nFieldPos>, <expAssign>`) → ValueAssigned**         
+* **FieldPut(`<nFieldPos>, <expAssign>`) *➜* ValueAssigned**         
 returns the value assigned to the specified field, or NIL for invalid `<nFieldPos>`.
  
 * **FieldType()**         
 see hb_FieldType()
 
-* **FieldWBlock(`<cFieldName>, <nWorkArea>`) → bFieldWBlock**         
+* **FieldWBlock(`<cFieldName>, <nWorkArea>`) *➜* bFieldWBlock**         
 returns a code block accessing the field variable `<cFieldName>` in the `<nWorkArea>`, or `NIL` when an illegal parameter is passed. The code block accepts one parameter used to assign a value to the field.
 
-* **File(`<cFileSpec>`) → lExist**         
+* **File(`<cFileSpec>`) *➜* lExist**         
 checks if a file exists. Supports wildcards, does NOT recognize hidden and/or system files. If the `<cFileName>` does not include a path, then it searches with this order into: the current directory, the directory set with SET DEFAULT, the directories listed in the SET PATH setting.
 
-* **FLock() → lSuccess**         
+* **FLock() *➜* lSuccess**         
 returns .T. if the entire file in a work area successfully locked, otherwise .F.
 
-* **FOpen(`<cFileName>, [<nMode>]`) → nHandle**         
+* **FOpen(`<cFileName>, [<nMode>]`) *➜* nHandle**         
 returns a `file handle` or `-1` when the operation fails. The cause of failure can be determined by 'FError()'.
 
-* **Found() → lSuccess**         
+* **Found() *➜* lSuccess**         
 returns .T. if the last search operation in a work area was successful. Returns .F. if nothing found or no work area is used. 
 
-* **FRead(`<nFileHandle>, @<cBuffer>, <nBytes>`) → nBytes**         
+* **FRead(`<nFileHandle>, @<cBuffer>, <nBytes>`) *➜* nBytes**         
 reads `<nBytes>` characters from a binary file into `<cBuffer>` variable. Returns the number of bytes read. If the number is less than `<nBytes>` either the end of file is reached, or a file read error ocurred.
 
-* **FReadStr(`<nHandle>, <nBytes>`) → cString**
+* **FReadStr(`<nHandle>, <nBytes>`) *➜* cString**
 reads characters from an open binary file beginning with the current file pointer position. Characters are read up to `<nBytes>` or until a null character `CHR(0)` is encountered.
 All characters are read including control characters except for `CHR(0)`.  The file pointer is then moved forward `<nBytes>`.
 If `<nBytes>` is greater than the number of bytes from the pointer position to the end of the file, the file pointer is positioned to the last byte in the file.
          
 
-* **FRename(`<cOldFile>, <cNewFile>`) → nSuccess**         
+* **FRename(`<cOldFile>, <cNewFile>`) *➜* nSuccess**         
 changes the name of a specified file to a new name. `<cOldFile>` is renamed only if it is located in
 the current directory or in the specified path.  Any SET DEFAULT or SET PATH are ignored.
 If the source directory is different from the target directory, the file is moved to the target directory.
@@ -76,7 +76,7 @@ In the instance that either `<cNewFile>` exists or is currently open, function f
 Use FError() to determine the exact error.
 **Warning!** Files must be CLOSEd before renaming.  Attempting to rename an open file will produce unpredictable results. When a database file is renamed, the associated memo file (if any) must also be renamed otherwise you may compromise the integrity of your databases.
 
-* **FSeek(`<nHandle>, <nOffset>, [<nOrigin>]`) → nPosition**         
+* **FSeek(`<nHandle>, <nOffset>, [<nOrigin>]`) *➜* nPosition**         
 moves the file pointer forward or backward in an open binary file without actually reading the contents.
 `<nHandle>` is the file handle obtained from 'FOpen()', or 'FCreate()'.
 `<nOffset>` is the number of bytes to move the file pointer from the position defined by `<nOrigin>`. 
@@ -84,7 +84,7 @@ A positive number moves the pointer forward, and a negative number moves the poi
 `<nOrigin>` defines the starting location of the file pointer. The default value is zero, representing the
 beginning of file. If `<nOrigin>` is the end of file, `<nOffset>` must be zero or negative.
 
-* **FWrite(`<nHandle>, <cBuffer>, [<nBytes>]`) → nBytesWritten**         
+* **FWrite(`<nHandle>, <cBuffer>, [<nBytes>]`) *➜* nBytesWritten**         
 returns the number of bytes written and should be equal to `<nBytes>`. If it is lesser or `zero`, an error occurred.    
 `<nHandle>` is the file handle obtained from 'FOpen()' or 'FCREATE()'.
 `<cBuffer>` is the character string to be written.

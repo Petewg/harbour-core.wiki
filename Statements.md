@@ -159,7 +159,7 @@ As CASE values Harbour supports numeric (integer) and string **constants**, f.e.
 <u>NOTES:</u>  
    1. the main SWITCH \<var> or \<expression> must evaluate to an acceptable `numeric` or `character` value.
    2. If the SWITCH value is of character type, comparisson against CASE values is case sensitive and exact. (==)
-   3. If one CASE matches and no EXIT clause is present inside that code, all the following CASEs below and up to the next EXIT or ENDSWITCH, will be regarded as successful, which means their code will be processed! for example:
+   3. **Fallthrough** behaviour. If one CASE matches and no EXIT clause is present inside that code, all the following CASEs below and up to the next EXIT or ENDSWITCH, will be regarded as successful, which means their code will be processed! for example:
 
           x := 1
           SWITCH x

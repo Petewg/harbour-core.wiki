@@ -17,8 +17,11 @@ will return a null string and, unlike Str(), will NOT cause an RTE.
 *NOTE:* **new function**, available after [2016-06-20 21:59 UTC+0200 commit](https://github.com/harbour/core/commit/6df7fc613290427f49d24f08fef6836d374e9eb4) (it is not available in earlier versions).      
       
 * **hb_NToHour( `<nTimeDiff>` ) *➜* nHours**   
+(see below)
 * **hb_NToMin ( `<nTimeDiff>` ) *➜* nMinutes**   
+(see below)
 * **hb_NToSec ( `<nTimeDiff>` ) *➜* nSeconds**   
+(see below)
 * **hb_NToMSec( `<nTimeDiff>` ) *➜* nMilliseconds**   
     The above four functions convert the `<nTimeDiff>` time difference to hours, minutes, seconds and milliseconds respectively.   
     The returned value is a **floating point** number with fractional part representing the rest (decimal remainder) of conversion, except of `hb_NToMSec()` function which returns milliseconds as an **integer** value.   

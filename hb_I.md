@@ -1,5 +1,7 @@
 :back: [[Home]]   
 
+(Note: for **hb_inet\*\*\*()** family functions look at [Harbour Inet API](https://github.com/Petewg/V-harbour-core/wiki/Harbour-INET-API) specific page.)
+
 * **hb_idleAdd(`<bAction>`) *➜* nHandle**     
 adds a new background task and return its handle. `<bAction>` is the code-block being executed during each idle state.
 

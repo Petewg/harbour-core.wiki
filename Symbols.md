@@ -7,19 +7,19 @@ Each *non-static* **function, object message, alias, field, private and public**
 allocates one item in symbol table. _The same names share one symbol._   
 Below, are the available functions that help exporting several info, regarding the dynamic symbol table.   
 
-* **__dynsCount()→ nSymbols**     
+* **__dynsCount()*➜* nSymbols**     
 How much symbols have been already allocated/stored in dynamic symbol table? 
 
-* **__dynsGetIndex( `<cSymbol>` ) → ndsIndex**     
+* **__dynsGetIndex( `<cSymbol>` ) *➜* ndsIndex**     
 returns the ordinal index number of the given `<cSymbol>` into symbol table.
 
-* **__dynsGetName( `ndsIndex` ) → cName**     
+* **__dynsGetName( `ndsIndex` ) *➜* cName**     
 returns the name of symbol found in `ndsIndex` position of symbol table.
 
-* **__dynsIsFun( `<cSymbol> | <ndsIndex>`) → TRUE|FALSE**     
+* **__dynsIsFun( `<cSymbol> | <ndsIndex>`) *➜* TRUE|FALSE**     
 returns `.T.` if the given `<cSymbol>` (or the symbol in `<ndsIndex>` position) has a function/procedure pointer. In other words the returned value will be either: `TRUE` if `<cSymbol>` is a function/procedure or `FALSE` if it's a variable, alias etc.
 
-* **__dynsGetPRF( `<ndsIndex>` ) → aInfo**     
+* **__dynsGetPRF( `<ndsIndex>` ) *➜* aInfo**     
 *profiling function:* It returns an array with two items `{ nCalls, nTime }` where:   
 `nCalls` item represents the number of  times the function or procedure, found in `<ndsIndex>` position of symbol table, has been called   
 `nTime` item represents the total time that has been consumed in executing that function/procedure.   
@@ -27,16 +27,16 @@ returns `.T.` if the given `<cSymbol>` (or the symbol in `<ndsIndex>` position) 
      - ```__SetProfiler( .T. ) ``` must have been invoked prior to calling this function, otherwise values of both items will be zero!   
      - In order to use the Harbour Profiler, Harbour itself must have been built using **HB_USE_PROFILER**, since profiler code (in HVM) is disabled, by default.
 
-* **__dynsN2Ptr( `<cSymbol>` ) → pSymbol**     
+* **__dynsN2Ptr( `<cSymbol>` ) *➜* pSymbol**     
 name to pointer conversion. (valtype: `P`)
 
-* **__dynsN2Sym( cSymbol ) → sSymbol**     
+* **__dynsN2Sym( cSymbol ) *➜* sSymbol**     
 name to symbol conversion. (valtype: `S`)
 
-* **__dynsP2Name( pSymbol ) → cName**     
+* **__dynsP2Name( pSymbol ) *➜* cName**     
 pointer to name conversion. (valtype: `C`)
 
-* **__dynsVerify() → nResult**     
+* **__dynsVerify() *➜* nResult**     
 internal function used to debug dynamic symbol integrity. Returns `0`=Ok, `< 0`=Problem?
 
 * **__SetProfiler( .T.|.F. )**   

@@ -22,12 +22,15 @@ This `<nAttr>` value is a bitwise combination of all file attribute flags that h
 * **hb_vfAttrSet( `<cFileName>, <nAttr>` ) *➜* lOk**     
 attempts to set the `<nAttr>` flag(s) for file `<cFileName>`. returns TRUE on success, otherwise FALSE (i.e. when failed to set new attributes).   
      - For a complete list of file attributes supported by both the above functions,   
-             see the [File attributes flags] section into [fileio.ch](https://github.com/harbour/core/blob/master/include/fileio.ch)   
+             see the section **`/* File attributes flags */`** into [fileio.ch](https://github.com/harbour/core/blob/master/include/fileio.ch)   
 
 
 * **hb_vfClose( `<pHandle>` ) *➜* lOk**      
+closes a previously opened file, denoted by its `<pHandle>`.
+returns `.T.` on success, `.F.` on failure.       
 
 * **hb_vfCommit( `<pHandle>` ) *➜* NIL**          
+permanently writes any pending data (memory buffers) of `<pHandle>` file to disk.
 
 * **hb_vfConfig( `<pHandle>, <nSet>, [ <nParam> ]` ) *➜* <nResult>**     
 
@@ -41,17 +44,21 @@ in which case hb_vfCopyFile() will fail with -1.  (see also: `hb_FCopy()`)
 returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if any) filters. The structure of array is  identical to that of Directory() except of the `F_DATE` element, which is a `timestamp` value type (T) whereas in Directory() it is a `date` (D).
 
 * **hb_vfDirExists( `<cDirName>` ) *➜* lExists**       
+checks if a directory specified by `<cDirName>` exists.    
 
-* <a name="vfDirmake"></a>**hb_vfDirMake( `<cDirName>` ) *➜* nSuccess**      
-attempts to create `<cDirName>`. It returns `0` on success otherwise `-1`.   
-See also: [hb_DirCreate()](./hb_D/#dircreate)
+* **hb_vfDirMake( `<cDirName>` ) *➜* nSuccess**     
+attempts to create a directory with name `<cDirName>`.   
+returns `0` on success, `-1` on failure; invoke FError() to determine exact reason of failure.     
+See also: [hb_DirCreate()](./hb_D/#dircreate)   
 
 * **hb_vfDirRemove( `<cDirName>` ) *➜* nSuccess**        
-attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1`. If `<cDirName>` is in use by other application or it is not empty hb_vfDirRemove() will fail with `-1`.
+attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1` value is returned and FError() will return exact OS error code. (e.g. If `<cDirName>` is not empty hb_vfDirRemove() will fail with `-1` and FError() shall  return `145`.)
 
 * **hb_vfDirSpace( `<cDirName>, [<nInfoType>]` ) *➜* nFreeSpace**       
 
 * **hb_vfEof( `<pHandle>` ) *➜* lEOF**        
+returns `.T.` if the seeking pointer has reached the end of file (`EOF`), otherwise `.F.`   
+`<pHandle>` (required argument) is the handle of an opened file and if is missing (i.e. not passed) or is not numeric, then (*unlike hb_FEof()*) an `RTE` occurs.
 
 * <a name="vfErase"></a>**hb_vfErase( `<cFileName>` ) *➜* nResult**      
 attempts to remove (delete) file `<cFileName>` from disk.   
@@ -99,6 +106,8 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
     <u>**NOTE:**</u> this is a new function, that's been added with [`2017-03-15 09:50 UTC+0100` commit](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) (it's **not** available on earlier versions).
 
 * **hb_vfOpen( `[@]<cFileName>, [ <nModeAttr> ]` ) *➜* pHandle | NIL**    
+opens `<cFileName>` for I/O operation(s) specified by `<nModeAttr>`.       
+on success returns a handle (pointer) to newly opened file; if file couldn't be opened `NIL` is returned.  
 
 * **hb_vfRead( `<pHandle>, @<cBuff>, [ <nToRead> ], [ <nTimeOut> ]` ) *➜* nRead**        
 
@@ -111,6 +120,8 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
 * **hb_vfSeek( `<pHandle>, <nOffset>, [ <nWhence> ]` ) *➜* nOffset**        
 
 * **hb_vfSize( `<pHandle> | <cFileName> [, <lUseDirEntry> ]` ) *➜* nSize**          
+returns the size in bytes of `<cFileName>` (or `<pHandle>`). If the specified file does not exist or is empty, returned value is `0` (zero). If no file or handle specified, RTE occurs (unlike *hb_FSize()* which returns `0`).  
+If optional `<lUseDirEntry>` parameter is `.F.`, then the file size is determined using internal harbour low-level file access mechanism, otherwise if it's `.T.` or omitted (in which case it defaults to `.T.`) the returned file size,  (I think...) is that as it's reported by OS's file system (directory entry).
 
 * **hb_vfTempFile( `@<cFileName>, [ <cDir> ], [ <cPrefix> ], [ <cExt> ], [ <nAttr> ]` ) *➜* pHandle> | NIL**   
 creates temp file and stores the name of created file into (by ref) `cFileName`.

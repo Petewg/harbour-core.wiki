@@ -37,21 +37,23 @@ The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for cod
 * **hb_setEnv( `<cEnvName>, [<cNewVal>]`) *➜* lOK**    
 sets or deletes (when `<cNewVal>` is NIL) <u>process</u> environment variable `<cEnvName>`.
 
-
+***
 * **hb_SetKeyCP(`<cTermCP> [, <cHostCP>]`)**    
-set automatic input character translation. (see params description below).
+set automatic **input** (keyboard) character translation. (see params description below).
 * **hb_SetDispCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
-set automatic output character translation.(see params description below).
+set automatic **output** (screen) character translation.(see params description below).
 * **hb_SetTermCP(`<cTermCP> [, <cHostCP>] [,<lBoxChar>]`)**    
-set both, input and output automatic character translation.  
+Sets terminal code-page and enables automatic translation between `<cHostCP>`
+(HVM CDP) and `<cTermCP>` in **both**, input (keyboard) and output (screen) operations. 
 
-   <u>PARAMS</u> of the above:point_up: three **hb_Set\*CP** functions:    
+   <u>PARAMS</u> of the  above-mentioned:point_up: three **hb_Set...CP()** family functions:    
     - **`<cTermCP>`** is the encoding used on external (terminal) side.   
     - **`<cHostCP>`** is the encoding used internally; if not given, then the current code page is used. Some of `GTs` which uses unicode output may ignore `<cTermCP>`.     
-    - **`<lBoxChar>`** is an optional parameter which interacts with dispbox() output disabling switching to alternate character set in some `GTs`. It effectively causes that if internal (host) code page contains some letters on the box char positions then they will be shown also by box drawing functions like dispbox() instead of CP437 characters.
-In some cases it could be useful. By default `lBoxChar` is not set and GTs which can switch between standard
+    - **`<lBoxChar>`** is an optional parameter which interacts with dispbox() output disabling switching to alternate character set in some `GTs`. It effectively causes that if internal (host) code page contains some letters on the box char positions then they will be shown also by box drawing functions like DispBox() instead of CP437 characters.
+In some cases it could be useful. By default `<lBoxChar>` is not set and `GTs` which can switch between standard
 and alternate character set (GTCRS, GTSLN) will try to use alternate character set for box drawing functions.    
-
+If `<lBoxChar>` is `.T.` then it **forces** using national letters also in box drawing, thereby *disabling CP437* box characters in DispBox() and related functions.
+***
      
 * **hb_StoD( `[ <cDate> ]` ) *➜* dDate**      
 converts a string representing a date with the format `YYYYMMDD` to a date value. If no `<cDate>` is supplied, an empty date string will be returned. (counterpart of the standard DtoS() function).
@@ -59,12 +61,38 @@ converts a string representing a date with the format `YYYYMMDD` to a date value
 * **hb_StoT( `<cDateTime>` ) *➜* tTimeStamp**       
 converts a datetime string to timestamp value (T).
 
+* **hb_StrCDecode( `<cStr> [, @<lCont> ]` ) *➜* cDecodedString | NIL**    
+decodes a string using `C` compiler rules.   
+If second parameter `<lCont>` is passed by reference then it allows to decode multiline strings.
+In such case, if string ends with unclosed `""` quoting then `<lCont>`is set to `.T.`, so a next call to this function with `<lCont>` parameter continues string decoding.   
+The function returns decoded string or `NIL` on syntax error.
+
 * **hb_StrClear( `@<cVar>` ) *➜* lResult**        
 safely erases the content of a string variable, replacing every byte of it with `Chr(0)`.
 
+* **hb_StrDecodEscape( `<cEscSeqStr>` ) *➜* cDecodedString**   
+decodes a string containing `\` escape sequences.
+
 * **hb_StrFormat( `<%cFormat1...%cFormatX>, <nParam1, ..., nParamN>` ) *➜* cString**        
 returns a string with the values of the `nParam1, ..., nParamN` embedded and formatted according to `<%cFormat1...%cFormatX>` [format specifiers.](https://en.wikipedia.org/wiki/Printf_format_string)
-It is like the `printf()` function in `C` language, but stripped down to fit the Harbour data types.
+It is like the `printf()` function in `C-language`, but stripped down to fit the Harbour data types;
+currently the format specifiers that are recognized/processed are: **`%d`, `%f`, `%x`, `%X`, `%s`** and **`%c`**.
+
+   | Specifier | Parameter type/value description |
+   |:------:|:--------|
+   | `d` | integer as a signed decimal number |
+   | `f` | non integer (float) decimal number in normal fixed-point notation. |
+   | `x`, `X` | unsigned integer as a hexadecimal number. `x` uses lower-case letters and `X` uses upper-case. |
+   | `s` | string |
+   | `c` | ASCII code (numeric) of single character |
+
+   example usage: 
+   ````Harbour
+   ? hb_StrDecodEscape( hb_StrFormat( "- an integer:\t %d\n- a float:\t %3.5f\n- a hex:\t %x\n- a HEX:\t %X\n- a string:\t %s \n- a character:\t %c", ;
+   12345, 42.421, 65535, 65535, "Hello harbour!", 122 ) ) 
+
+   ````
+
 
 * **hb_StrIsUTF8( `<cString>` ) *➜* .T|.F.**      
  check if a string contains UTF8 characters(?).
@@ -73,7 +101,9 @@ It is like the `printf()` function in `C` language, but stripped down to fit the
 replaces different sub-strings in given string. If 2nd parameter is *string* then each character in `<cString>` which exists in `<cSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If 2nd parameter is *array* then each `<cString>` sub-string which exists in `<acSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If `<n>` is longer then LEN() of `<cDest>` or `<acDest>` then given character/sub-string is removed from result.
 
 * **hb_StrShrink( `<cString> [, <nCount>]` ) *➜* cNewString**        
-Shrinks the string by 'eating' `<nCount>` characters from right side of the string. Alike to `Left( cString, Len( cString ) - nCount )`.
+Shrinks the string by 'eating' `<nCount>` characters from right side of the string.   
+It's similar to `Left( cString, Len( cString ) - nCount )` but simpler and faster.  
+If optional parameter `<nCount>` is omitted, it defaults to `1`. If `<nCount>` is equal to or greater than *Len(`<cString>`)* then a null string is returned.
 
 * **hb_StrToExp( `<cString> [, <lEscaped>]` ) *➜* cExpression**         
 converts string item to valid expression which can be compiled by macro compiler. String may contain any characters. However, if `<lEscaped>` passed as .T., the string returned will be prefixed by the escape literal 'e' (e.g.: e"String").

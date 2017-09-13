@@ -9,7 +9,7 @@ Returns `.T.` on success or `.F.` on failure.
 *NOTE: unlike MemoWrit(), this function* **never** *adds an EOF `Chr( 26 )` character at the end of the created file.*
 
 * **hb_Minute(` <tTimeStamp> `) *➜* nMinute**    
- returns the minute (mm) part (or "member") of a tTimeStamp.
+ returns the minute (mm) part (or "member") of a `TimeStamp`.
 
 * **hb_MLEval(`<cString>, <bCode>, [<nLineLength>], [<nTabSize>], [<lWrap>], [<nPos>], [@<nRow>], [@<nCol>]`) *➜* nLines**      
 formats texts using rules like in Cl\*pper MemoEdit() not Cl\*pper memo lines functions. For each processed line `<bCode>` is executed with 2 parameters: `<cLine>` and `<lSoftCR>`. It recognizes and accepts any `EOL`s just like `hb_ATokens( <cText>, .T. )` and strips or converts soft `CR`s depending on word wrap mode.      

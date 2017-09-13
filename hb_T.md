@@ -1,8 +1,9 @@
 [**:back:  Home**](./Home)   
 
+(Note: for **hb_Thread\*\*\*** family functions look at [MultiThreading](https://github.com/Petewg/V-harbour-core/wiki/MultiThreading) specific page.)
 
 * **hb_TokenCount( `<cString> [, <cDelimiter>, <lSkipStrings>, <lDoubleQuoteOnly> ]` ) *➜* nTokens**       
-returns the number of tokens (i.e. individual words between delimeters or spaces if no delimiters given) in the string.   
+returns the number of tokens (i.e. number of individual words  in the string, being separated by `<cDelimiter>` or by a space, if no delimiter given).   
 NOTE: If `<cDelimiter>` specified and `<cDelimiter>` not found in `<cString>` this function returns `1`.   
 See also: [**hb_Atokens()**](./hb_A/#atoken) for more detailed info about parameters and default values.
 
@@ -14,16 +15,17 @@ See also: [**hb_Atokens()**](./hb_A/#atoken) for more detailed info about parame
 * **hb_TokenPtr( `<cString>, [@]<nPos> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly>]` ) *➜* cToken**        
 returns the first token found in a string. First, it will search for a token separator starting from `<nPos>` character and will return the following token (or portion of it). It is `0-based`, which means you have to pass `<nPos>=0` to get the 1st token. If `<nPos>` is passed by `@reference`, it will hold the position from where the next token search will start.
 
-* **<a name="translate"></a>hb_Translate( `<cString>, <cCodePageID_From>, <cCodePageID_To>` ) *➜* cConvertedString**        
-converts a string from one code page to the other. Before invoking the function, you must have REQUESTed both code page modules needed for conversion.
-   For a complete list of code-pages supported by Harbour 
-       see [hb_cdpList() function](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hb_cdpList)   
-    - example:   
-   ```Harbour   
-      REQUEST hb_codepage_elwin, hb_codepage_el737  
-      hb_Translate( "τα πάντα ρεί", "ELWIN", "EL737" ) 
-     // converts from codepage `win 1253` to `OEM 737
-   ````
+* **<a name="translate"></a>hb_Translate( `<cString>, <FromCodePageID>, <ToCodePageID>` ) *➜* cConvertedString**        
+changes character encoding of given string from one code-page to the other.   
+Important note: Before invoking the function, you must have REQUESTed both code page modules needed for conversion.   
+For a complete list of code-pages supported by Harbour see [hb_cdpList()](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hb_cdpList) function.   
+     
+    hb_Translate() example usage:
+```Harbour   
+      REQUEST hb_codepage_elwin, hb_codepage_utf8ex  
+      cUTF8String := hb_Translate( "τα πάντα ρεί", "ELWIN", "UTF8" ) 
+     // converts given string from codepage `WIN-1253` to `UTF-8`
+```
 
 * **hb_TSToStr( `<tTimeStamp> [, <lPacked>]` ) *➜* cTimeStamp**          
 returns `<cTimeStamp>` with the format `YYYY-MM-DD hh:mm:ss.fff`. If `<lPacked>` is .T. empty elements of the timestamp will be stripped out. 
@@ -44,14 +46,15 @@ from midnight.
 
 * **hb_TtoS( `<dDate>|<tTimeStamp>` ) *➜* cDateTime**      
 converts a date or timestamp value to string formated as `YYYYMMDDHHMMSSFFF`.   
+
 * **hb_TToHour( `<tTimeStamp>` ) *➜* nHours**   
 * **hb_TToMin ( `<tTimeStamp>` ) *➜* nMinutes**   
 * **hb_TToSec ( `<tTimeStamp>` ) *➜* nSeconds**   
 * **hb_TToMSec( `<tTimeStamp>` ) *➜* nMilliseconds**   
-The above four functions convert the `<tTimeStamp>` timestamp value to *hours,
+The above four functions calculate/convert the `<tTimeStamp>` **timestamp value** to *hours,
 minutes, seconds* and *milliseconds* respectively.   
-The value returned is a **floating** point number with fractional part representing the
-rest (decimal remainder) of conversion, except of `hb_TToMSec()` function which returns milliseconds as an **integer** value.   
-*NOTE:* **new functions,** available after [2016-12-15 12:51 UTC+0100 commit](https://github.com/harbour/core/commit/a52a2e57a46325c3eddec0dc3e83f6262e89ba66) (they are not available in earlier versions).   
+All but *hb_TToMSec()* functions return a **floating** point number, where the fractional part represents the
+rest (decimal remainder) of the conversion. The `hb_TToMSec()` function returns *milliseconds* as an **integer** value.   
+   *NOTE:* they are **new functions,** available for use after [2016-12-15 12:51 UTC+0100 commit](https://github.com/harbour/core/commit/a52a2e57a46325c3eddec0dc3e83f6262e89ba66) (they are not available in earlier Harbour versions).   
 
 [**:back:  Home**](./Home)   

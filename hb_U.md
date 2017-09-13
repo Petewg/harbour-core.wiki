@@ -11,7 +11,7 @@ return string with `U+nCode` character in HVM CP encoding.
 return Unicode value of 1-st character (not byte) in given string. Similar to 'hb_UTF8Asc()'.
 
 * **hb_ULen( `<cText>` ) *➜* nChars**       
-return string length in characters.
+returns the length of unicode string `<cText>`, in characters.
 
 * **hb_ULeft( `<cString>, <nCount>` ) *➜* cSubstring**      
 same as 'Left()' but applicable to UTF8 encoded text.
@@ -26,7 +26,7 @@ same as 'PadL()' but Unicode oriented.
 same as 'PadR()' but Unicode oriented.
 
 * **hb_UPeek( `<cText>, <n>` ) *➜* nCode**        
-return unicode value of <n>-th character in given string
+return unicode value of `<n>`-th character in given string
 
 * **hb_UPoke( `[@]<cText>, <n>, <nVal>` ) *➜* cText**        
 change `<n>-th` character in given string to unicode `<nVal>` one and return modified text.
@@ -52,7 +52,7 @@ returns the UTC offset as a signed number of seconds.
 same as 'Asc()' but applicable to UTF8 encoded text. Similar to 'hb_UCode()'.
 
 * **hb_utf8At(`<...>`)  *➜* nPos**      
-same as 'hb_At()' but applicable to UTF8 encoded text.
+same as [hb_At()](./hb_A/#hb_At) but applicable to UTF8 encoded text.
 
 * **hb_utf8Chr( `<n>` ) *➜* cUTF8Char**       
 same as 'Chr()' but applicable to UTF8 encoded text.
@@ -85,7 +85,8 @@ same as 'Stuff()' but applicable to UTF8 encoded text.
 same as 'SubStr()' but applicable to UTF8 encoded text.
 
 * **hb_utf8ToStr( `<cUTF8Str> [, <cCPID>]` ) *➜* cStr**       
-it performs "translation" from UTF-8 to `<cCPID>` Harbour codepage id, f.e.: "EN", "ES", "ESWIN" etc. 
-When `<cCPID>` is not given then the default HVM codepage (f.e. that that set by hb_cdpSelect()) is used.
+it performs "translation" from UTF-8 to `<cCPID>` Harbour codepage id, f.e.: "EN", "ES", "ESWIN" etc.   
+`<cUTF8Str>` supposed to be a UTF-8 encoded string.   
+When `<cCPID>` is not given then the default HVM codepage (i.e. that set by hb_cdpSelect()) is used.
 
 [**:back:  Home**](./Home)   

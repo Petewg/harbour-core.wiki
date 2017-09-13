@@ -25,8 +25,21 @@ returns an array with code-pages registered (linked) in application (via a `requ
 * **hb_cdpOS() *➜* cCPID**        
 returns O/S code-page ID.
 
-* <a name="hb_cdpSelect"/>**hb_cdpSelect(`[<cNewCPID>]`) *➜* cOldCPID**        
-Set/get current code-page. `<cNewCPID>` (must be in uppercase!) is an optional code-page ID to become current.      Before invoking the function, you must have REQUESTed the relevant code-page module you intend to use, e.g.: `REQUEST HB_CODEPAGE_RU866` for russian "RU866" code page.
+* <a name="hb_cdpSelect"/>**hb_cdpSelect(`[<cNewCPID>]`) *➜* `<cPrevCDP>`**        
+Set/get current code-page.   
+`<cNewCPID>` (must be in uppercase!) is an optional code-page ID to become current.      
+Before invoking the function, you must have **REQUEST**ed the relevant code-page module that you intend to use,    
+e.g.: `REQUEST HB_CODEPAGE_RU866` for russian "RU866" code page.   
+The function returns the previous (old) code-page.   
+NOTE: *HB_CDPSELECT(...) makes the same job as SET( _SET_CODEPAGE, ... )* (see below)   
+
+    * **SET( _SET_CODEPAGE, `<cCDP>` ) *➜* `<cPrevCDP>`**    
+   sets internal HVM codepage which is used in string comparison operation
+   functions like `UPPER()/LOWER()/ISALPHA()/ISUPPER()/ISLOWER()/ISDIGIT()/...`
+   and also as default CP for RDD **when new table is open** and for GT in
+   HB_SETTERMCP()/HB_SETDISPCP()/HB_SETKEYCP(). Some GTs also use it even
+   without calling above functions.
+
 
 * **hb_cdpTerm() *➜* cCPID**         
 returns terminal's code-page ID.

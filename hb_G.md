@@ -3,11 +3,11 @@
 * **hb_gcAll() *➜* NIL**        
 Scans the memory and releases all garbage memory blocks.
 
-* **hb_gcStep()
+* **hb_gcStep()**   
 
-* **hb_Get()
+* **hb_Get()**   
 
-* **hb_GetReadVar()**  
+* **hb_GetReadVar()**   
 
 * **hb_GetStdErr()**   
 
