@@ -26,7 +26,7 @@ C-source code snipets etc.
   * ["Where is some C code I can study and learn from?"(2)](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)
   * ["Where is some C code I can study and learn from?"(3)](http://os.camden.rutgers.edu/c_resources/c_manual/C/EXAMPLES/examples.html)
   * ["Where is some C code I can study and learn from?"(4)(zip file)](ftp://ftp.eskimo.com/home/scs/c-faq.com/book/cfaq.zip)
-  * [...programming exercises and solutions in C](http://www.codeforwin.in/2015/05/basic-programming-practice-problems.html)
+  * [...programming exercises and solutions in C](http://codeforwin.org/2015/05/basic-programming-practice-problems.html)
   * [The Snippets Collection (outdated, yet useful somehow)](http://www8.cs.umu.se/~isak/snippets/)
   * [Rosetta Code](https://rosettacode.org/wiki/Category:C)
   * [CCAN](http://ccodearchive.net/) (also in [GitHub](https://github.com/rustyrussell/ccan))
