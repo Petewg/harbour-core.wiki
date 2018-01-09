@@ -1,7 +1,8 @@
 **:back: [[Functions-by-category]]**   
-<sub>
-Numbers handling functions are those that receive a numeric argument, as their main parameter, and do things (or some kind of whatever processing) with this numeric value.</sub>
 
+Numbers handling functions are those that receive a numeric argument, as their main parameter, and do things (or some kind of whatever processing) with this numeric value.
+
+---
 * **Abs( `<nExp>` ) *➜* nPositive**       
 returns the absolute value of the passed argument. The result is always greater than or equal to `0` (zero).
 
@@ -34,7 +35,7 @@ Returns converted value or `null` string, if the nValue passed is not numeric (o
 converts a decimal number into a hexadecimal number. You can specify the length of the resulting hexadecimal number with `<nHexDigits>`.
 
 * **hb_Rand32() *➜* nRandomInt**      
-returns a randomly grabbed integer between `0` and `0xFFFFFFFF` inclusive. - (0xFFFFFFFF = 4.294.967.295)
+returns a random integer between `0` and `0xFFFFFFFF` inclusive. - (0xFFFFFFFF = 4.294.967.295)
 
 * **hb_Random( `[<x> [, <y>]]` ) *➜* nRandomReal**      
 returns a real number `<n>` so that: `0 <= n < 1` (if no params passed), or `0 <= n < x` (if only `<x>` passed), or `x <= n < y` (if `<x>, <y>` passed). **Note:** value of `<y>` (if any), is **NOT** included in values returned.

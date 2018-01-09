@@ -1,7 +1,7 @@
 **Harbour functions dictionary**<a name="footer"></a>   
-Many of the entries present here, have been "mined"/edited/rectified from various sources (see [[References]]), while others have been written *«from scratch»*. Since it's a [«WIP»](https://en.wikipedia.org/wiki/Work_in_process), there may be errors, omissions and/or oversights; therefore, every *suggestion/correction/comment* is more than welcome.   
+*Many of the entries shown here, have been obtained from various sources (see **[[References]])**; however, a number of them (particularly the ones related to newer developed Harbour functions) have been written *«from scratch»*. Since it's a "work in progress", there may be errors, omissions and/or oversights; in any case, every *suggestion/correction/comment* (although not very likely to happen) is more than welcome.*   
 
-![](https://i.creativecommons.org/l/by-sa/4.0/80x15.png)  \* Pete D. - Jun 2016
+![](https://i.creativecommons.org/l/by-sa/4.0/80x15.png)  \* Pete D. - 2016-2017
 
 
 

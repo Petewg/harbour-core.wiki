@@ -5,13 +5,13 @@
  * [Harbour Reference Guide!](https://harbour.github.io/doc/)   
     ▸  *though it's far from being complete, finally is there, (and it's open to your contribution...)* 
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html)   
-    ▸ *well, not for newbies actually, yet an essential "Must-Read!"* 
+    ▸ *well, not for newbies actually, yet an essential "must-read!", for any serious harbour-developer.* 
  * [Juan Luis Gamero's `Sandbox`](https://github.com/zgamero/sandbox/wiki)    
     ▸ *full of valuable docs, highly recommended!* 
  * [Viktor's *"Welcome to Harbour"* (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#how-to-build)    
     ▸ *although, some of the info in there, might not apply to official Harbour (3.2) version*    
-  * [Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
-    ▸ *got questions? try to post 'em out there; chances are you get one or more good answers.* 🤓   
+  * [Harbour Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
+    ▸ *got questions? you might want to post a mesage there; chances are you get one or more good answers.* 🤓   
 #### See also: 
  * [Harbour Playground! (by Aleksander Czajczynski)](https://os.allcom.pl/harbour/)   
   *"a web service that receives a Harbour program (code snippet), compiles, links, and runs the program inside a sandbox, then returns the output."*
@@ -20,6 +20,7 @@
  * [Harbour Manual (by marinas-gui)](http://www.marinas-gui.org/projects/harbour_manual/)
  * [Harbourdoc (by José Quintas)](http://www.harbourdoc.com.br/)   
  * [Harbour Language programming (by Massimo Belgrano)](http://harbourlanguage.blogspot.com/)
+ * [My journey with Harbour](http://www.mozzarellaincarrozza.it/harbour/converting-a-clipper-87-application-to-harbour/) ("From Clipper 87 to Harbour running on… everything" - by Francesco Perillo)
 #### And don't miss this:
  * [**The Oasis!** (legendary Clipper repository of Phil Barnett (r.i.p.), from the old good times)](https://harbour.github.io/the-oasis/)    
 (transferred, by Viktor, into harbour's github repository!)
@@ -34,8 +35,29 @@ differences between official Harbour-project and xHarbour fork (along with refer
  * **doc/en/1stread.txt**    
 as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contrib/*` sub-folders. 
 [(browse the /doc/* sub-folder at GitHub)](https://github.com/harbour/core/tree/master/doc)
-***
+
+---
+
+#### Harbour GUIs related links
+   * *Harbour MiniGUI*
+      * [HMG official](http://www.hmgforum.com/index.php)
+      * [HMG extended](http://hmgextended.com/home.html)
+      * [HMG Thinking](https://hmgthinking.wordpress.com/)
+   * *HwGUI*
+     * [HwGUI official page](http://kresin.ru/en/hwgui.html)
+     * [HwGUI forum (Brazilian)](https://br.groups.yahoo.com/neo/groups/hwguibr/info)
+   * *QtContribs - Harbour Qt Projects*
+     * [Sourceforge repository](https://sourceforge.net/projects/qtcontribs/)
+     * [Users-group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/qtcontribs)
+   * *Marinas-GUI*
+     * [Web site (documentation)](http://www.marinas-gui.org/projects/marinas-gui/_Index_help_marinas-gui.htm)
+     * [Users-group](https://ar.groups.yahoo.com/neo/groups/marinas-gui/info)
+   * *ooHG*
+     * [Web site](http://www.oohg.org/)
+
+---
+  
 #### <u>**_Additional reading_**</u>
-  * Random collection of [Worth to read programming articles](https://github.com/Petewg/V-harbour-core/wiki/Learn-C), mostly related to **C** programming language.
+  * Random collection of [[worth to read programming articles|Miscellanea]], mostly related to **C** programming language.
 
 :back: [[Home]]

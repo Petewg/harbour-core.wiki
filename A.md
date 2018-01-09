@@ -26,14 +26,14 @@ depreciated compatibility function! use `Directory()` or `hb_Directory()` instea
 
 * **AddMonth(`[<dDate>,] <nMonths>`) *➜* dShiftedDate**       
 
-* **AEval(`<aArray>, <bBlock>, [<nStart>], [<nCount>]`) *➜* aArray**       
-Evaluates the `<bBlock>` for each `<aArray>` element, starting from `<nStart>` until `<nCount>` elements have been reached. Default values: nStart=1, nCount=all elements.
+* **<a name="aeval"></a>AEval(`<aArray>, <bBlock>, [<nStart>], [<nCount>]`) *➜* aArray**       
+Evaluates the `<bBlock>` for each `<aArray>` element, starting from `<nStart>` until `<nCount>` elements have been reached. Default values for `<nStart>/<nCount>` optional parameters: `<nStart>` = 1, `<nCount>` = Len( aArray ) (i.e. all elements).
 
 * **AFields(`[<aFieldsnames>], [<aTypes>], [<aWidths>], [<aDecimals>], [<aFlags>]`) *➜* nFields**       
 depreciated compatibility function! use 'DbSTruct()' which retrieves all structural information in a multi-dimensional array.
 
 * **AFill(`<aArray>, <xValue>, [<nStart>], [<nCount>]`) *➜* aArray**       
-assigns the value of `<xValue>` to the `<nCount>` elements, beginning at position `<nStart>`. Multi-dimensional arrays cannot be filled using 'AFill()'. Default values: nStart=1, nCount=all elements.
+assigns the value of `<xValue>` to the `<nCount>` elements, beginning at position `<nStart>`. Multi-dimensional arrays cannot be filled using 'AFill()'. Default values for `<nStart>/<nCount>` optional parameters: `<nStart>` = 1, `<nCount>` = Len( aArray ) (i.e. all elements).
 
 * **AIns( `<aArray>, <nPosition>` ) *➜* aArray**       
 Inserts a new element at `<nPosition>` into the array `<aArray>`. All subsequent elements are shifted down by one position so that the last element is lost. The number of elements remain unchanged. See `hb_AIns()` which allows auto-sizing of array.
@@ -78,7 +78,8 @@ When the number of elements is decreased, elements are removed from the end of `
 returns reference to sized array.
 
 * **ASort( `<aArray>, [<nStart>], [<nCount>], [<bSort>]` ) *➜* aArray**       
-sorts an array entirely or partially. If the code block `<bSort>` is omitted, the function expects `<aArray>` to be a one dimensional array containing simple data types.
+sorts an array entirely or partially. If the code block `<bSort>` is omitted, the function expects `<aArray>` to be a one dimensional array containing simple data types.   
+**NOTES:**  1) Sorting is **case sensitive** for character elements. 2) Logical value `.F.` is considered smaller than `.T.`
 
 * **At( `<cSearchFor>, <cIntoString>` ) *➜* nPosition**       
 returns the position in `<cIntoString>` where `<cSearchFor>` is found or `0` (zero) when `<cSearchFor>` is not found. NOTE: Search is *case sensitive!*

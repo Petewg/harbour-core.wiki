@@ -2,7 +2,7 @@
 
 ### Harbour Regular Expressions <a name="TopOfPage"></a>
 
-**Note:** functions found below, presented as a synoptic list, came from [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) and are cited here to be used **as a quick reference.** Should you be interested for an extensive documentation about Harbour Regular Expressions, then it's preferable (and strongly recommended) to visit [his page!](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions)
+**Note:** functions found below, presented as a synoptic list, came from [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) and are cited here to be used **as a quick reference.** Should you be interested for an extensive documentation about Harbour Regular Expressions, then it's preferable (and strongly recommended) to visit [his page!](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) You can, also, take a look at this [Regular Expressions quick reference](https://www.regular-expressions.info/refquick.html). 
 
 * **hb_RegExComp( `<cPattern> [, <lCaseSensitive>, <lMultiLine>]` ) *➜* pCompRegex**     
 compiles a regular expression pattern.    

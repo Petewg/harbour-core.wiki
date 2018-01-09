@@ -1,8 +1,7 @@
-
-* [[Home]]  
-   - **Harbour core functions**   
-**[[hb_A]]   
-[[hb_B]]   
+**[[Index|Home]]**  
+* **Harbour core functions**   
+   **[[hb_A]]     
+[[hb_B]]     
 [[hb_C]]   
 [[hb_D]]      
 [[hb_E]]      
@@ -21,11 +20,15 @@
 [[hb_U]]      
 [[hb_V]]      
 [[hb_W]]**      
-   - **Contrib libs**   
-**[[HBWIN]]**   
-**[[Compress]]** *(hbmzip etc)*   
-   - **praeterea lectio...**   
-     **[[Learn C]]**   
+---   
+* **Contrib libs**   
+   **[[HBWIN]]**   
+   **[[Compress]]** *(hbmzip etc)*   
 
+---
 
+* **praeterea lectio...**   
+   *[[Miscellaneous Readings|Miscellanea]]*   
+
+---
 

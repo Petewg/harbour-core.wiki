@@ -1,6 +1,6 @@
 [**:back:  Home**](./Home)   
 
-(Note: for **hb_Thread\*\*\*** family functions look at [MultiThreading](https://github.com/Petewg/V-harbour-core/wiki/MultiThreading) specific page.)
+(Note: for **hb_Thread\*\*\*** family functions look at [MultiThreading](https://github.com/Petewg/harbour-core/wiki/MultiThreading) specific page.)
 
 * **hb_TokenCount( `<cString> [, <cDelimiter>, <lSkipStrings>, <lDoubleQuoteOnly> ]` ) *➜* nTokens**       
 returns the number of tokens (i.e. number of individual words  in the string, being separated by `<cDelimiter>` or by a space, if no delimiter given).   
@@ -18,7 +18,7 @@ returns the first token found in a string. First, it will search for a token sep
 * **<a name="translate"></a>hb_Translate( `<cString>, <FromCodePageID>, <ToCodePageID>` ) *➜* cConvertedString**        
 changes character encoding of given string from one code-page to the other.   
 Important note: Before invoking the function, you must have REQUESTed both code page modules needed for conversion.   
-For a complete list of code-pages supported by Harbour see [hb_cdpList()](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hb_cdpList) function.   
+For a complete list of code-pages supported by Harbour see [hb_cdpList()](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpList) function.   
      
     hb_Translate() example usage:
 ```Harbour   

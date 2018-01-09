@@ -15,14 +15,21 @@ returns .T. if the `nParam` is passed by reference.
 It can be used for unblocking read from pipes, i.e. using handles returned by `hb_processOpen()` function. `<nPipeHandle>` is pipe read handle, `<cBuffer>` is string variable passed by reference with read buffer, `<nBytes>` is maximum number of bytes which can be read, `<nTimeOut>` is timeout in milliseconds to wait for data to read;      
 this function returns when at least one byte can be read. Returned `<nBytesRead>` is number of bytes read from the pipe. On error return `-1`.
 
+---
+
 * **hb_processClose( `<hProcess> , [lGentle]` ) *➜* lSuccess**        
 closes an opened process.
 
 * **hb_processOpen( `<cCommand>, [ @<cStdIn> ], [ @<cStdOut> ], [ @<cStdErr> ], [ <lDetach> ], [@PID]` ) *➜* hProcess**     
 
-* **hb_ProcessRun( `<cCommand>, [ <cStdIn> ], [ @<cStdOut> ], [ @<cStdErr> ], [ <lDetach> ]` ) *➜* nResult**        
+* **<a name="ProcessRun"></a>hb_ProcessRun( `<cCommand>, [ <cStdIn> ], [ @<cStdOut> ], [ @<cStdErr> ], [ <lDetach> ]` ) *➜* nResult**        
+attempts to execute `<cCommand>` (i.e. an external application or O/S command) and stores its output to `<cStdOut>` and `<cStdErr>` variables (they must be passed by reference).    
+It's possible to merge *stdout* and *stderr* output by using for *3rd* and *4th* parameters the **same** variable, for example: `nResult := hb_processRun( cCommand,, @cOutErr, @cOutErr )`   
+see also: [hb_Run()](./hb_R/#hbrun)
 
 * **hb_processValue( `<hProcess> , [lWait]` ) *➜* nStatus**      
+
+---
 
 * **hb_ProgName() *➜* cExeName**       
 returns the executable program name.

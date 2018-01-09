@@ -1,21 +1,20 @@
 # ![id0](https://harbour.github.io/art/harbour-button.png) [**Harbour**](https://github.com/harbour/core) functions by category   
-*(under construction...)*
 
-This is an index of Harbour Functions **grouped by category**, along with a *brief* syntax description,   
-created for the sole purpose to be used as a **quick reference**. 
+
+Harbour Functions index, grouped by category. 
 
 ### Categories
-  * **[Strings handling](./Strings)**    
+  * **[Strings](./Strings)**    
 
-  * **[Date/time handling](./Date-Time)**
+  * **[Date/time](./Date-Time)**
 
-  * **[Numbers handling](./Numbers-handling)**
+  * **[Numbers](./Numbers-handling)**
 
-  * **Arrays**    
+  * **[Arrays](./Arrays)**    
 
-  * **Hashes (associative arrays)**
+  * **[[File system and File I\/O|File-IO]]**
 
-  * **File system and File I/O handling**
+  * **[[Parameter checking/handling|Parameters]]**    
 
 ---
 :back: **[[Home]]**   

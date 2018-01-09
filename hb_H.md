@@ -1,6 +1,6 @@
 :back: [[Home]]    
 ---
-<a name="hashes"></a>*Hashes [(associative arrays)](https://rosettacode.org/wiki/Associative_array) manipulation functions*
+<a name="hashes"></a>*Hash Arrays ([associative arrays](https://rosettacode.org/wiki/Associative_array), also known as "hash tables") manipulation functions*
 
 * **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hsTable**       
 Creates a hash table and, optionally, populates it with elements (pairs of keys and values).     
@@ -44,7 +44,7 @@ evaluates a code block across the contents of a hash table. It is similar to [AE
 * **hb_HFill(`<hHash>, <Value>`) *➜* hHash**       
 sets the values of all the keys of `<hHash>` table to `<xValue>`.
 
-* **hb_HGet(`<hHash>, <Key>`) *➜* <xValue>**        
+* **hb_HGet(`<hHash>, <Key>`) *➜* xValue**        
 gets the value associated to a key. use hb_HGetDef() instead of this function, to avoid RTE when a value doesn’t exists.
 
 * **hb_HGetDef(`<hHash>, <Key>, [<DefaultValue>]`) *➜* xValue|NIL**        
@@ -81,6 +81,27 @@ The logical flag `<lExact>` determines if exact matching (or not) will be applie
 * **hb_HSet(`<hHash>, <Key>, <Value>`) *➜* hHash**       
 Sets (or add) a key/value pair to `<hHash>` hash table.
 
+* **hb_HSetDef(`<hHash>, <xKey> [, <xDefVal> ]`) *➜* xKeyValue**    
+it checks if `<xKey>` exists and if not then adds it to hash array
+and optionally sets key value to `<xDefVal>` otherwise (the key
+exists in hash array) and `<xDefVal>` is given then it checks if
+the type of key's value is compatible with `<xDefVal>` and if not
+then replaces key's value with `<xDefVal>`.   
+This function returns the value associated with `xKey`, which value (after successful function execution) can be either the initial value or the applied `<xDefVal>` or `NIL` (in case when a new `<xKey>` was added while no `<xDefVal>` value was passed).  
+   In other words this function it's a combination of `hb_HGetDef()` and `hb_default()` and works like the below PRG code:   
+   ```Harbour
+      FUNCTION hb_HSetDef( hVal, xKey, xDefVal )
+         IF xKey $ hVal
+            hb_default( @hVal[ xKey ], xDefVal )
+         ELSE
+            hVal[ xKey ] := xDefVal
+         ENDIF
+         RETURN hVal
+   ```  
+   but it is **much faster!**    
+   **Note**: that's a 'brand-new' function released with [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), therefore is not available in earlier versions.
+
+
 * **hb_HSort(`<hHash>`) *➜* hHash**           
 Marks `<hHash>` hash for sorting. `BINARY` and `CASEMATCH` flags will affect the result.
 
@@ -90,7 +111,7 @@ Returns the value associated to the key at a given position in a hash table. Opt
 * **hb_HValues(`<hHash>`) *➜* aValues**          
 returns an array with all the associated **values** (not the keys) of a hash table.
 
-**Note:** For detailed documentation about Harbour hashes see also: [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/2.7-Hashes)     
+**Remark:** For detailed documentation about Harbour hashes see also: [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/2.7-Hashes)     
 
 ---
 

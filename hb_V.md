@@ -15,7 +15,7 @@ retruns Harbour version info. where `<n>` can be: 2 => HB_VERSION_MAJOR (num), 3
 
 -------
 
-## [Harbour FILE IO functions](https://github.com/harbour/core/blob/master/src/rtl/vfile.c) 
+#### [Harbour FILE IO functions](https://github.com/harbour/core/blob/master/src/rtl/vfile.c) 
 * **hb_vfAttrGet( `<cFileName>, [@<nAttr>]` ) *➜* lOk**  
 retrieves the file attributes of `<cFileName>` and store them into `<nAttr>` variable that must be passed by reference.   
 This `<nAttr>` value is a bitwise combination of all file attribute flags that have been set for the file.
@@ -25,9 +25,9 @@ attempts to set the `<nAttr>` flag(s) for file `<cFileName>`. returns TRUE on su
              see the section **`/* File attributes flags */`** into [fileio.ch](https://github.com/harbour/core/blob/master/include/fileio.ch)   
 
 
-* **hb_vfClose( `<pHandle>` ) *➜* lOk**      
+* **hb_vfClose( `<pHandle>` ) *➜* lOk**
 closes a previously opened file, denoted by its `<pHandle>`.
-returns `.T.` on success, `.F.` on failure.       
+returns `.T.` on success, `.F.` on failure. Using invalid `<pHandle>` an RTE occurs.        
 
 * **hb_vfCommit( `<pHandle>` ) *➜* NIL**          
 permanently writes any pending data (memory buffers) of `<pHandle>` file to disk.
@@ -43,7 +43,7 @@ in which case hb_vfCopyFile() will fail with -1.  (see also: `hb_FCopy()`)
 * **hb_vfDirectory( `[<cDirSpec>], [<cAttr>]` ) *➜* aDirectory**      
 returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if any) filters. The structure of array is  identical to that of Directory() except of the `F_DATE` element, which is a `timestamp` value type (T) whereas in Directory() it is a `date` (D).
 
-* **hb_vfDirExists( `<cDirName>` ) *➜* lExists**       
+* **hb_vfDirExists( `<cDirName>` ) *➜* lExists**     
 checks if a directory specified by `<cDirName>` exists.    
 
 * **hb_vfDirMake( `<cDirName>` ) *➜* nSuccess**     
@@ -74,7 +74,8 @@ See also: [hb_FileExists()](./hb_F/#fileexist)
 * **hb_vfFromSocket( `<pSocket>` ) *➜* pFile**       
 converts socket created by socket open into TCPIP virtual file which works just like files created by hb_vfOpen( "tcp:...", ... )
 
-* **hb_vfHandle( `<pHandle>` ) *➜* nOsHandle**         
+* **hb_vfHandle( `<pHandle>` ) *➜* nOsHandle**  
+returns the O/S file handle (numeric) of a previously opened (or created/opened) file denoted by its `<pHandle>` (pointer). Using invalid `<pHandle>` an RTE occurs.       
 
 * **hb_vfLink( `<cExistingFileName>, <cNewFileName>` ) *➜* nSuccess**   
 Creates a [Hard Link](https://en.wikipedia.org/wiki/Hard_link) between an existing file and a new file. Under MS Windows, is only supported on the NTFS file system, and only for files, not directories.
@@ -105,7 +106,7 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
     **Return value:** `0` on success, `-1` on failure. (Use FError() to determine the reason of failure)   
     <u>**NOTE:**</u> this is a new function, that's been added with [`2017-03-15 09:50 UTC+0100` commit](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) (it's **not** available on earlier versions).
 
-* **hb_vfOpen( `[@]<cFileName>, [ <nModeAttr> ]` ) *➜* pHandle | NIL**    
+* **hb_vfOpen( `[@]<cFileName>, [ <nModeAttr> ]` ) *➜* pHandle | NIL**
 opens `<cFileName>` for I/O operation(s) specified by `<nModeAttr>`.       
 on success returns a handle (pointer) to newly opened file; if file couldn't be opened `NIL` is returned.  
 
@@ -119,12 +120,16 @@ on success returns a handle (pointer) to newly opened file; if file couldn't be 
 
 * **hb_vfSeek( `<pHandle>, <nOffset>, [ <nWhence> ]` ) *➜* nOffset**        
 
-* **hb_vfSize( `<pHandle> | <cFileName> [, <lUseDirEntry> ]` ) *➜* nSize**          
+* **hb_vfSize( `<pHandle> | <cFileName> [, <lUseDirEntry> ]` ) *➜* nSize**     
 returns the size in bytes of `<cFileName>` (or `<pHandle>`). If the specified file does not exist or is empty, returned value is `0` (zero). If no file or handle specified, RTE occurs (unlike *hb_FSize()* which returns `0`).  
 If optional `<lUseDirEntry>` parameter is `.F.`, then the file size is determined using internal harbour low-level file access mechanism, otherwise if it's `.T.` or omitted (in which case it defaults to `.T.`) the returned file size,  (I think...) is that as it's reported by OS's file system (directory entry).
 
-* **hb_vfTempFile( `@<cFileName>, [ <cDir> ], [ <cPrefix> ], [ <cExt> ], [ <nAttr> ]` ) *➜* pHandle> | NIL**   
-creates temp file and stores the name of created file into (by ref) `cFileName`.
+* **hb_vfTempFile(`@<cFileName>, [<cDir>], [<cPrefix>], [<cExt>], [<nAttr>]`) *➜* pHandle> | NIL**   
+creates a temp file and stores its randomly constructed name into `cFileName` parameter variable (which must be passed by reference).    
+Returns a file handler (pointer) on created file or `NIL` on failure.   
+NOTE: the temporary file is created **always** on local system (i.e. without switching to FILE IO redirector), into `<cDir>` or into user's %TEMP% directory if no `<cDir>` specified.   
+It remains **opened** until it's closed either imperatively (f.e. by using hb_vfClose(`<pHandle>`)) or by Operating System (upon program termination).
+
 
 * **hb_vfTimeGet( `<cFileName>, @<tsDateTime>` ) *➜* lOk**      
 

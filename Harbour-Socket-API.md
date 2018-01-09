@@ -93,5 +93,8 @@
 
 * **hb_socketAutoShutdown(`hSocket, [lNewSetting]`) *➜* lPrevSetting**     
 
+---
+   * See also [this interesting post about sockets](https://stackoverflow.com/questions/27014955/socket-connect-vs-bind)   
 
+---
 [**:back:  Home**](./Home)   

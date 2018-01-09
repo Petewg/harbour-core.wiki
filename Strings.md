@@ -1,9 +1,8 @@
-(under constaruction...)   
-
-
 <sup>**String functions** could be considered those that receive a [**string**](https://en.wikipedia.org/wiki/String_(computer_science)) argument, as their *main parameter*, and do things (or some kind of whatever processing) with this string. [This is not necessarily an "official" definition, if any; it's just the way I do understand them, as well as, a (simplistic) criterion for they be included in this group].</sup>
 
 ---
+:back: [[Functions-by-category]]
+
 * **AllTrim( `<cString>` ) *➜* cTrimString**       
 removes leading and trailing spaces from `<cString>`; note that the term *'spaces'* includes not only `space character` Chr(32) but also `carriage return` Chr(13), `line feed` Chr(10), and `tab character` Chr(9), meaning that, if present, they are removed as well.
 
@@ -139,7 +138,7 @@ returns the first token found in a string. First, it will search for a token sep
 * **<a name="translate"></a>hb_Translate( `<cString>, <FromCodePageID>, <ToCodePageID>` ) *➜* cConvertedString**        
 changes character encoding of given string from one code-page to the other.   
 Important note: Before invoking the function, you must have REQUESTed both code page modules needed for conversion.   
-For a complete list of code-pages supported by Harbour see [hb_cdpList() function](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hb_cdpList)   
+For a complete list of code-pages supported by Harbour see [hb_cdpList() function](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpList)   
     - example:   
 ```Harbour   
       REQUEST hb_codepage_elwin, hb_codepage_utf8ex  

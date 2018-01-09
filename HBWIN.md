@@ -168,14 +168,20 @@ Plays a waveform sound of a certain type. refer to `hbwin.ch` for nTypes.
 
 * **wapi_MessageBox(`[<hWnd>], [<cMessageText>], [<cCaption>], [<nType>]`) *➜* nButtonClicked**    
 returns the **constant** integer value, assigned to button clicked.
-NOTE:  this value is not the positional number of the button (as is f.e in Alert() function).   
+NOTE:  this value is not the positional (ordinal) number of the button (as is f.e. in Alert() function).   
 --[refer to MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ms645505(v=vs.85).aspx) for more. 
 Also, refer to `hbwin.ch` for supported nTypes. 
 
-* <a name="PerformanceCounter"></a> **WAPI_QueryPerformanceCounter( `<@nCounter>` ) -> lSuccess**   
+* **wapi_MessageBoxTimeout( `<phWnd>, <cText>, <cCaption>, <nType>, <nLangId>, <nTimeout>` ) *➜* nButtonClicked | WIN_MB_TIMEDOUT**   
+same as above, but with timeout option.
+
+* **wapi_QueryDosDevice( `<cDeviceName>` ) *➜* aResults**   
+Retrieves information about MS-DOS device names. 
+
+* <a name="PerformanceCounter"></a> **wapi_QueryPerformanceCounter( `<@nCounter>` ) *➜* lSuccess**   
 «Retrieves the current value of the performance counter, which is a high resolution time stamp (with an accuracy of less than [**1 μs**](https://en.wikipedia.org/wiki/Microsecond)) that can be used for time-interval measurements».([reference: MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644904(v=vs.85).aspx)) 
 
-* **WAPI_QueryPerformanceFrequency( `<@nFrequency>` ) -> lSuccess**   
+* **wapi_QueryPerformanceFrequency( `<@nFrequency>` ) *➜* lSuccess**   
 «Retrieves the frequency of the performance counter. The frequency of the performance counter is fixed at system boot and is consistent across all processors. Therefore, the frequency need only be queried upon application initialization, and the result can be cached». ([reference: MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644905(v=vs.85).aspx)) 
 
 * **wapi_SetFocus(`<hWnd>`) *➜* prevhWnd**  

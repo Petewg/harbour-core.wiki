@@ -25,6 +25,7 @@ converts `<nSeconds>` seconds to tTimestamp value.
 converts `<xValue>` into a **sequence of bytes** that can be used in various ways, (e.g.: save to disk, transmit across a network et.c.).     
 `<xValue>` can be a set of data of different types like an *array* or *object* or a complex type like *timestamp*.   
 The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.    
+Harbour does not allow to serialize codeblocks and serialize objects as arrays.   
 The serialized data can be **rebuilt**, later, to **its original form** using the supplementary function _hb_Deserialize()_ . :point_down:   
 
 * **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) *➜* xValue**          :gem:   
@@ -32,7 +33,7 @@ reconstructs the `<cSerialized>` byte sequence, previously created (serialized) 
 The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.   
 
 * **hb_SetCodepage( `[<cCodepageID>]` )** *➜* cOldCodepageID   
-   :x: depreciated! use [**hb_cdpSelect()**](https://github.com/Petewg/V-harbour-core/wiki/hb_C#hb_cdpSelect) instead of this function.
+   :x: depreciated! use [**hb_cdpSelect()**](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpSelect) instead of this function.
 
 * **hb_setEnv( `<cEnvName>, [<cNewVal>]`) *➜* lOK**    
 sets or deletes (when `<cNewVal>` is NIL) <u>process</u> environment variable `<cEnvName>`.
@@ -122,7 +123,7 @@ converts ("translate") `<cStr>` to UTF-8. It's similar to 'hb_Translate( cStr, c
 Performs a XOR operation in each character of `<cString>` with the string or number supplied in `<cnBytes>`.
 
 ---
-NOTE: there exist (in harbour-core library) a hb_socket* family of functions. See [Harbour Socket API](https://github.com/Petewg/V-harbour-core/wiki/Harbour-Socket-API)
+NOTE: there exist (in harbour-core library) a hb_socket* family of functions. See [Harbour Socket API](https://github.com/Petewg/harbour-core/wiki/Harbour-Socket-API)
 
 
 [**:back:  Home**](./Home)   

@@ -1,10 +1,16 @@
 :back: **[[Home]]**
+# Make tools and IDEs
+* **[[Harbour Make Tool|Make tools#Harbour Make Tool \(hbmk2 3\.2\.0dev r2013\-04\-03 03:33\)]] (scroll/read further down in this page)**
+* [Harbour Make Tool (hb 3.4 fork)](https://github.com/vszakats/harbour-core/blob/master/utils/hbmk2/doc/hbmk2.en.md)
+* [HbIDE](https://sourceforge.net/projects/qtcontribs/files/HbIDE/) (Qt based IDE)
+* [**xMate IDE** (binaries)](https://github.com/Petewg/MgM/tree/master/comp/ide) and [users-group at yahoo](https://groups.yahoo.com/neo/groups/xmate_users/info)
+* [language-harbour package](https://github.com/hernad/atom-language-harbour) and [linter-harbour](https://github.com/AtomLinter/linter-harbour) (in case one's using [Atom](https://atom.io/) editor)
 
-# Harbour Make Tool \(hbmk2\) 3\.2\.0dev \(r2013\-04\-03 03:33\)  
+---
+### Harbour Make Tool \(hbmk2 3\.2\.0dev r2013\-04\-03 03:33\)  
+#### Description:  
 
-### Description:  
-
-* **hbmk2** is an *'integrated'* and *'portable'* build tool, making it possible to create various types of executable binaries \(executable, dynamic library, static library, Harbour portable binary\) out of multiple types of source files \(C, C\+\+, Objective\-C, Harbour, gettext translations, Windows resources\)\.   
+**hbmk2** is an *'integrated'* and *'portable'* build tool, making it possible to create various types of executable binaries \(executable, dynamic library, static library, Harbour portable binary\) out of multiple types of source files \(C, C\+\+, Objective\-C, Harbour, gettext translations, Windows resources\)\.   
 
    - 'Integrated' means that a single hbmk2 project file can control all or most aspects of the build process\.    
    - 'Portable' means that a single hbmk2 project file can control the build on all supported OS platforms and across all supported C compilers\. It also aims to cover the majority of build tasks via short and simple project files \(options\)\. hbmk2 supports pure \-non\-Harbour\- C/C\+\+/Objective\-C projects as well\.   
@@ -14,8 +20,12 @@ Besides building executables, hbmk2 is able to run Harbour scripts \(both source
 
 ### Syntax:  
   
-  **hbmk2 \[options\] \[&lt;script\[s\]&gt;\] &lt;src\[s\]\[\.prg|\.c|\.obj|\.o|\.rc|\.res|\.def|\.po|\.pot|\.hbl|@\.clp|\.d|\.ch\]&gt;**  
+  * **hbmk2 \[options\] \[&lt;script\[s\]&gt;\] &lt;src\[s\]\[\.prg|\.c|\.obj|\.o|\.rc|\.res|\.def|\.po|\.pot|\.hbl|@\.clp|\.d|\.ch\]&gt;**  
     
+### Simple usage examples:   
+  * **hbmk2 myprog.prg** -\> does compile/link the source file named `myprog.prg` and creates **myprog.exe** (if no errors..)
+  * **hbmk2 myprog.prg csource.c -oMain** -\> does compile/link both files named `myprog.prg` & `csource.c` and creates **Main.exe** (if no errors..)
+  * **hbmk2 myapp.hbp** -\> does compile/link all source files (`*.prg` and/or `*.c`) contained into `myapp.hbp` (harbour-project) file and (if no errors..) creates **myapp.exe** or whatever executable name might have been explicitly defined inside `myapp.hbp` using `-o<exename>` switch. (Note that the `.exe` extension is automatically appended only on Windows, while on other *nix like systems, where is not mandatory, has to be given explicitly, if such a thing is for some reason needed).
 
 ### Options:  
 

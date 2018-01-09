@@ -3,8 +3,10 @@
 * **hb_jsonDecode(`<cJSON>, <@xValue>, [<cdpID>]` ) *➜* nLengthDecoded**     
 decodes the `<cJSON>` encoded string and stores decoded values into the `<xValue>` variable (usually a [hash array](./hb_H/#hashes)), which must be passed by reference. Returns the number of processed symbols. 
 
-* **hb_jsonEncode(`<xValue>, [<lHuman>], [<cdpID>]` ) *➜* cJSON**          
-encodes `<xValue>` to JSON format. `<lHuman>` if set to .T., makes the output string more human-readable, (default is .F.). Code-blocks are stored as "null", object as arrays (methods are not recorded). 
+* **hb_jsonEncode(`<xValue>, [<lHuman> | <nIndent>], [<cDestCP>]` ) *➜* cJSONString**          
+encodes `<xValue>` to JSON format. `<lHuman>` if set to .T., makes the output string more human-readable, (default is .F.). Alternatively, if numeric `<nIndent>` is used then a value **greater than zero** defines number of spaces used for indenting, **0** (zero ) disables indenting and **-1** means `TAB` (ASCII:9). Code-blocks are stored as "null", object as arrays (methods are not recorded).   
+   * For a quite good usage example of this function, see [*this post in harbour-users group.*](https://groups.google.com/d/msg/harbour-users/jl5N5DCNgxg/cVC0qKdtBwAJ) 
+ 
 
 ---
 

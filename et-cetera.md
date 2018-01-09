@@ -3,6 +3,8 @@
 <a name="Top"></a>
 * [Extended Literals](#literals)
 * [Predefined Macros](#dynamic_constants)
+* [Embed C-code into .prg file](#c_code) 
+* [About -gc3 harbour compiler switch](#gc3)
 * [Harbour compiler options (switches)](#Switches)
 * [System Error Codes](#DosCodes) (win)
 
@@ -36,15 +38,15 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
    
    3. **TIMESTAMP** constant in the form **t"YYYY-MM-DD HH:MM:SS.fff"**   
       The exact accepted timestamp pattern is:   
-       ➡️  YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]    
-      where an empty space is used to separate *date* and *time*, as well as the *`PM|AM`* suffix.
+        `YYYY-MM-DD` `[H[H][:M[M][:S[S][.f[f[f]]]]]]` `[PM|AM]`    
+      where an empty space is used to separate *date* and *time*, as well as the *pm|am* suffix.
 
       > example:   
       >  tValue := t"2009-03-21 5:31:45.437 PM"
 
    4. **TIMESTAMP** constant in the form **t"YYYY-MM-DDTHH:MM:SS.fff"**   
       The exact accepted timestamp pattern is:   
-      ➡️  YYYY-MM-DD**T**[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]    
+      `YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f]]]]]]` `[PM|AM]`    
       where the uppercase **`T`** is used as separator of date and time parts (*XML compliant timestamp format*).
 
       > example:   
@@ -88,7 +90,62 @@ whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in 
 
 [Back to Top](#Top)   
 
-----             
+----
+### Embed C-code into .prg file<a name="c_code"></a>
+As Przemek wrote in [this](https://groups.google.com/d/msg/harbour-users/dGJ4YuG2EZc/7Dw6CsmEUOcJ) post:   
+> We strongly suggest to not mix PRG and C code and put C code in
+> separate .c files. Harbour has similar to Clipper public C API which
+> is quite easy to use so you can port your code quite fast.   
+> Anyhow from early Harbour days we have **two methods** of inserting C code
+> in PRG files though not officially supported.       
+
+
+   - **Method 1.**   
+```Harbour
+   #pragma begindump
+   /* #include ...
+    * static vars,
+    * etc...
+    */
+
+   /* C code here for _MYEXEC( cSql )  */
+   HB_FUNC( _MYEXEC )
+   {
+      const char * cmd = hb_parc( 1 );
+
+      #ifdef _WRITESQL_
+         prsql(cmd);
+      #endif
+
+      ResetMysqlError( &MyConnection );
+      mysql_query( &MyConnection, cmd );
+      if( verify( &MyConnection ) )
+      {
+         sprintf( errors, "Error executing : User %s executed : %s",
+                  getenv( "USER" ), cmd );
+         prerror( errors );
+      }
+      else
+         hb_retni( mysql_affected_rows( &MyConnection ) );
+
+      /* frees the memory asociated with result */
+      mysql_free_result( MyRecordSet );
+      MyRecordSet = NULL;
+   }
+   #pragma enddump
+```
+   - **Method 2.**   
+      *HB_INLINE( [<params,...>] ) { C code like above }*   
+      
+```Harbour
+      LOCAL nVal
+      nVal := HB_INLINE( 1, 5 ) { hb_retni( hb_parni( 1 ) <<
+                                            hb_parni( 2 ) ); }
+      ? nVal 
+```
+
+---
+   
 ### Harbour compiler options (switches)<a name="Switches"></a>
 
 Notes:   
@@ -190,6 +247,49 @@ Options:
    
    @<file>          compile list of modules in <file>
 ```
+
+### About -gc3 harbour compiler switch<a name="gc3"></a>
+
+> Harbour can generate machine code instead of PCODE with -gc3
+> switch.    
+> It's **~10%-20%** faster but only if no other slow functions
+> are executed. Just pure PRG code only. The size of final binaries
+> are about 4-5 times bigger.   
+> BTW PCODE is not interpreted. PCODE is evaluated and the difference
+> is fundamental for the speed. Unlike many people think and said on
+> public forums Clipper and Harbour are compilers. Even hbrun
+> executing PRG code is compiler. Interpreter is completely different
+> animal. Early versions of Ron's xBase Script were interpreters.
+> Current ones are mix of compiler and interpreter.   
+
+(above comment by Przemek in [this](https://groups.google.com/d/msg/harbour-users/3GB1670Ywng/dZDssC9V_Z8J) post) 
+
+Also, below is an excerpt from [this relevant post.](https://groups.google.com/d/msg/harbour-users/vGpvwYW3jlo/Efoek1TjmOEJ) 
+(it's a bit long message, scroll down to last paragraph).
+> BTW Harbour compiler internally generates from .prg code .c files.   
+> In -gc[0-2] modes (-gc[0-3] is Harbour compiler switch) it generates
+> PCODE for whole functions encapsulated in very small C preamble and
+> postamble.    
+> In **-gc3 mode it generates real C code** which calls HVM
+> functions directly. **The last version is a little bit faster (~10
+> to ~25 %) but needs much more memory for code.** In practice only
+> the code generated for -gc3 can be optimized by C compiler and
+> linker with LT-IPO. For -gc[0-2] there is no place for some advances
+> optimizations (for -gc0, -gc1 and -gc2 exactly the same code is generated
+> and the difference is only in human readability but not for C compilers).
+> If you are interesting in details and you want to see with your own
+> eyes C code generated by Harbour compiler then you can use -hbraw
+> option with hbmk2.
+
+> best regards,
+> Przemek
+
+> ps. In tests/speedtst.prg you will find simply speed test code which
+> you can use to compare speed differences in cases (also with other xbase
+> compatible compilers).   
+> **For Harbour if you want to reach optimal results use:**   
+>    _**hbmk2 -w -kmo -l -gc2 -static -st speedtst**_
+
 
 [Back to Top](#Top)
 
