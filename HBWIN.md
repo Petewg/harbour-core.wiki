@@ -47,7 +47,7 @@ returns array with version info elements: `{ nMajorVersion, nMinorVersion, nBuil
 for more see [OSVERSIONINFO @ msdn](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724834(v=vs.85).aspx) 
 
 * **win_PrintDataRaw(`<cPrinter>, <cData> [,<cDocName>]`) *➜* nBytesPrinted**    
- It's similar to 'win_PrintFileRaw()' but sends to given printer passed in 2-nd parameter `<cData>` instead of file body. On error it returns negative value.
+ It's similar to *'win_PrintFileRaw()'* (see below) but sends to the given `<cPrinter>` printer the data specified by the 2nd parameter `<cData>`, instead of the file body. It returns the number of printed bytes, or negative value on error.
 
 * **win_PrintDlgDC(`[@<cDevice>],[<nFromPage>],[<nToPage>],[<nCopies>]`)*➜* hDC**   
 
