@@ -54,6 +54,8 @@
   * [Codeblog](https://github.com/thradams/thradams.github.io/blob/master/codeblog.md)
 
   * [**Learn C - Free Interactive C Tutorial**](https://www.learn-c.org/)
+
+  * [**Exercism**](http://exercism.io/languages/c/about)
 ---
 #### C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
