@@ -52,6 +52,8 @@
   * [Pastebin.com](https://pastebin.com/archive/c) (see and [this](https://pastebin.com/search?q=C))
 
   * [Codeblog](https://github.com/thradams/thradams.github.io/blob/master/codeblog.md)
+
+  * [**Learn C - Free Interactive C Tutorial**](https://www.learn-c.org/)
 ---
 #### C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
