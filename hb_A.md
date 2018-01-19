@@ -15,8 +15,10 @@ Inserts `<uValue>` in the `<nPos>` position of the array, moving all the items t
 * **hb_Alert(`xMessage, aOptions, [cColorNorm] [, nDelay]`) *➜* nSelection**   
 returns `nOption` selected, or `0` if `Esc` pressed, or `1` if nDelay seconds has passed without user action. Supports all variables types (not just strings) when an array is passed as first parameter. `cColorNorm` is a color pair for painting box, message and options, `nDelay` is number of seconds to wait for user response before abort (default value is `0=wait forever`). *Note:* if the user attempts to move between options using right or left arrow key, the delay is set to `0`.
 
-* **hb_ANSIToOEM() *➜* (depreciated!)**  
-❌ use [hb_Translate()](./hb_T/#translate) instead.
+<!-- bellow function is not shown since it's commented
+* **hb_ANSIToOEM() *➜* (depreciated!)**)  
+[comment]:  ❌ use [hb_Translate()](./hb_T/#translate) instead.
+-->
 
 * **hb_AParams(`[<nUpLevel>]`) *➜* aParamList**     
 returns an array with the parameters passed to a function. `<nLevel>` lets you obtain the parameter list of the caller functions up in the call tree. *NOTE: returns current value of parameters which might have been changed by user code, so they potentially be different than original parameters passed to given function.*
