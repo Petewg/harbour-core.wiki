@@ -139,7 +139,12 @@
 #### [The Jargon File](http://www.catb.org/jargon/html/index.html)   
 #### [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
 #### [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
+
+---
 #### [Read the Docs!](https://readthedocs.org/) <sub><sup>Create, host, and browse documentation.</sup></sub>    
+
+#### [DocOnce](https://hplgit.github.io/doconce/doc/web/index.html) <sub><sup> A lightweight markup language - document once, include anywhere</sup></sub>
+
 
 ---
 ## 🛡️ Security matters
