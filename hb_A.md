@@ -28,10 +28,11 @@ Note: the number returned doesn't include the hb_argv(0) (i.e. the name of execu
 * **hb_argCheck(`<cArg>`) *➜* lSet**      
 Check if an **internal** switch has been set when the program started. Internal switch is a command line argument prefixed with a double slash `//`.   
 
-      e.g.: myprogram.exe //SWITCH1 
+      e.g.: myprogram.exe //SWITCH1
+```xBase 
       ? hb_argCheck("SWITCH1") --> .T.
       ? hb_argCheck("SWITCH2") --> .F.
-
+```   
 
 * **hb_argShift(`[<lShift>]`) *➜* NIL**      
 updates the parameters list (that are retrieved/utilized by 'hb_arg*()' family functions) by removing the 1-st one and replacing it by others. If `<lShift>` is `.T.` then first non internal parameter is moved to hb_argv(0) (i.e. hb_progname()) and all next are shifted.
@@ -40,10 +41,11 @@ updates the parameters list (that are retrieved/utilized by 'hb_arg*()' family f
 returns the value assigned to `<cArg>` **internal** switch. If the `<cArg>` is not set or has not assigned a value to it, the function returns a NULL string. 
 
       e.g.: myprogram.exe //SWITCH1somevalue //SWITCH2
+```Harbour
       ? hb_argString("SWITCH1") --> "somevalue"
       ? hb_argString("SWITCH2") --> "" (null string, no value assigned to SWITCH2)
       ? hb_argString("SWITCH3") --> "" (null string, SWITCH3 is not set)
-
+```
 
 * **hb_argv(`[<nArg>]`) *➜* cArg**     
 returns the `<nArg>`-th command line argument passed to the application. Calling it with the parameter `zero` (or no parameter at all) it will return the name of the executable, as written in the command line (including full path).   
