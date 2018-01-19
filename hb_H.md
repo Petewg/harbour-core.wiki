@@ -99,7 +99,7 @@ This function returns the value associated with `xKey`, which value (after succe
          RETURN hVal
    ```  
    but it is **much faster!**    
-   **Note**: that's a 'brand-new' function released with [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), therefore is not available in earlier versions.
+   :new: **Note**: that's a 'brand-new' function released with [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), therefore is not available in earlier versions.
 
 
 * **hb_HSort(`<hHash>`) *➜* hHash**           
