@@ -172,6 +172,9 @@
   * [ImDisk Virtual Disk Driver](http://www.ltr-data.se/opencode.html/#ImDisk) (see also  [ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/))   
   * [Easy file sharing](https://transfer.sh/)   
   * [Cool Symbol Picker](https://coolsymbol.com/)
+
+---
+  * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
   * [Github Emoji Icons](https://github.com/scotch-io/All-Github-Emoji-Icons)
 ---        
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
