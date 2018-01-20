@@ -174,6 +174,7 @@
   * [Cool Symbol Picker](https://coolsymbol.com/)
 
 ---
+  * [**awesome lists**](https://github.com/sindresorhus/awesome)
   * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
   * [Github Emoji Icons](https://github.com/scotch-io/All-Github-Emoji-Icons)
 ---        
