@@ -1,5 +1,5 @@
 ## Learn C
-*[being a Harbour programmer, the next stop (and a great favour you might want do to yourself) is to learn **C language**, if not already have done that. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]*
+*[being a Harbour programmer, the next stop (and a great favour you might want do to yourself) is to learn **C language**, if not already have done that. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]* [\[*\]][id1]</sup>
 
 ***
   * [C Programming wikiBook](https://en.wikibooks.org/wiki/C_Programming)
@@ -97,3 +97,12 @@
   * [What is a mutex?](https://stackoverflow.com/questions/34524/what-is-a-mutex) ([along with a ... hilarious, yet plainly understandable answer!](https://stackoverflow.com/a/34558))
 
   * [The ternary (conditional) operator in C](https://stackoverflow.com/questions/758849/the-ternary-conditional-operator-in-c)
+
+
+[id1]: https://github.com/Petewg/harbour-core/wiki/Learn-C "and... probably the \"after next\" step might be to learn LISP :-)"
+
+----------------   
+
+<sub>[*«... intuitively speaking, C might be regarded as being for the programming languages, exactly what the ancient Greek is for most western human  languages: constantly influencing, while vigorously concise and rigorously severe ; a diachronic, almost atavistic point of reference, each one in their own area.    
+C is the constitutional "back panel" in the software evolution, indeed »* (~08/2017)]</sup>
+
