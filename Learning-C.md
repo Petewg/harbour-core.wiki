@@ -103,6 +103,6 @@
 
 ----------------   
 
-<sub>[*«... intuitively speaking, C might be regarded as being for the programming languages, exactly what the ancient Greek is for most western human  languages: constantly influencing, while vigorously concise and rigorously severe ; a diachronic, almost atavistic point of reference, each one in their own area.    
-C is the constitutional "back panel" in the software evolution, indeed »* (~08/2017)]</sup>
+<sub>[*«... intuitively speaking, C might be regarded as being for the programming languages, exactly what the ancient Greek is for most western human  languages: constantly influencing, while vigorously concise and rigorously severe; a diachronic, almost atavistic point of reference, each one in their own area.    
+C is the constitutional "back panel" in the software evolution, indeed »* (~08/2017)]</sub>
 
