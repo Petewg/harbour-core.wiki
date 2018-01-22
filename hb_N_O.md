@@ -10,11 +10,10 @@ SET DECIMAL setting has no effect on the returned value (ignored),
 which means that, unlike f.e. Str(), all non-sginficant digits
 (e.g.: trailing decimal zeros) will be removed. Likewise, all
 leading empty spaces will be trimmed.    
-Returns stringified value of `<nValue>`, preserving all (or at least
+Returns "stringified" value of `<nValue>`, preserving all (or at least
 `<nDecs>`) significant digits, if any.   
-Interestingly, if `<nValue>` is NIL or not numeric, this function
-will return a null string and, unlike Str(), will NOT cause an RTE.         
-*NOTE:* **new function**, available after [2016-06-20 21:59 UTC+0200 commit](https://github.com/harbour/core/commit/6df7fc613290427f49d24f08fef6836d374e9eb4) (it is not available in earlier versions).      
+**NOTE:** validity of `<nValue>` is not verified, which means that if `NIL` or `non-numeric` value was passed, this function (*same as `hb_ntos()`*) will return a **null string** and will NOT cause an RTE (*unlike f.e.: `Str()`*).         
+:new: This is a **new function**, available after [2016-06-20 21:59 UTC+0200 commit](https://github.com/harbour/core/commit/6df7fc613290427f49d24f08fef6836d374e9eb4) (*it is not available in earlier versions*).      
       
 * **hb_NToHour( `<nTimeDiff>` ) *➜* nHours**   
 (see below)
@@ -39,9 +38,9 @@ will return a null string and, unlike Str(), will NOT cause an RTE.
 
 
 
-* **hb_ntos(` <nValue> `) *➜* cSstring**      
+* **hb_ntos(`<nValue>`) *➜* cSstring**      
 converts any numeric value to a string, trimming all the surplus spaces, equivalent to 'LTrim(Str( nNumber ))'.   
-Returns converted value or `null` string, if the nValue passed is not numeric (or not passed).     
+Returns either "stringified" (converted to string) `<nValue>` or a **null string**, if the `<nValue>` passed is not numeric or NIL (i.e.: not passed). Worth noting that **no* RTE occurs when improper values passed.     
 
 * **hb_NtoT(` <nValue> `) *➜* tTimeStamp**      
 converts a numeric value `nValue` (which is evaluated as if being a [Unix time](https://en.wikipedia.org/wiki/Unix_time) value) to a timestamp.
