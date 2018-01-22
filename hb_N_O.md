@@ -40,7 +40,7 @@ Returns "stringified" value of `<nValue>`, preserving all (or at least
 
 * **hb_ntos(`<nValue>`) *➜* cSstring**      
 converts any numeric value to a string, trimming all the surplus spaces, equivalent to 'LTrim(Str( nNumber ))'.   
-Returns either "stringified" (converted to string) `<nValue>` or a **null string**, if the `<nValue>` passed is not numeric or NIL (i.e.: not passed). Worth noting that **no* RTE occurs when improper values passed.     
+Returns either "stringified" (converted to string) `<nValue>` or a **null string**, if the `<nValue>` passed is not numeric or NIL (i.e.: not passed). Worth noting that **no** RTE occurs when improper values passed.     
 
 * **hb_NtoT(` <nValue> `) *➜* tTimeStamp**      
 converts a numeric value `nValue` (which is evaluated as if being a [Unix time](https://en.wikipedia.org/wiki/Unix_time) value) to a timestamp.
