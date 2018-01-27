@@ -112,7 +112,8 @@ Example code:
                                32 => 'X', '0' => '42', ;
                                'f' => 'F', 'm' => 'M', ;
                                'z' => '', 'qr' => '<qrKEYVAL>', ;
-                               'ab' => '<abVALUE>' } ) // -> AcdeFghijklMnop<qrKEYVAL>stuvwxy42
+                               'ab' => '<abVALUE>' } ) 
+   // result --> `AcdeFghijklMnop<qrKEYVAL>stuvwxy42`
    ```   
    In above code:    
      - the `'b' => 2` pair has a numeric value so the matched 'b' is removed from `cString`.   
