@@ -118,7 +118,8 @@ Example code:
    - In above code:    
      - the `'b' => 2` pair has a numeric value so the matched 'b' is removed from `cString`.   
      - the `32 => 'X'` pair is ignored.   
-     - the `'ab' => '<abVALUE>'` pair fails to match (unlike the `'qr' => '<qrKEYVAL>'` which indeed does) because the 'a' has already become 'A' and the 'b' got already removed.
+     - the `'ab' => '<abVALUE>'` pair fails to match (unlike the `'qr' => '<qrKEYVAL>'` which indeed does) because the 'a' has already become 'A' and the 'b' got already removed.   
+     - (the rest are self-explanatory!)
 
 
 * **hb_StrShrink( `<cString> [, <nCount>]` ) *➜* cNewString**        
