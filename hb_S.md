@@ -96,7 +96,7 @@ currently the format specifiers that are recognized/processed are: **`%d`, `%f`,
 
 
 * **hb_StrIsUTF8( `<cString>` ) *➜* .T|.F.**      
- check if a string contains UTF8 characters(?).
+returns `TRUE` if `<cString>` string is `UTF-8 encoded`, or `FALSE` if `<cString>` is either **not** `UTF-8 encoded` **or** `NULL` (empty)!
 
 * **hb_StrReplace( `<cString>, [<cSource>|<acSource>|<hReplace>, [<cDest>|<acDest>]` ) *➜* cResult**      
 replaces different sub-strings in given string. If 2nd parameter is *string* then each character in `<cString>` which exists in `<cSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If 2nd parameter is *array* then each `<cString>` sub-string which exists in `<acSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If `<n>` is longer then LEN() of `<cDest>` or `<acDest>` then given character/sub-string is removed from result.
