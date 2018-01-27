@@ -105,20 +105,20 @@ replaces different sub-strings in given string.
    - If 2nd parameter is a **hash table** then each sub-string into `<cString>` matching a hash key it's replaced by key-value.   
 Any not matching or non-character key is ignored while a matching key but with improper value (i.e. not character type value) removes the matched sub-string. ( now, this one makes better sense! 😉 )   
 Example code:   
-   ```Harbour
-   cString := "abcdefghijklmnopqrstuvwxyz0"
+      ```Harbour
+      cString := "abcdefghijklmnopqrstuvwxyz0"
    
-   ? hb_StrReplace( cString, { 'a' => 'A', 'b' => 2, ;
+      ? hb_StrReplace( cString, { 'a' => 'A', 'b' => 2, ;
                                32 => 'X', '0' => '42', ;
                                'f' => 'F', 'm' => 'M', ;
                                'z' => '', 'qr' => '<qrKEYVAL>', ;
                                'ab' => '<abVALUE>' } ) 
-   // result --> `AcdeFghijklMnop<qrKEYVAL>stuvwxy42`
-   ```   
-   In above code:    
+      // result --> `AcdeFghijklMnop<qrKEYVAL>stuvwxy42`
+     ```   
+   - In above code:    
      - the `'b' => 2` pair has a numeric value so the matched 'b' is removed from `cString`.   
      - the `32 => 'X'` pair is ignored.   
-     - the `'ab' => '<abVALUE>'` pair fails to match (unlike the `'qr' => '<qrKEYVAL>'` which indeed does) because the 'b' got  already removed.
+     - the `'ab' => '<abVALUE>'` pair fails to match (unlike the `'qr' => '<qrKEYVAL>'` which indeed does) because the 'a' has already become 'A' and the 'b' got already removed.
 
 
 * **hb_StrShrink( `<cString> [, <nCount>]` ) *➜* cNewString**        
