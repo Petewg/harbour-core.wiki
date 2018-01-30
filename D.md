@@ -48,7 +48,8 @@ Mark a record for deletion in a database. In network enabled applications record
 * **dbDrop() *➜* depreciated! use 'hb_dbDrop()' instead.
 
 * **dbEdit(`[<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<acColumns>], [<cUserFunction>], [<acColumnSayPictures> | <cColumnSayPicture>], [<acColumnHeaders>|<cColumnHeader>], [<acHeadingSeparators>|<cHeadingSeparator>], [<acColumnSeparators>|<cColumnSeparator>], [<acFootingSeparators>|<cFootingSeperator>], [<acColumnFootings>|<cColumnFooting>]`) *➜* lResult**         
-returns .T., or .F. if no dbf is open or invalid column specified.
+Returns `.T.` or `.F.` if no dbf is open or invalid column specified.   
+Detailed documentation of this function can be found at [this link of **Harbour Reference Guide.**](https://harbour.github.io/doc/clc53.html#dbedit)
 
 * **dbEval(`<bBlock>, [<bForCondition>], [<bWhileCondition>], [<nNextRecords>], [<nRecord>], [<lRest>]`) *➜* NIL**         
 evaluates `<bBlock>` for all records in the current work area. A matching scope can be defined with `<bFor>/<bWhile>` blocks.
