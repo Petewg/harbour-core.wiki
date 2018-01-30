@@ -102,7 +102,7 @@ If `<xKey>` doesn't exist then nothing happens, that is, `<hHash>` remains (and 
 
 * **hb_HDelAt(`<hHash>, <nPosition>`) *➜* hHash**         
 Removes (deletes) the item ('key,value' pair) found in `<nPosition>` of the `<hHash>` table.  
-Value range for `<nPosition>` is 1 .. Len(hHash), which means that if `<nPosition>` is zero or greater than the length of hash, an RTE (Bound error: array assign) occurs.   
+Valid values for `<nPosition>` are in range `1 .. Len(hHash)`, which means that if `<nPosition>` is zero or greater than the length of hash, an RTE (Bound error: array assign) occurs.   
 _Unlike arrays_, after successful deletion, the hash table get shrunk automatically and its length decreases by one.  
 
 * **hb_HEval(`<hHash>, <bBlock>, [<nStart>], [<nCount>]`) *➜* hHash**      
