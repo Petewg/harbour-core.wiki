@@ -167,7 +167,7 @@ Returns the value associated to the key at a given position in a hash table. Opt
 * **hb_HValues(`<hHash>`) *➜* aValues**          
 returns an array with all the associated **values** (*but **not** the keys*) of a hash table.
 
-##### **Note:** For detailed documentation about Harbour hashes see also: [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/2.7-Hashes)     
+**Note:** For detailed documentation about Harbour hashes see also: [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/2.7-Hashes)     
 
 ---
 **:back: [[Functions-by-category]]**
