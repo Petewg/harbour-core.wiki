@@ -183,6 +183,14 @@ similar to 'hb_FTempCreate()'. Main differences are:
 * **hb_FUnlock(`<nHandle>, <nOffset>, <nBytes>`) *➜* lSuccess**     
 Unlocks part or all of a file with `<nHandle>` handler.   
 
+* **hb_MemoRead(`<cFileName>`) *➜* cString**  
+Returns the contents of `<cFileName>` (file of any size, limited only by system memory resources) as a character string. If `<cFileName>` is not found, the function returns an empty string. If `<cFileName>` does not contain a path, only the current directory is searched, (i.e. *SET DEFAULT* or *SET PATH* are ignored).    
+This function is identical to **MemoRead()** except it _won't truncate_ the last byte (on non-UNIX compatible systems) if it's an `EOF` char.
+
+* **hb_MemoWrit(` <cFileName>, <cString>`) *➜* lSuccess**      
+writes (or save) a memo field or character string to a text file on disk. If not specified a path, `<cFileName>` is written to the current directory (ignores SET DEFAULT). If `<cFileName>` already exists, it is overwritten. 
+Returns `.T.` on success or `.F.` on failure.   
+*NOTE: unlike MemoWrit(), this function* **never** *adds an EOF `Chr( 26 )` character at the end of the created file.*
 
 * **hb_osPathDelimiters() *➜* cPathDelimiters**       
 returns `\/:` on windows, `/` on *nixes.
