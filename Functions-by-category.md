@@ -10,7 +10,7 @@ Harbour Functions index, grouped by category.
 
   * **[Numbers](./Numbers-handling)**
 
-  * **[Arrays](./Arrays)**    
+  * **[Arrays & Hash Tables](./Arrays)**    
 
   * **[[File system and File I\/O|File-IO]]**
 
