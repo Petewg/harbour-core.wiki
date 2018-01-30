@@ -135,7 +135,7 @@ Sets the `KEEPORDER` flag in a hash and returns the previous state. This flag co
 Retrieves the key at a given position in a hash table. The `<nPosition>` value must be in the range `1...Len( hHash )`. If hash table is empty or `<nPosition>` is zero or greater than `Len( hHash )` then a `"Bound error"` RTE (runtime error) occurs .
 
 * **hb_HKeys(`<hHash>`) *➜* aKeys**        
-returns an array with all the **keys* (but not the associated values) of a hash table.
+returns an array with all the **keys** (*but **not** the associated values*) of a hash table.
 
 * **hb_HMerge(`<hsDestination>, <hsSource>, <bBlock>|<nMethod>`) *➜* hsDestination**        
 Merges `<hsSource>` hash into `<hsDestination>` hash. With the 3rd parameter can be optionally specified the merge *mode*. When source elements copied will substitute those with the **same key** in the destination hash table.
@@ -150,8 +150,10 @@ returns the position of `<xKey>` in the hash.
 Scans the hash table *values* searching for `<uValue>`, or you can pass a codeblock `<bBlock>` that receives the key, the value and the position of each element, and should return `.T.` if a match is found. The range of hash table items to be scanned can be limited by the `<nStart>` and `<nCount>` parameters.    
 The logical flag `<lExact>` determines if exact matching (or not) will be applied when searching for *strings or datetime or array or hashes*.
 
-* **hb_HSet(`<hHash>, <Key>, <Value>`) *➜* hHash**       
-Sets (or add) a key/value pair to `<hHash>` hash table.
+* **hb_HSet(`<hHash>, <xKey>, <xValue>`) *➜* hHash**       
+Sets or adds a key/value pair into `<hHash>` hash table as follows:
+   - If the `<xKey>` exists then its value is replaced by `<xValue>`, the length of hash remains unchanged.  
+   - If the `<xKey>` does not exist then a new pair (key,value) is added to `<hHash>`, hence it's length increases by one (in this case, function is similar to `AAdd()` function used on arrays).
 
 * **hb_HSort(`<hHash>`) *➜* hHash**           
 Marks `<hHash>` hash for sorting. `BINARY` and `CASEMATCH` flags will affect the result.
@@ -160,7 +162,7 @@ Marks `<hHash>` hash for sorting. `BINARY` and `CASEMATCH` flags will affect the
 Returns the value associated to the key at a given position in a hash table. Optionally, you can set the new value `<xNewValue>` associated to the key at that position.
 
 * **hb_HValues(`<hHash>`) *➜* aValues**          
-returns an array with all the associated **values** (not the keys) of a hash table.
+returns an array with all the associated **values** (*but **not** the keys*) of a hash table.
 
 ##### **Note:** For detailed documentation about Harbour hashes see also: [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/2.7-Hashes)     
 
