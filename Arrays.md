@@ -64,12 +64,12 @@ scans (right to left) for `<uValue>` into `<aArray>` and returns `<nPosition>` o
 
 * **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hTable**       
 Creates a hash table and, optionally, populates it with elements (pairs of keys and values).     
-usage: `hHash := hb_Hash( xkey1, xValue1, xKey2, xValue2, ... , xKeyN, xValueN )`   
-An alternative way to initialize (create) a hash table, is by using a direct in-line assignment like this:   
+usage: `hHash := hb_Hash( xkey1, xValue1, xKey2, xValue2, ..., xKeyN, xValueN )`   
+An alternative way to initialize (create) a hash table, is by using a direct in-line assignment like this:
 `hHash := {=>}`  // creates an empty hash table   
 or   
-` hHash := {xkey1 => xValue1, xKey2 => xValue2, ... , xKeyN => xValueN}`   
-This method is recommended since it helps out code clarity. 
+` hHash := {xkey1 => xValue1, xKey2 => xValue2, ..., xKeyN => xValueN}`   
+_This method is recommended since it helps out code clarity. _
 
 * **hb_HAllocate( `<hHash>, <nElements>`)**      
 Pre-allocates space (memory) for `<nElements>` hash items. It's useful when you intend to add a set of new items because you will save time spent in grabbing each new element separately; preallocating elements may improve speed execution of program.   
