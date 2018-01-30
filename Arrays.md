@@ -112,16 +112,21 @@ evaluates a code block across the contents of a hash table. It is similar to [AE
 sets the values of all the keys of `<hHash>` table to `<xValue>`.
 
 * **hb_HGet(`<hHash>, <Key>`) *➜* xValue**        
-gets the value associated to a key. use hb_HGetDef() instead of this function, to avoid RTE when a value doesn’t exists.
+retrieves the value associated to `<Key>` key.   
+Hint: use hb_HGetDef() instead of this function, to avoid RTE when the `<Key>` key doesn’t exist/found in `<hHash>`.
 
 * **hb_HGetDef(`<hHash>, <Key>, [<DefaultValue>]`) *➜* xValue|NIL**        
-returns either the value associated to the given key within the `<hHash>` hash table, or the default value `<DefaultValue>` if the `<Key>` doesn’t exist. It returns `NIL` when both the `<Key>` doesn't exist and no `<DefaultValue>` has given.
+returns either the value associated to the given `<Key>` key into `<hHash>` hash table, or the default value `<DefaultValue>` if the `<Key>` doesn’t exist.    
+It returns `NIL` when both the `<Key>` doesn't exist and no `<DefaultValue>` has specified.
 
 * **hb_HGetRef(`<hHash>, <xKey>, [ @<xValue> ]`) *➜* <lFound>**        
-returns `.T.` if `<xKey>` exists. Optionally stores its associated key-value to `@<xValue>` which must be passed by reference to retain the stored value. If the key is not found, `<xValue>` will become `NIL`.
+returns `.T.` if `<xKey>` exists.   
+Optionally stores its associated key-value to `@<xValue>` which must be passed by reference to retain the stored value.   
+If the key is not found, `<xValue>` will become `NIL`.
 
 * **hb_HHasKey(`<hHash>, <xKey> [, @<nPos> ]`) *➜* lExists**        
-returns .T. if `<xKey>` exists in the hash table and stores its ordinal position to `@<nPos>` which must be passed by reference to retain the stored position. If the key doesn’t exists then `<nPos>` will be the position of the **smaller nearest** key.
+returns .T. if `<xKey>` exists in the hash table and optionaly stores its ordinal position to `@<nPos>` which must be passed by reference to retain the stored position.    
+If the key doesn’t exists then `<nPos>` will be the position of the **smaller nearest** key.
 
 * **hb_HKeepOrder(`<hHash> [ , <lKeepOrder> ]`) *➜* lPrevKeepOrder**        
 Sets the `KEEPORDER` flag in a hash and returns the previous state. This flag controls the order by which the elements are stored in the hash table. If the `KEEPORDER` flag is `.T.` then the order by which the elements are created or added will be preserved. If it is `.F.`, then the elements of the hash table will be sorted (other flags may affect the order such as the `BINARY` flag, the `CASEMATCH` flag, etc). This flag is enabled (`.T.`) by default.
