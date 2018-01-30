@@ -161,9 +161,6 @@ After execution and provided that relevant parameters have been passed by refere
    NOTE: The validity of `<cFileName>` is not checked, which means incorrectly formed or invalid filenames will give   invalid results (effect mainly seen in cFullPathWithDrive content).
 
 
-* **hb_FReadLen(`<nFHandle>, <nBytesToRead>`) *➜* cBytesRead**          
-returns a string with length equal or less than `<nBytesToRead>` or null string if invalid parameters have been passed.
-
 * **hb_FSetAttr(`<cFileName>, <nAttr>`) *➜* lSuccess**     
 sets `<nAttr>` to `<cFileName>`.
 
@@ -185,17 +182,6 @@ similar to 'hb_FTempCreate()'. Main differences are:
 
 * **hb_FUnlock(`<nHandle>, <nOffset>, <nBytes>`) *➜* lSuccess**     
 Unlocks part or all of a file with `<nHandle>` handler.   
-
-
-
-
-* **hb_MemoRead(` <cFile> `) *➜* cString**      
-is identical to MemoRead() except it won't truncate the last byte (on non-UNIX compatible systems) if it's an `EOF` char.
-
-* **hb_MemoWrit(` <cFileName>, <cString>`) *➜* lSuccess**      
-writes (or save) a memo field or character string to a text file on disk. If not specified a path, `<cFileName>` is written to the current directory (ignores SET DEFAULT). If `<cFileName>` already exists, it is overwritten. 
-Returns `.T.` on success or `.F.` on failure.   
-*NOTE: unlike MemoWrit(), this function* **never** *adds an EOF `Chr( 26 )` character at the end of the created file.*
 
 
 * **hb_osPathDelimiters() *➜* cPathDelimiters**       
@@ -429,17 +415,6 @@ returns the number of bytes written and should be equal to `<nBytes>`. If it is 
 `<cBuffer>` is the character string to be written.
 `<nBytes>` are the number of bytes to be written beginning at the current file pointer position. If omitted, the entire content of `<cBuffer>` is written.
 
-
-* **MemoRead( `<cFileName>` ) *➜* cString**       
-Returns the contents of `<cFileName>` (file of any size limited only by system memory rersouces) as a character string or empty string if `<cFileName>` not found. If `<cFileName>` does not contain a path, **only** the current directory is searched, (SET DEFAULT or SET PATH are ignored).
-
-
-* **MemoWrit( `<cFileName>, <cString>` ) *➜* lSuccess**      
-writes (or save) a memo field or character string to a text file on disk. If not specified a path, `<cFileName>` is  written to the current directory (ignores SET DEFAULT). If `<cFileName>` already exists, it is overwritten. *NOTE: this function* **always** *adds an EOF `Chr( 26 )` character at the end of the created file.*
-
-
-* **TFileRead() *➜* oFileToRead**            
-returns an instance of the File Reader class. See `/contrib/hbmisc/doc/en/ht_class.txt` for more..
 
 :back: [[Functions-by-category]]   
 :back: [[Home]]   
