@@ -69,7 +69,7 @@ An alternative way to initialize (create) a hash table, is by using a direct in-
 `hHash := {=>}`  // creates an empty hash table   
 or   
 ` hHash := {xkey1 => xValue1, xKey2 => xValue2, ..., xKeyN => xValueN}`   
-_This method is recommended since it helps out code clarity. _
+*This method might be the recommended one, since it helps out code clarity.*
 
 * **hb_HAllocate( `<hHash>, <nElements>`)**      
 Pre-allocates space (memory) for `<nElements>` hash items. It's useful when you intend to add a set of new items because you will save time spent in grabbing each new element separately; preallocating elements may improve speed execution of program.   
