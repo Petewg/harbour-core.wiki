@@ -62,10 +62,14 @@ scans (right to left) for `<uValue>` into `<aArray>` and returns `<nPosition>` o
 
 #### <a name="hashes"></a>*Hash Arrays ([associative arrays](https://en.wikipedia.org/wiki/Associative_array), also known as "hash tables") manipulation functions*
 
-* **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hsTable**       
+* **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hTable**       
 Creates a hash table and, optionally, populates it with elements (pairs of keys and values).     
-To initialize (create) a hash table, it is recommended to do it in an inline assignment, using the literal `{=>}` instead of hb_Hash() function.   
-e.g.: `hHash := {=>}` or `hHash := {"key1"=>"value1"}`.
+   example usage: `hHash := hb_Hash( xkey1, xValue1, xKey2, xValue2, ... , xKeyN, xValueN )`   
+An alternative way to initialize (create) a hash table, is by using a direct in-line assignment like this:   
+`hHash := {=>}`  // creates an empty hash table   
+or   
+` hHash := {xkey1 => xValue1, xKey2 => xValue2, ... , xKeyN => xValueN}`   
+This method is recommended since it helps out code clarity. 
 
 * **hb_HAllocate( `<hHash>, <nElements>`)**      
 Pre-allocates space (memory) for `<nElements>` hash items. It's useful when you intend to add a set of new items because you will save time spent in grabbing each new element separately; preallocating elements may improve speed execution of program.   
