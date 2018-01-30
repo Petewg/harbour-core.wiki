@@ -119,10 +119,10 @@ Hint: use hb_HGetDef() instead of this function, to avoid RTE when the `<Key>` k
 returns either the value associated to the given `<Key>` key into `<hHash>` hash table, or the default value `<DefaultValue>` if the `<Key>` doesn’t exist.    
 It returns `NIL` when both the `<Key>` doesn't exist and no `<DefaultValue>` has specified.
 
-* **hb_HGetRef(`<hHash>, <xKey>, [ @<xValue> ]`) *➜* <lFound>**        
+* **hb_HGetRef(`<hHash>, <xKey>, [ @<xValue> ]`) *➜* .T.|.F.**        
 returns `.T.` if `<xKey>` exists.   
-Optionally stores its associated key-value to `@<xValue>` which must be passed by reference to retain the stored value.   
-If the key is not found, `<xValue>` will become `NIL`.
+Optionally stores its associated key-value to `@<xValue>` which must be passed by reference.   
+If the key is not found, the function returns `.F.` and the `<xValue>` becomes `NIL`.
 
 * **hb_HHasKey(`<hHash>, <xKey> [, @<nPos> ]`) *➜* lExists**        
 returns .T. if `<xKey>` exists in the hash table and optionaly stores its ordinal position to `@<nPos>` which must be passed by reference to retain the stored position.    
