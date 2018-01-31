@@ -4,7 +4,15 @@
     returns `0` if supported, `< 0` otherwise.
 
 * **win_bitmapType(`<cBMPbuffer>`) *➜* nType**      
-    returned values: `1=BMP, 2=JPEG, 3=PNG, 0=UNKNOWN`.
+    returned values: `1=BMP, 2=JPEG, 3=PNG, 0=UNKNOWN`.   
+
+* **win_EnumFonts( [`<hDC>`] ) *➜* aFonts**    
+enumerates the fonts available on a specified device.   
+returns array of sub-arrays with structure: `{ {cFacename, lFixedPitch, lTrueType, nCharset}, {...} }`   
+where each sub-array corresponds to each font enumerated.
+
+* **win_EnumFontFamilies() *➜* aFonts**   
+TODO!
 
 * **win_DrawBitmap(`<hDC>, <cBMPbuffer>, nLeft, nTop, nRight, nBottom, nWidth, nHeight`) *➜* lSuccess**   
    *(further documentation/syntax verification(?) is needed..)*
