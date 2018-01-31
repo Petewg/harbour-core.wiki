@@ -8,7 +8,8 @@
 
 * **win_EnumFonts( [`<hDC>`] ) *➜* aFonts**    
 enumerates the fonts available on a specified device.   
-returns array of sub-arrays with structure: `{ {cFacename, lFixedPitch, lTrueType, nCharset}, {...} }`   
+returns array of sub-arrays with structure:    
+`{ {cFacename, lFixedPitch, lTrueType, nCharset}, {...} }`   
 where each sub-array corresponds to each font enumerated.
 
 * **win_EnumFontFamilies() *➜* aFonts**   
