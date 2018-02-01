@@ -117,7 +117,9 @@ checks if UNICODE encoding is in use or not.
 adds (loads) the font resource from the specified `<cFontFile>` file to the system. Fonts added with this function can be marked as private and not enumerable by utilizing `<nLoadFlag>`.  
 Supported font files are: `.fon, .fnt, .ttf, .ttc, .fot, .otf, .mmm, .pfb, .pfm`   
 Value of `<nLoadFlag>` can be either: FR_PRIVATE (0x10) or  FR_NOT_ENUM (0x20) or both (combined).   
-Function returns the number of fonts added or zero on failure.
+Function returns the number of fonts added or zero on failure.   
+IMPORTANT NOTE: When the added font resource is no more needed, it must be removed by calling the `RemoveFontResourceEx()` function.   
+
 
 * **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
 
