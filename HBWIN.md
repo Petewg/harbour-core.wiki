@@ -114,12 +114,16 @@ checks if UNICODE encoding is in use or not.
 -----------      
 
 * **wapi_AddFontResourceEx(`<cFontFile>, <nLoadFlag>`) *➜* nResult**   
-adds (loads) the font resource from the specified `<cFontFile>` file to the system. Fonts added with this function can be marked as private and not enumerable by utilizing `<nLoadFlag>`.  
+adds (loads) the font resource(s) from the specified `<cFontFile>` file to the system. Fonts added with this function can be marked as private and not enumerable by utilizing `<nLoadFlag>`.  
 Supported font files are: `.fon, .fnt, .ttf, .ttc, .fot, .otf, .mmm, .pfb, .pfm`   
 Value of `<nLoadFlag>` can be either: FR_PRIVATE (0x10) or  FR_NOT_ENUM (0x20) or both (combined).   
 Function returns the number of fonts added or zero on failure.   
-IMPORTANT NOTE: When the added font resource is no more needed, it must be removed by calling the `RemoveFontResourceEx()` function. (Detailed documentation by MS [***here***](https://msdn.microsoft.com/en-us/library/dd183327(v=vs.85).aspx)).
+IMPORTANT NOTE: When the added font resource(s) are no more needed, must be removed by calling the `RemoveFontResourceEx()` function. (Detailed documentation by MS [***here***](https://msdn.microsoft.com/en-us/library/dd183327(v=vs.85).aspx)).
 
+* **wapi_RemoveFontResourceEx(`<cFontFile>, <nLoadFlag>`) *➜* nResult**   
+removes, from the system font table, font resources (previously added by `wapi_AddFontResourceEx()`).   
+parameter arguments (`<cFontFile>, <nLoadFlag>`) must be the same as those been used when the font resources added (see above).   
+If the function succeeds, the return value is nonzero, otherwise (on failure) it's zero.   
 
 * **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
 
