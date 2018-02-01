@@ -113,6 +113,12 @@ checks if UNICODE encoding is in use or not.
 
 -----------      
 
+* **wapi_AddFontResourceEx(`<cFontFile>, <nLoadFlag>`) *➜* nResult**   
+adds (loads) the font resource from the specified `<cFontFile>` file to the system. Fonts added with this function can be marked as private and not enumerable by utilizing `<nLoadFlag>`.  
+Supported font files are: `.fon, .fnt, .ttf, .ttc, .fot, .otf, .mmm, .pfb, .pfm`   
+Value of `<nLoadFlag>` can be either: FR_PRIVATE (0x10) or  FR_NOT_ENUM (0x20) or both (combined).   
+Function returns the number of fonts added or zero on failure.
+
 * **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
 
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) *➜* hWnd**    
