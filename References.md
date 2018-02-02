@@ -3,7 +3,8 @@
 #### <u>**_Must visit_**</u> sites with valuable Harbour docs and more...</u>
 
  * [Harbour Reference Guide!](https://harbour.github.io/doc/)   
-    ▸  *though it's far from being complete, finally is there, (and it's open to your contribution...)* 
+    ▸  *though it's far from being complete, finally is there, (and it's open to your contribution...)*    
+    ▸  btw, Harbour is 100% backward compatible with Clipper and shares common-named functions with exactly same syntax & functionality, so the [Guide To CA-Clipper - Norton Guide](http://www.ousob.com/ng/53guide/index.php) is certainly a good way to get help for all legacy functions.
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html)   
     ▸ *well, not for newbies actually, yet an essential "must-read!", for any serious harbour-developer.* 
  * [Juan Luis Gamero's `Sandbox`](https://github.com/zgamero/sandbox/wiki)    
