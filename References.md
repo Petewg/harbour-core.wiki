@@ -13,6 +13,9 @@
   * [Harbour Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
     ▸ *got questions? you might want to post a mesage there; chances are you get one or more good answers.* 🤓   
 #### See also: 
+
+ * [Harbour List on GitHub (by Rafał Jopek)](https://github.com/rjopek/harbour-list)
+
  * [Harbour Playground! (by Aleksander Czajczynski)](https://os.allcom.pl/harbour/)   
   *"a web service that receives a Harbour program (code snippet), compiles, links, and runs the program inside a sandbox, then returns the output."*
  * [Harbour Reference Guide (by Giovanni Di Maria)](http://www.elektrosoft.it/tutorials/Harbour-Reference-Guide/harbour-reference-guide.htm)
