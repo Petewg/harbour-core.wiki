@@ -49,7 +49,7 @@ returns `.T.` if `<cPattern>` matches to `<cFileName>`, otherwise returns `.F.`
 * **hb_FLock(`<nHandle>, <nOffset>, <nBytes> [, <nType ]`) *➜* lSuccess**         
 Locks part or all of a file with `<nHandle>` handler.
 
-* **hb_FNameDir(`<cFileName>`) *➜* cDir**        
+* <a name="hb_FNameDir"></a>**hb_FNameDir(`<cFileName>`) *➜* cDir**        
 returns full-path-name of `<cFileName>`including drive letter and trailing path-separator.   
 f.e.:
 ```Harbour 
