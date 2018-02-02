@@ -181,7 +181,7 @@
   * [ Free Fonts](https://fontlibrary.org/)
 ---        
 
-#### and some fun (occasionally) 
+#### ..and some fun (occasionally) 
   * ["dad jokes"](https://icanhazdadjoke.com/)   
 
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
