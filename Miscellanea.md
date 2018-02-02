@@ -177,6 +177,7 @@
   * [**awesome lists**](https://github.com/sindresorhus/awesome)
   * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
   * [Github Emoji Icons](https://github.com/scotch-io/All-Github-Emoji-Icons)
+  * [ Complete list of github markdown emoji markup](https://gist.github.com/rxaviers/7360908)
 ---        
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
 
