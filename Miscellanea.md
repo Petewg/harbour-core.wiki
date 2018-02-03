@@ -179,6 +179,7 @@
   * [Github Emoji Icons](https://github.com/scotch-io/All-Github-Emoji-Icons)
   * [ Complete list of github markdown emoji markup](https://gist.github.com/rxaviers/7360908)
   * [ Free Fonts](https://fontlibrary.org/)
+  * [IT terms definitons](http://whatis.techtarget.com/) (Search for definitions about information technology (IT))
 ---        
 
 #### ..and some fun (occasionally) 
