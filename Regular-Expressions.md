@@ -57,7 +57,10 @@ As an example usage of some regex functions, below is code to check validity of 
 /*
  * IP validity check,
  * exploiting Harbour Regex functions.
- * (the regular expression used, is derived from here: https://www.regular-expressions.info/ip.html)
+ *
+ * The regular expression used, is derived 
+ * from here: https://www.regular-expressions.info/ip.html
+ *
  * Pete D. 03/02/2018
 */
 PROCEDURE Main( cpIP )
