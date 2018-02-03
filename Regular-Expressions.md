@@ -76,12 +76,12 @@ PROCEDURE Main( cpIP )
    ? "compiled RegEx  :", pRegex, ValType( pRegex), hb_IsRegEx( pRegex )
    ?
    ? "hb_RegExLike()"
-   ? cIP + " is" + Iif( hb_RegExLike( pRegEx, cIP ), "", " not") + " a valid IP address. (compiled regex)"
-   ? cIP + " is" + Iif( hb_RegExLike( cRegEx, cIP ), "", " not") + " a valid IP address. (raw regex)"
+   ? cIP + " is" + Iif( hb_RegExLike( pRegEx, cIP ), "", " not") + " a valid IP. (compiled regex)"
+   ? cIP + " is" + Iif( hb_RegExLike( cRegEx, cIP ), "", " not") + " a valid IP. (raw regex)"
    ?
    ? "hb_RegExHas()"
-   ? cIP + " is" + Iif( hb_RegExHas( pRegEx, cIP ), "", " not") + " a valid IP address. (compiled regex)"
-   ? cIP + " is" + Iif( hb_RegExHas( cRegEx, cIP ), "", " not") + " a valid IP address. (raw regex)"
+   ? cIP + " is" + Iif( hb_RegExHas( pRegEx, cIP ), "", " not") + " a valid IP. (compiled regex)"
+   ? cIP + " is" + Iif( hb_RegExHas( cRegEx, cIP ), "", " not") + " a valid IP. (raw regex)"
    ?
    RETURN
    ```
