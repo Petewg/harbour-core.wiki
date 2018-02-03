@@ -2,14 +2,17 @@
 
 ### Harbour Regular Expressions <a name="TopOfPage"></a>
 
-**Note:** functions found below, presented as a synoptic list, came from [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) and are cited here to be used **as a quick reference.** Should you be interested for an extensive documentation about Harbour Regular Expressions, then it's preferable (and strongly recommended) to visit [his page!](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) You can, also, take a look at this [Regular Expressions quick reference](https://www.regular-expressions.info/refquick.html). 
+**Note:** functions listed below, came from Juan Gamero's site and are cited here to be used *as a quick reference.*    Should you be interested for an extensive documentation about Harbour Regular Expressions, then it's preferable (and strongly recommended) to visit [his page!](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) You can, also, take a look at this [Regular Expressions quick reference](https://www.regular-expressions.info/refquick.html). 
 
-* **hb_RegExComp( `<cPattern> [, <lCaseSensitive>, <lMultiLine>]` ) *➜* pCompRegex**     
+---
+
+* **hb_RegExComp( `<cRegExPattern> [, <lCaseSensitive>, <lMultiLine>]` ) *➜* pCompRegex**     
 compiles a regular expression pattern.    
-`<cPattern>` is the regular to be compiled.    
-`<lCaseSensitive>` specifies whether compiled reg-expression will be case-sensitive or not. (default `.T.`)      
-`<lMultiLine>` specifies wheter the compiled reg-expression will use the multi-line mode for matching. (default `.F.`)   
-returns `POINTER` to regex-code.
+  - `<cRegExPattern>` is the regular to be compiled.    
+  - `<lCaseSensitive>` specifies whether compiled reg-expression will be case-sensitive or not. (default `.T.`)      
+  - `<lMultiLine>` specifies whether the compiled reg-expression will use the multi-line mode for matching. (default `.F.`)   
+
+  The function returns either a `POINTER` to regex-code, if `<cRegExPattern>` has been compiled successfully, or `NIL` on failure (f.e. when no valid `<cRegExPattern>` was used).
 
 * **hb_IsRegEx( `<uExp>` ) *➜* lIsCompRegEx**        
 returns `.T.` if `<uExp>` is a *compiled* regular expression, otherwise `.F.`
@@ -46,8 +49,40 @@ and ending position of each one (absolute positions in `<cText>`).
 
 * **hb_AtX(`<cRegEx>, <cString>, [<lCaseSensitive>], [@<nStart>], [@<nLen>]`) *➜* cFoundString|NIL**   
 searches within `<cString>` string for a sub-string matching with `<cRegEx>` regular expression.
-Returns `cFoundString` if found, otherwise `NIL`
+Returns `cFoundString` if found, otherwise `NIL`.   
 
+---
+As an example usage of some regex functions, below is code to check validity of a given IP address:
+   ```Harbour
+/*
+ * IP validity check,
+ * exploiting Harbour Regex functions.
+ *
+ * Pete D. 03/02/2018
+*/
+PROCEDURE Main( cpIP )
+   LOCAL cIP := hb_DefaultValue( cpIP, "192.168.1.1" )
+   LOCAL cRegex := "\A(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.)" + ;
+                   "{3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\z"
+
+   LOCAL pRegex := hb_RegExComp( cRegex )
+   
+   ? "Check IP validity"
+   ? "Given IP address:", cIP
+   ? "RegEx used      :", cRegex
+   ? "compiled RegEx  :", pRegex, ValType( pRegex), hb_IsRegEx( pRegex )
+   ?
+   ? "hb_RegExLike()"
+   ? cIP + " is" + Iif( hb_RegExLike( pRegEx, cIP ), "", " not") + " a valid IP address. (compiled regex)"
+   ? cIP + " is" + Iif( hb_RegExLike( cRegEx, cIP ), "", " not") + " a valid IP address. (raw regex)"
+   ?
+   ? "hb_RegExHas()"
+   ? cIP + " is" + Iif( hb_RegExHas( pRegEx, cIP ), "", " not") + " a valid IP address. (compiled regex)"
+   ? cIP + " is" + Iif( hb_RegExHas( cRegEx, cIP ), "", " not") + " a valid IP address. (raw regex)"
+   ?
+   RETURN
+   ```
+---
 [Back to top](#Top)
         
 :back: **[[Home]]**
