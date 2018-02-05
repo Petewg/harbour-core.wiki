@@ -56,7 +56,7 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
    Characters that can be used as **time** delimiters are: `":"` for H(ours), M(inutes), S(econds) and `"."` for f(ractions) (i.e. milliseconds).   
    If `PM` or `AM` suffix is used then `HH` is in range `< 1 : 12 >` otherwise in range `< 0 : 23 >`
 
-[Back to Top](#Top)   
+⬆️ [Back to Top](#Top)   
 
 ---------------------------   
 ###  Predefined Macros<a name="dynamic_constants"></a>   
@@ -88,7 +88,7 @@ whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in 
 (*see also hb_Version() & Version() functions*)   
 [(also, take a look there)](https://gcc.gnu.org/onlinedocs/cpp/Standard-Predefined-Macros.html#Standard-Predefined-Macros)
 
-[Back to Top](#Top)   
+⬆️ [Back to Top](#Top)   
 
 ----
 ### Embed C-code into .prg file<a name="c_code"></a>
@@ -144,6 +144,7 @@ As Przemek wrote in [this](https://groups.google.com/d/msg/harbour-users/dGJ4YuG
       ? nVal 
 ```
 
+⬆️ [Back to Top](#Top)   
 ---
    
 ### Harbour compiler options (switches)<a name="Switches"></a>
@@ -247,7 +248,7 @@ Options:
    
    @<file>          compile list of modules in <file>
 ```
-
+⬆️ [Back to Top](#Top)   
 ### About -gc3 harbour compiler switch<a name="gc3"></a>
 
 > Harbour can generate machine code instead of PCODE with -gc3
@@ -291,7 +292,7 @@ Also, below is an excerpt from [this relevant post.](https://groups.google.com/d
 >    _**hbmk2 -w -kmo -l -gc2 -static -st speedtst**_
 
 
-[Back to Top](#Top)
+⬆️ [Back to Top](#Top)   
 
 ---------------
 ### System Error Codes (win)<a name="DosCodes"></a>
@@ -335,5 +336,5 @@ Also, below is an excerpt from [this relevant post.](https://groups.google.com/d
 |85| Duplicate redirection|86| Invalid password| 
 |87| Invalid parameter|88| Net write fault|
 
-[Back to Top](#Top)    
+⬆️ [Back to Top](#Top)   
 :back: **[[Home]]**
