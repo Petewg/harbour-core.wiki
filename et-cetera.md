@@ -7,7 +7,7 @@
 * [About -gc3 harbour compiler switch](#gc3)
 * [Harbour compiler options (switches)](#Switches)
 * [System Error Codes](#DosCodes) (win)
-
+* [Harbour build settings](./Build-settings/)
 ---------------------------   
 
 ### Extended Literals<a name="literals"></a>
