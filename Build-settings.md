@@ -1,3 +1,5 @@
+[:back:](./et-cetera/)   
+
 List of environment variables being used to build Harbour itself and/or applications.   
 They can been set using **`SET VARNAME=value`** syntax. All settings are **optional** and all settings are **case-sensitive**.   
 
@@ -34,3 +36,5 @@ They can been set using **`SET VARNAME=value`** syntax. All settings are **optio
 |HB_BUILD_LIBPATH|Use extra library path when building contrib packages. It will be passed to hbmk2 via its -L option, after any other custom option.|
 |HB_INSTALL_IMPLIB=no|Copy import libraries created for external .dll dependencies to the library install directory in install build phase. Default: yes For Windows and OS/2 targets only. Please note that this feature doesn't work with all possible binary distributions of 3rd party packages. We test only the official/mainstream ones. Also note that the generated implibs will require .dlls compatible with the ones used at build time.|
 |HB_INSTALL_3RDDYN=yes|Copy dynamic libraries of external .dll dependencies to the dynamic library directory in install build phase. Default: no|
+
+[:back:](./et-cetera/)   
