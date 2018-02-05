@@ -1,13 +1,13 @@
-List of environment variables used to build Harbour and/or applications.   
-They can been set using `SET VARNAME=value` syntax. All settings are optional and all settings are case-sensitive.   
+List of environment variables being used to build Harbour itself and/or applications.   
+They can been set using **`SET VARNAME=value`** syntax. All settings are **optional** and all settings are **case-sensitive**.   
 
 |Environment variable| Effect|   
-|-------------------------------------|---|   
+|---------------------------------|---|   
 |HB_BUILD_VERBOSE=yes|Enable verbose build output. Redirect it to file by appending this to the build command: \> log.txt 2\>&1 Default: no|
 |HB_PLATFORM|Override platform auto-detection|
 |HB_COMPILER|Override C compiler auto-detection. Set these only if auto-detection doesn't suit your purpose.
-|HB_BUILD_CONTRIBS=no [\<l\>]|Do not build any, or space separated \<l\> list of, contrib packages. Please note that packages which are dependencies of other — enabled — packages will still be built, unless their dependents are disabled as well.|
-|HB_BUILD_CONTRIBS=[\<l\>]|Build space separated \<l\> list of contrib libraries. Build all if left empty (default).|
+|HB_BUILD_CONTRIBS=no [\<lib\>]|Do not build any, or space separated \<lib\> list of, contrib packages. Please note that packages which are dependencies of other — enabled — packages will still be built, unless their dependents are disabled as well.|
+|HB_BUILD_CONTRIBS=[\<lib\>]|Build space separated \<lib\> list of contrib libraries. Build all if left empty (default).|
 |HB_BUILD_STRIP=[all\|bin\|lib\|no]|Strip symbols and debug information from binaries. Default: no|
 |HB_BUILD_3RDEXT=no|Enable auto-detection of 3rd party components on default system locations. Default: yes|
 |HB_BUILD_NOGPLLIB=yes|Disable components dependent on GPL 3rd party code, to allow using Harbour for nonfree/proprietary projects. Default: no|
