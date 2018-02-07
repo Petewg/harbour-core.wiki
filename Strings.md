@@ -144,17 +144,17 @@ See also: [**hb_Atokens()**](./hb_A/#atoken) for more detailed info about parame
 * **hb_TokenPtr( `<cString>, [@]<nPos> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly>]` ) *➜* cToken**        
 returns the first token found in a string. First, it will search for a token separator starting from `<nPos>` character and will return the following token (or portion of it). It is `0-based`, which means you have to pass `<nPos>=0` to get the 1st token. If `<nPos>` is passed by `@reference`, it will hold the position from where the next token search will start.
 
-* **<a name="translate"></a>hb_Translate( `<cString>, <FromCodePageID>, <ToCodePageID>` ) *➜* cConvertedString**        
+* **<a name="translate"></a>hb_Translate( `<cString>, [<FromCodePageID>], [<ToCodePageID>]` ) *➜* cConvertedString**        
 changes character encoding of given string from one code-page to the other.   
-Important note: Before invoking the function, you must have REQUESTed both code page modules needed for conversion.   
-For a complete list of code-pages supported by Harbour see [hb_cdpList() function](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpList)   
-    - example:   
+If either of `<FromCodePageID>` or `<ToCodePageID>` is ommited then current (hb_vmCDP) codepage is used. If none of them is specified or is invalid or not available, an RTE occurs, which means that before invoking the function, the code page module(s) needed for conversion must have been linked (using a *`REQUEST HB_CODEPAGE_XXXXX`* statement).   
+For a complete list of code-pages supported by Harbour see [hb_cdpList()](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpList) function.   
+     
+    hb_Translate() example usage:
 ```Harbour   
       REQUEST hb_codepage_elwin, hb_codepage_utf8ex  
-      hb_Translate( "τα πάντα ρεί", "ELWIN", "UTF8" ) 
-     // converts from codepage `WIN-1253` to `UTF-8`
+      cUTF8String := hb_Translate( "τα πάντα ρεί", "ELWIN", "UTF8" ) 
+     // converts given string from codepage `cp-1253` to `UTF-8`
 ```
-
 * **hb_UAt( `<cSubString>, <cString>, [<nFrom>], [<nTo>]` ) *➜* nAt**        
 Unicode counterpart of 'hb_At()'.
 
