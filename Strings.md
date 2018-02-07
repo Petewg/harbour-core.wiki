@@ -149,12 +149,12 @@ changes character encoding of given string from one code-page to the other.
 If either of `<FromCodePageID>` or `<ToCodePageID>` is ommited then current (hb_vmCDP) codepage is used. If none of them is specified or is invalid or not available, an RTE occurs, which means that before invoking the function, the code page module(s) needed for conversion must have been linked (using a *`REQUEST HB_CODEPAGE_XXXXX`* statement).   
 For a complete list of code-pages supported by Harbour see [hb_cdpList()](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpList) function.   
      
-    hb_Translate() example usage:
-```Harbour   
+    hb_Translate() usage example:
+    ```Harbour   
       REQUEST hb_codepage_elwin, hb_codepage_utf8ex  
       cUTF8String := hb_Translate( "τα πάντα ρεί", "ELWIN", "UTF8" ) 
      // converts given string from codepage `cp-1253` to `UTF-8`
-```
+    ```
 * **hb_UAt( `<cSubString>, <cString>, [<nFrom>], [<nTo>]` ) *➜* nAt**        
 Unicode counterpart of 'hb_At()'.
 
