@@ -24,7 +24,7 @@ For a complete list of code-pages supported by Harbour see [hb_cdpList()](https:
 ```Harbour   
       REQUEST hb_codepage_elwin, hb_codepage_utf8ex  
       cUTF8String := hb_Translate( "τα πάντα ρεί", "ELWIN", "UTF8" ) 
-     // converts given string from codepage `WIN-1253` to `UTF-8`
+     // converts given string from codepage `cp-1253` to `UTF-8`
 ```
 
 * **hb_TSToStr( `<tTimeStamp> [, <lPacked>]` ) *➜* cTimeStamp**          
