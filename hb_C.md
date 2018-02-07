@@ -26,19 +26,41 @@ returns an array with code-pages registered (linked) in application (via a `requ
 returns O/S code-page ID.
 
 * <a name="hb_cdpSelect"/>**hb_cdpSelect(`[<cNewCPID>]`) *➜* `<cPrevCDP>`**        
-Set/get current code-page.   
+Set/get current code-page being used by application.   
 `<cNewCPID>` (must be in uppercase!) is an optional code-page ID to become current.      
-Before invoking the function, you must have **REQUEST**ed the relevant code-page module that you intend to use,    
-e.g.: `REQUEST HB_CODEPAGE_RU866` for russian "RU866" code page.   
+Before invoking the function (for set), you must have **REQUEST**ed the relevant code-page module that you intend to use, taht cann be done using the statement:    
+   `REQUEST HB_CODEPAGE_ITWIN`    (for italian "win" code page.)   
 The function returns the previous (old) code-page.   
-NOTE: *HB_CDPSELECT(...) makes the same job as SET( _SET_CODEPAGE, ... )* (see below)   
+NOTE: The hb_cdpSelect() function has the same functionality as **Set()** function (see below).   
 
-    * **SET( _SET_CODEPAGE, `<cCDP>` ) *➜* `<cPrevCDP>`**    
-   sets internal HVM codepage which is used in string comparison operation
+    * **SET(`_SET_CODEPAGE, [<cCDP>]`) *➜* `<cPrevCDP>`**    
+   set/get internal HVM codepage which is used in string comparison operation
    functions like `UPPER()/LOWER()/ISALPHA()/ISUPPER()/ISLOWER()/ISDIGIT()/...`
    and also as default CP for RDD **when new table is open** and for GT in
    HB_SETTERMCP()/HB_SETDISPCP()/HB_SETKEYCP(). Some GTs also use it even
    without calling above functions.
+
+   See also, [an interesting post in harbour-users group](https://groups.google.com/d/msg/harbour-users/UJZALHfKylk/S-Jnx187BQAJ) regarding code-pages.    
+Below is code to define/use a new code-page, derived from the very same post:   
+   ```Harbour
+   REQUEST HB_CODEPAGE_ENWIN
+   PROCEDURE Main()
+      Set( _SET_CODEPAGE, "ENWIN" )
+      ? Set( _SET_CODEPAGE ), hb_cdpUniID( Set( _SET_CODEPAGE ) )
+      ? "Abschöpfung.jpg:", file( "Abschöpfung.jpg" )
+   RETURN
+   
+   #pragma begindump
+     #define HB_CP_ID        ENWIN
+     #define HB_CP_INFO      "English CP-1252"
+     #define HB_CP_UNITB     HB_UNITB_1252
+     #define HB_CP_ACSORT    HB_CDP_ACSORT_NONE
+     #define HB_CP_UPPER     "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+     #define HB_CP_LOWER     "abcdefghijklmnopqrstuvwxyz"
+     #define HB_CP_UTF8
+     #include "hbcdpreg.h"   /* include CP registration code */
+   #pragma enddump
+   ```
 
 
 * **hb_cdpTerm() *➜* cCPID**         
