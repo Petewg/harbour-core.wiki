@@ -41,8 +41,9 @@ performs a bitwise `XOR` operation, equivalent of  `^` operator in `C` language.
 
 * **hb_BLeft(`<cString>, <nCount>`) *➜* cSubstring**     
 
-* **hb_BLen(`<cText>`) *➜* nBytes**     
-return the length of `<cText>` in bytes.
+* <a name="hb_blen"></a>**hb_BLen(`<cText>`) *➜* nBytes**     
+return the length of `<cText>` in bytes.    
+Unlike [Len()](./L#len) function, hb_BLen() is *codepage independent* and returns, always, the same length for a given string. 
 
 * **hb_blowfishDecrypt(`<cBfKey>, <cCipher> [, <lRaw>=.F. ]`) *➜* cText or NIL**     
 decrypts `cCipher`, using the key `cBfKey`, prepared with hb_blowfishKey(). 
