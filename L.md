@@ -13,7 +13,11 @@ returns the number of records in a work area or `0` when there is no work area u
 extracts the first `<nCount>` characters from the left side of `<cString>`. If `<nCount>` is larger than the length of `<cString>`, entire `<cString>` is returned.
 
 * **Len( `<cString>|<aArray>|<hHash>` ) *➜* nLength**        
-returns the number of items contained in a string, array or hash.
+returns the number of items contained in a string, array or hash. This means:   
+   * If argument passed is a *string*, returned value is the length of string in **characters**, if current codepage
+supports such functionality, (f.e., "UTF8EX" code-page does support it but "UTF8" does not!) So, the same string may have different number of characters with different encoding. (see [**this**](https://groups.google.com/d/msg/harbour-users/is7XV7jQTgA/ZWdOFo1oBQAJ) for more..)   
+   * If argument passed is an array or a hash table, returned value is the number of their elements.  
+   * If argument passed is empty, function returns `0` (zero).
 
 * **LenNum( `<nNumber>` ) *➜* nLength**       
 returns the number of digits plus the decimal point, the decimal digits and the minus sign (if any) of a number, i.e. the number of characters needed to display/print the number.
