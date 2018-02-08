@@ -132,12 +132,10 @@ Harbour supports `SWITCH  ...  ENDSWITCH` statement with the following syntax:
        END[SWITCH]
 
 It is somehow similar to `DO CASE ...  ENDCASE` with two major differences.
- - CASE values must be either numeric or string **constants** (other value types are rejected by compiler)
- - all the code below the first successfull CASE is executed **up to** the ENDSWITCH, if an EXIT clause is not present in between. (in other words, an EXIT clause is neccessary to avoid executing code found under NOT matching CASEs)
+ - `CASE` values must be either numeric or string **constants** (other value types are rejected by compiler)
+ - All the code below the first successful CASE is executed *up to* the `ENDSWITCH`, if an `EXIT` clause is not present in between (**fall-through**). In other words, an `EXIT` clause is mandatory to avoid executing code encapsulated into no-matching CASEs, unless such an effect is intentional by design.
 
-Due the fact that in a SWITCH statement Harbour uses a *jump table* with **predefined** values, SWITCH is significantly faster than a DO CASE statement where sequential PCODE evaluation is used.
-(Notably, xHarbour SWITCH does not use such 'jump table' and the generated PCODE is similar to the one used for DO CASE or IF / ELSEIF. --only the main switch value calculation is optimized and reused for all statements, so the speed improvement is relatively small.)
-
+Due the fact that in a SWITCH statement Harbour uses a *jump table* with **predefined** values, SWITCH is _significantly faster_ than a DO CASE statement where sequential PCODE evaluation is used.
 If no matching CASE value is found, then code covered by OTHERWISE clause (if any) is always executed.
 
 As CASE values Harbour supports numeric (integer) and string **constants**, f.e.:
@@ -159,7 +157,7 @@ As CASE values Harbour supports numeric (integer) and string **constants**, f.e.
 <u>NOTES:</u>  
    1. the main SWITCH \<var> or \<expression> must evaluate to an acceptable `numeric` or `character` value.
    2. If the SWITCH value is of character type, comparisson against CASE values is case sensitive and exact. (==)
-   3. **Fallthrough** behaviour. If one CASE matches and no EXIT clause is present inside that code, all the following CASEs below and up to the next EXIT or ENDSWITCH, will be regarded as successful, which means their code will be processed! for example:
+   3. **[Fall-through](https://en.wikipedia.org/wiki/Switch_statement#Fallthrough)** behaviour. If one CASE matches and no EXIT clause is present inside that code, all the following CASEs below and up to the next EXIT or ENDSWITCH, will be regarded as successful, which means their code will be processed! for example:
 
           x := 1
           SWITCH x
