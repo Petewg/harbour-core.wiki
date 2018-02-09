@@ -51,7 +51,7 @@ NOTE: **Mod()** is a *compatibility* function and therefore **not recommended**.
 ```
 
 
-* <a name="month"></a> **Month(`<dDate>`) *➜* nMonth**     
+* **Month(`<dDate>`) *➜* nMonth**    <a name="month"></a>       
 returns an integer numeric value in the range of zero to 12. A null `<dDate>` returns zero.
 
 * **MPosToLC(`<cText>, <nWidth>, <nPos>, [<nTabSize>], [<lWrap>]`) *➜* aLineColumn**   
