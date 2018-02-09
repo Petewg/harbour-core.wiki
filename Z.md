@@ -1,5 +1,5 @@
 Back to [[Home]]    
 
 (no core-functions beginning by Z)\
-[go to test](./Y#link)
+[go to test](./W#wset)
 place-holder for future contribs.
