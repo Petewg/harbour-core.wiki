@@ -1,5 +1,5 @@
 Back to [[Home]]   
-* <date> **Date() *➜* dCurDate**        
+* **Date() *➜* dCurDate**        
 returns the current system date as reported by the system clock.
 
 * **Day( `<dDate>` ) *➜* nDay**        
@@ -201,7 +201,7 @@ returns the number of bytes of empty space on the specified disk drive. `<nDrive
 
 * **DispBox(`<nTop>, <nLeft>, <nBottom>, <nRight>, [<cnBoxString>], [<cColorString>]`) *➜* NIL**         
 
-* **DispCount() *➜* nDispCount**         
+* <date> **DispCount() *➜* nDispCount**         
 
 * **DispEnd() *➜* NIL**         
 
