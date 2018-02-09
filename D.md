@@ -1,5 +1,5 @@
 Back to [[Home]]   
-* **Date() *➜* dCurDate**        
+* <date> **Date() *➜* dCurDate**        
 returns the current system date as reported by the system clock.
 
 * **Day( `<dDate>` ) *➜* nDay**        
