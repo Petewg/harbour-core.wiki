@@ -201,7 +201,7 @@ returns the number of bytes of empty space on the specified disk drive. `<nDrive
 
 * **DispBox(`<nTop>, <nLeft>, <nBottom>, <nRight>, [<cnBoxString>], [<cColorString>]`) *➜* NIL**         
 
-* <date> **DispCount() *➜* nDispCount**         
+* <a name="date"></a> **DispCount() *➜* nDispCount**         
 
 * **DispEnd() *➜* NIL**         
 
