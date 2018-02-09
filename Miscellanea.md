@@ -175,6 +175,7 @@
 
 ---
   * [**awesome lists**](https://github.com/sindresorhus/awesome)
+  * [Awesome & Marvelous Amas](https://github.com/sindresorhus/amas) ("Ask Me Anything" list).
   * [ Free Fonts](https://fontlibrary.org/)
   * [IT terms definitons](http://whatis.techtarget.com/) (Search for definitions about information technology (IT))
 
