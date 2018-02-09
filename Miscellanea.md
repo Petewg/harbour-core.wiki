@@ -175,11 +175,15 @@
 
 ---
   * [**awesome lists**](https://github.com/sindresorhus/awesome)
-  * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
-  * [Github Emoji Icons](https://github.com/scotch-io/All-Github-Emoji-Icons)
-  * [ Complete list of github markdown emoji markup](https://gist.github.com/rxaviers/7360908)
   * [ Free Fonts](https://fontlibrary.org/)
   * [IT terms definitons](http://whatis.techtarget.com/) (Search for definitions about information technology (IT))
+
+  GitHub specific
+  * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
+  * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
+  * [Github Emoji Icons](https://github.com/scotch-io/All-Github-Emoji-Icons)
+  * [ Complete list of github markdown emoji markup](https://gist.github.com/rxaviers/7360908)
+
 ---        
 
 #### ..and some fun (occasionally) 
