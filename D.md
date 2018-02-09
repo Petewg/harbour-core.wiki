@@ -2,7 +2,7 @@ Back to [[Home]]
 * **Date() *➜* dCurDate**        
 returns the current system date as reported by the system clock.
 
-* **Day( `<dDate>` ) *➜* nDay**        
+* <a name="day"></a> **Day( `<dDate>` ) *➜* nDay**        
 returns the numeric day of the month of `<dDate>`. When `<dDate>` is an empty date, the function returns zero. 
 
 * **Days( `<nSecs>` ) *➜* nDay**        
@@ -201,7 +201,7 @@ returns the number of bytes of empty space on the specified disk drive. `<nDrive
 
 * **DispBox(`<nTop>, <nLeft>, <nBottom>, <nRight>, [<cnBoxString>], [<cColorString>]`) *➜* NIL**         
 
-* <a name="date"></a> **DispCount() *➜* nDispCount**         
+* **DispCount() *➜* nDispCount**         
 
 * **DispEnd() *➜* NIL**         
 
