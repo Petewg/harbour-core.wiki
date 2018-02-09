@@ -23,7 +23,7 @@ returns the week number of the year for a given date. It returns ISO-based week 
 
 * **WSelect( `[<nWindowID>]` ) *➜* nCurrentWindow**         
 
-* **WSetShadow( `[<xNewColor>]` ) *➜* nOldColor**    
+* **[WSetShadow( `[<xNewColor>]` ) *➜* nOldColor](#wset)**    
 
 
 
