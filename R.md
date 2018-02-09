@@ -39,7 +39,7 @@ the right-to-left counterpart of Left() function (refer..).
 attempts to lock the focused record in current or aliased work area. Returns true if record lock is successful otherwise false.
 
 * **Round(`<nNumber>, <nDecimals>`) *➜* nRounded**       
-rounds off the value of `<nNumber>` to the number of decimal places specified by `<nDecimals>`. If the value of `<nDecimals>` is a negative number, the function will attempt to round `<nNumber>` in whole numbers. Numbers from `5` through `9` will be rounded `up` (i.e to next integer) , all others will be rounded `down`.
+rounds off the value of `<nNumber>` to the number of decimal places specified by `<nDecimals>`. If the value of `<nDecimals>` is a negative number, the function will attempt to round `<nNumber>` in whole numbers. Digits from `5` through `9` will be rounded **`up`** (i.e to next greater value), while digits `1...4` will be rounded **`down`** (which, in other words, means they will be lost!).
 
 * **Row() *➜* nRow**         
 returns the current screen row.
