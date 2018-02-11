@@ -106,8 +106,8 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
     **Return value:** `0` on success, `-1` on failure. (Use FError() to determine the reason of failure)   
     <u>**NOTE:**</u> this is a new function, that's been added with [`2017-03-15 09:50 UTC+0100` commit](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) (it's **not** available on earlier versions).
 
-* **hb_vfOpen( `[@]<cFileName>, [ <nModeAttr> ]` ) *➜* pHandle | NIL**
-opens `<cFileName>` for I/O operation(s) specified by `<nModeAttr>`.       
+* **hb_vfOpen( `[@]<cFileName>, [ <nModeAttr> ]` ) *➜* pHandle | NIL**   
+attempt to open `<cFileName>` for I/O operation(s) specified by `<nModeAttr>` (see `\include\fileio.ch` for available opening flags).       
 on success returns a handle (pointer) to newly opened file; if file couldn't be opened `NIL` is returned.  
 
 * **hb_vfRead( `<pHandle>, @<cBuff>, [ <nToRead> ], [ <nTimeOut> ]` ) *➜* nRead**        
