@@ -107,8 +107,9 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
     <u>**NOTE:**</u> this is a new function, that's been added with [`2017-03-15 09:50 UTC+0100` commit](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) (it's **not** available on earlier versions).
 
 * **hb_vfOpen( `[@]<cFileName>, [ <nModeAttr> ]` ) *➜* pHandle | NIL**   
-attempt to open `<cFileName>` for I/O operation(s) specified by `<nModeAttr>` (see `\include\fileio.ch` for available opening flags).       
-on success returns a handle (pointer) to newly opened file; if file couldn't be opened `NIL` is returned.  
+attempts to open `<cFileName>` for I/O operation(s) that are specified by `<nModeAttr>` (see `\include\fileio.ch` for available opening flags).       
+If `<cFileName>` parameter has been passed by reference then the function honors SET DEFAULT and/or SET PATH settings (if any), otherwise it seeks for the file only in the current directory (if `<cFileName>` not includes a path).    
+returns a handle (pointer) to newly opened file; if file couldn't be opened `NIL` is returned.  
 
 * **hb_vfRead( `<pHandle>, @<cBuff>, [ <nToRead> ], [ <nTimeOut> ]` ) *➜* nRead**        
 
@@ -123,8 +124,8 @@ on success returns a handle (pointer) to newly opened file; if file couldn't be 
 * **hb_vfSize( `<pHandle> | <cFileName> [, <lUseDirEntry> ]` ) *➜* nSize**     
 returns the size (in bytes) of the file specified by `<pHandle>` or `<cFileName>`.    
 If the specified file does not exist or is empty, returned value is `0` (zero).    
-If no file or handle specified, RTE occurs (unlike *hb_FSize()* which returns `0`).   
-If optional `<lUseDirEntry>` parameter is `.F.`, then the file size is determined using internal harbour low-level file access mechanism, otherwise if it's `.T.` or omitted (in which case it defaults to `.T.`) the returned file size,  (I think...) is that as it's reported by OS's file system (directory entry). This parameter is significant only when
+If neither filename or handle specified, an RTE occurs (unlike *hb_FSize()* which returns `0`).   
+If optional `<lUseDirEntry>` parameter is `.F.`, then the file size is determined using harbour's internal low-level file access mechanism, otherwise if it's `.T.` or omitted (in which case it defaults to `.T.`) the returned file size,  (I think...) is that as it's reported by OS's file system (directory entry). This parameter is significant only when
 the file has been specified by passing a character value parameter `<cFileName>` (i.e. when `<pHandle>` used then `<lUseDirEntry>` is meaningless).
 
 * **hb_vfTempFile(`@<cFileName>, [<cDir>], [<cPrefix>], [<cExt>], [<nAttr>]`) *➜* pHandle> | NIL**   
