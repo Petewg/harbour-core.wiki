@@ -121,8 +121,11 @@ on success returns a handle (pointer) to newly opened file; if file couldn't be 
 * **hb_vfSeek( `<pHandle>, <nOffset>, [ <nWhence> ]` ) *➜* nOffset**        
 
 * **hb_vfSize( `<pHandle> | <cFileName> [, <lUseDirEntry> ]` ) *➜* nSize**     
-returns the size in bytes of `<cFileName>` (or `<pHandle>`). If the specified file does not exist or is empty, returned value is `0` (zero). If no file or handle specified, RTE occurs (unlike *hb_FSize()* which returns `0`).  
-If optional `<lUseDirEntry>` parameter is `.F.`, then the file size is determined using internal harbour low-level file access mechanism, otherwise if it's `.T.` or omitted (in which case it defaults to `.T.`) the returned file size,  (I think...) is that as it's reported by OS's file system (directory entry).
+returns the size (in bytes) of the file specified by `<pHandle>` or `<cFileName>`.    
+If the specified file does not exist or is empty, returned value is `0` (zero).    
+If no file or handle specified, RTE occurs (unlike *hb_FSize()* which returns `0`).   
+If optional `<lUseDirEntry>` parameter is `.F.`, then the file size is determined using internal harbour low-level file access mechanism, otherwise if it's `.T.` or omitted (in which case it defaults to `.T.`) the returned file size,  (I think...) is that as it's reported by OS's file system (directory entry). This parameter is significant only when
+the file has been specified by passing a character value parameter `<cFileName>` (i.e. when `<pHandle>` used then `<lUseDirEntry>` is meaningless).
 
 * **hb_vfTempFile(`@<cFileName>, [<cDir>], [<cPrefix>], [<cExt>], [<nAttr>]`) *➜* pHandle> | NIL**   
 creates a temp file and stores its randomly constructed name into `cFileName` parameter variable (which must be passed by reference).    
