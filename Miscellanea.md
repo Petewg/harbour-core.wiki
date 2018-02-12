@@ -26,6 +26,8 @@
 
 ---
 #### C-source code snipets etc.
+  * [C All-In-One!](http://c-for-dummies.com/caio/sourcecode/)
+  * [C For Dummies Source Code](http://c-for-dummies.com/cfordummies/sourcecode/)
   * ["Where is some C code I can study and learn from?"(0)](http://ecomputernotes.com/c-program)
   * ["Where is some C code I can study and learn from?"(1)](http://www.eskimo.com/~scs/src/)
   * ["Where is some C code I can study and learn from?"(2)](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)
