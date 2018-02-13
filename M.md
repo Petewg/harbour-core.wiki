@@ -9,7 +9,7 @@ returns the larger numeric, date, datetime or logic value. On logic value larger
 * **MCol() *➜* nMouseColumn**      
 returns the mouse cursor's screen column position.
 
-* **MDY( `[<dDate>]` ) *➜* cDateString***   
+* **MDY( `[<dDate>]` ) *➜* cDateString**   
 returns the date as a string in `Month DD, YY` or `Month DD, YYYY`. If `<dDate>` is NULL, the system date is used.
 
 * **MemoEdit(`<cString>, [<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<lEditMode>], [<cUserFunction>], [<nLineLength>], [<nTabSize>], [<TextBufferRow>], [<nTextBufferColumn>], [<nWindowRow>], [<nWindowColumn>]`) *➜* cTextBuffer**        
