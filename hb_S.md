@@ -143,6 +143,8 @@ converts ("translate") `<cStr>` to UTF-8. It's similar to 'hb_Translate( cStr, c
 * **hb_StrXor( `<cString>, <cnBytes>` ) *➜* cResult**      
 Performs a XOR operation in each character of `<cString>` with the string or number supplied in `<cnBytes>`.
 
+* **HB_SYMBOL_UNUSED( `<symbol>` ) *➜* Nothing!**      
+Pseudo-function (macro) that can be used to suppress unused var warnings where applicable (such warnings raised by `-w2` & `-w3` compiler switches). The code won't generate any final pcodes, so it won't cause overhead and, of course, it does return nothing!
 ---
 NOTE: there exist (in harbour-core library) a hb_socket* family of functions. See [Harbour Socket API](https://github.com/Petewg/harbour-core/wiki/Harbour-Socket-API)
 
