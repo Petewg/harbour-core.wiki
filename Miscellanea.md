@@ -191,6 +191,7 @@
 
 #### ..and some fun (occasionally) 
   * ["dad jokes"](https://icanhazdadjoke.com/)   
+  * [The Good, The Bad and The Accountant](https://jplusplus.github.io/the-accountant/) ("Can you resist the sirens of easy money?" The game.)
 
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
 
