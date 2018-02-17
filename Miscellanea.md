@@ -189,7 +189,7 @@
 
 ---        
 
-#### ..and some fun (occasionally) 
+#### ..and some (sort of) fun, occasionally 
   * ["dad jokes"](https://icanhazdadjoke.com/)   
   * [The Good, The Bad and The Accountant](https://jplusplus.github.io/the-accountant/) ("Can you resist the sirens of easy money?" The game.)
 
