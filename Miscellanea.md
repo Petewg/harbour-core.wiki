@@ -4,7 +4,7 @@
 
    <details>
            <summary>Contents</summary>   
-            <p><a href="./Miscellanea#C-pointers">Pointers</a>    </p>
+            <p><a href="./Miscellanea#c-pointers">Pointers</a>    </p>
             <p><a href="./#pointers">Pointers</a>    </p>
             <a href="./#pointers">Pointers</a>    
             <a href="./#pointers">Pointers</a>    
