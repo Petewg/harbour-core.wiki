@@ -2,6 +2,16 @@
 <sub>*[being a Harbour programmer, the next stop (and a great favour you might want do to yourself) is to learn **C language**, if not already</sub>   
 <sup> have done that. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]* [\[*\]][id1]</sup>
 
+   <details>
+           <summary>Contents</summary>
+            <a href="./#C-pointers">Pointers</a>    
+            <a href="./#pointers">Pointers</a>    
+            <a href="./#pointers">Pointers</a>    
+            <a href="./#pointers">Pointers</a>    
+            <a href="./#pointers">Pointers</a>    
+   </details>
+
+
 ***
   * [C Programming wikiBook](https://en.wikibooks.org/wiki/C_Programming)
   * [C Programming](http://www.eskimo.com/~scs/cclass/) 
@@ -68,7 +78,8 @@
   * [reddit](https://www.reddit.com/r/C_Programming/)
 ---
 
-  **C-pointers.** The great hassle (🚵...while trying to ["*ride the bicycle!*"](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)) 😈  
+#### C-pointers 
+  * The great hassle...while trying to  🚵 ["*ride the bicycle!*"](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html) 😈    
   * [C Pointers Fundamentals](http://www.thegeekstuff.com/2011/12/c-pointers-fundamentals/)
   * [Pointers --Cower In Fear!](http://beej.us/guide/bgc/output/html/multipage/pointers.html)
   * [Pointers Explained](http://nuclear.mutantstargoat.com/articles/pointers_explained.pdf) (PDF)
