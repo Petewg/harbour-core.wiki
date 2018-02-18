@@ -5,10 +5,10 @@
    <details>
            <summary>Contents</summary>   
             <p><a href="./Miscellanea#c-pointers">Pointers</a>    </p>
-            <p><a href="./#pointers">Pointers</a>    </p>
-            <a href="./#pointers">Pointers</a>    
-            <a href="./#pointers">Pointers</a>    
-            <a href="./#pointers">Pointers</a>    
+            <p><a href="./Miscellanea#c-source-code-snipets etc">C-code-snipets</a>    </p>
+            <p><a href="./Miscellanea#c-qa">Q &A </a>    
+            <a href="./Miscellanea#non-c-related-topics">Non-C-related topics</a>    
+            <a href="./Miscellanea#pointers">Pointers</a>    
    </details>
 
 
@@ -115,7 +115,7 @@
 
 
 ---
-# Non-C-related topics  <sub><sup>(have to move them in a separate page)</sup></sub>
+# Non-C-related topics   
 
   * [📚 **Freely available programming books** 📚](https://github.com/EbookFoundation/free-programming-books)
   * [📜 Papers We Love](http://paperswelove.org/) (also on [GitHub](https://github.com/papers-we-love/papers-we-love))
