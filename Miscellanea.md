@@ -191,6 +191,8 @@
 
 #### ..a few -kind of "different"- links (and funny, occasionally)
   * ["dad jokes"](https://icanhazdadjoke.com/)   
+  * [The best way to write secure and reliable applications 😂 ](https://github.com/kelseyhightower/nocode)   
+     <sup><sub><hr size="1" width="50%" align="LEFT"></hr></sub></sup>     
   * [The Good, The Bad and The Accountant](https://jplusplus.github.io/the-accountant/) ("Can you resist the sirens of easy money?" The game.)
   * [40 Recipes for Cooking...](http://www.cookingbudgets.com/)    
 
