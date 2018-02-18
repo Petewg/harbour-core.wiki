@@ -6,7 +6,7 @@
       <summary>Contents</summary>   
          <p><a href="./Miscellanea#c-readings">C Readings</a></p>
          <p><a href="./Miscellanea#c-pointers">Pointers</a></p>
-         <p><a href="./Miscellanea#c-source code snipets-etc">C-code-snipets</a></p>
+         <p><a href="./Miscellanea#c-source-code-snipets-etc">C-code-snipets</a></p>
          <p><a href="./Miscellanea#c-qa">C Q&A </a></p>
          <p><a href="./Miscellanea#non-c-related-topics">Non-C-related topics</a></p>
          <p><a href="./Miscellanea#miscellaneous-links--tools">Miscellaneous links</a></p>
