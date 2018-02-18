@@ -170,13 +170,12 @@
 * free anti-virus   
    * [ClamAV (open source)](https://www.clamav.net/downloads#otherversions)
 
-* [Executable installers are vulnerable!](http://seclists.org/fulldisclosure/2015/Dec/34)
 * [SecTools.Org](http://sectools.org/)
 * [Bugtraq Mailing List](http://seclists.org/bugtraq/)   
 
-* <u>An interesting security notice:</u>  
-   *«Always download setup packages to a new empty directory. To run a setup package from a directory with other unrelated files could be dangerous!»* [c/p/f/h](http://www.ltr-data.se/opencode.html/#ImDisk)
-
+* <u>An interesting security notice (and another):</u>  
+     i. *«Always download setup packages to a new empty directory. To run a setup package from a directory with other unrelated files could be dangerous!»* [c/p/f/h](http://www.ltr-data.se/opencode.html/#ImDisk)   
+     ii. [*«Executable installers are vulnerable!»*](http://seclists.org/fulldisclosure/2015/Dec/34)
 * [Is your browser safe against tracking?](https://panopticlick.eff.org/)
 
 * [';--have i been pwned?](https://haveibeenpwned.com/)
