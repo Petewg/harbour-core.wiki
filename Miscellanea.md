@@ -4,11 +4,11 @@
 
    <details>
            <summary>Contents</summary>   
-            <p><a href="./Miscellanea#c-pointers">Pointers</a>    </p>
-            <p><a href="./Miscellanea#c-source-code-snipets etc">C-code-snipets</a>    </p>
-            <p><a href="./Miscellanea#c-qa">Q &A </a>    
-            <a href="./Miscellanea#non-c-related-topics">Non-C-related topics</a>    
-            <a href="./Miscellanea#pointers">Pointers</a>    
+            <p><a href="./Miscellanea#c-pointers">Pointers</a></p>
+            <p><a href="./Miscellanea#c-source-code-snipets etc">C-code-snipets</a></p>
+            <p><a href="./Miscellanea#c-qa">Q &A </a></p>
+            <p><a href="./Miscellanea#non-c-related-topics">Non-C-related topics</a></p>
+            <p><a href="./Miscellanea#miscellaneous-links--tools">Miscellaneous links</a></p>
    </details>
 
 
@@ -182,7 +182,7 @@
 * [Security Education Companion!](https://sec.eff.org/)
 
 ---
-### Miscellaneous utilitarian links & tools 
+### Miscellaneous links & tools 
   * [ImDisk Virtual Disk Driver](http://www.ltr-data.se/opencode.html/#ImDisk) (see also  [ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/))   
   * [Easy file sharing](https://transfer.sh/)   
   * [Cool Symbol Picker](https://coolsymbol.com/)
