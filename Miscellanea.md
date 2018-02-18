@@ -3,9 +3,9 @@
 <sup> have done that. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]* [\[*\]][id1]</sup>
 
    <details>
-           <summary>Contents</summary>
-            <a href="./#C-pointers">Pointers</a>    
-            <a href="./#pointers">Pointers</a>    
+           <summary>Contents</summary>   
+            <p><a href="./Miscellanea#C-pointers">Pointers</a>    </p>
+            <p><a href="./#pointers">Pointers</a>    </p>
             <a href="./#pointers">Pointers</a>    
             <a href="./#pointers">Pointers</a>    
             <a href="./#pointers">Pointers</a>    
