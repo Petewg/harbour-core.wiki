@@ -28,7 +28,11 @@ depreciated compatibility function! use `Directory()` or `hb_Directory()` instea
 (note: that's a *hbct* contrib library function) 
 
 * **<a name="aeval"></a>AEval(`<aArray>, <bBlock>, [<nStart>], [<nCount>]`) *➜* aArray**       
-Evaluates the `<bBlock>` for each `<aArray>` element, starting from `<nStart>` until `<nCount>` elements (or all array elements) have been processed. Note that it doesn't generates any *'out of subscript'* error in case the `<nCount>` exceeds last array element. Default values for `<nStart> & <nCount>` parameters are: `nStart=1`, `nCount=Len(aArray)`.\ The code-block receives two arguments: the current element (of whatever value type) being evaluated and its position (numeric index) into the array. Example: `AEval( aArray, {|e,n| Qout(n, e)} )`
+Evaluates the `<bBlock>` for each element into `<aArray>`, starting from `<nStart>` and  continues until `<nCount>` elements (or all array elements) have been processed.**[\*]**\
+ Default values for `<nStart> & <nCount>` parameters are: `nStart=1`, `nCount=Len(aArray)`.\
+ The code-block receives two argument values: the current element being evaluated (value may be of whatever type) and its position (numeric index) into the array. Example: **`AEval( aArray, {|e,n| Qout(n, e)} )`**\
+
+  **[\*]** Note that it doesn't generates any kind of *'out of range'* error in case the `<nCount>` exceeding array elements. _This behavior stands also for other array functions._  
 
 * **AFields(`[<aFieldsnames>], [<aTypes>], [<aWidths>], [<aDecimals>], [<aFlags>]`) *➜* nFields**       
 depreciated compatibility function! use 'DbSTruct()' which retrieves all structural information in a multi-dimensional array.
