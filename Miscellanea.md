@@ -128,6 +128,10 @@
   * [Database Journal](https://www.databasejournal.com/)
   * [The Art of Unix Programming](http://www.faqs.org/docs/artu/index.html)
 
+  * [Read the Docs!](https://readthedocs.org/) <sub><sup>Create, host, and browse documentation.</sup></sub>    
+
+  *  [DocOnce](https://hplgit.github.io/doconce/doc/web/index.html) <sub><sup> A lightweight markup language - document once, include anywhere</sup></sub>
+
 ---
 #### Languages
   * [**Go: It Mostly Doesn't Suck!**](https://athornton.github.io/go-it-mostly-doesnt-suck/#/step-1)   
@@ -150,7 +154,7 @@
 * [How to run a program without an operating system?](https://stackoverflow.com/questions/22054578/how-to-run-a-program-without-an-operating-system/32483545#32483545)
 
 ---
-#### Frequently Visited Links
+#### Frequently Needed (and clicked) Links
 * [**SS64** (Command line reference – Database and OS scripting)](https://ss64.com/)
 * [HTML Tags Ordered Alphabetically](https://www.w3schools.com/tags/default.asp)
 * [DosTips - The DOS Batch Guide](https://www.dostips.com/)
@@ -160,12 +164,6 @@
  * [The Jargon File](http://www.catb.org/jargon/html/index.html)   
  * [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
  * [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
-
----
-#### [Read the Docs!](https://readthedocs.org/) <sub><sup>Create, host, and browse documentation.</sup></sub>    
-
-#### [DocOnce](https://hplgit.github.io/doconce/doc/web/index.html) <sub><sup> A lightweight markup language - document once, include anywhere</sup></sub>
-
 
 ---
 ###  Security matters 🛡️
