@@ -119,6 +119,7 @@
 ---
 # Non-C-related topics   
 
+#### Books (documents & documentation)
   * [📚 **Freely available programming books** 📚](https://github.com/EbookFoundation/free-programming-books)
   * [📜 Papers We Love](http://paperswelove.org/) (also on [GitHub](https://github.com/papers-we-love/papers-we-love))
   * <img src="https://openclipart.org/image/72px/svg_to_png/252317/DatabaseOrange.png" width="16" height="18"/></a>[ **SQL Tutorial**](https://www.w3schools.com/sql/default.asp)
@@ -128,7 +129,7 @@
   * [The Art of Unix Programming](http://www.faqs.org/docs/artu/index.html)
 
 ---
-
+#### Languages
   * [**Go: It Mostly Doesn't Suck!**](https://athornton.github.io/go-it-mostly-doesnt-suck/#/step-1)   
 <sup>An interesting presentation about [GO programming language](https://golang.org/).</sup>
   * [Go Resources / An Introduction to Programming in Go](http://www.golang-book.com/books/intro)
@@ -149,14 +150,16 @@
 * [How to run a program without an operating system?](https://stackoverflow.com/questions/22054578/how-to-run-a-program-without-an-operating-system/32483545#32483545)
 
 ---
+#### Frequently Visited Links
 * [**SS64** (Command line reference – Database and OS scripting)](https://ss64.com/)
 * [HTML Tags Ordered Alphabetically](https://www.w3schools.com/tags/default.asp)
 * [DosTips - The DOS Batch Guide](https://www.dostips.com/)
 * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
 ---
-#### [The Jargon File](http://www.catb.org/jargon/html/index.html)   
-#### [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
-#### [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
+#### Uncategorized (yet)
+ * [The Jargon File](http://www.catb.org/jargon/html/index.html)   
+ * [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
+ * [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
 
 ---
 #### [Read the Docs!](https://readthedocs.org/) <sub><sup>Create, host, and browse documentation.</sup></sub>    
