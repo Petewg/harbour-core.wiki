@@ -4,10 +4,10 @@ Below is an alphabetic list of the implemented functions.
 See [**official libHaru Documentation wiki**](https://github.com/libharu/libharu/wiki) for syntax details and parameters.
 
 - [HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) -\> hPdf    
-       **`hPdf := HPDF_New()`**   
-[[https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New][HPDF_New]]
+  *syntax:*    **`hPdf := HPDF_New()`**   
+
 - [HPDF_AddPage( hPdf )](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPage) -\> hPage   
-   **`hPage := HPDF_AddPage( hPdf )`**
+  *syntax:*    **`hPage := HPDF_AddPage( hPdf )`**
 
 
 - [HPDF_AddPageLabel](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPageLabel)
