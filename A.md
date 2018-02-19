@@ -16,7 +16,8 @@ duplicates an array. Works with multidimensional arrays.
 copy elements from a source array into a target array. Operates only on one-dimensional arrays.
 
 * **ADays() *➜* aDays**       
-returns an array with all the days names in the selected current language.
+returns an array with all the days names in the selected current language.\
+(note: that's a hbMisc contrib library function)
 
 * **ADel(`<aArray>, <nPosition>`) *➜* aArray**       
 deletes the element at position `<nPosition>` from the array `<aArray>`. All subsequent elements are shifted up by one position so that the last element contains the value `NIL`.
