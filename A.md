@@ -8,7 +8,6 @@ returns the absolute value of the passed argument. The result is always greater 
 * **AChoice(`<nTop>, <nLeft>, <nBottom>, <nRight>, <acMenuItems>, [<alSelectableItems>/<lSelectableItems>], [<cUserFunction>/<bUserBlock>], [<nInitialItem>], [<nWindowRow>]`) *➜* nItemSelected**       
 displays a pop-up menu with selectable menu-items. Returns the n-MenuItem selected, or `0` (zero) if no selection  made (e.g. the `Esc` key pressed).
 
-
 * **AClone( `<aSource>` ) *➜* aDuplicate**       
 duplicates an array. Works with multidimensional arrays.
 
@@ -17,7 +16,7 @@ copy elements from a source array into a target array. Operates only on one-dime
 
 * **ADays() *➜* aDays**       
 returns an array with all the days names in the selected current language.\
-(note: that's a hbMisc contrib library function)
+(note: that's a *hbMisc* contrib library function)
 
 * **ADel(`<aArray>, <nPosition>`) *➜* aArray**       
 deletes the element at position `<nPosition>` from the array `<aArray>`. All subsequent elements are shifted up by one position so that the last element contains the value `NIL`.
@@ -26,9 +25,10 @@ deletes the element at position `<nPosition>` from the array `<aArray>`. All sub
 depreciated compatibility function! use `Directory()` or `hb_Directory()` instead.
 
 * **AddMonth(`[<dDate>,] <nMonths>`) *➜* dShiftedDate**       
+(note: that's a *hbct* contrib library function) 
 
 * **<a name="aeval"></a>AEval(`<aArray>, <bBlock>, [<nStart>], [<nCount>]`) *➜* aArray**       
-Evaluates the `<bBlock>` for each `<aArray>` element, starting from `<nStart>` until `<nCount>` elements have been reached. Default values for `<nStart>/<nCount>` optional parameters: `<nStart>` = 1, `<nCount>` = Len( aArray ) (i.e. all elements).
+Evaluates the `<bBlock>` for each `<aArray>` element, starting from `<nStart>` until `<nCount>` elements (or all array elements) have been processed. Note that it doesn't generates any *'out of subscript'* error in case the `<nCount>` exceeds last array element. Default values for `<nStart> & <nCount>` parameters are: `nStart=1`, `nCount=Len(aArray)`.\ The code-block receives two arguments: the current element (of whatever value type) being evaluated and its position (numeric index) into the array. Example: `AEval( aArray, {|e,n| Qout(n, e)} )`
 
 * **AFields(`[<aFieldsnames>], [<aTypes>], [<aWidths>], [<aDecimals>], [<aFlags>]`) *➜* nFields**       
 depreciated compatibility function! use 'DbSTruct()' which retrieves all structural information in a multi-dimensional array.
