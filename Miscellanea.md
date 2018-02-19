@@ -197,6 +197,7 @@
   ####  GitHub & Git specific
   * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
   * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
+  * [Markdown Cheatsheet](https://github.com/tchapi/markdown-cheatsheet)
   * [Github Emoji Icons](https://github.com/scotch-io/All-Github-Emoji-Icons)
   * [ Complete list of github markdown emoji markup](https://gist.github.com/rxaviers/7360908)
 
