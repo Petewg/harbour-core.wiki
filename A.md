@@ -30,7 +30,8 @@ depreciated compatibility function! use `Directory()` or `hb_Directory()` instea
 * **<a name="aeval"></a>AEval(`<aArray>, <bBlock>, [<nStart>], [<nCount>]`) *➜* aArray**       
 Evaluates the `<bBlock>` for each element into `<aArray>`, starting from `<nStart>` and  continues until `<nCount>` elements (or all array elements) have been processed.**[\*]**\
  Default values for `<nStart> & <nCount>` parameters are: `nStart=1`, `nCount=Len(aArray)`.\
- The code-block receives two argument values: the current element being evaluated (value may be of whatever type) and its position (numeric index) into the array. Example: **`AEval( aArray, {|e,n| Qout(n, e)} )`**\
+ The code-block receives two argument values: the current element being evaluated (value may be of whatever type) and its position (numeric index) into the array.\
+ Example: **`AEval( aArray, {|e,n| Qout(n, e)} )`**
 
   **[\*]** Note that it doesn't generates any kind of *'out of range'* error in case the `<nCount>` exceeding array elements. _This behavior stands also for other array functions._  
 
