@@ -4,7 +4,10 @@ Below is an alphabetic list of the implemented functions.
 See [**official libHaru Documentation wiki**](https://github.com/libharu/libharu/wiki) for syntax details and parameters.
 
 - [HPDF_AddPage](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPage){:target="_blank"}    
-<a href="https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPage" target="_blank">HPDF_AddPage</a>    
+
+<p><a href="https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPage" target="_blank">HPDF_AddPage</a></p>   
+
+
 - [HPDF_AddPageLabel](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPageLabel)
 - [HPDF_Annotation_SetBorderStyle](https://github.com/libharu/libharu/wiki/API%3A-Annotation#HPDF_Annotation_SetBorderStyle)
 - HPDF_Annot_Set3DView
