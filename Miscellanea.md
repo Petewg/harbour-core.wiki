@@ -189,12 +189,12 @@
   * [Easy file sharing](https://transfer.sh/)   
   * [Cool Symbol Picker](https://coolsymbol.com/)
 
----
+  ---
   * [**awesome lists**](https://github.com/sindresorhus/awesome)
   * [Awesome & Marvelous Amas](https://github.com/sindresorhus/amas) ("Ask Me Anything" list).
   * [ Free Fonts](https://fontlibrary.org/)
   * [IT terms definitons](http://whatis.techtarget.com/) (Search for definitions about information technology (IT))
-
+  * [**Public APIs**](https://github.com/toddmotto/public-apis#dictionaries) A collective list of free APIs for use in web development.
   ####  GitHub & Git specific
   * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
   * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
