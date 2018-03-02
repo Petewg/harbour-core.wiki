@@ -6,7 +6,7 @@
     ▸  *though it's far from being complete, finally is there, (and it's open to your contribution...)*    
  * [Clipper - Norton Guides](http://www.ousob.com/ng/53guide/index.php)   
     ▸  Harbour is 100% backward compatible with Clipper and shares common-named functions with exactly same syntax & functionality, so the *Guide To CA-Clipper - Norton Guide* is certainly a good way to get help for all legacy functions.    
-    ▸  Alternatively, [***here***](http://www.itlnet.net/programming/program/) you can find Clipper 5.3 ng docs, as well as other useful doc. material.   
+    ▸  Alternatively, [***here***](http://www.itlnet.net/programming/program/) you can find Clipper 5.3 ng docs, as well as other useful doc. material like CA-Clipper Tools, Nanform Toolkit and more.   
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html)   
     ▸ *well, not for newbies actually, yet an essential "must-read!", for any serious harbour-developer.* 
  * [Juan Luis Gamero's `Sandbox`](https://github.com/zgamero/sandbox/wiki)    
