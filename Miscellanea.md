@@ -161,7 +161,8 @@
 * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
 ---
 #### Uncategorized (yet)
- * [The Jargon File](http://www.catb.org/jargon/html/index.html)   
+ * [The Jargon File](http://www.catb.org/jargon/html/index.html)
+ * [The Computer Jargon Dictionary](http://www.netmeg.net/)   
  * [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
  * [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
 
