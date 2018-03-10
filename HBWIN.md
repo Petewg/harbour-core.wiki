@@ -126,13 +126,20 @@ removes, from the system font table, font resources (previously added by `wapi_A
 parameter arguments (`<cFontFile>, <nLoadFlag>`) must be the same as those been used when the font resources added (see above).   
 If the function succeeds, the return value is nonzero, otherwise (on failure) it's zero.   
 
+* **wapi_CopyFile(`<cSourceFileName>, <cDestinationFileName>, [<lNoOverwrite>]`) *➜* lResult**   
+\- `<cSourceFileName>` is the name of an existing file to be copied. If it doesn't exist the function fails and wapi_GetLastError() returns ERROR_FILE_NOT_FOUND.  
+\- `<cDestinationFileName>` is the name of the new file.  
+\- If `<lNoOverwrite>` is FALSE (or not passed at all) and the new file specified by `<cDestinationFileName>` already exists, the function **overwrites** the existing file. If it's TRUE and the new file already exists, the function fails. 
+In any case (and regardless of `<lNoOverwrite>`), if the destination file already exists and has the FILE_ATTRIBUTE_HIDDEN or FILE_ATTRIBUTE_READONLY attribute set, the function will fail with ERROR_ACCESS_DENIED.   
+\- Returns `.T.` on success or `.F.` on failure. Use wapi_GetLastError() to retrieve a specific error description.  
+
 * **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
 
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) *➜* hWnd**    
  returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
-   - <u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (valtype==`P`).   
-Use [win_P2N()](./HBWIN/#win_P2N) , **if needed, (as f.e.: in [MiniGUI library](http://hmgextended.com/home.html))** to convert it to a usable numeric handler.   
-*This remark applies to all functions of the HBWIN library, that return a **handle**.*
+   - <u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (`valtype == P`).   
+Use [win_P2N()](./HBWIN/#win_P2N) , **if it's needed, (as it is the case in [MiniGUI library](http://hmgextended.com/home.html), for example,)** to convert it to a usable numeric handler.   
+*This remark applies for all functions of the HBWIN library that return a **handle**.*
 
 
 * **wapi_GetACP() *➜* nCodePage**    
