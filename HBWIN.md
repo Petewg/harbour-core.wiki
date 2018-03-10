@@ -126,7 +126,8 @@ removes, from the system font table, font resources (previously added by `wapi_A
 parameter arguments (`<cFontFile>, <nLoadFlag>`) must be the same as those been used when the font resources added (see above).   
 If the function succeeds, the return value is nonzero, otherwise (on failure) it's zero.   
 
-* **wapi_CopyFile(`<cSourceFileName>, <cDestinationFileName>, [<lNoOverwrite>]`) *➜* lResult**   
+* **wapi_CopyFile(`<cSourceFileName>, <cDestinationFileName>, [<lNoOverwrite>]`) *➜* lResult**  
+:exclamation: **NOTE: this function is available on [Harbour 3.4 fork](https://vszakats.github.io/harbour-core/) only!**    
 \- `<cSourceFileName>` is the name of an existing file to be copied. If it doesn't exist the function fails and wapi_GetLastError() returns ERROR_FILE_NOT_FOUND.  
 \- `<cDestinationFileName>` is the name of the new file.  
 \- If `<lNoOverwrite>` is FALSE (or not passed at all) and the new file specified by `<cDestinationFileName>` already exists, the function **overwrites** the existing file. If it's TRUE and the new file already exists, the function fails. 
