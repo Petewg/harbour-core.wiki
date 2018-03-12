@@ -144,7 +144,7 @@ sets (changes) date and time of file `<cFileName>`.
 Argument for 2nd parameter can be either a valid `TimeStamp` or a `Date` value. If it is of date type (implying it must have been initialized as such before passed), then a 3rd `cTime` parameter can be *optionally* used (which may include a milliseconds fraction) to set file-time as well.   
    - NOTES:   
       - on Windows O/S, after successful completion of this function, both the **Last Access Time** and **Last Write Time** are affected (changed) while **Creation Time** remains unaffected.    
-      - Again on Windows O/S, Windows Explorer, in certain situations, shows up **wrong** (both Access and Write) dates/times for file, to the contrary of command line where they're displayed correctly. (tested on Windows 7 pro, 12/03/2018). 
+      - Again on Windows O/S, Windows Explorer, in certain situations, shows up **wrong** (both Access and Write) dates/times for file, to the contrary of command line where they're displayed correctly. (tested on Windows 7 pro, p.d. - 12/03/2018). 
 
 
 * **hb_vfTrunc( `<pHandle>, [ <nAtOffset> ]` ) *➜* lOk**             
