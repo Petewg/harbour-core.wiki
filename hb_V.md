@@ -32,7 +32,7 @@ returns `.T.` on success, `.F.` on failure. Using invalid `<pHandle>` an RTE occ
 * **hb_vfCommit( `<pHandle>` ) *➜* NIL**          
 permanently writes any pending data (memory buffers) of `<pHandle>` file to disk.
 
-* **hb_vfConfig( `<pHandle>, <nSet>, [ <nParam> ]` ) *➜* <nResult>**     
+* **hb_vfConfig( `<pHandle>, <nSet>, [ <nParam> ]` ) *➜* nResult**     
 
 * **hb_vfCopyFile( `<cFileSrc>, <cFileDst>` ) *➜* nResult**        
 returns `0` on success, nFError on failure.    
