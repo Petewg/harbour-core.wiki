@@ -135,9 +135,14 @@ NOTE: the temporary file is created **always** on local system (i.e. without swi
 It remains **opened** until it's closed either imperatively (f.e. by using hb_vfClose(`<pHandle>`)) or by Operating System (upon program termination).
 
 
-* **hb_vfTimeGet( `<cFileName>, @<tsDateTime>` ) *➜* lOk**      
+* **hb_vfTimeGet( `<cFileName>, @<tsDateTime>|@<dDate> [, @<cTime>]` ) *➜* lOk**    
+retrieves  date and time of a given `<cFileName>` file.   
+Values are stored in the passed by reference parameters either as a [`TimeStamp`](https://en.wikipedia.org/wiki/Timestamp) or separate `dDate` and `cTime` values.
 
-* **hb_vfTimeSet( `<cFileName>, <tsDateTime>` ) *➜* lOk**         
+* **hb_vfTimeSet( `<cFileName>, <tsDateTime>|<dDate> [, <cTime>]` ) *➜* lOk**    
+sets (changes) date and time of file `<cFileName>`.   
+Argument for 2nd parameter can be either a valid `TimeStamp` or a `Date` value. If it is of date type (implying it must have been initialized as such before passed), then a 3rd `cTime` parameter can be *optionally* used (which may include a milliseconds fraction) to set file-time as well.        
+
 
 * **hb_vfTrunc( `<pHandle>, [ <nAtOffset> ]` ) *➜* lOk**             
 
