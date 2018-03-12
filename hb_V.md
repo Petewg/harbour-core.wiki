@@ -107,9 +107,10 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
     <u>**NOTE:**</u> this is a new function, that's been added with [`2017-03-15 09:50 UTC+0100` commit](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) (it's **not** available on earlier versions).
 
 * **hb_vfOpen( `[@]<cFileName>, [ <nModeAttr> ]` ) *➜* pHandle | NIL**   
-attempts to open `<cFileName>` for I/O operation(s) that are specified by `<nModeAttr>` (see `\include\fileio.ch` for available opening flags).       
+attempts to open `<cFileName>` for I/O operation(s) that are specified by `<nModeAttr>` (see `\include\fileio.ch` for available opening flags).   
+If `<cFileName>` cannot be found (f.e. when it doesn't exist) and FO_CREAT is specified in `<nModeAttr>` the file is created/opened otherwise (if no FO_CREAT is specified) the function fails and returns `NIL`.        
 If `<cFileName>` parameter has been passed by reference then the function honors SET DEFAULT and/or SET PATH settings (if any), otherwise it seeks for the file only in the current directory (if `<cFileName>` not includes a path).    
-returns a handle (pointer) to newly opened file; if file couldn't be opened `NIL` is returned.  
+The function returns a handle (pointer) to newly opened file; if the file couldn't be opened `NIL` is returned.  
 
 * **hb_vfRead( `<pHandle>, @<cBuff>, [ <nToRead> ], [ <nTimeOut> ]` ) *➜* nRead**        
 
