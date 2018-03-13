@@ -1,10 +1,29 @@
 Back to [[Home]]    
 * **Val(`<cNumber>`) *➜* nNumber**         
-returns the numeric value of `<cNumber>`. If <cNumber> does not represent a number, the return value is `0` zero.
+converts a string that represents a number to a numeric value.   
+The function evaluates one-by-one all the numeric digits (including first decimal point and following decimal digits) up to the end of string. If a non-numeric character or a *second* decimal point is encountered, process stops and the number already formed (if any) is returned. Empty places (space characters) in the beginning of `<cNumber>` are ignored. <u>SET FIXED switch affects the length of decimal places.</u> If is set OFF, all decimal digits in `<cNumber>` are returned. If SET FIXED is ON, the number of decimal places is that that specified by SET DECIMALS. In this case, if DECIMALS set are less than the decimal digits of the number, number is rounded down or up, as usual (digits between zero and four are rounded down, and digits between five and nine are rounded up).   
+If `<cNumber>` does not represent a number or the first character is not a number, the return value is `0` zero.
 
 * **ValType(`<exp>`) *➜* cType**      
-returns the type of `<exp>`.         
-supported types: A=array, B=codeblock, C=character string, D=date, T=timestamp, H=hash, L=logical, M=memo, N=numeric,  U=undefined or NIL, O=object, P=pointer to function, procedure or method, S=symbolic name.
+returns the value type of the `<exp>` (as a constant (litteral) character).         
+Value types supported by Harbour :    
+
+   Value|Type
+   ---|---
+   Character string|`"C"`
+   Numeric|`"N"`
+   Date|`"D"`
+   Boolean (logical)|`"L"`
+   Memo field|`"M"`
+   Array|`"A"`
+   Code-Block|`"B"`
+   Object|`"O"`
+   Undefined (NIL)|`"U"`
+   Hash table (*)|`"H"`
+   TimeStamp (*)|`"T"`
+   Pointer to function, procedure or method (*)|`"P"`
+   Symbolic name (*)|`"S"`
+   *Types marked with (\*) are Harbour extensions.*
 
 * **Version() *➜* cVersion**       
 returns the Harbour version. See [`hb_Version()`](../wiki/hb_V) for more options.
