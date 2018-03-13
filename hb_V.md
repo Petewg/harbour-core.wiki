@@ -2,7 +2,7 @@
 
 
 * **hb_Val( `<cStr> [, <nLen>` ] ) *➜* nVal**        
-similar to Val() but set length for numeric result to passed string length or `<nLen>` parameter if is large enough. 
+similar to [Val()](./V/) (refer for more) but sets the length for numeric result equal to passed string length or to `<nLen>` parameter if it'is large enough to hold the resulted number. 
 
 * **hb_ValToExp( `<xVal>` ) *➜* cExp**       
 converts a value of any type (including complex types) into a string for serialization. The returned string `cExp` can be evaluated (f.e. with the macro operator &) to obtain the original value.
