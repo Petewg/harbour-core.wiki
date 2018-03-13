@@ -69,9 +69,14 @@ attempts to remove (delete) file `<cFileName>` from disk.
 returns zero `0` on success, `-1` on failure. See also: [hb_FileDelete()](./hb_F/#filedelete)
 
 * <a name="vfExist"></a>**hb_vfExists( `<cFileName> [, @<cDestFileName>]` ) *➜* lExists**       
-checks if `<cFileName>` exists. Wildcards are NOT supported, recognizes hidden and/or system files. If `<cFileName>` does not include a path, then it searches (with this order):    
-**1st)** into current directory, **2nd)** into directory set by `SET DEFAULT` setting, **3rd)** into directories listed in the `SET PATH` *Harbour* setting (not to be confused with `PATH` envar).   
-See also: [hb_FileExists()](./hb_F/#fileexist)
+checks if `<cFileName>` exists.   
+Wildcards are NOT supported but function recognizes hidden and/or system files.   
+If `<cFileName>` does not include a path, then tries to locate the file by searching (with this order):    
+   - into current directory   
+   - into directory set by `SET DEFAULT` setting, 
+   - into directories listed in the `SET PATH` *Harbour* setting (not to be confused with `PATH` envar).   
+
+   See also: [hb_FileExists()](./hb_F/#fileexist)
 
 * **hb_vfFlush( `<pHandle>, [<lDirtyOnly>]` ) *➜* NIL**       
 
