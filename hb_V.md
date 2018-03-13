@@ -11,7 +11,11 @@ converts a value of any type (including complex types) into a string for seriali
 converts a value of any type into a human readable string expression. Complex types are converted to an empty string.
 
 * **hb_Version( `[<n>]` ) *➜* xVersion**        
-retruns Harbour version info. where `<n>` can be: 2 => HB_VERSION_MAJOR (num), 3 => HB_VERSION_MINOR (num), empty => detailed version descriptor (string) (see 'hbver.ch' for more).
+retruns Harbour version info. where `<n>` might be:   
+   `2` ➜ HB_VERSION_MAJOR (num)   
+   `3` ➜ HB_VERSION_MINOR (num)   
+  `NIL (empty)` ➜ detailed version descriptor (string)    
+***Please refer to [\<hbver.ch>](https://github.com/harbour/core/blob/master/include/hbver.ch) for (a lot) more!***
 
 -------
 
