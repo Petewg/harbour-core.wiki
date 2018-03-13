@@ -36,7 +36,9 @@ returns `.T.` on success, `.F.` on failure. Using invalid `<pHandle>` an RTE occ
 * **hb_vfCommit( `<pHandle>` ) *➜* NIL**          
 permanently writes any pending data (memory buffers) of `<pHandle>` file to disk.
 
-* **hb_vfConfig( `<pHandle>, <nSet>, [ <nParam> ]` ) *➜* xResult**     
+* **hb_vfConfig( `<pHandle>, <nSet>, [ <nParam> ]` ) *➜* xResult**   
+"...is general function which can be used by redirector authors to make some special operations which are specific to given device."   
+-- for details, please contact the [**author**](https://github.com/druzus) of this comment! :-)  
 
 * **hb_vfCopyFile( `<cFileSrc>, <cFileDst>` ) *➜* nResult**        
 returns `0` on success, nFError on failure.    
