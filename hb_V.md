@@ -20,6 +20,7 @@ retruns Harbour version info. where `<n>` might be:
 -------
 
 #### [Harbour FILE IO functions](https://github.com/harbour/core/blob/master/src/rtl/vfile.c) 
+  <sup>-according to this [opinion](https://groups.google.com/d/msg/harbour-users/lsRaB6cXC2Y/bcyL6uNzAQAJ) `vf` prefix stands for `virtual file` (though not explicitly stated by FILE IO author himself)-</sup>
 * **hb_vfAttrGet( `<cFileName>, [@<nAttr>]` ) *➜* lOk**  
 retrieves the file attributes of `<cFileName>` and store them into `<nAttr>` variable that must be passed by reference.   
 This `<nAttr>` value is a bitwise combination of all file attribute flags that have been set for the file.
