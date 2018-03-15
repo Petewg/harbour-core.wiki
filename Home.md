@@ -1,8 +1,8 @@
 # ![id0](https://harbour.github.io/art/harbour-button.png) **Harbour Functions Dictionary**<img src="https://harbour.github.io/images/harbour.svg" alt="Harbour logo" width="64" height="48">
 
 This is an ***alphabetical***<sup>[1]</sup> list of [**Harbour**](https://github.com/harbour) [functions](http://foldoc.org/functions), along with a *brief* syntax description,   
-created for the sole purpose to be used as a kind of **quick reference**. 
-In case you find this 'Wiki' useful then click next to ... <sub>[<img src="https://img.shields.io/badge/Say%20Thanks-!-1EAEDB.svg" alt="say thanks" title="say 'thanks' to creator of this wiki" width="74" height="16" />](https://saythanks.io/to/Petewg)</sub> .    
+created for the sole purpose to be used as a kind of **quick reference**.    
+If you find this 'Wiki' useful then click next to ... <sub>[<img src="https://img.shields.io/badge/Say%20Thanks-!-1EAEDB.svg" alt="say thanks" title="say 'thanks' to creator of this wiki" width="74" height="16" />](https://saythanks.io/to/Petewg)</sub> .    
 
 \_____________________________________   
 <sup>[1]</sup>*see also: **[[Functions by Category]]***
