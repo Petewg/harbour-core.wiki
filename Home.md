@@ -11,8 +11,8 @@ If you find this 'Wiki' useful... <sub>[<img src="https://img.shields.io/badge/S
 ### **Harbour specific core functions**
  <table>
   <tr>
-    <td>[[hb_A]]...</td>
-    <td>[[hb_B]]...</td>
+    <td>[[hb_A]]</td>
+    <td>[[hb_B]]</td>
     <td>[[hb_C]]</td>
     <td>[[hb_D]]</td>
     <td>[[hb_E]]</td>
