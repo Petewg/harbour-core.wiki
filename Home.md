@@ -73,23 +73,23 @@ If you find this 'Wiki' useful... <sub>[<img src="https://img.shields.io/badge/S
 ### **Harbour contrib libraries etc.**
 <table>
   <tr>
-    <td>[[HBWIN]] (Windows API) 🇼 </td>
+    <td>[[HBWIN]] (Windows API)</td>
     <td>[[Compress]] 🗜️ </td>
-    <td>[[Harbour Socket API]] 😕</td>
+    <td>[[Harbour Socket API]]</td>
   </tr>
   <tr>
-    <td>[[Serial Communication API]] 🚂</td>
-    <td>[[Harbour INET API]] 🕸  </td>
+    <td>[[Serial Communication API]]</td>
+    <td>[[Harbour INET API]]</td>
     <td> [[hbHPDF Library]] (pdf creation) </td>
   </tr>
   <tr>
-    <td>[[MultiThreading]] 🤹🏽</td>
-    <td>[[Statements]] 🤔 </td>
-    <td> [[Symbols]] 🤓 </td> 
+    <td>[[MultiThreading]]</td>
+    <td>[[Statements]]</td>
+    <td> [[Symbols]]</td> 
   </tr>
   <tr>
-    <td> [[Regular Expressions]] 🤖 </td>
-    <td> Misc, tips, [[et-cetera]]. 🕵️</td>
+    <td> [[Regular Expressions]]</td>
+    <td> Misc, tips, [[et-cetera]].</td>
     <td> [[Make tools]] (hbmk2 & IDEs) 🛠 </td>
   </tr>
 </table>
