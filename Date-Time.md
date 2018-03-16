@@ -131,4 +131,10 @@ falls into a [**leap year**](https://en.wikipedia.org/wiki/Leap_year):
    If `<dDate>` is not given, function returns .F.\
    Library is **hbmisc**
 
+See also:
+* [**hbct**](https://harbour.github.io/doc/hbct.html#hbct) date/time functions
+* [**hbmisc**](https://harbour.github.io/doc/hbmisc.html#hbmisc) date/time functions
+* [**hbnf**](https://harbour.github.io/doc/#hbnf) date/time functions
+
+
 :back: [[Functions-by-category]]
