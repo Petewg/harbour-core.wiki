@@ -109,9 +109,25 @@ rest (decimal remainder) of the conversion. The `hb_TToMSec()` function returns 
 * **hb_UTCOffset( `[<tLocalTime>]` ) *➜* nSeconds**         
 returns the UTC offset as a signed number of seconds.
 
-* **hb_Week( `<dDate>, [@<nYear>], [@<nDayOfWeek>]` ) -> nWeek**   
+* **hb_Week( `<dDate>, [@<nYear>], [@<nDayOfWeek>]` ) *➜* nWeek**   
 Returns the week number of year for the given `<dDate>` (the returned value is [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) compliant).   
 Can also grab the year and week day number into `<nYear>` and/or `<nDayOfWeek>` optional parameters if they are passed by reference.    
 *<u>Note:</u> new function available after [2017-02-08 19:36 UTC+0100 commit by Przemyslaw Czerpak](https://github.com/harbour/core/commit/459cd1a2c5a0820e094b3d1fd773405801d46f25)*
+
+------
+
+#### Date/time functions found n contrib libs
+
+* Leap year checking:   
+we have two functions (in two different libraries!), that check if a given date falls into a leap year:
+   - **IsLeap(`[<dDate>]`) *➜* .T.|.F.**   
+    Checks if the given `<dDate>` is a leap year date.\
+    If `<dDate>` is not given, it defaults to current date.\
+    Library is **hbct** (aka, cl*pper tools)
+
+   - **IsLeapYear(`<dDate>`) *➜* .T.|.F.**\
+   Checks if given `<dDate>` is a leap year date.\
+   If `<dDate>` is not given, function returns .F.\
+   Library is **hbmisc**
 
 :back: [[Functions-by-category]]
