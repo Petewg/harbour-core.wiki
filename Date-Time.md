@@ -119,7 +119,8 @@ Can also grab the year and week day number into `<nYear>` and/or `<nDayOfWeek>` 
 ### Date/time functions found in contrib libraries
 
 * Leap year checking:   
-we have two functions (in two different libraries!), that check if a given date falls into a leap year:
+we have two functions (in two different libraries!), that check if a given date\
+falls into a [**leap year**](https://en.wikipedia.org/wiki/Leap_year):
    - **IsLeap(`[<dDate>]`) *➜* .T.|.F.**   
     Checks if the given `<dDate>` is a leap year date.\
     If `<dDate>` is not given, it defaults to current date.\
