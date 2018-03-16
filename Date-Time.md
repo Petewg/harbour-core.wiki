@@ -116,7 +116,7 @@ Can also grab the year and week day number into `<nYear>` and/or `<nDayOfWeek>` 
 
 ------
 
-#### Date/time functions found n contrib libs
+### Date/time functions found in contrib libraries
 
 * Leap year checking:   
 we have two functions (in two different libraries!), that check if a given date falls into a leap year:
