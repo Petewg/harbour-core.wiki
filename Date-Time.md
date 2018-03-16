@@ -133,8 +133,8 @@ falls into a [**leap year**](https://en.wikipedia.org/wiki/Leap_year):
 
 See also:
 * [**hbct**](https://harbour.github.io/doc/hbct.html#hbct) date/time functions
-* [**hbmisc**](https://harbour.github.io/doc/hbmisc.html#hbmisc) date/time functions
-* [**hbnf**](https://harbour.github.io/doc/#hbnf) date/time functions
+* [**hbmisc**](https://harbour.github.io/doc/hbmisc.html#adays) date/time functions
+* [**hbnf**]https://harbour.github.io/doc/hbnf.html#ft_acctadj) date/time functions
 
 
 :back: [[Functions-by-category]]
