@@ -21,7 +21,8 @@ It helps replacing Asc() calls in Unicode apps where it's used to convert charac
 * **hb_keyExt()**         
 
 * **hb_keyIns(`<xValue>`)**        
-works like hb_KeyPut() but numeric key values puts at the beginning of keyboard buffer. It does not clear keyboard buffer contents.
+works like *hb_KeyPut()* (see below) but numeric key values are placed at the beginning of keyboard buffer.\
+It does not clear keyboard buffer contents.
 
 * **hb_keyLast() *➜* nCode**        
 returns `nCode` of last key pressed. similar to LastKey()
