@@ -13,7 +13,7 @@ Returns `.T.` on success or `.F.` on failure.
 
 * **hb_MLEval(`<cString>, <bCode>, [<nLineLength>], [<nTabSize>], [<lWrap>], [<nPos>], [@<nRow>], [@<nCol>]`) *➜* nLines**      
 enumerates (returns) the number of lines in `<cString>` following text format rules used by Cl\*pper MemoEdit() **(unlike of Cl\*pper memo lines functions).**\
-For each processed line `<bCode>` is evaluated with 2 parameters: `|<cLine>|` and `<|lSoftCR>|`. It recognizes and accepts any `EOL`s just like `hb_ATokens( <cText>, .T. )` and strips or converts soft `CR`s depending on word wrap mode.      
+For each line being processed, the `<bCode>` code-block is evaluated with 2 parameters: `|<cLine>, <lSoftCR>|`. It recognizes and accepts any `EOL` (end of lines) just like `hb_ATokens( <cText>, .T. )` and strip out or converts `CR` (soft carriage returns) depending on `<lWrap>` word wrap mode.      
 Default values for optional parameters: nLineLength ➜ 79, nTabSize ➜ 4, lWrap ➜ .T.
 
 * **hb_MSecToT(` <nMilliseconds> `) *➜* tTime**       
