@@ -39,7 +39,7 @@ permanently writes any pending data (memory buffers) of `<pHandle>` file to disk
 
 * **hb_vfConfig( `<pHandle>, <nSet>, [ <nParam> ]` ) *➜* xResult**   
 "...is general function which can be used by redirector authors to make some special operations which are specific to given device."   
--- for details, please contact the [**author**](https://github.com/druzus) of this comment! :-)  
+-- for details, please contact the [**author**](https://github.com/druzus) of this comment (Przemek), who happens to be the creator of the function! :-)  
 
 * **hb_vfCopyFile( `<cFileSrc>, <cFileDst>` ) *➜* nResult**        
 returns `0` on success, nFError on failure.    
