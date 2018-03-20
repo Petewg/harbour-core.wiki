@@ -139,7 +139,7 @@ In any case (and regardless of `<lNoOverwrite>`), if the destination file alread
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) *➜* hWnd**    
  returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
    - <u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (`valtype == P`).   
-Use [win_P2N()](./HBWIN/#win_P2N) , **if it's needed, (as it is the case in [MiniGUI library](http://hmgextended.com/home.html), for example,)** to convert it to a usable numeric handler (and win_N2P() to convert back to pointer).   
+Use [win_P2N()](./HBWIN/#win_P2N) , **if it's needed, (as it is the case in [MiniGUI library](http://hmgextended.com/home.html), for example,)** to convert it to a usable numeric handler (and **win_N2P()** to convert back a numeric handler to a pointer).   
 *This remark applies for all functions of the HBWIN library that return a **handle**.*
 
 
