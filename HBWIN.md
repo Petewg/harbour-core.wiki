@@ -36,13 +36,13 @@ Returns same value(s) as the above *win_GetOpenFileName()* function.
 
 * **win_N2P(`<nNum>`) *➜* pPointer**    
 converts an unsigned numeric value to a value of type pointer.   
-❗️❗️<u>**REMARK:**</u> After [this commit](https://github.com/vszakats/harbour-core/commit/74c3092beb984f4d5d0499fa7a4fd6fc591d16d1), this function has been removed from **hb 3.4**   
-Users of hb 3.4 fork, might want to refer to [this](https://github.com/vszakats/harbour-core/commit/47d4405e4d1087d641fbd4e366fc3d45e65def63) and [this](https://github.com/vszakats/harbour-core/blob/0dd55d8cd76774060ca811a6f7daadec29353262/contrib/hbwin/win_misc.c#L221-L229) for a workaround.
+:exclamation:<u>**REMARK:**</u> After [this commit](https://github.com/vszakats/harbour-core/commit/74c3092beb984f4d5d0499fa7a4fd6fc591d16d1), this function, as well as **win_P2N()**, have been both removed from **hb 3.4**   
+Users of **hb 3.4 fork**, might need to take a look at [this](https://github.com/vszakats/harbour-core/commit/47d4405e4d1087d641fbd4e366fc3d45e65def63) and [this](https://github.com/vszakats/harbour-core/blob/0dd55d8cd76774060ca811a6f7daadec29353262/contrib/hbwin/win_misc.c#L221-L229) note, for a potential workaround.
 
 
 * <a name="win_P2N"></a> **win_P2N(`<pPointer>`) *➜* nNum**      
 converts a value of type pointer to unsigned numeric value.   
-❗️❗️ **NOTE:** removed from hb 3.4 (see above remark).
+:exclamation: <u>**REMARK:**</u> removed from hb 3.4 (see above remark).
 
 * **win_osIsVistaOrUpper() *➜* .T. | .F.**   
    check if windows version is **Vista** or a later (higher) version.
@@ -138,7 +138,7 @@ In any case (and regardless of `<lNoOverwrite>`), if the destination file alread
 
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) *➜* hWnd**    
  returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
-   - <u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (`valtype == P`).   
+:exclamation: <u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (`valtype == P`).   
 Use [win_P2N()](./HBWIN/#win_P2N) , **if it's needed, (as it is the case in [MiniGUI library](http://hmgextended.com/home.html), for example,)** to convert it to a usable numeric handler (and **win_N2P()** to convert back a numeric handler to a pointer).   
 *This remark applies for all functions of the HBWIN library that return a **handle**.*
 
