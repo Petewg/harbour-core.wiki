@@ -1,4 +1,4 @@
-:back: **[[Home]]**   
+ :back:**[[Home]]**    
 
 * **win_bitmapIsSupported(`<hDC>, <cBMPbuffer>`) *➜* nRetval**    
     returns `0` if supported, `< 0` otherwise.
