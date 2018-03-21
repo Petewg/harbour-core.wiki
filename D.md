@@ -183,7 +183,7 @@ returns an array of subarrays with filenames matching to `<cDirSpec>` filter.
 Each subarray has the structure: `{cF_NAME, nF_SIZE, dF_DATE, cF_TIME, cF_ATTR}`.   
 Wildcards are allowed in `<cDirSpec>`, e.g: `"*.txt"` or `"*.tx?"`.   
 If `<cDirSpec>` is omitted, the default value is `"*.*"` (all files).   
-See also: [hb_Directory()](./hb_D/#directory)
+See also: [hb_Directory()](./hb_D/#hb_Directory)
 
 * **DirRemove(`<cDirName>`) *➜* nSuccess**         
 removes a specified directory. Returns `0` if successful or `-1` if there is an argument error. Otherwise, the `DOS error` code. Note that you must have sufficient rights to delete a directory. A directory must be empty in order to be deleted.
