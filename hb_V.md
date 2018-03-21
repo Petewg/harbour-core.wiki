@@ -68,7 +68,7 @@ Other `<nInfoType>` specifiers are `HB_DISK_FREE`, `HB_DISK_USED`and `HB_DISK_TO
 
 * **hb_vfEof( `<pHandle>` ) *➜* lEOF**        
 returns `.T.` if the seeking pointer has reached the end of file (`EOF`), otherwise `.F.`   
-`<pHandle>` (required argument) is the handle of an opened file and if is missing (i.e. not passed) or is not numeric, then (*unlike hb_FEof()*) an `RTE` occurs.
+`<pHandle>` (required argument) is the handle of an opened file and if is missing (i.e. not passed) or is not numeric, then (*unlike hb_FEof()*) an `RTE` (runtime error) occurs.
 
 * <a name="vfErase"></a>**hb_vfErase( `<cFileName>` ) *➜* nResult**      
 attempts to remove (delete) file `<cFileName>` from disk.   
