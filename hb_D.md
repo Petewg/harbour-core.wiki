@@ -62,7 +62,7 @@ attempts to create `<cDir>`. returns `0` on success, or a `nFError` code on fail
 * **hb_DirDelete(`<cDir>`) *➜* nSuccess**         
 attempt to delete `<cDir>`. returns `0` on success, or a `nFError` code on failure.
 
-* <a ref "name=hb_Directory"</a>**hb_Directory(`<cDirSpec>, [<cAttributes>]`) *➜* aDirectory**      
+* <a name="hb_Directory"></a>**hb_Directory(`<cDirSpec>, [<cAttributes>]`) *➜* aDirectory**      
 Returns an array of files matching the `<cDirspec>` and `<cAttributes>` (if any) filters. The structure of array is identical to that of *'Directory()'* except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in *'Directory()'* it is a date (`D`).
 
 * **hb_DirExists(`<cDir>`) *➜* lExists**          
