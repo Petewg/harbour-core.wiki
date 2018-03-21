@@ -61,7 +61,10 @@ See also: [hb_DirCreate()](./hb_D/#dircreate)
 * **hb_vfDirRemove( `<cDirName>` ) *➜* nSuccess**        
 attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1` value is returned and FError() will return exact OS error code. (e.g. If `<cDirName>` is not empty hb_vfDirRemove() will fail with `-1` and FError() shall  return `145`.)
 
-* **hb_vfDirSpace( `<cDirName>, [<nInfoType>]` ) *➜* nFreeSpace**       
+* **hb_vfDirSpace( `<cDirName>, [<nInfoType>]` ) *➜* nFreeSpace**    
+Returns space info for the given `<cDirName>`.\
+If no `<nInfoType>` supplied it defaults to `HB_DISK_AVAIL` (i.e. returns available free space).\
+Other `<nInfoType>` specifiers are `HB_DISK_FREE`, `HB_DISK_USED`and `HB_DISK_TOTAL`.      
 
 * **hb_vfEof( `<pHandle>` ) *➜* lEOF**        
 returns `.T.` if the seeking pointer has reached the end of file (`EOF`), otherwise `.F.`   
