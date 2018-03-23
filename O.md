@@ -1,26 +1,31 @@
 Back to [[Home]]    
-* **OrdCondSet( `[<cForCondition>], [<bForCondition>], [<lAllRecords>], [<bWhileCondition>], [<bEval>], [<nInterval>], [<nStart>], [<nNext>], [<nRecord>], [<lRest>], [<lDescend>], [<reserved>], [<lAdditive>], [<lCurrent>], [<lCustom>], [<lNoOptimize>], [<cWhileCondition>], [<lTemporary>], [<lUseFilter>], [<lExclusive>]`) *➜* lSucces**     
+* **ordCondSet( `[<cForCondition>], [<bForCondition>], [<lAllRecords>], [<bWhileCondition>], [<bEval>], [<nInterval>], [<nStart>], [<nNext>], [<nRecord>], [<lRest>], [<lDescend>], [<reserved>], [<lAdditive>], [<lCurrent>], [<lCustom>], [<lNoOptimize>], [<cWhileCondition>], [<lTemporary>], [<lUseFilter>], [<lExclusive>]`) *➜* lSucces**     
 set the condition and scope for an order and returns true on success, false on error. 
 
-* **OrdCount(`[<cOrderBagName>]`) *➜* nOpenIndexes**   
+* **ordCount(`[<cOrderBagName>]`) *➜* nOpenIndexes**   
 Returns the number of indexes that are open in a work area.   
 *NOTE: This function is a new Harbour function implemented in the
          original CA-Cl\*pper namespace. This should have been
          marked as HB_EXTENSION, but it's not.*
 
-* **OrdCreate(`<cIndexFile>,[<cIndexName>],<cIndexExpr>,<bIndexExpr>,[<lUnique>]` ) *➜* NIL**     
+* **ordCreate(`<cIndexFile>,[<cIndexName>],<cIndexExpr>,<bIndexExpr>,[<lUnique>]` ) *➜* NIL**     
 creates an index for the database open in the current work area.
 
-* **OrdKey( `<cOrderName>|<nOrder> [, <cOrderBagName>]` ) *➜* cIndexKey**     
+* **ordKey( `<cOrderName>|<nOrder> [, <cOrderBagName>]` ) *➜* cIndexKey**     
 returns the key expression of an order.      
 `<cOrderName>` is the name of the order or alternatively `<nOrder>` is the position in the order list.      
 `<cOrderBagName>` is the name of index file in the disk that contains one or more orders. Is required only when multiple index files are opened and contain indexes with the same `<cOrderName>`.      
 
-* **ordKeyAdd(`[cOrderName|nOrder] [, cOrderBagName], <xKeyVal>`) *➜* lOk**     
-(!documentation needed!)
+* **ordKeyAdd(`[<cOrder>|<nPosition>],[<cIndexFile>],[<expKeyValue>]`) *➜* lOk**     
+adds keys to a custom built order which is an order that is
+     not automatically maintained by the DBFCDX driver.  You can determine if
+     an order is custom built using DBORDERINFO(DBOI_CUSTOM, ...).  When you
+     create such an order, it is initially empty.  You must then manually add
+     and delete keys using ORDKEYADD() and ORDKEYDEL().
 
-* **ordKeyDel(`[cOrderName|nOrder] [, cOrderBagName], <xKeyVal>`) *➜* lOk**     
-(!documentation needed!)
+* **ordKeyDel(`[<cOrder>|<nPosition>],[<cIndexFile>],[<expKeyValue>]`) *➜* lOk**     
+deletes a key from a custom built order which is an order
+     that is not automatically maintained by the DBFCDX driver.
 
 * **ordKeyCount(`[cOrderName] [, cOrderBagName]`) *➜* TotalKeys**     
 returns total number of order keys.
@@ -28,32 +33,31 @@ returns total number of order keys.
 * **ordKeyGoto(`<nOrderKeyPos>`) *➜* lOk**       
 moves order key-pointer to a new order position.
 
-* **OrdKeyNo(`[cOrderName] [, cOrderBagName]`) *➜* nOrderKeyPos**     
+* **ordKeyNo(`[cOrderName] [, cOrderBagName]`) *➜* nOrderKeyPos**     
 returns the current key number (positional).      
 
 * **ordKeyRelPos( [nNewPos] ) *➜* nOldPos**      
 returns relative position in index file (in a range from 0.0 to 1.0).
 
-
-* **OrdListAdd(`<cOrderBagName>,[<cOrderName>]`) *➜* NIL**       
+* **ordListAdd(`<cOrderBagName>,[<cOrderName>]`) *➜* NIL**       
 opens an index file in a used work area and adds all contained indexes to the list of open indexes. Does not affect the controlling index, unless it is the first opening index file in the work area.
 
-* **OrdListClear() *➜* NIL**      
+* **ordListClear() *➜* NIL**      
 closes all indexes opened in a work area.
 
-* **OrdName( `[<nOrder>] [,<cIndexFile>]` ) *➜* cIndexName**       
+* **ordName( `[<nOrder>] [,<cIndexFile>]` ) *➜* cIndexName**       
 returns the name of the specified order in the current order list or the specified order bag if opened in the current order list.
 
-* **OrdNumber( `[<cOrderName>] [, <cOrderBagName>]` ) *➜* nOrder**      
+* **ordNumber( `[<cOrderName>] [, <cOrderBagName>]` ) *➜* nOrder**      
 returns an integer that represents the position of the specified order in the order list.
 
-* **OrdSetFocus(`[<cOrderName>|<nOrder>] [,<cOrderBagName>]`)*➜* cPrevOrderNameInFocus**      
+* **ordSetFocus(`[<cOrderName>|<nOrder>] [,<cOrderBagName>]`)*➜* cPrevOrderNameInFocus**      
 selects an index opened in a work area as the `controlling` index. 
 
-* **OrdSetRelation(`<nArea>|<cAlias>, <bKey>, [<cKey>]`) *➜* NIL**       
+* **ordSetRelation(`<nArea>|<cAlias>, <bKey>, [<cKey>]`) *➜* NIL**       
 creates a relation between the current work area (parent) and a secondary work area (Child) specified with `<nArea>` or `<cAlias>`. 
 
-* **OrdWildSeek( `<cWildCardString>, [<lCurrentRec>], [<lBackwards>]` ) *➜* lFound**       
+* **ordWildSeek( `<cWildCardString>, [<lCurrentRec>], [<lBackwards>]` ) *➜* lFound**       
 returns .T. if a record matching `<cWildCardString>` found in the controlling index, or .F. otherwise.
 
 * **OS() *➜* cOSName**       
