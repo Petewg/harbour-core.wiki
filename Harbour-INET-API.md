@@ -75,10 +75,10 @@ Returns the socket send buffer size or `-1` if the socket is closed or an error 
 `<socket>` a socket previously created  / opened.   
 Returns the socket receive buffer size or `-1` if the socket is closed or an error occurs.
 
-* **hb_inetIFInfo( `[<lNoAliases>] [, <nAddrFamily>]` ) **➜** `<aInfo>`**  
+* **hb_inetIFInfo( `[<lNoAliases>] [, <nAddrFamily>]` ) **➜** aInfo**  
 `<lNoAliases>` is `.F.` by default so aliases are included.   
 `<nAddrFamily>` is HB_SOCKET_AF_INET by default.   
-Returned value `<aInfo>` is an array in which each item is a sub-array with the following fields:   
+Returned value **`aInfo`** is an array in which each item is a sub-array with the following fields:   
    
    Defined constant [(hbsocket.ch)](https://github.com/harbour/core/blob/master/include/hbsocket.ch)|Value|Returned value         
    -----------------------------|:---:|---------------------
