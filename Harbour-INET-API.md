@@ -78,10 +78,10 @@ Returns the socket receive buffer size or `-1` if the socket is closed or an err
 * **hb_inetIFInfo( `[<lNoAliases>] [, <nAddrFamily>]` ) **➜** `<aInfo>`**  
 `<lNoAliases>` is .F. by default so aliases are included   
 `<nAddrFamily>` is HB_SOCKET_AF_INET by default   
-`<aInfo>` is an array in which each entry is also array with the following fields:   
+Returned value `<aInfo>` is an array in which each item is a sub-array with the following fields:   
    
-   Defined constant (hbsocket.ch) | # | Returned value         
-   -----------------------------|---|---------------------
+   Defined constant [(hbsocket.ch)](https://github.com/harbour/core/blob/master/include/hbsocket.ch)|Value|Returned value         
+   -----------------------------|:---:|---------------------
    HB_SOCKET_IFINFO_FAMILY   | 1 |   address family   
    HB_SOCKET_IFINFO_NAME     | 2 |   interface name   
    HB_SOCKET_IFINFO_FLAGS    | 3 |   flags HB_SOCKET_IFF_*   
