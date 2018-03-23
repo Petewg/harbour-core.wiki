@@ -80,7 +80,7 @@ Returns the socket receive buffer size or `-1` if the socket is closed or an err
 `<nAddrFamily>` is HB_SOCKET_AF_INET by default.   
 Returned value **`aInfo`** is an array in which each item is a sub-array with the following fields:   
    
-   Defined constant [(hbsocket.ch)](https://github.com/harbour/core/blob/master/include/hbsocket.ch)|Value|Returned value         
+   Defined constant [(hbsocket.ch)](https://github.com/harbour/core/blob/master/include/hbsocket.ch)|#|Returned value         
    -----------------------------|:---:|---------------------
    HB_SOCKET_IFINFO_FAMILY   | 1 |   address family   
    HB_SOCKET_IFINFO_NAME     | 2 |   interface name   
