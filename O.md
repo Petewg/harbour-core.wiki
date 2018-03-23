@@ -8,7 +8,7 @@ Returns the number of indexes that are open in a work area.
          original CA-Cl\*pper namespace. This should have been
          marked as HB_EXTENSION, but it's not.*
 
-* **OrdCreate( `<cIndexFile>, [<cIndexName>], <cIndexExpr>, <bIndexExpr>, [<lUnique>]` ) *➜* NIL**     
+* **OrdCreate(`<cIndexFile>,[<cIndexName>],<cIndexExpr>,<bIndexExpr>,[<lUnique>]` ) *➜* NIL**     
 creates an index for the database open in the current work area.
 
 * **OrdKey( `<cOrderName>|<nOrder> [, <cOrderBagName>]` ) *➜* cIndexKey**     
