@@ -3,8 +3,8 @@
 
 ### Harbour Socket API
 
-(TODO: Add brief descriptions; - *very few (read: nothing) existing data have been found so far, although there are some info, scattered inside Changelog, that might be gleaned!* - (**help is needed...**)
-
+###### *TODO: Add brief descriptions; very few (almost nothing) existing data have been found so far, although there are some info, scattered inside Changelog, that might be gleaned!*     **(Help is needed...)**
+---
 * **hb_socketGetError() *➜* nSocketError**     
 
 * **hb_socketGetOSError() *➜* nOSError**     
