@@ -2,6 +2,12 @@ Back to [[Home]]
 * **OrdCondSet( `[<cForCondition>], [<bForCondition>], [<lAllRecords>], [<bWhileCondition>], [<bEval>], [<nInterval>], [<nStart>], [<nNext>], [<nRecord>], [<lRest>], [<lDescend>], [<reserved>], [<lAdditive>], [<lCurrent>], [<lCustom>], [<lNoOptimize>], [<cWhileCondition>], [<lTemporary>], [<lUseFilter>], [<lExclusive>]`) *➜* lSucces**     
 set the condition and scope for an order and returns true on success, false on error. 
 
+* **OrdCount(`[<cOrderBagName>]`) *➜* nOpenIndexes**   
+Returns the number of indexes that are open in a work area.   
+*NOTE: This function is a new Harbour function implemented in the
+         original CA-Cl\*pper namespace. This should have been
+         marked as HB_EXTENSION, but it's not.*
+
 * **OrdCreate( `<cIndexFile>, [<cIndexName>], <cIndexExpr>, <bIndexExpr>, [<lUnique>]` ) *➜* NIL**     
 creates an index for the database open in the current work area.
 
