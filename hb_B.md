@@ -1,4 +1,4 @@
-:back: **[[Home]]**
+**:arrow_backward:[[Home]] [:arrow_forward: hb_C](./hb_C/)**    
 * **hb_base64Decode(`<cBase64Encoded>`) *➜* cDecoded**       
 decodes and returns a BASE64 encoded binary or string.
 
@@ -103,4 +103,4 @@ same as 'hb_ByteSwapL()' but returns a 32 bits unsigned integer.
 * **hb_ByteSwapW(`<nValue>`) *➜* nNewValue**       
 same as 'hb_ByteSwapI()' but returns a 16 bits unsigned integer. In both cases the binary representation of the returned value is exactly the same.
 
-:back: [[Home]]
+**:arrow_backward:[[Home]] [:arrow_forward: hb_C](./hb_C/)**    
