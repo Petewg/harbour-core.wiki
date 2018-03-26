@@ -44,7 +44,7 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
 
 ---
 
-#### Harbour GUIs related links
+### Harbour GUIs related links
    * *Harbour MiniGUI*
       * [HMG official](http://www.hmgforum.com/index.php)
       * [HMG extended](http://hmgextended.com/home.html)
