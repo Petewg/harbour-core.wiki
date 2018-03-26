@@ -56,8 +56,8 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
      * [Sourceforge repository](https://sourceforge.net/projects/qtcontribs/)
      * [Users-group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/qtcontribs)
 
-   * *HBUI*
-     * [Multiplatform GUI library for Harbour](https://github.com/rjopek/hbui)
+   * *HBUI*  
+     * [Multi-platform, lightweight GUI library for Harbour](https://github.com/rjopek/hbui)
  (wrapper for [libui](https://github.com/andlabs/libui))
 
    * *Marinas-GUI*
