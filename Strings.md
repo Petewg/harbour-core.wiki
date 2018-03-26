@@ -82,7 +82,7 @@ safely erases the content of a string variable, replacing every byte of it with 
 decodes a string containing `\` escape sequences.
 
 * **hb_StrFormat( `<%cFormat1...%cFormatN>, <nParam1, ..., nParamN>` ) *➜* cString**        
-returns a string with the values of the `nParam1, ..., nParamN` embedded and formatted according to `<%cFormat1...%cFormatX>` [format specifiers.](https://en.wikipedia.org/wiki/Printf_format_string)
+returns a string with the values of the `nParam1, ..., nParamN` embedded and formatted according to `<%cFormat1...%cFormatN>` [format specifiers.](https://en.wikipedia.org/wiki/Printf_format_string)
 It is like the `printf()` function in `C-language`, but stripped down to fit the Harbour data types;
 currently the format specifiers that are recognized/processed are: **`%d`, `%f`, `%x`, `%X`, `%s`** and **`%c`**.
 
