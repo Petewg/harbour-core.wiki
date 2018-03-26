@@ -96,16 +96,17 @@ currently the format specifiers that are recognized/processed are: **`%d`, `%f`,
 
    example usage: 
 
-   ````Harbour
-   ? hb_StrDecodEscape( hb_StrFormat( "- an integer:\t %d\n" + ;
-                                      "- a float:\t %3.5f\n" + ;
-                                      "- a hex:\t %x\n" + ;
-                                      "- a HEX:\t %X\n" +;
-                                      "- a string:\t %s\n" + ;
-                                      "- a character:\t %c", ;   
-                                      12345, 42.421, 65535, 65535, "Hello harbour!", 122 ) ) 
+   ```Harbour
+   ? hb_StrDecodEscape( ;
+       hb_StrFormat( "- an integer:\t %d\n" + ;
+                     "- a float:\t %3.5f\n" + ;
+                     "- a hex:\t %x\n" + ;
+                     "- a HEX:\t %X\n" +;
+                     "- a string:\t %s\n" + ;
+                     "- a character:\t %c", ;   
+                     12345, 42.421, 65535, 65535, "Hello harbour!", 122 ) ) 
 
-   ````
+   ```
 
 
 * **hb_StrIsUTF8( `<cString>` ) *➜* .T|.F.**      
