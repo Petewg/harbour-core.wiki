@@ -1,4 +1,4 @@
-:back: **[[Home]]**   
+**:arrow_backward:[[Home]] [:arrow_forward: hb_B](./hb_B/)**    
 * **hb_ACmdLine() *➜* aArray**          
 It returns array with all command line parameters. Unlike 'hb_AParams(__dbgProcLevel() - 1)', 
 hb_ACmdLine() returns all parameters also hidden ones, just like 'hb_CmdLine()' function and 'hb_argv()/hb_argc()'.
@@ -76,4 +76,4 @@ returns an array filled with all individual [tokens of a string](https://en.wiki
 
    - See also: [more tokenization functions](./hb_T/)
 
-:back: [[Home]]
+**:arrow_backward:[[Home]] [:arrow_forward: hb_B](./hb_B/)**    
