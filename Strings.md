@@ -154,8 +154,8 @@ For a complete list of code-pages supported by Harbour see [hb_cdpList()](https:
     hb_Translate() usage example:
     ```Harbour   
       REQUEST hb_codepage_elwin, hb_codepage_utf8ex  
-      cUTF8String := hb_Translate( "τα πάντα ρεί", "ELWIN", "UTF8" ) 
-     // converts given string from codepage `cp-1253` to `UTF-8`
+      LOCAL cUTF8String := hb_Translate( "τα πάντα ρεί", "ELWIN", "UTF8" ) 
+      ? cUTF8String  // prints given string converted from codepage `cp-1253` to `UTF-8`
     ```
 * **hb_UAt( `<cSubString>, <cString>, [<nFrom>], [<nTo>]` ) *➜* nAt**        
 Unicode counterpart of 'hb_At()'.
