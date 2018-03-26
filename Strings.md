@@ -107,6 +107,7 @@ currently the format specifiers that are recognized/processed are: **`%d`, `%f`,
                      12345, 42.421, 65535, 65535, "Hello harbour!", 122 ) ) 
 
    ```
+   (copy above code and paste in [Harbour Plyground](https://os.allcom.pl/harbour/) to run it).
 
 
 * **hb_StrIsUTF8( `<cString>` ) *➜* .T|.F.**      
