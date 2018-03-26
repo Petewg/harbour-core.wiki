@@ -11,7 +11,7 @@ or between `0` and `<x>` or betrween `<x>` and `<y>`, if relevant params passed.
 returns a (floating point) random number which, if no param passed, is between `0` and `1`, 
 or between `0` and `<x>` or betrween `<x>` and `<y>`.   
 
-   <u>**NOTE:**</u>
+<u>**NOTE:**</u>
    **After a quick look at sources, (and as much as I did comprehend their code), the above two functions use [ARC4 based PRNG](https://github.com/harbour/core/blob/master/src/rtl/arc4.c) (Pseudo Random Number Generator) to produce randomness, while the two below use a Harbour own algorithm (time & stack based). Now, which one of the two methods is more reliable (i.e. which one brings the most random results) remains to be proved during real-life usage.**   
 
 * **hb_Random(`[<x> [, <y>]]`) *➜* nRandomReal**      
