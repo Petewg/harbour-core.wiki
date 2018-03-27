@@ -112,7 +112,7 @@ returns the free space (in bytes) of `<cDrive>` (default: current working drive)
     See *fileio.ch* header file. See also: hb_vfDirSpace() with similar syntax.
 
 * **hb_DispBox(`<nTop>,<nLeft>,<nBottom>,<nRight>,[<cBoxChars>],[<cnColor>]`) *➜* NIL**         
-displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars>` or defaults box-chars and optionally colored with `<cColor>` which can be either a color template string or numeric color values.
+displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars>` or defaults box-chars and optionally colored with `<cnColor>` which can be either a color template string or numeric color values.
 
 * **hb_DispOutAt(`<nRow>, <nCol>, <expression> [, <cColor>]`) *➜* NIL**     
 Displays the value of `<expression>` at specific **screen** position, without altering current cursor position
