@@ -21,7 +21,8 @@ returns `nOption` selected, or `0` if `Esc` pressed, or `1` if nDelay seconds ha
 -->
 
 * **hb_AParams(`[<nUpLevel>]`) *➜* aParamList**     
-returns an array with the parameters passed to a function. `<nLevel>` lets you obtain the parameter list of the caller functions up in the call tree. *NOTE: returns current value of parameters which might have been changed by user code, so they potentially be different than original parameters passed to given function.*
+returns an array with the parameters passed to a function. `<nLevel>` lets you obtain the parameter list of the caller functions up in the call tree.\
+§ *NOTE: returns current value of parameters which might have been changed by user code, so potentially they may be different than original parameters passed to given function.*
 
 * **hb_argc() *➜* nArgs**     
 returns the number of command line arguments passed to the application, including the internal arguments;   
