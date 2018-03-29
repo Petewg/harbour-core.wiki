@@ -154,7 +154,7 @@ releases all file and record locks, in the current work area.
 * **dbUnlockAll() *➜* NIL**         
 releases all file and record locks, in all opened work areas.
 
-* **dbUseArea(`[<lNewArea>], [<cRddName>], <cDatabase>, [<cAlias>], [<lShared>], [<lReadOnly>], [cCodePage], [nConnection]`) *➜* lSuccess**         
+* <a name="dbUseArea"></a>**dbUseArea(`[<lNewArea>], [<cRddName>], <cDatabase>, [<cAlias>], [<lShared>], [<lReadOnly>], [cCodePage], [nConnection]`) *➜* lSuccess**         
 returns .T. on sucess, otherwise .F.
 
 * **DefPath() *➜* cDefaultPath**         
