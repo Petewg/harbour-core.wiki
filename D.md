@@ -155,7 +155,7 @@ releases all file and record locks, in the current work area.
 releases all file and record locks, in all opened work areas.
 
 * <a name="dbUseArea"></a>**dbUseArea(`[<lNewArea>], [<cRddName>], <cDatabase>, [<cAlias>], [<lShared>], [<lReadOnly>], [cCodePage], [nConnection]`) *➜* lSuccess**         
-This function it's equivalent, in functionality, to the standard `USE` command but quite more flexible.
+This function is same, in functionality, with the standard `USE` command but quite more efficient.
 Returns `.T.` on sucess, otherwise `.F.`
 
 * **DefPath() *➜* cDefaultPath**         
