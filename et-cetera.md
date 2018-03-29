@@ -91,16 +91,17 @@ whereas for `harbour 3.4` (Viktor's fork) it will be: `197632` or `0x030400` in 
 ⬆️ [Back to Top](#Top)   
 
 ----
-### Embed C-code into .prg file<a name="c_code"></a>
+### Embedding C-code into .prg file<a name="c_code"></a>
 As suggested by Przemek in [this](https://groups.google.com/d/msg/harbour-users/dGJ4YuG2EZc/7Dw6CsmEUOcJ) post, it is strongly recommended to **not mix PRG and C code into same .prg source file. C-code must be put in separate .c files which then are being compiled/linked by build-toolchain, as needed.**\
 
 Anyway, there are **two methods** of inserting C code in PRG files though *not officially supported*.
 
    - **Method 1.**   
-C-code must be encapsulated between a `#pragma begindump ... #pragma enddump` pair of directives.\
-Functions declaration and naming must realized with macro `HB_FUNC( <FUNCNAME> )` (important: all letters capitalized!).
-```Harbour
-   #pragma begindump
+     C-code must be encapsulated between a `#pragma begindump ... #pragma enddump` pair of directives.\
+     Functions declaration and naming must realized with macro `HB_FUNC( <FUNCNAME> )` (important: all letters capitalized!).
+
+   ```Harbour
+    #pragma begindump
 
     #include(s) (header files) ...
      static vars, etc ...
@@ -130,19 +131,21 @@ Functions declaration and naming must realized with macro `HB_FUNC( <FUNCNAME> )
       MyRecordSet = NULL;
    }
    #pragma enddump
-```
+   ```
    - **Method 2.**   
 Here, C-code can be written directly into (and mixed with) Harbour '.prg' code!\
 using the macro: **`HB_INLINE( [<params,...>] ) { C code like above }`**   
       
-```Harbour
+  ```Harbour
       LOCAL nVal
       nVal := HB_INLINE( 1, 5 ) { hb_retni( hb_parni( 1 ) <<
                                             hb_parni( 2 ) ); }
       ? nVal 
-```
-Worth to note here, that Harbour has a similar to Clipper public C API which helps porting C-code quite fast.)       
-Any passed parameters are accessed/evaluated by API according to their ordinal number of appearance (starting from 1), using `hb_par*()` functions, values can be assigned to parameters passed by reference using `hb_stor*()` functions while values can be returned using `hb_ret*()` functions.\
+  ```
+  Worth to note here, that Harbour has a similar to Clipper public C API which helps porting C-code quite fast.
+ - Any passed parameters are accessed/evaluated by API according to their ordinal number of appearance (starting from 1), using `hb_par*()` functions, 
+- values can be assigned to parameters passed by reference using `hb_stor*()` functions 
+- while values can be returned using `hb_ret*()` functions.\
 (for more, see [hbapi.h](https://github.com/harbour/core/blob/master/include/hbapi.h#L629) as well as any `hbapi*.h` into `harbour\include\` folder.)
 
 ⬆️ [Back to Top](#Top)   
