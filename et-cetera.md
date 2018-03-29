@@ -136,8 +136,8 @@ Functions declaration and naming must realized with macro `HB_FUNC( <FUNCNAME> )
    #pragma enddump
 ```
    - **Method 2.**   
-Here, C-code can be written directly into (and mixed with) Harbour '.prg' code! using the macro\
-      *HB_INLINE( [<params,...>] ) { C code like above }*   
+Here, C-code can be written directly into (and mixed with) Harbour '.prg' code!\
+using the macro: **`HB_INLINE( [<params,...>] ) { C code like above }`**   
       
 ```Harbour
       LOCAL nVal
