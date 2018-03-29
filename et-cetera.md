@@ -101,12 +101,13 @@ As Przemek wrote in [this](https://groups.google.com/d/msg/harbour-users/dGJ4YuG
 
 
    - **Method 1.**   
+C-code must be encapsulated between a `#pragma begindump ... #pragma enddump` pair of directives.\
+Functions declaration and naming must realized with macro `HB_FUNC( <FUNCNAME> )` (important: all letters capitalized!).
 ```Harbour
    #pragma begindump
-   /* #include ...
-    * static vars,
-    * etc...
-    */
+
+    #include(s) (header files) ...
+     static vars, etc ...
 
    /* C code here for _MYEXEC( cSql )  */
    HB_FUNC( _MYEXEC )
@@ -135,6 +136,7 @@ As Przemek wrote in [this](https://groups.google.com/d/msg/harbour-users/dGJ4YuG
    #pragma enddump
 ```
    - **Method 2.**   
+Here, C-code can be written directly into (and mixed with) Harbour '.prg' code! using the macro\
       *HB_INLINE( [<params,...>] ) { C code like above }*   
       
 ```Harbour
