@@ -14,7 +14,9 @@
  * [Viktor's *"Welcome to Harbour"* (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#how-to-build)    
     ▸ *although, some of the info in there, might not apply to official Harbour (3.2) version*    
   * [Harbour Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
-    ▸ *got questions? you might want to post a mesage there; chances are you get one or more good answers.* 🤓   
+    ▸ *Got questions? you might want to post a mesage there; chances are you get one or more good answers.* 🤓   
+(and here is the [old list on Mail-Archive](https://www.mail-archive.com/harbour@harbour-project.org/), possibly useful when searcing for answers...)
+
 #### See also: 
 
  * [Harbour List on GitHub (by Rafał Jopek)](https://github.com/rjopek/harbour-list)
