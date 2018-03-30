@@ -12,7 +12,23 @@ returns the system time as a numeric value in the form `sssss.ff` (range: `0.00 
 converts `<cTime>` to seconds (integer). For empty or invalid `<cTime>` returns `0`.
 
 * **Select(`[<cAlias>]`) *➜* nWorkArea**         
-returns nWorkArea occupied by given `<cAlias>`. If no `<cAlias>` is given, the currently selected work area number is returned or `1` if none selected. If a non-existent or invalid `<cAlias>` is given, returns `0` zero.
+returns the number of workarea with the given `<cAlias>`. If no `<cAlias>` specified, the currently selected work area number is returned or `1` if none selected (used). If a `<cAlias>` is given but it doesn't exist or is invalid, function returns `0` zero.\
+**NOTE:** The `Select(<cAlias>)` *function* does NOT select the `<cAlias>` workarea, (i.e., does not change current workarea), it just retrieves and return its number (if any).\
+Yet, it can be easily confused (but must not!) with `SELECT` *command*.\
+For example:
+  ```Harbour
+  USE sales SHARED NEW
+  USE customers SHARED NEW
+  ? Alias() // --> "customers"
+  // using Select() function 
+  ? Select( "sales" ) // --> 1
+  // current workarea didn't change
+  ? Alias() // --> "customers"
+  // using SELECT command to change current workarea
+  SELECT ("sales")
+  ? Alias() // --> "sales"
+  ```
+
 
 
 * **Set(`<nSpecifier>, [<expNewSetting>], [<lOpenMode>]`) *➜* lCurrentSetting**    
