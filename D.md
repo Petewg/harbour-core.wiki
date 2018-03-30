@@ -129,9 +129,9 @@ releases record lock for `<nRecno>`. If no `<nRecno>` is passed function, all ac
 
      `<lSoftSeek>` is an optional logical value that specifies whether a
      soft seek is to be performed.  This determines how the work area is
-     positioned, if the specified key value is not found, as follows:\
-     for a normal (not soft) seek, the work area is positioned to LASTREC() + 1 and EOF() returns
-     true (.T.); for a soft seek, the work area is positioned to the first
+     positioned, **if the specified key value is not found**, as follows:
+     - for a normal not soft seek (i.e., `lSoftSeek=.F.`), the work area is positioned to LASTREC() + 1 and EOF() returns true (.T.)
+     - for a soft seek (`lSoftSeek=.T.`), the work area is positioned to the first
      record whose key value is greater than the specified key value.  If no
      such record exists, the work area is positioned to LASTREC() + 1 and
      EOF() returns true (.T.). If `<lSoftSeek>` is omitted, the current global `_SET_SOFTSEEK` setting is
