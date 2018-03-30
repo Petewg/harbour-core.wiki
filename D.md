@@ -45,7 +45,9 @@ Flushes the memory buffer and performs a hard-disk write for all work areas.
 
 * **dbDelete() *➜* NIL**         
 Mark a record for deletion in a database. In network enabled applications record lock is required before invoke dbDelete()
-* **dbDrop() *➜* depreciated! use 'hb_dbDrop()' instead.
+
+* **dbDrop() *➜***    
+depreciated! use 'hb_dbDrop()' instead.
 
 * **dbEdit(`[<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<acColumns>], [<cUserFunction>], [<acColumnSayPictures> | <cColumnSayPicture>], [<acColumnHeaders>|<cColumnHeader>], [<acHeadingSeparators>|<cHeadingSeparator>], [<acColumnSeparators>|<cColumnSeparator>], [<acFootingSeparators>|<cFootingSeperator>], [<acColumnFootings>|<cColumnFooting>]`) *➜* lResult**         
 Returns `.T.` or `.F.` if no dbf is open or invalid column specified.   
@@ -130,7 +132,7 @@ releases record lock for `<nRecno>`. If no `<nRecno>` is passed function, all ac
      `<lSoftSeek>` is an optional logical value that specifies whether a
      soft seek is to be performed.  This determines how the work area is
      positioned, **if the specified key value is not found**, as follows:
-     - for a normal not soft seek (i.e., `lSoftSeek=.F.`), the work area is positioned to LASTREC() + 1 and EOF() returns true (.T.)
+     - for a normal not soft seek (i.e. when `lSoftSeek=.F.`), the work area is positioned to LASTREC() + 1 and EOF() returns true (.T.)
      - for a soft seek (`lSoftSeek=.T.`), the work area is positioned to the first
      record whose key value is greater than the specified key value.  If no
      such record exists, the work area is positioned to LASTREC() + 1 and
