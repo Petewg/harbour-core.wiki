@@ -119,9 +119,13 @@ returns the work area number of the relation specified with `<nRelation>` or zer
 releases record lock for `<nRecno>`. If no `<nRecno>` is passed function, all active record locks are released. (same as 'DbUnlock()').
 
 * **dbSeek(`<expKey>, [<lSoftSeek>], [<lFindLast>]`) *➜* lFound**  
-     `<expKey>` is a value of any type that specifies the key value (index key)
+     `<expKey>` is a value of any type that will be searched and specifies the key value (index key)
      associated with the desired record. If such a record is found, it becomes the current record and
-     the function returns true (.T.); otherwise, it returns false (.F.).
+     the function returns true (.T.); otherwise, it returns false (.F.).\
+     Searching is performed on logical records which are considered in indexed order.
+     If a filter is set, only records which meet the filter condition are considered.
+     If the work area has more than one active index, the operation uses the controlling order as set
+     by dbSetOrder() or the SET ORDER command.
 
      `<lSoftSeek>` is an optional logical value that specifies whether a
      soft seek is to be performed.  This determines how the work area is
