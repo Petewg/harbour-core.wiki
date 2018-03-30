@@ -118,11 +118,27 @@ returns the work area number of the relation specified with `<nRelation>` or zer
 * **dbRUnlock(`[<nRecno>]`) *➜* NIL**         
 releases record lock for `<nRecno>`. If no `<nRecno>` is passed function, all active record locks are released. (same as 'DbUnlock()').
 
-* **dbSeek(`<expKey>, [<lSoftSeek>], [<lFindLast>]`) *➜* lFound**         
-note: `<lFindLast>` is an optional logical value that set the current record position to the last record if successful.
+* **dbSeek(`<expKey>, [<lSoftSeek>], [<lFindLast>]`) *➜* lFound**  
+     `<expKey>` is a value of any type that specifies the key value (index key)
+     associated with the desired record. If such a record is found, it becomes the current record and
+     the function returns true (.T.); otherwise, it returns false (.F.).
+
+     `<lSoftSeek>` is an optional logical value that specifies whether a
+     soft seek is to be performed.  This determines how the work area is
+     positioned, if the specified key value is not found, as follows:\
+     for a normal (not soft) seek, the work area is positioned to LASTREC() + 1 and EOF() returns
+     true (.T.); for a soft seek, the work area is positioned to the first
+     record whose key value is greater than the specified key value.  If no
+     such record exists, the work area is positioned to LASTREC() + 1 and
+     EOF() returns true (.T.). If `<lSoftSeek>` is omitted, the current global `_SET_SOFTSEEK` setting is
+     used.
+
+     `<lLast>` is an optional logical value that can specified as true (.T.) to seek the last occurrence of
+     the specified key value.  False (.F.), the default, seeks the first
+     occurrence. Note: This parameter may not supported in all RDDs.
 
 * **dbSelectArea(`<nArea>|<cAlias>`) *➜* NIL**         
-selects `<nArea> or `<cAlias>` and set it as current work area.
+selects `<nArea>` or `<cAlias>` and set it as current work area.
 
 * **dbSetDriver(`[<cRddName>]`) *➜* cPreviousRDD**         
 retrieves and/or selects the default replaceable database driver. 
