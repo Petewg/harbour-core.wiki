@@ -35,7 +35,7 @@
 ***
 #### <u>**_Must read_**</u> documents found into Harbour repository
  * **ChangeLog.txt**    
-More than 16 years of harbour development have yielded a huge logging file (9+ MiB) of text.
+More than <s>16</s> 18 years of harbour development have yielded a huge logging file (9+ MiB) of text.
 [(try to read the on-line version in Harbour repository at GitHub)](https://raw.githubusercontent.com/harbour/core/master/ChangeLog.txt)
  * [**doc/xhb-diff.txt**](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)    
 differences between official Harbour-project and xHarbour fork (along with references to Cl*pper and other xBase dialects) with several enlightening and instructive chapters, mostly written/maintained by Przemyslaw Czerpak. 
