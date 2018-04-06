@@ -47,6 +47,8 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
 ---
 
 ### Harbour GUIs related links
+(and while engaged with gui things here is a interesting article about user interface design: https://msdn.microsoft.com/en-us/library/windows/desktop/dn742486.aspx)
+
    * *Harbour MiniGUI*
       * [HMG official](http://www.hmgforum.com/index.php)
       * [HMG extended](http://hmgextended.com/home.html)
