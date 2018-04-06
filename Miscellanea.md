@@ -165,6 +165,7 @@
  * [The Computer Jargon Dictionary](http://www.netmeg.net/)   
  * [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
  * [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
+ * [Minisign](https://github.com/jedisct1/minisign) "A dead simple tool to sign files and verify digital signatures."
 
 ---
 ###  Security matters 🛡️
