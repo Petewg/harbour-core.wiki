@@ -29,6 +29,11 @@
  * [Harbourdoc (by José Quintas)](http://www.harbourdoc.com.br/)   
  * [Harbour Language programming (by Massimo Belgrano)](http://harbourlanguage.blogspot.com/)
  * [My journey with Harbour](http://www.mozzarellaincarrozza.it/harbour/converting-a-clipper-87-application-to-harbour/) ("From Clipper 87 to Harbour running on… everything" - by Francesco Perillo)
+
+ * [Viktor's "Automated, reproducible, transparent, Windows builds for curl, nghttp2, brotli, libssh2 and OpenSSL 1.1"](https://github.com/vszakats/curl-for-win)   
+(needed to build and/or use the relevant Harbour contrib libraries).
+
+
 #### And don't miss this:
  * [**The Oasis!** (legendary Clipper repository of Phil Barnett (r.i.p.), from the old good times)](https://harbour.github.io/the-oasis/)    
 (transferred, by Viktor, into harbour's github repository!)
