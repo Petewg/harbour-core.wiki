@@ -27,8 +27,8 @@
   * [Beej's Guide to C Programming](http://beej.us/guide/bgc/output/html/multipage/index.html) (somehow lengthy/wordy, yet quite good --and amusing.)    
   * [C For Dummies Blog](http://c-for-dummies.com/blog/)
 ---
- * Q: Do women write better code?
- * A: [Probably yes!](https://github.com/WomenWhoCode/CProgrammingCurriculum) (and definitely, more cute... :grin:)
+ * Q: Do ['Women Who Code'](https://github.com/WomenWhoCode) write better code?
+ * A: [Probably yes!](https://github.com/WomenWhoCode/CProgrammingCurriculum) (and certainly, more cute... :grin:)
 ---
   * [C-language list of (free) books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (by Free Ebook Foundation.)   
   * [awesome-c](https://github.com/aleksandar-todorovic/awesome-c) ("A curated list of C good stuff.")
