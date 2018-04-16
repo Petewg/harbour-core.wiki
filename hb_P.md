@@ -27,8 +27,9 @@ attempts to execute `<cCommand>` (i.e. an external application or O/S command) a
 It's possible to merge *stdout* and *stderr* output by using for *3rd* and *4th* parameters the **same** variable, for example: `nResult := hb_processRun( cCommand,, @cOutErr, @cOutErr )`   
 see also: [hb_Run()](./hb_R/#hbrun)
 
-* **hb_processValue( `<hProcess> , [lWait]` ) *➜* nStatus**      
-[(see source-code)](https://github.com/harbour/core/blob/5a2a287752bfffefea112e55c390398568dbb8fa/src/rtl/hbprocfn.c#L96)
+* **hb_processValue( `<hProcess> , [lWait]` ) *➜* nStatus**    
+returns the status (exit code? - OS error?) of `<hProcess>` process.\
+(see [source-code](https://github.com/harbour/core/blob/5a2a287752bfffefea112e55c390398568dbb8fa/src/rtl/hbprocfn.c#L96), that might (possibly) help to get a better clue).
 
 ---
 
