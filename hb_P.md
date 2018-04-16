@@ -29,7 +29,7 @@ see also: [hb_Run()](./hb_R/#hbrun)
 
 * **hb_processValue( `<hProcess> , [lWait]` ) *➜* nStatus**    
 returns the status (exit code? - OS error?) of `<hProcess>` process.\
-(see [source-code](https://github.com/harbour/core/blob/5a2a287752bfffefea112e55c390398568dbb8fa/src/rtl/hbprocfn.c#L96), that might (possibly) help to get a better clue).
+(see [the source-code](https://github.com/harbour/core/blob/5a2a287752bfffefea112e55c390398568dbb8fa/src/rtl/hbprocfn.c#L96) of the function, that might (possibly) help to get a more accurate idea about the returned value).
 
 ---
 
