@@ -11,7 +11,7 @@
  
 
  **Tip 1:** _how to redirect hbmk2 help (syntax) to a text file for viewing with an editor_\
-         **`hbmk2 --help > hbmk2.txt`**
+         **`hbmk2 --help > hbmk2.txt`** (see also: `hbmk2 -viewhelp` switch, which creates a temporary help file.)
 
  **Tip 2:** _how to redirect build output to a log file for viewing with an editor_\
          **`hbmk2 demo > demo.log 2>&1`**
