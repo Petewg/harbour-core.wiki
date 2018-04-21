@@ -8,8 +8,15 @@
 * [Sublime text 3 package for Harbour language](https://github.com/asistex/Sublime-Text-harbour-Package) (by Carlos Britos).
 ---
 ### Harbour Make Tool \(hbmk2 3\.2\.0dev r2013\-04\-03 03:33\)  
-#### Description:  
+ 
 
+ **Tip 1:** _how to redirect hbmk2 help (syntax) to a text file for viewing with an editor_\
+         **`hbmk2 --help > hbmk2.txt`**
+
+ **Tip 2:** _how to redirect build output to a log file for viewing with an editor_\
+         **`hbmk2 demo > demo.log 2>&1`**
+
+### HBMK2 Description: 
 **hbmk2** is an *'integrated'* and *'portable'* build tool, making it possible to create various types of executable binaries \(executable, dynamic library, static library, Harbour portable binary\) out of multiple types of source files \(C, C\+\+, Objective\-C, Harbour, gettext translations, Windows resources\)\.   
 
    - 'Integrated' means that a single hbmk2 project file can control all or most aspects of the build process\.    
