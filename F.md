@@ -68,7 +68,7 @@ All characters are read including control characters except for `CHR(0)`.  The f
 If `<nBytes>` is greater than the number of bytes from the pointer position to the end of the file, the file pointer is positioned to the last byte in the file.
          
 
-* **FRename(`<cOldFile>, <cNewFile>`) *➜* nSuccess**         
+* <a name="FRename"></a>**FRename(`<cOldFile>, <cNewFile>`) *➜* nSuccess**         
 changes the name of a specified file to a new name. `<cOldFile>` is renamed only if it is located in
 the current directory or in the specified path.  Any SET DEFAULT or SET PATH are ignored.
 If the source directory is different from the target directory, the file is moved to the target directory.
