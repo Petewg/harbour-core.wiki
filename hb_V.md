@@ -135,8 +135,7 @@ The function returns a handle (pointer) to the newly opened file; if the file co
 
 * **hb_vfRename( `<cFileSrc>, <cFileDst>` ) *➜* nResult**    
 attempts to rename the given file/directory named `<cFileSrc>` to new name `<cFileDst>`.       
-returns `0` (zero) on success, non-zero on failure. Use [FError()](./F/#FError) to determine the actual error code.\
-See also: [FRename()](./F/#FRename)
+returns `0` (zero) on success, non-zero on failure. Use [FError()](./F/#FError) to determine the actual error code. See also: [FRename()](./F/#FRename)
 
 * **hb_vfSeek( `<pHandle>, <nOffset>, [ <nWhence> ]` ) *➜* nOffset**        
 
