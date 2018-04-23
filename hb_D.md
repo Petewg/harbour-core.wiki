@@ -56,7 +56,7 @@ returns the application's executable base directory (program statrtup directory)
 attempts to create (or to validate the existence of) the given `<cDir>` directory hierarchy, by recursively adding (if it doesn't already exist) a new path after creating the parent directory. f.e.: *`hb_DirBuild("sub1/sub2/sub3/")`* will create successively, "sub1" (if it doesn't exist), afterwards "sub2" under (or inside)  "sub1", afterwards "sub3" under "sub2".    
 It returns `.T.` when the directory hierarchy, either exists or was successfully created. Otherwise returns `.F.`   
 
-* **hb_DirCreate(`<cDir>`) *➜* nSuccess**     
+* <a name="hb_DirCreate"></a>**hb_DirCreate(`<cDir>`) *➜* nSuccess**     
 attempts to create `<cDir>`. returns `0` on success, or a `nFError` code on failure.
 
 * **hb_DirDelete(`<cDir>`) *➜* nSuccess**         
