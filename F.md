@@ -15,7 +15,7 @@ returns 0 on success or -1 on failure. FError() can be used to determine the nat
 `<cFile>` is the name of the file to be deleted from disk, including extension, optionally preceded by a drive and/or path specification. The function does not use either SET DEFAULT or SET PATH to locate `<cFile>`.
 **Warning!** Files must be CLOSEd before removing them with FErase().
 
-* **FError() *➜* nErrorCode**         
+* <a name="FError"></a>**FError() *➜* nErrorCode**         
 returns the DOS error from the last file operation as an integer numeric value. If there is no error, returns zero.
 
 * **FieldBlock(`<cFieldName>`) *➜* bFieldBlock**         
