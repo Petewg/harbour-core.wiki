@@ -48,14 +48,14 @@ in which case hb_vfCopyFile() will fail with -1.  (see also: `hb_FCopy()`)
 
 
 * **hb_vfDirectory( `[<cDirSpec>], [<cAttr>]` ) *➜* aDirectory**      
-returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if any) filters. The structure of array is  identical to that of Directory() except of the `F_DATE` element, which is a `timestamp` value type (T) whereas in Directory() it is a `date` (D).
+returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if any) filters. The structure of array is  identical to that of Directory() except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in Directory() it is a `date` (`D`).
 
 * **hb_vfDirExists( `<cDirName>` ) *➜* lExists**     
 checks if a directory specified by `<cDirName>` exists.    
 
 * **hb_vfDirMake( `<cDirName>` ) *➜* nSuccess**     
 attempts to create a directory with name `<cDirName>`.   
-returns `0` on success, `-1` on failure; invoke FError() to determine exact reason of failure.     
+returns `0` on success, `-1` on failure; invoke [FError()](./F/#FError) to determine exact reason of failure.     
 See also: [hb_DirCreate()](./hb_D/#dircreate)   
 
 * **hb_vfDirRemove( `<cDirName>` ) *➜* nSuccess**        
