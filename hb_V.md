@@ -30,7 +30,7 @@ attempts to set the `<nAttr>` flag(s) for file `<cFileName>`. returns TRUE on su
              see the section **`/* File attributes flags */`** into [fileio.ch](https://github.com/harbour/core/blob/master/include/fileio.ch)   
 
 
-* **hb_vfClose( `<pHandle>` ) *➜* lOk**
+* **hb_vfClose( `<pHandle>` ) *➜* lResult**   
 closes a previously opened file, denoted by its `<pHandle>`.
 returns `.T.` on success, `.F.` on failure. Using invalid `<pHandle>` an RTE occurs.        
 
@@ -133,7 +133,9 @@ The function returns a handle (pointer) to the newly opened file; if the file co
 
 * **hb_vfReadLen( `<pHandle>, <nToRead>, [ <nTimeOut> ]` ) *➜* cBuffer**       
 
-* **hb_vfRename( `<cFileSrc>, <cFileDst>` ) *➜* nResult**        
+* **hb_vfRename( `<cFileSrc>, <cFileDst>` ) *➜* nResult**    
+attempts to rename the given file/directory named `<cFileSrc>` to new name `<cFileDst>`.       
+returns `0` (zero) on success, non-zero on failure. Use `FError()` to determine the actual error code.
 
 * **hb_vfSeek( `<pHandle>, <nOffset>, [ <nWhence> ]` ) *➜* nOffset**        
 
