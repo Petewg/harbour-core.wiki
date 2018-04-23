@@ -56,7 +56,7 @@ checks if a directory specified by `<cDirName>` exists.
 * **hb_vfDirMake( `<cDirName>` ) *➜* nSuccess**     
 attempts to create a directory with name `<cDirName>`.   
 returns `0` on success, `-1` on failure; invoke [FError()](./F/#FError) to determine exact reason of failure.     
-See also: [hb_DirCreate()](./hb_D/#dircreate)   
+See also: [hb_DirCreate()](./hb_D/#hb_DirCreate)   
 
 * **hb_vfDirRemove( `<cDirName>` ) *➜* nSuccess**        
 attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1` value is returned and FError() will return exact OS error code. (e.g. If `<cDirName>` is not empty hb_vfDirRemove() will fail with `-1` and FError() shall  return `145`.)
