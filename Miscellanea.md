@@ -1,6 +1,6 @@
  This is a draft page, with links to articles/forum-messages/blog-posts/documentation-excerpts etc. They're mostly *C-oriented*, and are cited here with no particular order.   
-<sub>*[being a Harbour programmer, the next stop (and a great favour you might want do to yourself) is to learn **C language**, if not already</sub>   
-<sup> have done that. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it.]* [\[*\]][id1]</sup>
+<sub>**[** so far as you being a *Harbour programmer*, the next step (and a great favour you might want do to yourself) is to learn **<em>C language</em>**, -if you haven't done</sub>   
+<sup> this, already. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it. **]** </sup>
 
    <details>
       <summary>Contents</summary>   
@@ -221,8 +221,6 @@
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
 
 :back: [[References]]
-
-[id1]: https://github.com/Petewg/harbour-core/wiki/Learn-C "and... probably the \"after next\" step might be to learn LISP :-)"
 
 ----------------
      <sub><sub>[*«... intuitively speaking, **`C`** might be regarded as being for the programming languages, what the **`ancient Greek`** is for most human (western) languages: vigorously concise,</sub></sub>  
