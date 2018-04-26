@@ -65,7 +65,7 @@ These inbuild *#defines* can be referenced inside user code using their literal 
 
 
 **\_\_FILE__** and **\_\_LINE__**    
-The full pathname of compiled source file as well as the line into that source where the \__LINE__ identifier *is encountered*.     
+They are substituted by the full pathname (\_\_FILE__ ) and by the line number ( \_\_LINE__) of the source file being compiled, where the identifier(s) *are encountered*.     
 f.e.: `? __FILE__ , __LINE__` --> `C:\dev\myapp\main.prg           32`      
 (can be particularly useful f.e. in debugging)
 (*see also: ProcName() & ProcLine() functions*)
