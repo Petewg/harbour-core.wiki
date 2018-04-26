@@ -61,6 +61,7 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
    * *HwGUI*
      * [HwGUI official page](http://kresin.ru/en/hwgui.html)
      * [HwGUI forum (Brazilian)](https://br.groups.yahoo.com/neo/groups/hwguibr/info)
+     * [HWGUIQt](https://github.com/marcosgambeta/HWGUIQt) ("Biblioteca gráfica com sintaxe similar à sintaxe da HWGUI")
    * *QtContribs - Harbour Qt Projects*
      * [Sourceforge repository](https://sourceforge.net/projects/qtcontribs/)
      * [Users-group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/qtcontribs)
