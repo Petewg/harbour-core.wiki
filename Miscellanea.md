@@ -173,7 +173,7 @@
 ---
 ###  Security matters 🛡️
 * [**VirusTotal**](https://www.virustotal.com/) (Analyze **on-line** suspicious files and URLs to detect malware)
-* free anti-virus   
+* **Free anti-virus**
    * [ClamAV (open source)](https://www.clamav.net/downloads#otherversions)
 
 * [SecTools.Org](http://sectools.org/)
@@ -187,6 +187,10 @@
 * [';--have i been pwned?](https://haveibeenpwned.com/)
 
 * [Security Education Companion!](https://sec.eff.org/)
+
+* **Firefox tweaks to enhance security and privacy**
+  - [See here...](https://blog.vpn.ac/firefox-privacy-security-tweaks.html)
+  - [Also here...](https://restoreprivacy.com/firefox-privacy/)
 
 ---
 ### Miscellaneous links & tools 
