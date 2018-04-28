@@ -27,13 +27,8 @@
   * [Beej's Guide to C Programming](http://beej.us/guide/bgc/output/html/multipage/index.html) (somehow lengthy/wordy, yet quite good --and amusing.)    
   * [C For Dummies Blog](http://c-for-dummies.com/blog/)
 ---
- * Q: Do ['Women Who Code'](https://github.com/WomenWhoCode) write better code?
- * A: [Probably yes!](https://github.com/WomenWhoCode/CProgrammingCurriculum) (and certainly, more cute... :grin:)
----
   * [C-language list of (free) books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (by Free Ebook Foundation.)   
   * [awesome-c](https://github.com/aleksandar-todorovic/awesome-c) ("A curated list of C good stuff.")
-
-
 ---
   * [GCC online documentation](https://gcc.gnu.org/onlinedocs/) (official gcc online docs)
   * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-7.2.0/gcc/Invoking-GCC.html#Invoking-GCC). (See also [this](https://github.com/cirosantilli/cpp-cheat/blob/master/gcc/invocation.md))
@@ -82,6 +77,10 @@
   * [stackoverflow](https://stackoverflow.com/tags/c/info)
   * [reddit](https://www.reddit.com/r/C_Programming/)
 ---
+ * Q: Do ['Women Who Code'](https://github.com/WomenWhoCode) write better code?
+ * A: [Probably yes!](https://github.com/WomenWhoCode/CProgrammingCurriculum) (and certainly, more cute... :grin:)
+
+---
 
 #### C-pointers 
   * The great hassle...while trying to  🚵 ["*ride the bicycle!*"](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html) 😈    
@@ -112,6 +111,8 @@
 
   * [What is the difference between a definition and a declaration?](https://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
   * [Printing all environment variables in C / C++](https://stackoverflow.com/questions/2085302/printing-all-environment-variables-in-c-c)
+---
+  * [Stack and Heap (*what and where?*)](https://stackoverflow.com/questions/79923/what-and-where-are-the-stack-and-heap)
   * [What is the difference between #include \<filename\> and #include “filename”?](https://stackoverflow.com/questions/21593/what-is-the-difference-between-include-filename-and-include-filename)
 
   * [What is a mutex?](https://stackoverflow.com/questions/34524/what-is-a-mutex) ([along with a ... hilarious, yet plainly understandable answer!](https://stackoverflow.com/a/34558))
