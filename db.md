@@ -118,7 +118,7 @@ releases record lock for `<nRecno>`. If no `<nRecno>` is passed function, all ac
      by dbSetOrder() or the SET ORDER command.
 
      - `<lSoftSeek>` is an optional logical value which specifies whether a "soft seek" is to be performed or not, and
-directly affects where the record pointer will be positioned **in case the specified key value is not found.**
+directly affects where the record pointer shall positioned, **in case the searched `<expKey>` value is not found.**
 
        - for a normal not soft seek (i.e. when `lSoftSeek==.F.`), the record pointer is positioned to `LastRec() + 1` and the `Eof()` returns `.T.` (true).
        - for a soft seek (i.e. when `lSoftSeek==.T.`), the record pointer is positioned **to the first**
