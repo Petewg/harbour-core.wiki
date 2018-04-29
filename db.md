@@ -126,7 +126,7 @@ directly affects where the record pointer shall positioned, **in case the search
 If `<lSoftSeek>` is omitted, the **current** global `_SET_SOFTSEEK` setting is
      used.
 
-     - `<lLast>` is an optional logical value that can specified as `.T.` (true) to seek the last occurrence of
+     - `<lFindLast>` is an optional logical value that can specified as `.T.` (true) to seek the last occurrence of
      the specified key value.  The default is `.F.` (false), which means to seek the first occurrence. Note: This parameter may not supported in all RDDs.
 
 * **dbSelectArea(`<nArea>|<cAlias>`) *➜* NIL**         
