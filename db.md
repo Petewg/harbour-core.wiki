@@ -167,4 +167,35 @@ releases all file and record locks, in all opened work areas.
 This function is same, in functionality, with the standard `USE` command but quite more efficient.
 Returns `.T.` on sucess, otherwise `.F.`
 
+Harbour extensions
+----
+* **hb_dbCreateTemp(`<cAlias>, <aStruct>, <cRDD>, <cCodePage>, <nConnection>`) *➜* lSuccess**        
+Generates and opens a new `.dbf` file with a temporary filename in exclusive mode, deletes it automatically when closed. All indexes created for this table, should ideally have the temporary flag on, so those get deleted too, when closed.
+
+* **hb_dbDetach(`[<nWorkArea>|<cAlias>], [<xCargo>]`) *➜* lSuccess**     
+detach workarea from current thread and move it to special hidden holder. Before detaching all relations (parent and child) to detached workarea are cleared.
+
+* **hb_dbDrop(`<cDbf>, [<cIndex>], [<cRDD>], [<nConnection>]`) *➜* lSuccess**      
+Deletes database files and/or indexes. To delete a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
+
+* **hb_dbExists(`<cDbf>, [<cIndex>], [<cRDD>], [<nConnection>]`) *➜* lExist**     
+Checks if `<cDbf>` and/or `<cIndex.` exists. To check for a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
+
+* **hb_dbGetFilter() *➜* bCode|NIL**      
+returns codeblock used as work area filter or NIL.
+
+* **hb_dbPack(`[<bBlock>, [<nEvery>]`) *➜* NIL**         
+packs (i.e. physically removes records marked for deletion) a `.dbf` opened in current work area. `<bBlock>` is a code Block to execute for every record or every `<nEvery>` records.
+
+* **hb_dbRename(`<cDbf>, [<cIndex>], <cNewName> [<cRDD>], [<nConnection>]`) *➜* lSuccess**      
+Renames a .dbf and/or index. To rename a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
+
+* **hb_dbRequest(`[<cAlias>], [<lFreeArea>], [<@xCargo>], [<lWait>]`) *➜* lSuccess**      
+restores area from the holder (see `hb_dbDetach()`) and attach it to calling thread. 
+
+* **hb_dbZap() *➜* NIL**    
+zaps (i.e physically removes all records of) a `.dbf` file opened in current work area.
+---
+
+
 Back to [[Home]]   
