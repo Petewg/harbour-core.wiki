@@ -9,15 +9,16 @@ returns the numeric day of the month of `<dDate>`. When `<dDate>` is an empty da
 converts `<nSecs>` seconds to the equivalent number of days
 
 * **DaysInMonth( `<nMonth>`, `<lLeapYear>` ) *➜* nDaysInMonth**        
-returns the number of days in month.
+returns the number of days in month. (`xhb` library, been put here for reminder).
 
 * **DaysToMonth( `<nMonth>, <lLeapYear>` ) *➜* nDaysToMonth**        
-return total number of days from first of Jan to beginning of `<nMonth>`.
+return total number of days from first of Jan to beginning of `<nMonth>`. (`xhb` library, been put here for reminder).
 
----
-### db*** function family
-* Please look [here](./db/)
----
+   ---
+   ### db***() function family 
+   * All _`'db'`_ related functions (that is, from **_`dbAppend()`_** to **_`dbUseArea()`_**) have been moved in a separate page.
+      * Please [look here](./db/)
+   ---
 * **DefPath() *➜* cDefaultPath**         
 returns the current default path, if it has been set, or empty string otherwise. synonym to `__DefPath()`.
 
