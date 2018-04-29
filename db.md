@@ -1,7 +1,8 @@
 Back to [[Home]]   
 
-### db*** function family
-* **dbAppend( `[<lUnLockAll>]` ) *➜* <lSuccess>**        
+`db***` and `hb_db***` functions
+----
+* **dbAppend( `[<lUnLockAll>]` ) *➜* `<lSuccess>`**        
 adds a new empty record to the end of the database in the current or aliased work area. By default
 `[<lUnLockAll>]` is .T. which means that all pending locks are released.
 
@@ -33,8 +34,7 @@ Flushes the memory buffer and performs a hard-disk write for all work areas.
 * **dbDelete() *➜* NIL**         
 Mark a record for deletion in a database. In network enabled applications record lock is required before invoke dbDelete()
 
-* **dbDrop() *➜***    
-depreciated! use 'hb_dbDrop()' instead.
+* **dbDrop() *➜***    !depreciated! use 'hb_dbDrop()' instead, (look for it down, at hb_db** functions).
 
 * **dbEdit(`[<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<acColumns>], [<cUserFunction>], [<acColumnSayPictures> | <cColumnSayPicture>], [<acColumnHeaders>|<cColumnHeader>], [<acHeadingSeparators>|<cHeadingSeparator>], [<acColumnSeparators>|<cColumnSeparator>], [<acFootingSeparators>|<cFootingSeperator>], [<acColumnFootings>|<cColumnFooting>]`) *➜* lResult**         
 Returns `.T.` or `.F.` if no dbf is open or invalid column specified.   
