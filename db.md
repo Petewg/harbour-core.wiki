@@ -109,13 +109,13 @@ returns the work area number of the relation specified with `<nRelation>` or zer
 releases record lock for `<nRecno>`. If no `<nRecno>` is passed function, all active record locks are released. (same as 'DbUnlock()').
 
 * **dbSeek(`<expKey>, [<lSoftSeek>], [<lFindLast>]`) *➜* lFound**  
-     `<expKey>` is a value of any type that will be searched and specifies the key value (index key)
+     - `<expKey>` is a value of any type that will be searched and specifies the key value (index key)
      associated with the desired record. If such a record is found, it becomes the current record and
-     the function returns true (.T.); otherwise, it returns false (.F.).\
+     the function returns `.T.` (true); _in any other case_ it returns `.F.` (false).\
      Searching is performed on logical records which are considered in indexed order.
-     If a filter is set, only records which meet the filter condition are considered.
+     If a **filter** is set, only records which meet the filter condition are considered.
      If the work area has more than one active index, the operation uses the controlling order as set
-     by dbSetOrder() or the SET ORDER command.
+     by `dbSetOrder()` or the `SET ORDER` command.
 
      - `<lSoftSeek>` is an optional logical value which specifies whether a "soft seek" is to be performed or not, and
 directly affects where the record pointer shall positioned, **in case the searched `<expKey>` value is not found.**
@@ -181,10 +181,10 @@ Deletes database files and/or indexes. To delete a `<cIndex>` only, `<cDbf>` mus
 Checks if `<cDbf>` and/or `<cIndex.` exists. To check for a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
 
 * **hb_dbGetFilter() *➜* bCode|NIL**      
-returns codeblock used as work area filter or NIL.
+returns `codeblock` used as work area filter or `NIL` if no filter is active.
 
 * **hb_dbPack(`[<bBlock>, [<nEvery>]`) *➜* NIL**         
-packs (i.e. physically removes records marked for deletion) a `.dbf` opened in current work area. `<bBlock>` is a code Block to execute for every record or every `<nEvery>` records.
+packs (i.e. physically removes records marked for deletion) a `.dbf` opened in current work area. `<bBlock>` is a code Block to execute after either every record or every `<nEvery>` group of records have already been processed.
 
 * **hb_dbRename(`<cDbf>, [<cIndex>], <cNewName> [<cRDD>], [<nConnection>]`) *➜* lSuccess**      
 Renames a .dbf and/or index. To rename a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
