@@ -78,16 +78,17 @@ the operation acts down-to-top, i.e. at first, attempts to delete the lowermost 
 
 * **hb_DiskSpace([`<cDrive>`] [,`<nType>`]) *➜* nDiskbytes**       
 returns the free space (in bytes) of `<cDrive>` (default: current working drive) or **the type** of space specified by `<nType>`.   
-   Supported types:      
+
+   Supported types as defined in [fileio.ch](https://github.com/harbour/core/blob/master/include/fileio.ch) header file:      
 
      |nType|Returned value|   
      |:---:|:---|   
-     |HB_DISK_AVAIL| *➜* The amount of space available to the user making the request. This value could be less than HB_DISK_FREE if disk quotas are supported by the O/S in use at runtime, and disk quotas are in effect. Otherwise, the value will be equal to that returned for HB_DISK_FREE.|
-     |HB_DISK_FREE| *➜* The actual amount of free disk space on the drive.|
-     |HB_DISK_USED| *➜* The number of bytes in use on the disk.|
-     |HB_DISK_TOTAL| *➜* The total amount of space allocated for the user if disk quotas are in effect, otherwise, the actual size of the drive.|     
+     |HB_DISK_AVAIL|  The amount of space available to the user making the request. This value could be less than HB_DISK_FREE if disk quotas are supported by the O/S in use at runtime, and disk quotas are in effect. Otherwise, the value will be equal to that returned for HB_DISK_FREE.|
+     |HB_DISK_FREE|  The actual amount of free disk space on the drive.|
+     |HB_DISK_USED|  The number of bytes in use on the disk.|
+     |HB_DISK_TOTAL|  The total amount of space allocated for the user if disk quotas are in effect, otherwise, the actual size of the drive.|     
           
-    See *fileio.ch* header file. See also: hb_vfDirSpace() with similar syntax.
+     See also: **`hb_vfDirSpace()`** with similar syntax.
 
 * **hb_DispBox(`<nTop>,<nLeft>,<nBottom>,<nRight>,[<cBoxChars>],[<cnColor>]`) *➜* NIL**         
 displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars>` or defaults box-chars and optionally colored with `<cnColor>` which can be either a color template string or numeric color values.
