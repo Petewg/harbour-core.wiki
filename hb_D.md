@@ -5,40 +5,18 @@ Harbour extension to the Date() function that returns a date value from the supp
 * **hb_DateTime(`[<nYear>, <nMonth>, <nDay>, <nHour>, <nMinute>, <nSecond>, <nFragment>]`) *➜* tTimeStamp**     
 Returns a timestamp value from the supplied day, month, year, hour, minute, second and second-fragment values. If none of them is supplied, the current date and time is returned.
 
+   ---
+   ### hb_db***() function family 
+   * All _`'hb_db'`_ related functions have been moved in a separate page (along with clipper db***() functions)
+      * Please [look here](./db/)
+   ---
+
 * **hb_DtoC(`<dDate>|<tTimeStamp> [, <cDateFormat>]`) *➜* cDate**      
 Harbour extension to the DtoC() function. It converts a date value `<dDate>` (or the date value of `<tTimeStamp>`) to a string. If no date format is supplied the `_SET_DATEFORMAT` format will be used.
 
 * **hb_DtoT(`<dDate> [, <cnTime>]`) *➜* tTimeStamp**     
 returns a `timestamp` from the date and time values. `<dDate>` is a date value and `<cnTime>` is the time part and could be a number (as from Seconds()) or a string (as from Time()), (see time string format).
 
-----
-* **hb_dbCreateTemp(`<cAlias>, <aStruct>, <cRDD>, <cCodePage>, <nConnection>`) *➜* lSuccess**        
-Generates and opens a new `.dbf` file with a temporary filename in exclusive mode, deletes it automatically when closed. All indexes created for this table, should ideally have the temporary flag on, so those get deleted too, when closed.
-
-* **hb_dbDetach(`[<nWorkArea>|<cAlias>], [<xCargo>]`) *➜* lSuccess**     
-detach workarea from current thread and move it to special hidden holder. Before detaching all relations (parent and child) to detached workarea are cleared.
-
-* **hb_dbDrop(`<cDbf>, [<cIndex>], [<cRDD>], [<nConnection>]`) *➜* lSuccess**      
-Deletes database files and/or indexes. To delete a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
-
-* **hb_dbExists(`<cDbf>, [<cIndex>], [<cRDD>], [<nConnection>]`) *➜* lExist**     
-Checks if `<cDbf>` and/or `<cIndex.` exists. To check for a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
-
-* **hb_dbGetFilter() *➜* bCode|NIL**      
-returns codeblock used as work area filter or NIL.
-
-* **hb_dbPack(`[<bBlock>, [<nEvery>]`) *➜* NIL**         
-packs (i.e. physically removes records marked for deletion) a `.dbf` opened in current work area. `<bBlock>` is a code Block to execute for every record or every `<nEvery>` records.
-
-* **hb_dbRename(`<cDbf>, [<cIndex>], <cNewName> [<cRDD>], [<nConnection>]`) *➜* lSuccess**      
-Renames a .dbf and/or index. To rename a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
-
-* **hb_dbRequest(`[<cAlias>], [<lFreeArea>], [<@xCargo>], [<lWait>]`) *➜* lSuccess**      
-restores area from the holder (see `hb_dbDetach()`) and attach it to calling thread. 
-
-* **hb_dbZap() *➜* NIL**    
-zaps (i.e physically removes all records of) a `.dbf` file opened in current work area.
----
 * **hb_Default(`<@xVar>, <xValue>`) *➜* NIL**      
 Sets the value of `<xVar>` to `<xValue>` **if either** `<xVar>` value is NIL or the types of both values doesn't match. `<xVar>` must passed by refernce!
 
