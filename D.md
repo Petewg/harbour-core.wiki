@@ -58,7 +58,7 @@ Returns the letter of the current DOS drive, without a trailing colon.
 
 * **DiskSpace(`[<nDrive>]`) *➜* nBytes**         
 returns the number of bytes of empty space on the given disk drive.\
-Optional parammeter `<nDrive>` is the number of the disk drive to investigate, where `1` is the drive **A**, `2` is **B**, `3` is **C**, etc. If `<nDrive>` is omitted or specified as `0` (zero) then by default is used the **current** DOS drive.\
+Optional parammeter `<nDrive>` is the number of the disk drive to investigate, where `1` is the drive **A:**, `2` is **B:**, `3` is **C:**, etc. If `<nDrive>` is omitted or specified as `0` (zero) then by default is used the **current** drive.\
 See also: `hb_DiskSpace()` and `hb_vfDirSpace()` for more options/features.
 
 * **DispBegin() *➜* NIL**         
