@@ -82,10 +82,10 @@ returns the free space (in bytes) of `<cDrive>` (default: current working drive)
 
      |nType|Returned value|   
      |:---:|:---|   
-     |HB_DISK_AVAIL| *➜* available disk space|
-     |HB_DISK_FREE| *➜* free space (similar to above)|
-     |HB_DISK_USED| *➜* used disk space|
-     |HB_DISK_TOTAL| *➜* total disk space|     
+     |HB_DISK_AVAIL| *➜* The amount of space available to the user making the request. This value could be less than HB_DISK_FREE if disk quotas are supported by the O/S in use at runtime, and disk quotas are in effect. Otherwise, the value will be equal to that returned for HB_DISK_FREE.|
+     |HB_DISK_FREE| *➜* The actual amount of free disk space on the drive.|
+     |HB_DISK_USED| *➜* The number of bytes in use on the disk.|
+     |HB_DISK_TOTAL| *➜* The total amount of space allocated for the user if disk quotas are in effect, otherwise, the actual size of the drive.|     
           
     See *fileio.ch* header file. See also: hb_vfDirSpace() with similar syntax.
 
