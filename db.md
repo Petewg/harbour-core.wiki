@@ -117,19 +117,17 @@ releases record lock for `<nRecno>`. If no `<nRecno>` is passed function, all ac
      If the work area has more than one active index, the operation uses the controlling order as set
      by dbSetOrder() or the SET ORDER command.
 
-     `<lSoftSeek>` is an optional logical value that specifies whether a
-     soft seek is to be performed.  This determines how the work area is
-     positioned, **if the specified key value is not found**, as follows:
-     - for a normal not soft seek (i.e. when `lSoftSeek=.F.`), the work area is positioned to LASTREC() + 1 and EOF() returns true (.T.)
-     - for a soft seek (`lSoftSeek=.T.`), the work area is positioned to the first
-     record whose key value is greater than the specified key value.  If no
-     such record exists, the work area is positioned to LASTREC() + 1 and
-     EOF() returns true (.T.). If `<lSoftSeek>` is omitted, the current global `_SET_SOFTSEEK` setting is
+     - `<lSoftSeek>` is an optional logical value which specifies whether a "soft seek" is to be performed or not, and
+directly affects where the record pointer will be positioned **in case the specified key value is not found.**
+
+       - for a normal not soft seek (i.e. when `lSoftSeek==.F.`), the record pointer is positioned to `LastRec() + 1` and the `Eof()` returns `.T.` (true).
+       - for a soft seek (i.e. when `lSoftSeek==.T.`), the record pointer is positioned **to the first**
+     **record whose key value is greater than the specified key value**.  If no such a record exists, the record pointer is positioned to `LastRec() + 1` and the `Eof()` returns `.T.` (true), (in other words, result is same as normal (not soft) seek).   
+If `<lSoftSeek>` is omitted, the **current** global `_SET_SOFTSEEK` setting is
      used.
 
-     `<lLast>` is an optional logical value that can specified as true (.T.) to seek the last occurrence of
-     the specified key value.  False (.F.), the default, seeks the first
-     occurrence. Note: This parameter may not supported in all RDDs.
+     - `<lLast>` is an optional logical value that can specified as `.T.` (true) to seek the last occurrence of
+     the specified key value.  The default is `.F.` (false), which means to seek the first occurrence. Note: This parameter may not supported in all RDDs.
 
 * **dbSelectArea(`<nArea>|<cAlias>`) *➜* NIL**         
 selects `<nArea>` or `<cAlias>` and set it as current work area.
