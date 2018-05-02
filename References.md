@@ -54,11 +54,14 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
 ### Harbour GUIs related links
 (and while engaged with gui things here is a interesting article about user interface design: https://msdn.microsoft.com/en-us/library/windows/desktop/dn742486.aspx)
 
-   * *Harbour MiniGUI*
+   * **Harbour MiniGUI** (xBase Windows development system based on Harbour compiler)
       * [HMG official](http://www.hmgforum.com/index.php)
       * [HMG extended](http://hmgextended.com/home.html)
+      * [MgM- Harbour MiniGUI `extended` (MinGW32 bundle)](https://github.com/Petewg/MgM)
       * [HMG Thinking](https://hmgthinking.wordpress.com/)
-   * *HwGUI*
+      * [JMG (Javascript Mini GUI)](https://github.com/jmgweb/main)
+
+   * *HwGUI* (GUI library for Harbour, supporting Windows and Linux platforms)
      * [HwGUI official page](http://kresin.ru/en/hwgui.html)
      * [HwGUI forum (Brazilian)](https://br.groups.yahoo.com/neo/groups/hwguibr/info)
      * [HWGUIQt](https://github.com/marcosgambeta/HWGUIQt) ("Biblioteca gráfica com sintaxe similar à sintaxe da HWGUI")
