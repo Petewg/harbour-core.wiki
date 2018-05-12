@@ -148,7 +148,9 @@ gets the the data from a `.hrb` file, as specified by `<cHrbFileName>`, runs the
 returns HRB file signature.
 
 * **hb_hrbUnload(`<pHRB>`) *➜* NIL**      
-unloads p-code from memory. loaded by hb_hrbLoad().
+unloads (releases) p-code from memory, previously loaded by hb_hrbLoad().   
+Note: see also the relevant [hb_compile***()](./hb_C#hbcomp) functions.
+
 
 :back: [[Home]]   
 
