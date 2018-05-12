@@ -78,7 +78,7 @@ returns the full command line, i.e.: all command line arguments (parameters).
 * **hb_compile(` "harbour", <cFileName>, [<cSwitches>...] `) *➜* nRetCode**     
 compiles the file `cFileName` with compiler switches passed. The result of compilation is a `.c` file.
 
-* **hb_compileBuf(` "harbour", <cFileName>, [<cSwitches>...] `) *➜* cP-Code**       
+* <a name="hbcomp"></a>**hb_compileBuf(` "harbour", <cFileName>, [<cSwitches>...] `) *➜* cP-Code**       
 compiles `<cFileName>` into pre-compiled harbour binary (p-code) and returns it, to be used by [hb_hrb***](./hb_H#hbhrb) functions and can be saved as `.hrb` file.
 
 * **hb_compileFromBuff(` <cHrbCode>, "harbour", [<cSwitches>...]`) *➜* cP-Code**       
