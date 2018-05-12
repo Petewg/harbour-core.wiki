@@ -20,19 +20,18 @@
 #### See also: 
 
  * [Harbour List on GitHub (by Rafał Jopek)](https://github.com/rjopek/harbour-list)
-
- * [Harbour Playground! (by Aleksander Czajczynski)](https://os.allcom.pl/harbour/)   
+ * [Harbour Playground!](https://os.allcom.pl/harbour/),  by Aleksander Czajczynski   
   *"a web service that receives a Harbour program (code snippet), compiles, links, and runs the program inside a sandbox, then returns the output."*
- * [Harbour Reference Guide (by Giovanni Di Maria)](http://www.elektrosoft.it/tutorials/Harbour-Reference-Guide/harbour-reference-guide.htm)
- * [A starters guide to Harbour (by gTxBase)](http://www.gtxbase.org/index.php/en/harbour-project-en/19-hrg-es-es)
- * [Harbour Manual (by marinas-gui)](http://www.marinas-gui.org/projects/harbour_manual/)
- * [Harbourdoc (by José Quintas)](http://www.harbourdoc.com.br/)   
- * [Harbour Language programming (by Massimo Belgrano)](http://harbourlanguage.blogspot.com/)
- * [My journey with Harbour](http://www.mozzarellaincarrozza.it/harbour/converting-a-clipper-87-application-to-harbour/) ("From Clipper 87 to Harbour running on… everything" - by Francesco Perillo)
+ * [Harbour Reference Guide](http://www.elektrosoft.it/tutorials/Harbour-Reference-Guide/harbour-reference-guide.htm), by Giovanni Di Maria
+ * [A starters guide to Harbour](http://www.gtxbase.org/index.php/en/harbour-project-en/19-hrg-es-es), by gTxBase
+ * [Harbour Manual](http://www.marinas-gui.org/projects/harbour_manual/), by marinas-gui
+ * [Harbourdoc](http://www.harbourdoc.com.br/), by José Quintas
+ * [Harbour Language programming](http://harbourlanguage.blogspot.com/), by Massimo Belgrano
+ * [My journey with Harbour - "From Clipper 87 to Harbour running on… everything"](http://www.mozzarellaincarrozza.it/harbour/converting-a-clipper-87-application-to-harbour/), by Francesco Perillo
 
- * [Viktor's "Automated, reproducible, transparent, Windows builds for curl, nghttp2, brotli, libssh2 and OpenSSL 1.1"](https://github.com/vszakats/curl-for-win)   
-(needed to build and/or use the relevant Harbour contrib libraries).
-
+ * [Viktor's "Automated, reproducible, transparent, Windows builds for curl, nghttp2, brotli, libssh2 and OpenSSL 1.1"](https://github.com/vszakats/curl-for-win), needed to build and/or use the relevant Harbour contrib libraries.
+ * [Harbour Magazine](https://medium.com/harbour-magazine)   
+   *"Publication about Harbour programming language"*, by José Luis Sánchez
 
 #### And don't miss this:
  * [**The Oasis!** (legendary Clipper repository of Phil Barnett (r.i.p.), from the old good times)](https://harbour.github.io/the-oasis/)    
