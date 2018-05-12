@@ -50,8 +50,9 @@ gets the value associated to a key. use hb_HGetDef() instead of this function, t
 * **hb_HGetDef(`<hHash>, <Key>, [<DefaultValue>]`) *➜* xValue|NIL**        
 returns either the value associated to the given key within the `<hHash>` hash table, or the default value `<DefaultValue>` if the `<Key>` doesn’t exist. It returns `NIL` when both the `<Key>` doesn't exist and no `<DefaultValue>` has given.
 
-* **hb_HGetRef(`<hHash>, <xKey>, [ @<xValue> ]`) *➜* <lFound>**        
-returns `.T.` if `<xKey>` exists. Optionally stores its associated key-value to `@<xValue>` which must be passed by reference to retain the stored value. If the key is not found, `<xValue>` will become `NIL`.
+* **hb_HGetRef(`<hHash>, <xKey>, [ @<xValue> ]`) *➜* lFound**        
+returns `.T.` if `<xKey>` exists. Optionally stores its associated key-value to `<xValue>` which must be passed by reference to retain the stored value. If the `<xKey>` is not found, `<xValue>` will become `NIL`.   
+Remark: This function, in functionality terms, might be viewed as a combination of *hb_HGet()* and *hb_HHasKey()* functions.
 
 * **hb_HHasKey(`<hHash>, <xKey> [, @<nPos> ]`) *➜* lExists**        
 returns .T. if `<xKey>` exists in the hash table and stores its ordinal position to `@<nPos>` which must be passed by reference to retain the stored position. If the key doesn’t exists then `<nPos>` will be the position of the **smaller nearest** key.
