@@ -126,9 +126,10 @@ converts a string of hexadecimal values into it's corresponding bytes stream. Th
 
 * **hb_Hour(`<tTimeStamp>`) *➜* nHour**        
 returns the hour (HH) part or "member" of a `TimeStamp`.
-
+---
 * <a name="hbhrb"></a>**hb_hrbDo(`<pHbPCode> [, <...> ]`) *➜* xValue**        
-executes pre-compiled code (p-code) and returns the value resulted by execution (if any). `<pHbPCode>` is a *pointer* to harbour p-code previously loaded using `hb_hrbLoad()`. The optional 2nd parameter `<...>` is a list of parameters that is passed to and used by executable p-code.
+executes pre-compiled code (p-code) and returns the value resulted by execution (if any). `<pHbPCode>` is a *pointer* to harbour p-code previously loaded using `hb_hrbLoad()` (see below). The optional 2nd parameter `<...>` is a list of parameters that is passed to and used by executable p-code.\
+Note: see also the relevant [hb_compile***()](./hb_C#hbcomp) functions.
 
 * **hb_hrbGetFunList(`<pHRB> [, <nType>]`) *➜* <aFuncList>**        
 returns array of functions defined into p-code that has been loaded in memory pointed by `<pHRB>`. 
@@ -149,8 +150,6 @@ returns HRB file signature.
 
 * **hb_hrbUnload(`<pHRB>`) *➜* NIL**      
 unloads (releases) p-code from memory, previously loaded by hb_hrbLoad().   
-Note: see also the relevant [hb_compile***()](./hb_C#hbcomp) functions.
-
 
 :back: [[Home]]   
 
