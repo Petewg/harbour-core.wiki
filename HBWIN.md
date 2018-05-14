@@ -44,12 +44,37 @@ Users of **hb 3.4 fork**, might need to take a look at [this](https://github.com
 converts a value of type pointer to unsigned numeric value.   
 :exclamation: <u>**REMARK:**</u> removed from hb 3.4 (see above remark).
 
+* **win_osNetRegOk(`[<lSetIt>], [<lDoVista>]`) *➜* .T. | .F.**   
+Function to check and optionally set Windows Registry settings, for safe LAN networking --*concerning [**opportunistic locking**](https://support.microsoft.com/en-us/help/296264/configuring-opportunistic-locking-in-windows) on **all** versions of Windows!*\
+If `<lSetIt>` defined .T. (if omitted, it defaults to .F.) then this function attempts to create/set appropriate registry key-values. The `<lDoVista>` flag (default is .T.) determines whether the function will operate on VISTA (or later) windows versions.\
+ NOTE: To change the relevant registry settings **'Administrator rights'** are required!
+
 * **win_osIsVistaOrUpper() *➜* .T. | .F.**   
    check if windows version is **Vista** or a later (higher) version.
 * **win_osIsWinXPOrUpper()  *➜* .T. | .F.**     
    check if windows version is **XP** or a later version
 * **win_osIsXP()  *➜* .T. | .F.**     
-   check if windows version is **XP** (*but no lower/higher*).
+   check if windows version is **XP** (*but no lower/higher*).\
+
+   Note1: **win_osIs\*\*\*()** family includes also the functions:
+   ```Harbour
+      win_osIs2000()
+      win_osIs2000OrUpper()
+      win_osIs2003()
+      win_osIs7()
+      win_osIs8()
+      win_osIs95()
+      win_osIs98()
+      win_osIs9x()
+      win_osIsME()
+      win_osIsNT()
+      win_osIsNT351()
+      win_osIsNT4()
+      win_osIsVista()
+   ```
+
+   Note2: Viktor's fork 3.4 offers also: **win_osIs10()**
+
 
 * **win_osVersionInfo() *➜* aInfo**     
 returns array with version info elements: `{ nMajorVersion, nMinorVersion, nBuildNumber, nPlatformId, cServicePack}`. 
