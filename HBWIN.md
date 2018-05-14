@@ -36,18 +36,18 @@ Returns same value(s) as the above *win_GetOpenFileName()* function.
 
 * **win_N2P(`<nNum>`) *➜* pPointer**    
 converts an unsigned numeric value to a value of type pointer.   
-:exclamation:<u>**REMARK:**</u> After [this commit](https://github.com/vszakats/harbour-core/commit/74c3092beb984f4d5d0499fa7a4fd6fc591d16d1), this function, as well as **win_P2N()**, have been both removed from **hb 3.4**   
+:grey_exclamation:<u>**REMARK:**</u> After [this commit](https://github.com/vszakats/harbour-core/commit/74c3092beb984f4d5d0499fa7a4fd6fc591d16d1), this function, as well as **win_P2N()**, have been both removed from **hb 3.4**   
 Users of **hb 3.4 fork**, might need to take a look at [this](https://github.com/vszakats/harbour-core/commit/47d4405e4d1087d641fbd4e366fc3d45e65def63) and [this](https://github.com/vszakats/harbour-core/blob/0dd55d8cd76774060ca811a6f7daadec29353262/contrib/hbwin/win_misc.c#L221-L229) note, for a potential workaround.
 
 
 * <a name="win_P2N"></a> **win_P2N(`<pPointer>`) *➜* nNum**      
 converts a value of type pointer to unsigned numeric value.   
-:exclamation: <u>**REMARK:**</u> removed from hb 3.4 (see above remark).
+:grey_exclamation:<u>**REMARK:**</u> removed from hb 3.4 (see above remark).
 
 * **win_osNetRegOk(`[<lSetIt>], [<lDoVista>]`) *➜* .T. | .F.**   
 This function checks and optionally sets [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry) settings, for safe LAN networking.\
 If `<lSetIt>` defined .T. (when omitted, it defaults to .F.) then this function attempts to create/set the appropriate registry key-values, needed to resolve [**opportunistic locking**](https://support.microsoft.com/en-us/help/296264/configuring-opportunistic-locking-in-windows) issues encounterd on **all** versions of Windows! The `<lDoVista>` flag (default is .T.) determines whether the function will operate on VISTA (or later) windows versions.\
-IMPORTANT: To change the relevant registry settings **'Administrator rights'** are required!\
+:exclamation:IMPORTANT: To change the relevant registry settings **'Administrator rights'** are required!\
 See also [this thread](https://groups.google.com/forum/#!msg/harbour-users/RyjXKmlQqWw/mdrSRXYNAkAJ) on habour-users group.
 
 * **win_osIsVistaOrUpper() *➜* .T. | .F.**   
@@ -153,7 +153,7 @@ parameter arguments (`<cFontFile>, <nLoadFlag>`) must be the same as those been 
 If the function succeeds, the return value is nonzero, otherwise (on failure) it's zero.   
 
 * **wapi_CopyFile(`<cSourceFileName>, <cDestinationFileName>, [<lNoOverwrite>]`) *➜* lResult**  
-:exclamation: **NOTE: this function is available on [Harbour 3.4 fork](https://vszakats.github.io/harbour-core/) only!**    
+:exclamation:**NOTE: this function is available on [Harbour 3.4 fork](https://vszakats.github.io/harbour-core/) only!**    
 \- `<cSourceFileName>` is the name of an existing file to be copied. If it doesn't exist the function fails and wapi_GetLastError() returns ERROR_FILE_NOT_FOUND.  
 \- `<cDestinationFileName>` is the name of the new file.  
 \- If `<lNoOverwrite>` is FALSE (or not passed at all) and the new file specified by `<cDestinationFileName>` already exists, the function **overwrites** the existing file. If it's TRUE and the new file already exists, the function fails. 
@@ -164,7 +164,7 @@ In any case (and regardless of `<lNoOverwrite>`), if the destination file alread
 
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) *➜* hWnd**    
  returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
-:exclamation: <u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (`valtype == P`).   
+:exclamation:<u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (`valtype == P`).   
 Use [win_P2N()](./HBWIN/#win_P2N) , **if it's needed, (as it is the case in [MiniGUI library](http://hmgextended.com/home.html), for example,)** to convert it to a usable numeric handler (and **win_N2P()** to convert back a numeric handler to a pointer).   
 **This remark may apply for all functions of the HBWIN library that use and/or return *handles*.** (particularly, if `hb-3.4 fork` is used).
 
