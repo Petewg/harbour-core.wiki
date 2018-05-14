@@ -60,25 +60,25 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
       * [HMG Thinking](https://hmgthinking.wordpress.com/)
       * [JMG (Javascript Mini GUI)](https://github.com/jmgweb/main)
 
-   * *HwGUI* (GUI library for Harbour, supporting Windows and Linux platforms)
+   * **HwGUI** (GUI library for Harbour, supporting Windows and Linux platforms)
      * [HwGUI official page](http://kresin.ru/en/hwgui.html)
      * [HwGUI forum (Brazilian)](https://br.groups.yahoo.com/neo/groups/hwguibr/info)
-     * [HWGUIQt](https://github.com/marcosgambeta/HWGUIQt) ("Biblioteca gráfica com sintaxe similar à sintaxe da HWGUI")
-   * *QtContribs - Harbour Qt Projects*
+
+   * **QtContribs - Harbour Qt Projects**
      * [Sourceforge repository](https://sourceforge.net/projects/qtcontribs/)
      * [Users-group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/qtcontribs)
 
-   * *HBUI*  
+   * **HBUI**
      * [Multi-platform, lightweight GUI library for Harbour](https://github.com/rjopek/hbui)
  (wrapper for [libui](https://github.com/andlabs/libui))
 
-   * *Marinas-GUI*
+   * **Marinas-GUI**
      * [Web site (documentation)](http://www.marinas-gui.org/projects/marinas-gui/_Index_help_marinas-gui.htm)
      * [Users-group](https://ar.groups.yahoo.com/neo/groups/marinas-gui/info)
-   * *ooHG*
+   * **ooHG**
      * [Web site](http://www.oohg.org/)
 
-   * *HWGUIQt*
+   * **HWGUIQt**
      * [Biblioteca gráfica com sintaxe similar à sintaxe da HWGUI](https://github.com/marcosgambeta/HWGUIQt)
      * [Users-group](https://groups.google.com/forum/?hl=pt-BR#!forum/qtxhb-br) (Language: mainly in portuguese, but also english and spanish)
 ---
