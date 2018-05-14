@@ -78,6 +78,9 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
    * *ooHG*
      * [Web site](http://www.oohg.org/)
 
+   * *HWGUIQt*
+     * [Biblioteca gráfica com sintaxe similar à sintaxe da HWGUI](https://github.com/marcosgambeta/HWGUIQt)
+     * [Users-group](https://groups.google.com/forum/?hl=pt-BR#!forum/qtxhb-br) (Language: mainly in portuguese, but also english and spanish)
 ---
   
 #### <u>**_Additional reading_**</u>
