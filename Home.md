@@ -3,7 +3,6 @@
 This is an ***alphabetical***<sup>[1]</sup> list of [**Harbour**](https://github.com/harbour) [functions](http://foldoc.org/functions), along with a *brief* syntax description,   
 created for the sole purpose to be used as a kind of **quick reference**.    
 If you find this 'Wiki' useful... <sub>[<img src="https://img.shields.io/badge/Say%20Thanks-!-1EAEDB.svg" alt="say thanks" title="say 'thanks' to creator of this wiki" width="74" height="16" />](https://saythanks.io/to/Petewg)</sub>     
-
 \_____________________________________   
 <sup>[1]</sup>*see also: **[[Functions by Category]]***
 
@@ -94,7 +93,12 @@ If you find this 'Wiki' useful... <sub>[<img src="https://img.shields.io/badge/S
   </tr>
 </table>
 
-#### See also: the **[[References]]** page (interesting links that worth to visit).   
+---
+### **Graphical user interface(s)**
+   * [**Harbour GUI libraries**](https://github.com/Petewg/harbour-core/wiki/References#harbour-guis-related-links) (links)
+---
+### See also: 
+   * the **[[References]]** page (*additional documentation links and more..*).   
 
 ----
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">Harbour Functions Dictionary</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://github.com/Petewg" property="cc:attributionName" rel="cc:attributionURL">Pete D.</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
