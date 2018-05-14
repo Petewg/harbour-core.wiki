@@ -45,9 +45,10 @@ converts a value of type pointer to unsigned numeric value.
 :exclamation: <u>**REMARK:**</u> removed from hb 3.4 (see above remark).
 
 * **win_osNetRegOk(`[<lSetIt>], [<lDoVista>]`) *➜* .T. | .F.**   
-Function to check and optionally set Windows Registry settings, for safe LAN networking --*concerning [**opportunistic locking**](https://support.microsoft.com/en-us/help/296264/configuring-opportunistic-locking-in-windows) on **all** versions of Windows!*\
-If `<lSetIt>` defined .T. (if omitted, it defaults to .F.) then this function attempts to create/set appropriate registry key-values. The `<lDoVista>` flag (default is .T.) determines whether the function will operate on VISTA (or later) windows versions.\
- NOTE: To change the relevant registry settings **'Administrator rights'** are required!
+This function checks and optionally sets [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry) settings, for safe LAN networking.\
+If `<lSetIt>` defined .T. (when omitted, it defaults to .F.) then this function attempts to create/set the appropriate registry key-values, needed to resolve [**opportunistic locking**](https://support.microsoft.com/en-us/help/296264/configuring-opportunistic-locking-in-windows) issues encounterd on **all** versions of Windows! The `<lDoVista>` flag (default is .T.) determines whether the function will operate on VISTA (or later) windows versions.\
+IMPORTANT: To change the relevant registry settings **'Administrator rights'** are required!\
+See also [this thread](https://groups.google.com/forum/#!msg/harbour-users/RyjXKmlQqWw/mdrSRXYNAkAJ) on habour-users group.
 
 * **win_osIsVistaOrUpper() *➜* .T. | .F.**   
    check if windows version is **Vista** or a later (higher) version.
