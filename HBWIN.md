@@ -36,13 +36,12 @@ Returns same value(s) as the above *win_GetOpenFileName()* function.
 
 * **win_N2P(`<nNum>`) *➜* pPointer**    
 converts an unsigned numeric value to a value of type pointer.   
-:grey_exclamation:<u>**REMARK:**</u> After [this commit](https://github.com/vszakats/harbour-core/commit/74c3092beb984f4d5d0499fa7a4fd6fc591d16d1), this function, as well as **win_P2N()**, have been both removed from **hb 3.4**   
-Users of **hb 3.4 fork**, might need to take a look at [this](https://github.com/vszakats/harbour-core/commit/47d4405e4d1087d641fbd4e366fc3d45e65def63) and [this](https://github.com/vszakats/harbour-core/blob/0dd55d8cd76774060ca811a6f7daadec29353262/contrib/hbwin/win_misc.c#L221-L229) note, for a potential workaround.
+:grey_exclamation:<u>**REMARK:**</u> After [this commit](https://github.com/vszakats/harbour-core/commit/74c3092beb984f4d5d0499fa7a4fd6fc591d16d1), this function, as well as **win_P2N()**, have been both removed from **hb 3.4,** therefore, users of **hb 3.4 fork** might need to take a look at [this](https://github.com/vszakats/harbour-core/commit/47d4405e4d1087d641fbd4e366fc3d45e65def63) and [this](https://github.com/vszakats/harbour-core/blob/0dd55d8cd76774060ca811a6f7daadec29353262/contrib/hbwin/win_misc.c#L221-L229) note, for a potential workaround.
 
 
 * <a name="win_P2N"></a> **win_P2N(`<pPointer>`) *➜* nNum**      
 converts a value of type pointer to unsigned numeric value.   
-:grey_exclamation:<u>**REMARK:**</u> removed from hb 3.4 (see above remark).
+:grey_exclamation:**REMARK:** removed from hb 3.4 (see above remark).
 
 * **win_osNetRegOk(`[<lSetIt>], [<lDoVista>]`) *➜* .T. | .F.**   
 This function checks and optionally sets [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry) settings, for safe LAN networking.\
