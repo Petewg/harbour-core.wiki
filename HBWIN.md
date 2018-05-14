@@ -12,11 +12,10 @@ returns *array of sub-arrays* of all available fonts for the device given, where
 If `<hDC>` omitted, default is screen.
 
 * **win_EnumFontFamilies(`[<hDC>], [<cFaceName>]`) *➜* aFonts**   
-It's similar to above *win_EnumFonts()* but accepts an optional `<cFaceName>` argument that limits enumaration on the given font face (name) only.   
+It's similar to above *win_EnumFonts()* but accepts an optional `<cFaceName>` argument that limits enumaration on the given face (font) name only.   
 Returns *array of sub-arrays* of the given font instances, if available, (or all available fonts, when `<cFaceName>` omitted) for the specified device, where each sub-array corresponds to each enumerated font instance. Structure of sub-array is: `{cFacename, lFixedPitch, lTrueType, nCharset}`       
-If no `<hDC>` specified, default is screen.
-
-Worth to note that MS's suggesting the usage of this function, instead of win_EnumFonts(), which "is provided only for compatibility with 16-bit versions of Window".
+If no `<hDC>` specified, default is screen.\
+Worth to note that MS is suggesting the usage of this function, instead of win_EnumFonts(), which "is provided only for compatibility with 16-bit versions of Windows".
 
 * **win_DrawBitmap(`<hDC>, <cBMPbuffer>, nLeft, nTop, nRight, nBottom, nWidth, nHeight`) *➜* lSuccess**   
    *(further documentation/syntax verification(?) is needed..)*
