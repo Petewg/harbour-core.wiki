@@ -39,7 +39,9 @@ Deletes a key and it’s associated value from a hash table.
 removes an entry from a hash table, based on its index position.
 
 * **hb_HEval(`<hHash>, <bBlock>, [<nStart>], [<nCount>]`) *➜* hHash**      
-evaluates a code block across the contents of a hash table. It is similar to [AEval()](./A/#aeval) function but applied on hashes instead of plain arrays.
+evaluates a code block across the contents of a hash table. It's quite similar to [AEval()](./A/#aeval) function but works with hashes, instead of plain arrays.\
+The code block receives the key, value, and numeric position of every hash element that is being processed
+( e.g.: `{|k,v,i| ... }` ) 
 
 * **hb_HFill(`<hHash>, <Value>`) *➜* hHash**       
 sets the values of all the keys of `<hHash>` table to `<xValue>`.
@@ -64,7 +66,7 @@ Sets the `KEEPORDER` flag in a hash and returns the previous state. This flag co
 Retrieves the key at a given position in a hash table. The `<nPosition>` value must be in the range `1...Len( hHash )`. If hash table is empty or `<nPosition>` is zero or greater than `Len( hHash )` then a `"Bound error"` RTE (runtime error) occurs .
 
 * **hb_HKeys(`<hHash>`) *➜* aKeys**        
-returns an array with all the **keys* (but not the associated values) of a hash table.
+returns an array with all the **keys** (*but not the associated values*) of a hash table.
 
 * **hb_HMerge(`<hsDestination>, <hsSource>, <bBlock>|<nMethod>`) *➜* hsDestination**        
 Merges `<hsSource>` hash into `<hsDestination>` hash. With the 3rd parameter can be optionally specified the merge *mode*. When source elements copied will substitute those with the **same key** in the destination hash table.
@@ -76,11 +78,14 @@ Merges `<hsSource>` hash into `<hsDestination>` hash. With the 3rd parameter can
 returns the position of `<xKey>` in the hash.
 
 * **hb_HScan(`<hHash>, <uValue>|<bBlock> [, <nStart>, <nCount>], <lExact>`) *➜* nPosition**         
-Scans the hash table *values* searching for `<uValue>`, or you can pass a codeblock `<bBlock>` that receives the key, the value and the position of each element, and should return `.T.` if a match is found. The range of hash table items to be scanned can be limited by the `<nStart>` and `<nCount>` parameters.    
-The logical flag `<lExact>` determines if exact matching (or not) will be applied when searching for *strings or datetime or array or hashes*.
+Scans the hash table *values* searching for `<uValue>`. Alternatively, you can pass a codeblock `<bBlock>` that receives the key, the value and the position of each element, and should return `.T.` if a match is found. The range of hash table items to be scanned can be limited by the `<nStart>` and `<nCount>` parameters, otherwise all elements are scanned.    
+The logical flag `<lExact>` determines if an exact matching (or not) shall performed, when searching for *strings or datetime or array or hashes*.\
+Returns the numeric position of the located value within the hash table, or zero (`0`) if nothing found.
 
 * **hb_HSet(`<hHash>, <Key>, <Value>`) *➜* hHash**       
-Sets (or add) a key/value pair to `<hHash>` hash table.
+Sets (or **adds a new**) key/value pair to `<hHash>` hash table.\
+Keys can be of type: *number, date, datetime, string, pointer*.
+
 
 * **hb_HSetDef(`<hHash>, <xKey> [, <xDefVal> ]`) *➜* xKeyValue**    
 it checks if `<xKey>` exists and if not then adds it to hash array
