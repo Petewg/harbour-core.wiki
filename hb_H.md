@@ -88,25 +88,23 @@ Keys can be of type: *number, date, datetime, string, pointer*.
 
 
 * **hb_HSetDef(`<hHash>, <xKey> [, <xDefVal> ]`) *➜* xKeyValue**    
-it checks if `<xKey>` exists and if not then adds it to hash array
-and optionally sets key value to `<xDefVal>` otherwise (the key
-exists in hash array) and `<xDefVal>` is given then it checks if
-the type of key's value is compatible with `<xDefVal>` and if not
-then replaces key's value with `<xDefVal>`.   
-This function returns the value associated with `xKey`, which value (after successful function execution) can be either the initial value or the applied `<xDefVal>` or `NIL` (in case when a new `<xKey>` was added while no `<xDefVal>` value was passed).  
-   In other words this function it's a combination of `hb_HGetDef()` and `hb_default()` and works like the below PRG code:   
+This function checks if `<xKey>` exists and optionally sets the key-value to `<xDefVal>`.
+  - If `<xKey>` **does not** exists then adds it to hash array and sets the key-value to `<xDefVal>`, if passed.
+  - If `<xKey>` exists in hash array and `<xDefVal>` is given, then it checks if the type of key-value is compatible with `<xDefVal>` and if not then replaces key-value with `<xDefVal>`.    
+
+   This function returns the value associated with `xKey`, which value (after successful function execution) can be either the initial value or the applied `<xDefVal>` or `NIL` (in case when a new `<xKey>` was added while no `<xDefVal>` value was passed).  
+In other words this function it's a combination of `hb_HGetDef()` and `hb_default()` and works like the below PRG code:   
    ```Harbour
-      FUNCTION hb_HSetDef( hVal, xKey, xDefVal )
-         IF xKey $ hVal
-            hb_default( @hVal[ xKey ], xDefVal )
+      FUNCTION hb_HSetDef( hHash, xKey, xDefVal )
+         IF xKey $ hHash
+            hb_default( @hHash[ xKey ], xDefVal )
          ELSE
-            hVal[ xKey ] := xDefVal
+            hHash[ xKey ] := xDefVal
          ENDIF
-         RETURN hVal
+         RETURN  hHash[ xKey ]
    ```  
    but it is **much faster!**    
-   :new: **Note**: that's a 'brand-new' function released with [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), therefore is not available in earlier versions.
-
+   **NOTE**: that's a 'brand-new' function released with [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), therefore is not available in earlier Harbour 3.2 versions (it doesn't, also, exist in Viktor's (currently archived) fork, Harbour 3.4).
 
 * **hb_HSort(`<hHash>`) *➜* hHash**           
 Marks `<hHash>` hash for sorting. `BINARY` and `CASEMATCH` flags will affect the result.
