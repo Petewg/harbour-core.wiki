@@ -90,7 +90,9 @@ Keys can be of type: *number, date, datetime, string, pointer*.
 * **hb_HSetDef(`<hHash>, <xKey> [, <xDefVal> ]`) *➜* xKeyValue**    
 This function checks if `<xKey>` exists and optionally sets the key-value to `<xDefVal>`.
   - If `<xKey>` **does not** exists then adds it to hash array and sets the key-value to `<xDefVal>`, if passed.
-  - If `<xKey>` exists in hash array and `<xDefVal>` is given, then it checks if the type of key-value is compatible with `<xDefVal>` and if not then replaces key-value with `<xDefVal>`.    
+  - If `<xKey>` exists in hash array and `<xDefVal>` is given, then it checks if the type of key-value is compatible with `<xDefVal>` and if not then replaces key-value with `<xDefVal>`.
+  - If `<xKey>` exists in hash array and `<xDefVal>` is not given, then nothing changes.  
+    
 
    This function returns the value associated with `xKey`, which value (after successful function execution) can be either the initial value or the applied `<xDefVal>` or `NIL` (in case when a new `<xKey>` was added while no `<xDefVal>` value was passed).  
 In other words this function it's a combination of `hb_HGetDef()` and `hb_default()` and works like the below PRG code:   
