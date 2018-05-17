@@ -6,7 +6,7 @@
 * [**xMate IDE** (binaries)](https://github.com/Petewg/MgM/tree/master/comp/ide) and [users-group at yahoo](https://groups.yahoo.com/neo/groups/xmate_users/info)
 * [language-harbour package](https://github.com/hernad/atom-language-harbour) and [linter-harbour](https://github.com/AtomLinter/linter-harbour) (in case one's using [Atom](https://atom.io/) editor)
 * [Sublime text 3 package for Harbour language](https://github.com/asistex/Sublime-Text-harbour-Package) (by Carlos Britos).
-* [Harbour Syntax Highlighting](https://github.com/ekonbenefits/vscode-harbour) for [Visual Studio Code](https://code.visualstudio.com/) (by EkonBenefits)
+* [Harbour Syntax Highlighting](https://marketplace.visualstudio.com/search?term=harbour&target=vscode&category=All%20categories&sortBy=Relevance) for [Visual Studio Code](https://code.visualstudio.com/)
 ---
 ### Harbour Make Tool \(hbmk2 3\.2\.0dev r2013\-04\-03 03:33\)  
  
