@@ -82,7 +82,8 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
      * [Biblioteca gráfica com sintaxe similar à sintaxe da HWGUI](https://github.com/marcosgambeta/HWGUIQt)
      * [Users-group](https://groups.google.com/forum/?hl=pt-BR#!forum/qtxhb-br) (Language: mainly in portuguese, but also english and spanish)
 ---
-  
+  * [Search for Harbour related Repositories on GitHub](https://github.com/search?l=xBase&q=harbour&type=Repositories)
+---
 #### <u>**_Additional reading_**</u>
   * Random collection of [[worth to read programming articles|Miscellanea]], mostly related to **C** programming language.
 
