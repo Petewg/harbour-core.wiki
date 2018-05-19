@@ -1,5 +1,5 @@
  :back:**[[Home]]**    
-##### HBWIN library documentation. (For a complete list of available see [hbwin.hbx](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/hbwin.hbx))
+##### HBWIN library documentation. (For a complete list of available functions, see [hbwin.hbx](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/hbwin.hbx))
 ---
 
 * **win_bitmapIsSupported(`<hDC>, <cBMPbuffer>`) *➜* nRetval**    
