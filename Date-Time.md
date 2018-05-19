@@ -1,9 +1,9 @@
 :back: [[Functions-by-category]]
 
 
-Dates, Time and Timestamps. Harbour offers an interesting, indeed, collection about them.   
+Dates, Time and Timestamps functions. Harbour offers an interesting collection about them.   
 Worth to note that the internal date representation is a **32-bit integer** number, that designates
-the number of days since the beginning of the Julian calendar. Therefore, calculations on date variables are simple integer number operations, so we can effectively make use of arithmetic operators like: `+, -, <, <=, >, >=, ++, --,  +=, -=` (excluded mul/div and algebraic ones).
+the number of days since the beginning of the Julian calendar. Therefore, calculations on date variables are simple _integer number operations_, so we can effectively make use of many arithmetic operators like: `+, -, <, <=, >, >=, ++, --,  +=, -=` (though, mul/div `*, /` and algebraic ones cannot be used).
 
 ---
 
