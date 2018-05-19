@@ -151,7 +151,7 @@ relates a parent work area with the child work area `<nArea>` or `<cAlias>`. Exi
 Positive values for `<nRecords>` move the record pointer forwards (towards the end of file), negative values move it backwards. The default value is 1.
 
 * **dbStruct() *➜* aStruct**         
-returns a two-dimensional array of four columns, filled with structural information of a database. See 'DBSTRUCT.CH' for more.
+returns a two-dimensional array of four columns, filled with structural information of each field in the current database as follow: `{cFieldName, cType, nLength, nDecimals}`. See also 'DBSTRUCT.CH'. 
 
 * **dbTableExt() *➜* cFileExtension**         
 returns the default database file extension of the current RDD, f.e. `.dbf`.
