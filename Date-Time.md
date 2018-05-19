@@ -3,7 +3,7 @@
 
 Dates, Time and Timestamps functions. Harbour offers an interesting collection about them.   
 Worth to note that the internal date representation is a **32-bit integer** number, that designates
-the number of days since the beginning of the Julian calendar. Therefore, calculations on date variables are simple _integer number operations_, so we can effectively make use of many arithmetic operators like: `+, -, <, <=, >, >=, ++, --,  +=, -=` (though, mul/div `*, /` and algebraic ones cannot be used).
+the number of days since the Julian day number `0` (01/01/4713 BC). Therefore, calculations on date variables are simple _integer number operations_, so we can effectively make use of many arithmetic operators like: `+, -, <, <=, >, >=, ++, --,  +=, -=` (though, mul/div `*, /` and algebraic ones cannot be used).
 
 ---
 
