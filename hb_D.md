@@ -96,7 +96,7 @@ displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars
 * **hb_DispOutAt(`<nRow>, <nCol>, <expression> [, <cColor>]`) *➜* NIL**     
 Displays the value of `<expression>` at specific **screen** position, without altering current cursor position
 (and this is the main difference of hb_DispOutAt() from *DispOutAt()* function).    
-Does not affected by `SET ALTERNATE` setting, which means that output is always directed to screen.
+Is not affected by `SET ALTERNATE` setting, which means that output is always directed to screen.
 
 * **hb_DispOutAtBox(`<nRow>, <nCol>, <expression> [, <cColor>]`) *➜* NIL**        
 Same as hb_DispOutAt(), but draws with the attribute HB_GT_ATTR_BOX, so we can use it to draw graphical elements.
