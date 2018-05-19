@@ -234,6 +234,10 @@ Also, refer to [`hbwin.ch`](https://github.com/harbour/core/blob/master/contrib/
 * **wapi_MessageBoxTimeout(`<phWnd>,<cText>,<cCaption>,<nType>,<nLangId>,<nTimeout>`) *➜* nButtonClicked | WIN_MB_TIMEDOUT**   
 similar to above function, but with timeout option.
 
+* **wapi_MulDiv(`<nNumber>, <nNumerator>, <nDenominator>`) *➜* nResult**   
+Multiplies two 32-bit values (`<nNumber>, <nNumerator>`) and then divides the 64-bit result by a third 32-bit value (`<nDenominator>`).\
+If the function succeeds, the return value is the result of the multiplication and division, **rounded** to the nearest integer. If either an overflow occurred or `nDenominator` was `0` (zero), the return value is -1.
+
 * **wapi_QueryDosDevice( `<cDeviceName>` ) *➜* aResults**   
 Retrieves information about MS-DOS device names. 
 
