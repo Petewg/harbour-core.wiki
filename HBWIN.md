@@ -173,6 +173,8 @@ Use [win_P2N()](./HBWIN/#win_P2N) , **if it's needed, (as it is the case in [Min
 
 
 * **wapi_GetACP() *➜* nCodePage**    
+Returns the current Windows ANSI [Code Page Identifier](https://msdn.microsoft.com/en-us/library/windows/desktop/dd317756(v=vs.85).aspx) for the operating system. (Returned value can be used, f.e., to translate text to or from Unicode). 
+
 * **wapi_GetActiveWindow() *➜* hWnd**      
 
 * **wapi_GetLastError() *➜* nErrorCode**      
