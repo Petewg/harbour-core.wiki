@@ -229,7 +229,7 @@ Plays a waveform sound of a certain type. refer to `hbwin.ch` for nTypes.
 returns the **constant** integer value, assigned to button clicked.
 NOTE:  this value is not the positional (ordinal) number of the button (as is f.e. in Alert() function).   
    - refer to [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ms645505(v=vs.85).aspx) for more. 
-Also, refer to [`hbwin.ch`](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch) for supported `nTypes`. 
+Also, refer to [`hbwin.ch`](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#L687) for supported `nTypes`. 
 
 * **wapi_MessageBoxTimeout(`<phWnd>,<cText>,<cCaption>,<nType>,<nLangId>,<nTimeout>`) *➜* nButtonClicked | WIN_MB_TIMEDOUT**   
 similar to above function, but with timeout option.
@@ -237,6 +237,18 @@ similar to above function, but with timeout option.
 * **wapi_MulDiv(`<nNumber>, <nNumerator>, <nDenominator>`) *➜* nResult**   
 Multiplies two 32-bit values (`<nNumber>, <nNumerator>`) and then divides the 64-bit result by a third 32-bit value (`<nDenominator>`).\
 If the function succeeds, the return value is the result of the multiplication and division, **rounded** to the nearest integer. If either an overflow occurred or `nDenominator` was `0` (zero), the return value is -1.
+
+* **wapi_PlaySound(`<cSound>, <hModule>, <nFlags>`) *➜* .T.|.F.**   
+This function plays a sound specified by the given `<cSound>` which can be either a system event sound (e.g.: "SoundExclamation") or a file name (e.g.: "mysound.wav") or a sound resource contained in executable file pointed by  `<hModule>`.    
+Returns TRUE if successful or FALSE otherwise. See [MSDN](https://msdn.microsoft.com/en-us/library/dd743680(v=vs.85).aspx) for detailed documentation, as well as, [`hbwin.ch`](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#L577) for supported `<nFlags>`.\
+example usage:
+  ```Harbour
+   #include "hbwin.ch"
+   // play the system event `Exclamation` sound
+   wapi_PlaySound( "SystemExclamation", 0, WIN_SND_ALIAS + WIN_SND_ASYNC ) 
+   // play a wave sound file
+   wapi_PlaySound("mySound.wav", 0, WIN_SND_FILENAME + WIN_SND_ASYNC )
+  ```
 
 * **wapi_QueryDosDevice( `<cDeviceName>` ) *➜* aResults**   
 Retrieves information about MS-DOS device names. 
