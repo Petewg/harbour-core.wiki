@@ -94,7 +94,7 @@ the string is system dependent, and should be used only for debugging purposes.
 `<socket>` a socket previously created  / opened.   
 Returns the socket send buffer size or `-1` if the socket is closed or an error occurs.
 
-* **hb_inetGetRcvBufSize( `<socket>` ) *➜* nResult**            
+* **hb_inetGetRcvBufSize(`<socket>`) *➜* nResult**            
 `<socket>` a socket previously created  / opened.   
 Returns the socket receive buffer size or `-1` if the socket is closed or an error occurs.
 
@@ -117,6 +117,9 @@ Returned value **`aInfo`** is an array in which each item is a sub-array with th
 * **hb_inetInit() *➜* lResult**    
 Activates Harbour INET support; returns `.T.` or `.F.` whether the internal INET system was successfully initialized or not. At the moment, it's mainly used for *winsock* start up, but could be used in the future for many other purposes. Put this function at the beginning of *every* program/module that is using INET functions.
 
+* **hb_inetIsSocket(`<socket>`) *➜* lResult**    
+Checks wether the passed `<socket>` (which normally should represent a previously created/opened socket) is actually a socket.
+
 * **hb_inetPeriodCallback( `<socket> [, <xCallback> ]` ) *➜* xPreviousCallback**              
 `<socket>` a socket previously created  / opened.    
 `<xCallback>` is a new periodic callback.   
@@ -127,6 +130,22 @@ Sets or gets the socket periodic callback value. Returns the previous periodic c
 `<socket>` a socket previously created  / opened.   
 Returns the port name to which this socket is bound, or the remote port if this socket 
 is connected with a remote host or client.
+
+* **hb_inetRecv(`<socket>, @<cData>, [<nAmount>]`) *➜* nBytesRead**         
+`<socket>` is a socket previously created/opened\
+`<cData>` is the target buffer that will hold received data, and must be passed by reference\
+`<nAmount>` is the upper limit of characters to be read from the socket. If not passed this defaults to the length of `<cData>`\
+Reads from the socket into a buffer and returns the number of the characters read from the socket.
+The parameter `<cData>` must be pre-allocated so that it has enough space to receive the data. This function will block the thread until either some bytes are read from the socket or the socket closed (from the receiver or the sender side) or a network error happened, whatever occurred first. In the latter cases, an error is set, and only the characters received until premature end of communication are returned.\
+**NOTE:** there is no guarantee that all the available bytes will be read before the function returns, in fact, hb_inetRecv() returns as soon as `<cData>` was filled with **one or more** bytes. Use the hb_inetRecvAll() to ensure continue receiving data until `<cData>` buffer is filled or `<nAmount>` bytes are read.
+
+hb_inetRecvAll(`<socket>, @<cData>, [<nAmount>]`) *➜* nBytesRead**         
+This function works exactly as the above hb_inetRecv() except that it waits until `<cData>` is entirely filled
+or until `<nAmount>` bytes was read. Note that the number of the received bytes might be less than `<nAmount>` or length of `<cData>` when a premature socket closing or a network error occurred.
+
+* **hb_inetStatus( `<socket>` ) *➜* nResult**    
+Get the status of a socket `<socket>` a socket previously created  / opened.   
+Returns `1` if the socket exists, `-1` if it does not.
 
 * **hb_inetTimeLimit( `<socket> [, <nTimeLimit>]` ) *➜* NIL**    
 `<socket>` a socket previously created  / opened.    
@@ -139,10 +158,7 @@ Sets or changes the time limit value of the socket. Returns the previous time li
 Get or sets/change the timeout value of a socket.   
 Returns the previous timeout value of the socket
 
-* **hb_inetStatus( `<socket>` ) *➜* nResult**    
-Get the status of a socket `<socket>` a socket previously created  / opened.   
-Returns `1` (one) if the socket exists, `-1` if it does not.
-
+#### See also: [INET API documentation](http://www.gtxbase.org/index.php/en/harbour-project-en/37-hrg-es-es/hrg-en-api/hrg-en-inet) (by gTxBase)
 
 
 :back: **[[Home]]**
