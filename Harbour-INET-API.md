@@ -137,10 +137,10 @@ is connected with a remote host or client.
 `<nAmount>` is the upper limit of characters to be read from the socket. If not passed this defaults to the length of `<cData>`\
 Reads from the socket into a buffer and returns the number of the characters read from the socket.
 The parameter `<cData>` must be pre-allocated so that it has enough space to receive the data. This function will block the thread until either some bytes are read from the socket or the socket closed (from the receiver or the sender side) or a network error happened, whatever occurred first. In the latter cases, an error is set, and only the characters received until premature end of communication are returned.\
-**NOTE:** there is no guarantee that all the available bytes will be read before the function returns, in fact, _hb_inetRecv()_ returns as soon as `<cData>` was filled with **one or more** bytes. Use the hb_inetRecvAll() to ensure continue receiving data until `<cData>` buffer is filled or `<nAmount>` bytes are read.
+**NOTE:** there is no guarantee that all the available bytes will be read before the function returns, in fact, *hb_inetRecv()* returns as soon as `<cData>` was filled with **one or more** bytes. Use the *hb_inetRecvAll()* to ensure continue receiving data until `<cData>` buffer is filled or `<nAmount>` bytes are read.
 
 * **hb_inetRecvAll(`<socket>, @<cData>, [<nAmount>]`) *➜* nBytesRead**         
-This function works exactly as the above _hb_inetRecv()_ except that it waits until `<cData>` is entirely filled
+This function works exactly as the above *hb_inetRecv()* except that it waits until `<cData>` is entirely filled
 or until `<nAmount>` bytes was read. Note that the number of the received bytes might be less than `<nAmount>` or length of `<cData>` when a premature socket closing or a network error occurred.
 
 * **hb_inetStatus( `<socket>` ) *➜* nResult**    
