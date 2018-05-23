@@ -143,6 +143,28 @@ The parameter `<cData>` must be pre-allocated so that it has enough space to rec
 This function works exactly as the above *hb_inetRecv()* except that it waits until `<cData>` is entirely filled
 or until `<nAmount>` bytes was read. Note that the number of the received bytes might be less than `<nAmount>` or length of `<cData>` when a premature socket closing or a network error occurred.
 
+* **hb_inetRecvEndblock(`<socket> [, <cEoB> [, @<nBytesRead> [, <nMaxLength> [, <nBufSize> ]]]]`) *➜* cBlockRead**
+`<socket>` a socket previously created/opened\
+`<cEoB>` end of block character(s)\
+`<nBytesRead>` must be passed by reference to obtain the number of bytes read\
+`<nMaxLength>` maximum character count before the data is returned\
+`<nBufSize>` memory allocation size\
+Returns byte block read.\
+This function operates exactly the same way as *hb_inetRecvLine()* (see below), but the "record termination" is customizable through the `<cEoB>` (end of block) parameter which if not given, defaults to the `CRLF` sequence.
+
+* **hb_inetRecvLine(`<socket> [, @<nBytesRead>, [, <nMaxLength> [, <nBufSize> ]]]`) *➜* cLineRead**   
+`<socket>` a socket previously created/opened\
+`<nBytesRead>` must be passed by reference to obtain the number of bytes read\
+`<nMaxLength>` maximum character count before the data is returned\
+`<nBufSize>` memory allocation size\
+Receives data until a `CRLF` sequence is read from the socket.\
+If an error occurs, or if the stream is closed before a `CRLF` is read, the function returns empty string 
+and sets the socket error.\
+The returned string does not contain the trailing `CRLF` sequence, so an empty line is returned as an empty string.\
+If the `<nBytesRead>` parameter is given (and passed by reference), it will contain the number of bytes read from the socket, including the `CRLF` length, so that in normal conditions, will report a count equal to the length of the returned string plus `2`. It will be `0` if stream is closed before a `CRLF` sequence is read, and will be `-1` on error.\
+An optional `<nMaxLength>` parameter can be given to allow a maximum character count before the data is returned anyway. If this number is reached before a `CRLF` sequence is encountered, `<nBytesRead>` will contain the value one.\
+If `<nBufSize>` parameter is given specifies the size of memory allocation; if not given, memory allocation will be increased by discrete amounts of `80` bytes. The programmer can provide here a different allocation strategy (e.g. setting `<nBufSize>` equal to `<nMaxLength>`, memory for reading the line will be allocated only once, at the beginning of the function).
+
 * **hb_inetStatus( `<socket>` ) *➜* nResult**    
 Get the status of a socket `<socket>` a socket previously created  / opened.   
 Returns `1` if the socket exists, `-1` if it does not.
@@ -158,7 +180,7 @@ Sets or changes the time limit value of the socket. Returns the previous time li
 Get or sets/change the timeout value of a socket.   
 Returns the previous timeout value of the socket
 
-#### See also: [INET API documentation](http://www.gtxbase.org/index.php/en/harbour-project-en/37-hrg-es-es/hrg-en-api/hrg-en-inet) (by gTxBase)
+#### See also: [INET API documentation](http://www.gtxbase.org/index.php/en/harbour-project-en/37-hrg-es-es/hrg-en-api/hrg-en-inet) (by gTxBase, and where from I've "borrowed" valauble content!)
 
 
 :back: **[[Home]]**
