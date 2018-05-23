@@ -180,7 +180,7 @@ Sets or changes the time limit value of the socket. Returns the previous time li
 Get or sets/change the timeout value of a socket.   
 Returns the previous timeout value of the socket
 
-#### See also: [INET API documentation](http://www.gtxbase.org/index.php/en/harbour-project-en/37-hrg-es-es/hrg-en-api/hrg-en-inet) (by gTxBase, --and where from I've "borrowed" valuable content!)
+#### See also: [INET API documentation](http://www.gtxbase.org/index.php/en/harbour-project-en/37-hrg-es-es/hrg-en-api/hrg-en-inet) (by gTxBase, where from I've "borrowed" valuable content!)
 
 
 :back: **[[Home]]**
