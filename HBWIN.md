@@ -276,7 +276,7 @@ See complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/
 
 
 * **wapi_Sleep(`<nMilliseconds>`) *➜* NIL**    
-suspends the execution of the current thread until the `<nMilliseconds>` time-out interval (expressed in [milliseconds](https://en.wikipedia.org/wiki/Millisecond)) elapsing.
+suspends the execution of the current thread until the `<nMilliseconds>` (expressed in [milliseconds](https://en.wikipedia.org/wiki/Millisecond)) time-out interval elapsing.
 
 
 
