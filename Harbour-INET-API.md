@@ -165,6 +165,32 @@ If the `<nBytesRead>` parameter is given (and passed by reference), it will cont
 An optional `<nMaxLength>` parameter can be given to allow a maximum character count before the data is returned anyway. If this number is reached before a `CRLF` sequence is encountered, `<nBytesRead>` will contain the value one.\
 If `<nBufSize>` parameter is given specifies the size of memory allocation; if not given, memory allocation will be increased by discrete amounts of `80` bytes. The programmer can provide here a different allocation strategy (e.g. setting `<nBufSize>` equal to `<nMaxLength>`, memory for reading the line will be allocated only once, at the beginning of the function).
 
+* **hb_inetSend(`<socket>, <cBuffer> [, <nLength>]`) *➜* nBytesSent**    
+`<socket>` a socket previously created/opened\
+`<cBuffer>` content to be sent\
+`<nLength>` amount of bytes to be sent (optional)\
+Sends the data stored in `<cBuffer>`, over the socket.\
+The `<nLength>` parameter can be given that specifies sending only a part of the buffer.\
+There is no guarantee that all of `<cBuffer>` will be sent, as this is a decision that is up to the O/S; this function does not take care to ensure that the data is really sent. Check the returned number and send the part that has not been sent.\
+To ensure that all the intended data have been sent, before the function returns, use the *hb_inetSendAll()* function.
+Returns the amount of data written or `0` (zero) if the socket is closed, or `-1` on error. Also, on error, the error in the socket is set.
+
+* **hb_inetSendAll( <socket>, <cBuffer> [, <nLength> ] ) *➜* nBytesSent**    
+`<socket>` a socket previously created/opened\
+`<cBuffer>` content to be sent\
+`<nLength>` amount of bytes to be sent\
+This function works exactly as above *hb_inetSend()* but it ensures that all the data to be sent, are actually written, before returning.
+
+* **hb_inetServer(`<port> [,<cBindAddr> [,<nListenLimit>]]`) *➜* SOCKET**   
+`<port>` port of the socket\
+`<cBindAddr>`\
+`<nListenLimit>` is an internal parameter and rarely needs to be passed, defaults to 10\
+Creates a server that can accept connections from client on a certain port.\
+If the computer, on which hb_inetServer() is called, has more than one logical interface (e.g. one network card, one loopback and one PPP address), `<cBindAddr>` can be specified to select only one of these interfaces to accept connections for this process. This is useful when a server is present on two networks, and the service is to be available only in one of them. Also, the same port on other addresses is left free to be used, so you can have different server programs running for different networks but managing the same service. For example, an FTP server available to the internal network could be radically different from an FTP server available for the internet.\
+`<nListenLimit>` is the number of incoming connections accepted by kernel before the kernel has the chance to report them to the application program. If the sockets receive `<nListenLimit>` connections before accepting them all, the `nListenLimit + 1` connection will be notified to be "busy" by the kernel. The default value of `10` is enough for even a heavy duty server.\
+Returns an INET socket to be used for INET operations. On error, sets error description in the newly returned socket.
+
+
 * **hb_inetStatus( `<socket>` ) *➜* nResult**    
 Get the status of a socket `<socket>` a socket previously created  / opened.   
 Returns `1` if the socket exists, `-1` if it does not.
