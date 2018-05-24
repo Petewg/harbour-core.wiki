@@ -60,9 +60,8 @@ Returns a filter name used by the `<pSocket>` socket.
 
 * **hb_socketOpen(`[nDomain = HB_SOCKET_AF_INET], [nType = HB_SOCKET_PT_STREAM], [nProtocol = 0]`) *➜* pSocket**     
 
-* **hb_socketRead(`<pSocket>, @<cData>, [<nLen> = Len( cData )], [<nTimeout> = FOREVER]`) *➜* nBytesRead**     
-Reads from socket stream to `<@cData>`. This function is similar to hb_socketRecv() but is always 
-redirected to socket stream filters.\
+* **hb_socketRead(`<pSocket>, @<cData>, [<nLen>], [<nTimeout>]`) *➜* nBytesRead**     
+Reads from socket stream to `<cData>` (must be passed by reference). This function is similar to hb_socketRecv() but is always redirected to socket stream filters.\
 `<nLen>` defaults to Len(cData), `<nTimeout>` defaults to 'FOREVER'.
 
 * **hb_socketRecv(`pSocket, @cBuffer, [nLen = Len( cBuffer )], [nFlags = 0], [nTimeout = FOREVER]`) *➜* nBytesRecv**     
