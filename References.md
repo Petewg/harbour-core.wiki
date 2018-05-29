@@ -16,7 +16,7 @@
   * [Harbour Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
     ▸ *Got questions? you might want to post a mesage there; chances are you get one or more good answers.* 🤓   
 
-    ▸ and here is the [old list on Mail-Archive](https://www.mail-archive.com/harbour@harbour-project.org/), useful when searcing for answers... (also there you can read a bit ["passionate" thread](https://www.mail-archive.com/harbour@harbour-project.org/msg31027.html), regarding past trials on creating Harbour documentation :wink:)
+    ▸ and here is the [old list on Mail-Archive](https://www.mail-archive.com/harbour@harbour-project.org/), useful when searcing for answers... (also there you can read a little "tense" (not really productive then) [thread](https://www.mail-archive.com/harbour@harbour-project.org/msg31027.html), regarding Harbour documentation :wink:)
 
 #### See also: 
 
