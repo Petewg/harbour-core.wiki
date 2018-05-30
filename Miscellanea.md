@@ -219,6 +219,8 @@
   * ["dad jokes"](https://icanhazdadjoke.com/)   
   * [The best way to write secure and reliable applications 😂 ](https://github.com/kelseyhightower/nocode)   
   * [wtf?!](https://feross.org/hacks/ahh-windows/) :see_no_evil:
+  * [xkcd](https://xkcd.com/)
+
      <sup><sub><hr size="1" width="50%" align="LEFT"></hr></sub></sup>     
   * [The Good, The Bad and The Accountant](https://jplusplus.github.io/the-accountant/) ("Can you resist the sirens of easy money?" The game.)
   * [40 Recipes for Cooking...](http://www.cookingbudgets.com/) (public budgets)    
@@ -230,4 +232,4 @@
 
 ----------------
      <sub><sub>[*«... intuitively speaking, **`C`** might be regarded as being for the programming languages, what the **`ancient Greek`** is for most human (western) languages: vigorously concise,</sub></sub>  
-         <sup><sup>rigorously severe, inviolably perfect; indeed a constant, diachronic, almost atavistic point of retroactive reference, each in their own area.»* (~08/2017)]</sup></sup>
+         <sup><sup>rigorously severe, inviolably perfect; indeed a constant, diachronic, almost atavistic point of retroactive reference, each one in their own area.»* (~08/2017)]</sup></sup>
