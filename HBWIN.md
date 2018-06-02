@@ -118,20 +118,20 @@ returns status of `cPrinterName` printer, or status of default printer if no `cP
 sends contents of file `cFileName` to printer `cPrinterName`. 
 Returns number of bytes printed or negative value on error.
 
-* **WIN_QPCOUNTER2SEC( `<nCounter>` ) -> nSeconds**   
-It converts to seconds the difference between two calls to [*WAPI_QueryPerformanceCounter()*](./HBWIN/#PerformanceCounter),  
+* **win_QPCounter2Sec( `<nCounter>` ) -> nSeconds**   
+It converts to seconds the difference between two calls to [*wapi_QueryPerformanceCounter()*](./HBWIN/#PerformanceCounter),  
 that can be used to measure time of code execution (time-interval measurements).   
 for example:
 ```Harbour
    // grab/store starting point into `nCounterStart`
-   WAPI_QueryPerformanceCounter( @nCounterStart )
+   wapi_QueryPerformanceCounter( @nCounterStart )
    [...] // lines of code, for which
    [...] // we want to measure execution time-interval.
    // grab/store ending point into `nCounterEnd`
-   WAPI_QueryPerformanceCounter( @nCounterEnd )
+   wapi_QueryPerformanceCounter( @nCounterEnd )
    ? "total execution time in secs: " 
    // convert the difference into seconds
-   ?? WIN_QPCOUNTER2SEC( nCounterEnd - nCounterStart ), " sec."
+   ?? win_QPCounter2Sec( nCounterEnd - nCounterStart ), " sec."
 ```
 
 * **win_ShellNotifyIcon(`[<hWnd>], [<nUID>], [<nMessage>], [<hIcon>], [<cTooltip>], [<lAddDel>]`) *➜* lOK**    
