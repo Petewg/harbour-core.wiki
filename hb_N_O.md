@@ -74,8 +74,8 @@ On Windows it'll return `:` (the colon character) while on OSes that do not supp
 * **hb_osIsWinVista() *➜* .T.|.F.**      
 
   Please note that all the above `hb_osIsWinXXX()` (with the exception of `hb_osIsWinCE()`) will actually return `.T.`
-when the Windows version is equal to or **upper** than the queried one. For example: `hb_osIsWin2K()` returns `.T.` on a machine running Win2k or **any later** version (e.g.: WinXP, Vista or Win7). Likewise, `hb_osIsWinNT()` returns .T. for all windows versions from Win2K and following.
-See also: [*win_osIsXXX()*](./Home/HBWIN/#win_osIs) functions into HBWIN library.   
+when the Windows version is equal to or **upper** than the queried one. For example: `hb_osIsWin2K()` returns `.T.` on a machine running Win2k or **any later** version (e.g.: WinXP, Vista or Win7). Likewise, `hb_osIsWinNT()` returns .T. for all windows versions from Win2K and following.   
+See also the [**win_osIsXXX()**](https://github.com/Petewg/harbour-core/wiki/HBWIN/#win_osIs) relevant functions family, into HBWIN library.   
 
 * **hb_osNewLine() *➜* cEOL**     
 returns the character used as end-of-line marker. Deprecated! Use `hb_eol()` instead of this "exceptionally long and
