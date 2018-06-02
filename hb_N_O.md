@@ -52,7 +52,7 @@ converts a decimal number into a hexadecimal number. You can specify the length 
 -------
 * **hb_hb_osDriveSeparator() *➜* cDriveSeparator**     
 returns the character used by the OS as drive separator; (not sure whether the term 'separator' is accurate here, --perhaps 'suffix' or 'designator' it'd be more proper?).
-On Windows it'll return `:` (the colon character) while on OSes that do not support drive letter designators (e.g. Linux), it will return a `null` string. 
+On Windows it'll return `:` (the colon character) while on OSes that do not support drive letter designators (e.g. Linux), it will return a `null` character. 
 
 * **hb_osPathDelimiters() *➜* cPathDelimiters**       
 returns `\/:` on windows, `/` on *nixes.
