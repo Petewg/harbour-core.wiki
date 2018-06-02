@@ -55,7 +55,7 @@ If `<lSetIt>` defined .T. (when omitted, it defaults to .F.) then this function 
 :exclamation:IMPORTANT: To change the relevant registry settings **'Administrator rights'** are required!\
 See also [this thread](https://groups.google.com/forum/#!msg/harbour-users/RyjXKmlQqWw/mdrSRXYNAkAJ) on habour-users group.
 
-* **win_osIsVistaOrUpper() *➜* .T. | .F.**   
+* <a name="win_osIs"></a> **win_osIsVistaOrUpper() *➜* .T. | .F.**   
    check if windows version is **Vista** or a later (higher) version.
 * **win_osIsWinXPOrUpper()  *➜* .T. | .F.**     
    check if windows version is **XP** or a later version
@@ -79,7 +79,7 @@ See also [this thread](https://groups.google.com/forum/#!msg/harbour-users/RyjXK
       win_osIsVista()
    ```
 
-   Note2: Viktor's fork 3.4 offers also: **win_osIs10()**
+   Note2: Viktor's fork 3.4 includes also **`win_osIs10()`** function.
 
 
 * **win_osVersionInfo() *➜* aInfo**     
