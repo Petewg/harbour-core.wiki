@@ -50,9 +50,36 @@ converts a decimal number into a hexadecimal number. You can specify the length 
 
 
 -------
-* **hb_hb_osDriveSeparator() *➜* cDriveSeparator**     
+* **hb_osCPU() *➜* xCPU**     
+returns CPU architecture specifier. E.g. `x86` for Intel's  8-16-32bit processors.
+
+* **hb_osDriveSeparator() *➜* cDriveSeparator**     
 returns the character used by the OS as drive separator; (not sure whether the term 'separator' is accurate here, --perhaps 'suffix' or 'designator' it'd be more proper?).
 On Windows it'll return `:` (the colon character) while on OSes that do not support drive letter designators (e.g. Linux), it will return a `null` character. 
+
+* **hb_osError() *➜* nError**     
+
+* **hb_osFileMask() *➜* cFileMask**      
+
+* **hb_osIs64bit() *➜* .T.|.F.**     
+
+* **hb_osIsWin2K() *➜* .T.|.F.**     
+
+* **hb_osIsWin9x() *➜* .T.|.F.**     
+
+* **hb_osIsWinCE() *➜* .T.|.F.**     
+
+* **hb_osIsWinNT() *➜* .T.|.F.**     
+
+* **hb_osIsWinVista() *➜* .T.|.F.**      
+
+  Please note that all the above `hb_osIsWinXXX()` (with the exception of `hb_osIsWinCE()`) will actually return `.T.`
+when the Windows version is equal to or **upper** than the queried one. For example: `hb_osIsWin2K()` returns `.T.` on a machine running Win2k or **any later** version (e.g.: WinXP, Vista or Win7). Likewise, `hb_osIsWinNT()` returns .T. for all windows versions from Win2K and following.
+
+* **hb_osNewLine() *➜* cEOL**     
+returns the character used as end-of-line marker. Deprecated! Use `hb_eol()` instead of this "exceptionally long and
+hard to type" function. 
+
 
 * **hb_osPathDelimiters() *➜* cPathDelimiters**       
 returns `\/:` on windows, `/` on *nixes.
