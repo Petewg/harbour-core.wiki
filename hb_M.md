@@ -1,5 +1,21 @@
 [**:back:  Home**](./Home)   
 
+* **hb_MD5(`<cString>, [<lHex>]`) *➜* cMD5**      
+calculates and returns the [MD5 checksum](https://en.wikipedia.org/wiki/MD5) of `<cString>`.   
+`<lHex>` flag controls whether to return binary data or hexadecimal string.   
+Note: MD5 algorithm is considered insecure. Use SHA256 or higher.    
+See hb_SHA***() family fumctions.
+
+* **hb_MD5File(`<cFileName>, [<lHex>]`) *➜* cMD5**      
+same as above function, but used to calculate the checksum of a file instead of a string.
+
+* **hb_MD5Encrypt(`<cText>, <cPasswd>`) *➜* cCipher**      
+encrypts `<cText>` and returns encrypted content.
+`<cPasswd>` is the password used to encrypt/decrypt text.  
+
+* **hb_MD5Decrypt(`<cCipher>, <cPasswd>`) *➜* cText**      
+decrypts `<cCipher>` created by *hb_MD5Encrypt()* and returns original text.
+
 * **hb_MemoRead(` <cFile> `) *➜* cString**      
 is identical to MemoRead() except it won't truncate the last byte (on non-UNIX compatible systems) if it's an `EOF` char.
 
