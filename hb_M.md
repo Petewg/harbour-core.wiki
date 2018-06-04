@@ -1,12 +1,12 @@
 [**:back:  Home**](./Home)   
 
-* **hb_MD5(`<cString>, [<lHex>]`) *➜* cMD5**      
+* **hb_MD5(`<cString>, [<lBin>]`) *➜* cMD5**      
 calculates and returns the [MD5 checksum](https://en.wikipedia.org/wiki/MD5) of `<cString>`.   
-`<lHex>` flag controls whether to return binary data or hexadecimal string.   
+`<lBin>` flag controls whether to return binary data or hexadecimal string, default is `.F.` (i.e. returns hexadecimal string)   
 Note: MD5 algorithm is considered insecure. Use SHA256 or higher.    
-See hb_SHA***() family fumctions.
+See also: **hb_SHA...()** family of relevant functions.
 
-* **hb_MD5File(`<cFileName>, [<lHex>]`) *➜* cMD5**      
+* **hb_MD5File(`<cFileName>, [<lBin>]`) *➜* cMD5**      
 same as above function, but used to calculate the checksum of a file instead of a string.
 
 * **hb_MD5Encrypt(`<cText>, <cPasswd>`) *➜* cCipher**      
