@@ -158,5 +158,7 @@ returns HRB file signature.
 * **hb_hrbUnload(`<pHRB>`) *➜* NIL**      
 unloads (releases) p-code from memory, previously loaded by hb_hrbLoad().   
 
+  See also [this post](https://groups.google.com/forum/#!topic/harbour-devel/VmzpxhA4frM) about .HBR files and other useful info.   
+
 :back: [[Home]]   
 
