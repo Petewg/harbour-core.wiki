@@ -55,7 +55,17 @@ In some cases it could be useful. By default `<lBoxChar>` is not set and `GTs` w
 and alternate character set (GTCRS, GTSLN) will try to use alternate character set for box drawing functions.    
 If `<lBoxChar>` is `.T.` then it **forces** using national letters also in box drawing, thereby *disabling CP437* box characters in DispBox() and related functions.
 ***
-     
+
+* **hb_SHA1(`<cBuffer> [, <lBin>]`) *➜* cDigest**      
+* **hb_SHA224(`<cBuffer> [, <lBin>]`) *➜* cDigest**      
+* **hb_SHA256(`<cBuffer> [, <lBin>]`) *➜* cDigest**      
+* **hb_SHA384(`<cBuffer> [, <lBin>]`) *➜* cDigest**      
+* **hb_SHA512(`<cBuffer> [, <lBin>]`) *➜* cDigest**      
+Above functions are used to calculate hash value (digest) of given `<cBuffer>` according to [SHA-1](https://en.wikipedia.org/wiki/SHA-1), [SHA-2](https://en.wikipedia.org/wiki/SHA-2), [SHA-3](https://en.wikipedia.org/wiki/SHA-3) Secure Hash Algorithms.   
+`<lBin>` flag controls whether to return binary data or hexadecimal string, default `.F.`, that is, return hexadecimal string.
+
+***
+
 * **hb_StoD( `[ <cDate> ]` ) *➜* dDate**      
 converts a string representing a date with the format `YYYYMMDD` to a date value. If no `<cDate>` is supplied, an empty date string will be returned. (counterpart of the standard DtoS() function).
 
