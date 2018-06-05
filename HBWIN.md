@@ -250,7 +250,15 @@ similar to above function, but with timeout option.
 
 * **wapi_MulDiv(`<nNumber>, <nNumerator>, <nDenominator>`) *➜* nResult**   
 Multiplies two 32-bit values (`<nNumber>, <nNumerator>`) and then divides the 64-bit result by a third 32-bit value (`<nDenominator>`).\
-If the function succeeds, the return value is the result of the multiplication and division, **rounded** to the nearest integer. If either an overflow occurred or `nDenominator` was `0` (zero), the return value is -1.
+If the function succeeds, the return value is the result of the multiplication and division, **rounded** to the nearest integer. If either an overflow occurred or `nDenominator` was `0` (zero), the return value is -1.\
+Remark: I think this function is **buggy!**\
+try this:
+  ```Harbour
+  ? 1234567890 * 3 / 1 // --> 3703703670.00
+  ? wapi_MulDiv( 1234567890, 3, 1 ) // --> -1
+  ```
+Given that the function is one-line to MulDiv() seems that the "bug" lies into MS's code 
+
 
 * **wapi_PlaySound(`<cSound>, <hModule>, <nFlags>`) *➜* .T.|.F.**   
 This function plays a sound specified by the given `<cSound>` which can be either a system event sound (e.g.: "SoundExclamation") or a file name (e.g.: "mysound.wav") or a sound resource contained in executable file pointed by  `<hModule>`.    
