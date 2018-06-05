@@ -257,7 +257,7 @@ try this:
   ? 1234567890 * 3 / 1 // --> 3703703670.00
   ? wapi_MulDiv( 1234567890, 3, 1 ) // --> -1
   ```
-Given that the function is one-line to MulDiv() seems that the "bug" lies into MS's code 
+Given that the function is one-line to MulDiv() seems that the "bug" isn't of HBWIN library.
 
 
 * **wapi_PlaySound(`<cSound>, <hModule>, <nFlags>`) *➜* .T.|.F.**   
