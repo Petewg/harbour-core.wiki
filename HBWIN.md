@@ -273,6 +273,11 @@ Retrieves information about MS-DOS device names.
 * **wapi_QueryPerformanceFrequency( `<@nFrequency>` ) *➜* lSuccess**   
 «Retrieves the frequency of the performance counter. The frequency of the performance counter is fixed at system boot and is consistent across all processors. Therefore, the frequency need only be queried upon application initialization, and the result can be cached». ([reference: MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644905(v=vs.85).aspx)) 
 
+
+* **wapi_SetErrorMode(`<nErrorMode>`) *➜* nPrevSetting**   
+Controls whether the system will handle the specified types of serious errors or whether the process will handle them.
+Returns the previous setting of the error-mode. See more at [this MSDN article](https://msdn.microsoft.com/en-us/library/windows/desktop/ms680621(v=vs.85).aspx).
+
 * **wapi_SetFocus(`<hWnd>`) *➜* prevhWnd**  
 Sets the keyboard focus to the specified window. Returns the handle to the window that 
 previously had the keyboard focus. If the `hWnd` parameter is invalid or the window is not attached 
