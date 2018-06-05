@@ -190,15 +190,22 @@ returns the calling thread's last-error code value.
 * **wapi_GetLongPathName( `<cShortPath>, [@cLongPath] [, nLengthLimit]` ) *➜* nLongLength**      
    Converts the specified `<cShortPath>` path to its long form.   
 
-* **wapi_GetModuleHandle(`[<cModuleName>]`) *➜* hHandle**      
-Retrieves a module handle for the specified `<cModuleName>` module. If no module specified, returns a handle to the executable file itself. If the function fails, the return value is NULL. To get extended error information, use wapi_GetLastError().   
+* **wapi_GetModuleHandle(`[<cModuleName>]`) *➜* hModuleHandle**      
+Returns a module handle for the specified `<cModuleName>` module. If no module specified, returns a handle to the executable file itself. If the function fails, the return value is NULL. To get extended error information, use wapi_GetLastError().   
 
-* **wapi_GetShortPathName( `<cLongPath>, [@cShortPath] [, nLengthLimit]` ) *➜* nShortLenght**     
-   Retrieves the short path form of the specified `<cLongPath>` path.
+* **wapi_GetProcAddress(`<hModuleHandle>, <cFuncName>|nPos>`) *➜* pAddress**     
+Returns the address of an exported function or variable from a DLL specified by its handle.\
+`<hModuleHandle>` is the handle to the DLL module that contains the function or variable, (this handle can be obtained, f.e., by wapi_LoadLibrary() or wapi_GetModuleHandle() functions that return such a suitable handles).\
+`<cFuncName>|nPos>` is the function or variable name, or the function's ordinal value.\
+If the function fails, the return value is NULL. Use wapi_GetLastError() to get error information.\
+
 
 * **wapi_GetOEMCP() *➜* nOEMCodePageID**   
 Returns the current *OEM* code page identifier for the operating system.\
 See [Code Page Identifiers](https://msdn.microsoft.com/en-us/library/windows/desktop/dd317756(v=vs.85).aspx) at MS.
+
+* **wapi_GetShortPathName( `<cLongPath>, [@cShortPath] [, nLengthLimit]` ) *➜* nShortLenght**     
+   Retrieves the short path form of the specified `<cLongPath>` path.
 
 * **wapi_GetSystemDirectory() *➜* cSystemDirectoryFullPath**     
 retrieves the path of the system directory (f.e. *C:\Windows\system32*)
