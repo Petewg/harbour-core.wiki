@@ -118,7 +118,7 @@ returns status of `cPrinterName` printer, or status of default printer if no `cP
 sends contents of file `cFileName` to printer `cPrinterName`. 
 Returns number of bytes printed or negative value on error.
 
-* **win_QPCounter2Sec( `<nCounter>` ) -> nSeconds**   
+* **win_QPCounter2Sec(`<nCounter>`) -> nSeconds**   
 It converts to seconds the difference between two calls to [*wapi_QueryPerformanceCounter()*](./HBWIN/#PerformanceCounter),  
 that can be used to measure time of code execution (time-interval measurements).   
 for example:
@@ -187,8 +187,8 @@ Returns the current Windows ANSI [Code Page Identifier](https://msdn.microsoft.c
 returns the calling thread's last-error code value. 
  As stated [by MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms679360(v=vs.85).aspx) "The last-error code is maintained on a per-thread basis. Multiple threads do not overwrite each other's last-error code." 
 
-* **wapi_GetLongPathName( `<cShortPath>, [@cLongPath] [, nLengthLimit]` ) *➜* nLongLength**      
-   Converts the specified `<cShortPath>` path to its long form.   
+* **wapi_GetLongPathName(`<cShortPath>, [@cLongPath] [, nLengthLimit]`) *➜* nLongLength**      
+Converts the specified `<cShortPath>` path to its long form.   
 
 * **wapi_GetModuleHandle(`[<cModuleName>]`) *➜* hModuleHandle**      
 Returns a module handle for the specified `<cModuleName>` module. If no module specified, returns a handle to the executable file itself. If the function fails, the return value is NULL. To get extended error information, use wapi_GetLastError().   
@@ -204,14 +204,16 @@ If the function fails, the return value is NULL. Use wapi_GetLastError() to get 
 Returns the current *OEM* code page identifier for the operating system.\
 See [Code Page Identifiers](https://msdn.microsoft.com/en-us/library/windows/desktop/dd317756(v=vs.85).aspx) at MS.
 
-* **wapi_GetShortPathName( `<cLongPath>, [@cShortPath] [, nLengthLimit]` ) *➜* nShortLenght**     
+* **wapi_GetShortPathName(`<cLongPath>, [@cShortPath] [, nLengthLimit]`) *➜* nShortLenght**     
    Retrieves the short path form of the specified `<cLongPath>` path.
 
 * **wapi_GetSystemDirectory() *➜* cSystemDirectoryFullPath**     
 retrieves the path of the system directory (f.e. *C:\Windows\system32*)
 
-* **wapi_GetVolumeInformation(`<cRootPath>, @<cVolumeName>, @<nSerial>, @<nMaxComponentLength>, @<nFileSystemFlags>, @<cFileSystemName>`) *➜* lSuccess**    
-stores volume informations to (by ref) params.
+* **wapi_GetVolumeInformation(`<cRootPath>, @<cVolumeName>, @<nVolSerialNumber>, @<nMaxComponentLength>, @<nFileSystemFlags>, @<cFileSystemName>`) ➜ lSuccess**    
+retrieves various info about the file system and volume associated with the root directory specified by `<cRootPath>`.\
+Relevant information is stored to each corresponding parameter that must be passed by reference. 
+
 
 * **wapi_GetWindowsDirectory() *➜* cWindowsDirectoryFullPath**    
 retrieves the path of the windows directory (f.e. *C:\Windows*)
