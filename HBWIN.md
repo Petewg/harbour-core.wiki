@@ -151,7 +151,6 @@ Value of `<nLoadFlag>` can be either: FR_PRIVATE (0x10) or  FR_NOT_ENUM (0x20) o
 Function returns the number of fonts added or zero on failure.    
 *IMPORTANT NOTE*: When the added font resource(s) are no more needed, must be removed by calling the `wapi_RemoveFontResourceEx()` function (see below).   
 
-
 * **wapi_RemoveFontResourceEx(`<cFontFile>, <nLoadFlag>`) *➜* nResult**   
 removes, from the system font table, font resources (previously added by `wapi_AddFontResourceEx()`).   
 parameter arguments (`<cFontFile>, <nLoadFlag>`) must be the same as those that have been used when the font resources added with `wapi_AddFontResourceEx()` (see above).   
@@ -174,6 +173,10 @@ In any case (and regardless of `<lNoOverwrite>`), if the destination file alread
 Use [win_P2N()](./HBWIN/#win_P2N) , **if it's needed**, (as it is the case in [MiniGUI library](http://hmgextended.com/home.html), for example) to convert it to a usable numeric handler (and **win_N2P()** to convert back a numeric handler to a pointer).   
 **This remark may apply for all functions of the HBWIN library that use and/or return *handles*.** (particularly, if `hb-3.4 fork` is used).
 
+* **wapi_FreeLibrary(`[<hLib>]`) *➜* lSucces**   
+   Frees (unloads) a previously loaded dynamic-link library (DLL) module.   
+   `<hLib>` is the handle that had been returned by a previously invoked `wapi_LoadLibrary(Ex)` function.   
+   Returns `TRUE` on success, otherwise `FALSE`.
 
 * **wapi_GetACP() *➜* nCodePage**    
 Returns the current Windows ANSI [Code Page Identifier](https://msdn.microsoft.com/en-us/library/windows/desktop/dd317756(v=vs.85).aspx) for the operating system. (Returned value can be used, f.e., to translate text to or from Unicode). 
@@ -184,9 +187,6 @@ Returns the current Windows ANSI [Code Page Identifier](https://msdn.microsoft.c
 returns the calling thread's last-error code value. 
  As stated [by MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms679360(v=vs.85).aspx) "The last-error code is maintained on a per-thread basis. Multiple threads do not overwrite each other's last-error code." 
 
-* **wapi_SetLastError(`<nErrorCode>`) *➜* NIL**   
-Sets the last-error code for the calling thread.
-
 * **wapi_GetLongPathName( `<cShortPath>, [@cLongPath] [, nLengthLimit]` ) *➜* nLongLength**      
    Converts the specified `<cShortPath>` path to its long form.   
 
@@ -196,7 +196,9 @@ Retrieves a module handle for the specified `<cModuleName>` module. If no module
 * **wapi_GetShortPathName( `<cLongPath>, [@cShortPath] [, nLengthLimit]` ) *➜* nShortLenght**     
    Retrieves the short path form of the specified `<cLongPath>` path.
 
-* **wapi_GetOEMCP() *➜* nOEMCodePage**   
+* **wapi_GetOEMCP() *➜* nOEMCodePageID**   
+Returns the current *OEM* code page identifier for the operating system.\
+See [Code Page Identifiers](https://msdn.microsoft.com/en-us/library/windows/desktop/dd317756(v=vs.85).aspx) at MS.
 
 * **wapi_GetSystemDirectory() *➜* cSystemDirectoryFullPath**     
 retrieves the path of the system directory (f.e. *C:\Windows\system32*)
@@ -224,11 +226,6 @@ retrieves the path of the windows directory (f.e. *C:\Windows*)
 * **wapi_LoadLibrary(`[<cDllName>]`) *➜* hLib**   
    Returns a handle (pointer) to the loaded `<cDllName>` module. If the function fails, the return value is `NIL`.   
    For more details see [this MS page.](https://msdn.microsoft.com/en-us/library/windows/desktop/ms684175(v=vs.85).aspx)
-
-* **wapi_FreeLibrary(`[<hLib>]`) *➜* lSucces**   
-   Frees (unloads) a previously loaded dynamic-link library (DLL) module.   
-   `<hLib>` is the handle that had been returned by a previously invoked `wapi_LoadLibrary(Ex)` function.   
-   Returns `TRUE` on success, otherwise `FALSE`.
 
 * **wapi_MessageBeep(`<nType>`) *➜* lOk**   
 Plays a waveform sound of a certain type. refer to `hbwin.ch` for nTypes.
@@ -272,16 +269,17 @@ Sets the keyboard focus to the specified window. Returns the handle to the windo
 previously had the keyboard focus. If the `hWnd` parameter is invalid or the window is not attached 
 to the calling thread's message queue, the return value is NULL.
 
+* **wapi_SetLastError(`<nErrorCode>`) *➜* NIL**   
+Sets the last-error code for the calling thread.
+
 * **wapi_ShellExecute(`[<hWnd>], [<cOperation>], [<cFile>], [<cParameters>], [<cWorkDirectory>], [<nShowCmd>]`) *➜* nResult**    
 (shell) performs the `cOperation` on `cFile`. `cParameters` are optional parameters that are passed to operation.   
 Returns a value `>=32` on success, or `<32` on failure.    
 Possible values for `<cOperation>` is 'edit', 'explore', 'open', 'print', 'play(?)', 'properties(?)'.   
 See complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb762153(v=vs.85).aspx)
 
-
 * **wapi_Sleep(`<nMilliseconds>`) *➜* NIL**    
 suspends the execution of the current thread until the `<nMilliseconds>` (expressed in [milliseconds](https://en.wikipedia.org/wiki/Millisecond)) time-out interval elapsing.
-
 
 
 :back: **[[Home]]**   
