@@ -189,7 +189,10 @@ Sets the last-error code for the calling thread.
 
 * **wapi_GetLongPathName( `<cShortPath>, [@cLongPath] [, nLengthLimit]` ) *➜* nLongLength**      
    Converts the specified `<cShortPath>` path to its long form.   
-   
+
+* **wapi_GetModuleHandle(`[<cModuleName>]`) *➜* hHandle**      
+Retrieves a module handle for the specified `<cModuleName>` module. If no module specified, returns a handle to the executable file itself. If the function fails, the return value is NULL. To get extended error information, use wapi_GetLastError().   
+
 * **wapi_GetShortPathName( `<cLongPath>, [@cShortPath] [, nLengthLimit]` ) *➜* nShortLenght**     
    Retrieves the short path form of the specified `<cLongPath>` path.
 
