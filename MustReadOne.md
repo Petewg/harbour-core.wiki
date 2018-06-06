@@ -1,9 +1,12 @@
-This text describes most important differences between Harbour and xHarbour
+## xhb-diff.txt
+<sup>
+"This text describes most important differences between Harbour and xHarbour
 with some references to Clipper and other compatible compilers like Xbase++,
 CLIP, FlagShip.
-Many thanks to Pritpal and Viktor for updating this text.\
+Many thanks to Pritpal and Viktor for updating this text."
 Przemek, 
 (Przemyslaw Czerpak, druzus /at/ priv.onet.pl)
+</sup>
 
 
 
