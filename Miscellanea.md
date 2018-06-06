@@ -193,6 +193,8 @@
   - [See here...](https://blog.vpn.ac/firefox-privacy-security-tweaks.html)
   - [Also here...](https://restoreprivacy.com/firefox-privacy/)
 * [See here](http://browserspy.dk/) how much information can be retrieved from your browser just by visiting a page.
+
+* [Restore Privacy](https://restoreprivacy.com/) (ONLINE PRIVACY RESOURCE CENTER)
 ---
 ### Miscellaneous links & tools 
   * [ImDisk Virtual Disk Driver](http://www.ltr-data.se/opencode.html/#ImDisk) (see also  [ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/))   
