@@ -1,8 +1,7 @@
 <sup><em>
 "This text describes most important differences between Harbour and xHarbour
 with some references to Clipper and other compatible compilers like Xbase++,
-CLIP, FlagShip.
-Many thanks to Pritpal and Viktor for updating this text."
+CLIP, FlagShip. Many thanks to Pritpal and Viktor for updating this text."   
 Przemek, 
 (Przemyslaw Czerpak, druzus /at/ priv.onet.pl)
 </em></sup>
