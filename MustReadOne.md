@@ -1908,7 +1908,7 @@ cases it can be well seen using tools like Valgrind or CodeGuard
 that it corrupts internal memory so the results are unpredictable.
 I.e. this is part of Valgrind log generated during execution
 of above destruct.prg compiled by xHarbour:
-
+```
    ==22709== Invalid read of size 2
    ==22709==    at 0x426E235: hb_gcItemRef (garbage.c:646)
    ==22709==    by 0x425EDE5: hb_memvarsIsMemvarRef (memvars.c:2396)
@@ -1939,14 +1939,14 @@ of above destruct.prg compiled by xHarbour:
    ==22709==  Address 0x0 is not stack'd, malloc'd or (recently) free'd
    ==22709==  Process terminating with default action of signal 11 (SIGSEGV)
    ==22709==  Access not within mapped region at address 0x0
-
+```
 Harbour executes above code cleanly without any errors:
-
+```
    ==28376== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 3 from 1)
    ==28376== malloc/free: in use at exit: 0 bytes in 0 blocks.
    ==28376== malloc/free: 6,164 allocs, 6,164 frees, 10,323,064 bytes allocated.
    ==28376== All heap blocks were freed -- no leaks are possible.
-
+```
 Missing protection and error detection is not only problem for programmers.
 It also causes that in xHarbour core code few bad bugs have not been fixed
 so far though they exist for years. It also extremely time consuming problem
