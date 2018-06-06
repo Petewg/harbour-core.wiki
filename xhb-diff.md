@@ -1,3 +1,6 @@
+:back: [[Home]]    
+
+##### xhb-diff.txt
 <sup><em>
 "This text describes most important differences between Harbour and xHarbour
 with some references to Clipper and other compatible compilers like Xbase++,
@@ -3666,5 +3669,5 @@ Both compilers support runtime switches for file name conversions.
 which can be used in programs not intended to work with different
 file system(s) and with different OS(s).
 
-
+:back: [[Home]]    
 
