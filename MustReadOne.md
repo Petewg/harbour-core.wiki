@@ -1120,15 +1120,15 @@ can compile and execute this code:
       return
 ```
 **Warning!** 
-Xbase++ also supports $ operator for arrays but it makes non
-         exact comparison so ` "a" $ { "abc" } ' gives .T. in Xbase++
+Xbase++ also supports `$` operator for arrays but it makes non
+         exact comparison so `"a" $ { "abc" }` gives .T. in Xbase++
          and .F. in xHarbour or in Harbour when xHarbour compatibility
          library is used. Harbour users who need strict Xbase++ compatibility
-         should create own code to overload $ operators used for arrays
+         should create own code to overload `$` operators used for arrays
          which will follow exact Xbase++ rules.
-         CLIP also has some code for such extension but it has two bugs.
+         CLIP also has some code for such extension but it has two bugs.\
          1st is a semi bug: it uses non exact comparison but reverts
-         arguments so ` "abc" $ { "a" } ' gives .T.
+         arguments so `"abc" $ { "a" }` gives .T.\
          2nd which is critical: it has wrong stop condition so does
          not stop scanning when locates 1st matching item. It should
          be fixed and I do not know what will be the final CLIP behavior.
@@ -1158,69 +1158,81 @@ operators:
 
 
 ###    IN, HAS, LIKE OPERATORS    ###
-xHarbour has three operators defined as identifier: IN, HAS, LIKE
-IN is synonym of $ operator and it's translated by lexer to $.
-It does not give any new functionality. For portable code use $.
-HAS and LIKE are regular expressions operators. In Harbour they have
-the same functionality as hb_regexHas() and hb_regexLike() functions:
+xHarbour has three operators defined as identifier: `IN, HAS, LIKE
+IN` is synonym of `$` operator and it's translated by lexer to `$`.
+It does not give any new functionality. For portable code use `$`.
+`HAS` and `LIKE` are regular expressions operators. In Harbour they have
+the same functionality as `hb_regexHas()` and `hb_regexLike()` functions:
+```
       <x> HAS <y>    => hb_regexHas( <y>, <x> )
       <x> LIKE <y>   => hb_regexLike( <y>, <x> )
-
+```
 Using identifiers as operators is not compatible with Clipper preprocessor
 precedence rules and introduces bugs to language syntax so Harbour will
 never support it directly as operators. Using operators for regular
 expression introduce yet another unpleasant thing. It forces linking
 regular expression library with final application even if it does not
-use RegEx at all. In Harbour RegEx library is optional and linked only
-when user use one of HB_REGX*() functions or explicitly use REQUEST
+use RegEx at all. In Harbour RegEx library is optional and linked *only
+when* user use one of `HB_REGX*()` functions or explicitly use `REQUEST`
 command.
 
 
 
-###    PRE/POST INCREMENTATION/DECREMENTATION AND <op>= OPERATORS    ###
+###    PRE/POST INCREMENTATION/DECREMENTATION AND `<op>=` OPERATORS    ###
 Clipper compiling PRG code with expressions containing operators like
-pre and post ++ and -- and also <op>= internally translates them to
+pre and post `++` and `--` and also `<op>=` internally translates them to
 normal operators and then generated PCODE for such translated depressions,
 i.e.:
+```Harbour
    a += 10
    b /= c
    ++d
    e--
    ? --f
    ? g++
+```
 is translated to:
+```Harbour
    a := a + 10
    b := b / c
    d := d + 1
    e := e - 1
    ? ( f := f - 1 )
    ? g ; g := g + 1
-
+```
 As you can see it causes that modified expression is used more then once.
-Usually twice but in some cases (i.e. '? g++' in example above even 3 times.
+Usually twice but in some cases (i.e. '? g++' in example above) even 3 times.
 For simple expression like variables such internal compile time modification
 is not visible for users and does not create any difference.
 Anyhow if modified expression is complex one which is evaluated and changes
 some states (expression with side effects) then such compiler behavior creates
 very serious problems. In practice in Clipper it's not possible to use code
 like:
+```
    aValue[ ++i ] += field->QUANTITY       // (*)
+```
 because this line is translated to:
+```
    aValue[ ++i ] := aValue[ ++i ] + field->QUANTITY
+```
 then to:
+```
    aValue[ i := i + 1 ] := aValue[ i := i + 1 ] + field->QUANTITY
-for := operator the left side is calculated first so effectively Clipper
+```
+for `:=` operator the left side is calculated first so effectively Clipper
 generates code which works like:
+```
    aValue[ i + 2 ] := aValue[ i + 1 ] + field->QUANTITY
    i := i + 2
-what is very far from the initial (*) expression.
+```
+what is very far from the initial (*) expression.\
 In Harbour we decided to fix it and all expressions modified by pre and
 post ++/-- and <op>= operators are evaluated exactly once. It means that
 now Harbour users can safely write code with (*) like expressions.
 Anyhow if someone needs strict Clipper behavior then -kc Harbour compiler
 switch restore it.
 Here is simple code which illustrates it:
-
+```Harbour
    proc main()
       local a, i, n
       a := AFill( Array( 10 ), 100 )
@@ -1230,24 +1242,24 @@ Here is simple code which illustrates it:
       enddo
       AEval( a, {| x | QOut( x ) } )
    return
-
+```
 This problem is also fixed in Xbase++ so it's possible to exchange code
-using such expressions between Harbour and Xbase++.
+using such expressions between Harbour and Xbase++.\
 In xHarbour the behavior of such expressions in in practice undefined.
 In most of cases it behaves like Clipper (i.e. it gives the same wrong
 results in above example) but not always because some not cleanly
 implemented extensions changed above behavior for chosen operators
-executed in some context (i.e. modifying -= to += in above example
+executed in some context (i.e. modifying `-=` to `+=` in above example
 causes that xHarbour generates correct code which give the same results
 as Harbour and Xbase++). Additionally so far no one has tried to control
 such things in xHarbour compiler so the behavior of different operators
 and/or context where they behaves differently has been changing few times
 as side effect of some other modifications.
 
-The correct behavior of pre and post ++/-- and <op>= operators is also
+The correct behavior of pre and post `++/--` and `<op>=` operators is also
 very important for OOP programmers because it guaranties that messages
 are send to exactly the same object. This example illustrates it:
-
+```Harbour
    proc main()
       local o
       o := ErrorNew()
@@ -1261,7 +1273,7 @@ are send to exactly the same object. This example illustrates it:
    func f( o )
       ?? " F()"
    return o
-
+```
 In Harbour and Xbase++ function F() is executed only once for each
 expression but in Clipper and xHarbour once for 'assign', then twice for
 'predec' and finally three times for 'postinc'. In this code function f()
@@ -1275,17 +1287,22 @@ it and not create such code.
 ###    GLOBAL / GLOBAL EXTERNAL (GLOBAL_EXTERN)    ###
 xHarbour supports application wide static variables called GLOBALs.
 To declare GLOBAL variable you have to put
+```
       GLOBAL <varname> [ := <initValue> ]
+```
 before the 1st function in compiled .prg module and use -n compiler
 switch. In xHarbour GLOBAL variables cannot be declared inside function
 body. If user wants to use GLOBAL variable in different .prg module
 then he has to add declaration
+```
       GLOBAL EXTERNAL <varname>
+```
 to his code before the 1st function in compiled .prg module and use
 -n compiler switch. Also, GLOBAL EXTERNAL declaration cannot be used
 in function body. Unlike other variables GLOBALs declared in xHarbour
 reserve used names so they cannot be used in the same module in local
 function declarations, f.e. xHarbour cannot compile code like:
+```
       GLOBAL var
       GLOBAL EXTERNAL var2
       func F1( var )
@@ -1293,6 +1310,7 @@ function declarations, f.e. xHarbour cannot compile code like:
       func F2()
          FIELD var2
          return var2
+```
 due to name conflicts. In general users should be careful using the same
 names for different type of variables in xHarbour.
 GLOBAL variables in xHarbour need static link time bindings so they
@@ -1304,23 +1322,24 @@ Harbour does not support GLOBALs.
 
 
 ###    DATETIME/TIMESTAMP VALUES    ###
-Both compilers support DATETIME/TIMESTAMP values though they use different
+Both compilers support `DATETIME/TIMESTAMP` values though they use different
 implementation.
 
-In Harbour it's new type TIMESTAMP for which ValType() function returns
-"T". It has its own HVM arithmetic similar to the one used by DATE type
+In Harbour it's new type `TIMESTAMP` for which ValType() function returns
+`"T"`. It has its own HVM arithmetic similar to the one used by DATE type
 but not exactly the same. The difference (-) between two TIMESTAMP values
 is represented as number where integer part is number of days and fractional
-part is time in given day. Non-exact comparison (=, >, <, >=, <=) for
+part is time in given day. Non-exact comparison (`=, >, <, >=, <=`) for
 TIMESTAMP and DATA value assumes that both values are equal if the date
 part is the same. Such semantic is also respected by native RDDs when
-mixed DATE and TIMESTAMP values are used in indexes, seeks, scopes, etc.
+mixed DATE and TIMESTAMP values are used in indexes, seeks, scopes, etc.\
 When number is added to DATE type then like in Clipper only integer part
 increase (decrease) DATE value but when it's added to TIMESTAMP value then
 fractional part is also significant. When TIMESTAMP value is added to DATE
 value then as result new TIMESTAMP value is calculated. Here is detail
-information about relational and arithmetic operators in Harbour.
-Timestamp values in relational operators <, <=, >, >=, =, ==
+information about relational and arithmetic operators in Harbour.\
+Timestamp values in relational operators `<, <=, >, >=, =, ==`
+```
       - When two timestamp values are compared then VM compares date and
         time parts in both values.
       - When date and timestamp values are used in <, <=, >, >=, =
@@ -1328,7 +1347,9 @@ Timestamp values in relational operators <, <=, >, >=, =, ==
       - When date and timestamp values are used in == operation then VM
         compares date part in both values and then check if time part
         of timestamp value is 0.
-Timestamp values in + and - math operations:
+```
+Timestamp values in `+` and `-` math operations:
+```
       <t> + <t> => <t>
       <t> - <t> => <n>
       <t> + <n> => <t>
@@ -1338,6 +1359,7 @@ Timestamp values in + and - math operations:
       <t> + <d> => <t>
       <d> - <t> => <n>
       <t> - <d> => <n>
+```
    when number is result or argument of timestamp operation then its integer
    part is a number of days and fractional part represents time in day.
 
@@ -1351,6 +1373,7 @@ correctly with xHarbour but it's fully functional solution though it needs
 some minor fixes in conversions between datetime values and numbers.
 
 The difference between Harbour and xHarbour can be seen in this code:
+```Harbour
       proc main()
          local dVal, tVal
          dVal := Date()
@@ -1366,7 +1389,9 @@ The difference between Harbour and xHarbour can be seen in this code:
          ? dVal = tVal  // In Harbour .T. because date part is the same
          ? Date() + 0.25, Date() + 0.001 == Date()
       return
+```
 Harbour shows:
+```
       D T
       05/20/09
       05/20/09 02:00:00.000
@@ -1374,8 +1399,9 @@ Harbour shows:
       05/21/09 08:00:00.000
       .T.
       05/20/09 .T.
-
+```
 and xHarbour shows:
+```
       D D
       05/20/09
       06/25/21 02:00:00.00
@@ -1383,7 +1409,7 @@ and xHarbour shows:
       06/26/21 08:00:00.00
       .F.
       05/20/09 06:00:00.00 .F.
-
+```
 Recently to xHarbour "T" type was introduced with some of Harbour TIMESTAMP
 code in RDD but VM was not modified to follow Harbour/RDD modifications.
 So now some parts of xHarbour are not synced and I cannot say what is the
@@ -1394,48 +1420,68 @@ goal of DATETIME values and their arithmetic in xHarbour VM for the future.
 ###    LITERAL DATE AND TIMESTAMP VALUES    ###
 Both compilers tries to support VFP like datetime constant values
 in the following format:
+```
       { ^ [ YYYY-MM-DD [,] ] [ HH[:MM[:SS][.FFF]] [AM|PM] ] }
+```
 In Harbour and VFP the following characters can be used as date delimiters:
-"-", "/" and "."
-xHarbour supports only "/" as date delimiter.
+`"-"`, `"/"` and `"."`\
+xHarbour supports only `"/"` as date delimiter.\
 There is no limit on number of digits in YYYY, MM, DD, HH, MM, SS, FFF
 parts. Important is only their value. This is the format in semi PP notation:
+```
       { ^ <YEAR> <sep:/-> <MONTH> <sep:/-> <DAY> [[<sep2:,>]
         [ <HOUR> [ : <MIN> [ : <SEC> [ . <FRAQ> ] ] ] [AM|PP] ] }
+```
 NOTE: there is one important difference between Harbour and VFP/xHarbour in
 decoding above format. In VFP and xHarbour when date part is missed then
-it's set by default to: 1899-12-30 so this code:
+it's set by default to: `1899-12-30` so this code:
+```
       { ^ 12:00 }
+```
 gives the same results as:
+```
       { ^ 1899-12-30 12:00 }
+```
 Harbour does not set any default date value when timestamp constant contains
-only time part.
+only time part.\
 Harbour supports VFP syntax only in Compiler. It's not supported in
 macro-compiler and it can be disabled in the future so it's not suggested
 to use with Harbour programs.
 
 Only Harbour supports date constant (in compiler and macro-compiler) in the
-form d"YYYY-MM-DD" f.e.:
+form `d"YYYY-MM-DD"` f.e.:
+```
       d"2009-05-20"
-Also delimiter "/" or "." can be used instead of "-".
+```
+Also delimiter `"/"` or `"."` can be used instead of `"-"`.
 
 Only Harbour supports timestamp constant (in compiler and macro-compiler)
-in the form t"YYYY-MM-DD HH:MM:SS.fff"
+in the form `t"YYYY-MM-DD HH:MM:SS.fff"`\
 The exact accepted timestamp pattern is is:
+```
       YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]
+```
 f.e.:
+```
       tValue := t"2009-03-21 5:31:45.437 PM"
+```
 or:
+```
       YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]
-with literal "T" as date and time part delimiters (XML timestamp format),
+```
+with literal `"T"` as date and time part delimiters (XML timestamp format),
 f.e.:
+```
       tValue := t"2009-03-21T17:31:45.437"
-The following characters can be used as date delimiters: "-", "/", "."
-if PM or AM is used HH is in range < 1 : 12 > otherwise in range < 0 : 23 >
+```
+The following characters can be used as date delimiters: `"-"`, `"/"`, `"."`
+if `PM` or `AM` is used ``HH` is in range `< 1 : 12 >` otherwise in range `< 0 : 23 >`
 
 Harbour compiler and macro-compiler support also date constants in the
-form 0dYYYYMMDD f.e.:
+form `0dYYYYMMDD` f.e.:
+```
       0d20090520.
+```
 
 
 
