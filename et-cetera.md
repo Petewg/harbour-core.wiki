@@ -8,6 +8,8 @@
 * [Harbour compiler options (switches)](#Switches)
 * [System Error Codes](#DosCodes) (win)
 * [Harbour build settings](./Build-settings/) (envars)
+
+* [xhb-diff.txt](https://github.com/Petewg/harbour-core/wiki/xhb-diff) ("Must read" #1)
 ---------------------------   
 
 ### Extended Literals<a name="literals"></a>
