@@ -111,7 +111,7 @@ In other words this function it's a combination of `hb_HGetDef()` and `hb_defaul
 * **hb_HSort(`<hHash>`) *➜* hHash**           
 Marks `<hHash>` hash for sorting. `BINARY` and `CASEMATCH` flags will affect the result.
 
-* **hb_HValueAt(`<hHash>, <nPosition>, [<xNewValue>]`) *➜* <xValue>**        
+* **hb_HValueAt(`<hHash>, <nPosition>, [<xNewValue>]`) *➜* xValue**        
 Returns the value associated to the key at a given position in a hash table. Optionally, you can set the new value `<xNewValue>` associated to the key at that position.
 
 * **hb_HValues(`<hHash>`) *➜* aValues**          
