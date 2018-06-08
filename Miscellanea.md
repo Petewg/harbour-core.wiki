@@ -149,13 +149,17 @@
     <sup>- (although wouldn't be a surprise if they both might end up waiting on a shelf close to [**D**](https://dlang.org/) (and deep into the foreseeable future) 😈) </sup>
 
 ---
-#### Feeding The Curiosity (do you ever wondered...?)  
-  * [what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
+#### Software
+ * [The Free Software Directory](https://directory.fsf.org/wiki/Main_Page)
+
+---
+#### Feeding The Curiosity (do you ever wondered...)  
+* [How to run a program without an operating system?](https://stackoverflow.com/questions/22054578/how-to-run-a-program-without-an-operating-system/32483545#32483545)
+
+* [what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
    <sup>(sort answers below:)</sup>   
      - Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
      - Furthermore, an **\*.bat** file takes execution **precedence**, when inside the hosting folder there exist both a **.bat** and a **.cmd**, with identical filenames. (e.g.: when into the working folder an **xyz.bat** coexists with an **xyz.cmd** then typing just **xyz** it is the **xyz.bat** that will be run. In order to run **xyz.cmd**, requires to type its name along with its extension: **xyz.cmd**.
-
-* [How to run a program without an operating system?](https://stackoverflow.com/questions/22054578/how-to-run-a-program-without-an-operating-system/32483545#32483545)
 
 ---
 #### Frequently Needed (and clicked) Links
