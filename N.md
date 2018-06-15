@@ -1,6 +1,8 @@
 Back to [[Home]]    
-* **NetErr( `<lNewError>` ) *➜* lError**       
-checks if a database command (f.e.; 'use' or 'append') has failed in a network operation and optionally sets new error status.
+* **NetErr(`<lNewError>`) *➜* lError**       
+Checks if a database command (like: `USE` , `APPEND` et.c.) has failed in a network operation. Optionally, sets error status to `<lNewError>`.\
+NetErr() returns `.T.` when files cannot be opened due to shared access violation. It happens when a process opens a file in shared mode and then an attempt is made to open this same file in exclusive mode,
+or when a file already opened in exclusive mode is attempted to be opened  in any other mode.
 
 * **NetName() *➜* cWorkstationName**        
 
