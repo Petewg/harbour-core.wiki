@@ -221,10 +221,10 @@
 
 ---        
 
-#### ..a few -kind of "different"- links (and funny, occasionally)
+#### ..a few -supposedly "different" (and funny, occasionally)- links.
   * ["dad jokes"](https://icanhazdadjoke.com/)   
   * [The best way to write secure and reliable applications 😂 ](https://github.com/kelseyhightower/nocode)   
-  * [wtf?!](https://feross.org/hacks/ahh-windows/) :see_no_evil: (don't panic! it's a joke --kind of..)
+  * [wtf?!](https://feross.org/hacks/ahh-windows/) :see_no_evil: (don't panic! it's a prank --kind of..)
   * [xkcd](https://xkcd.com/)
   * [Saturday Morning Breakfast Cereal](https://www.smbc-comics.com/index.php)
 
