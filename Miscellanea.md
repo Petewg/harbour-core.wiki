@@ -224,8 +224,9 @@
 #### ..a few -kind of "different"- links (and funny, occasionally)
   * ["dad jokes"](https://icanhazdadjoke.com/)   
   * [The best way to write secure and reliable applications 😂 ](https://github.com/kelseyhightower/nocode)   
-  * [wtf?!](https://feross.org/hacks/ahh-windows/) :see_no_evil:
+  * [wtf?!](https://feross.org/hacks/ahh-windows/) :see_no_evil: (don't panic! it's a joke --kind of..)
   * [xkcd](https://xkcd.com/)
+  * [Saturday Morning Breakfast Cereal](https://www.smbc-comics.com/index.php)
 
      <sup><sub><hr size="1" width="50%" align="LEFT"></hr></sub></sup>     
   * [The Good, The Bad and The Accountant](https://jplusplus.github.io/the-accountant/) ("Can you resist the sirens of easy money?" The game.)
