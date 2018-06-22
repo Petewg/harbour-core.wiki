@@ -27,36 +27,34 @@ Harbour supports extended strings with C-like escaped values as `e"..."`
 
 * **Literal DATE and TIMESTAMP values**
    1. **DATE** constant in the form **d"YYYY-MM-DD"**
-      
-      > example:   
-      > dDate := d"2017-02-20"
-
-         Also the `"/"` or `"."` delimeters can be used instead of `"-"`.
+      ```Harbour
+      dDate := d"2017-02-20"
+      ```
+      Also the `"/"` or `"."` delimeters can be used instead of `"-"`.
 
    2. **DATE** constant in the form **0dYYYYMMDD**
-      
-      > example:   
-      > dDate := d20170220
+      ```Harbour      
+      dDate := 0d20170220
+      ```
    
    3. **TIMESTAMP** constant in the form **t"YYYY-MM-DD HH:MM:SS.fff"**   
       The exact accepted timestamp pattern is:   
         `YYYY-MM-DD` `[H[H][:M[M][:S[S][.f[f[f]]]]]]` `[PM|AM]`    
       where an empty space is used to separate *date* and *time*, as well as the *pm|am* suffix.
-
-      > example:   
-      >  tValue := t"2009-03-21 5:31:45.437 PM"
-
+      ```Harbour
+      tValue := t"2009-03-21 5:31:45.437 PM"
+      ```
    4. **TIMESTAMP** constant in the form **t"YYYY-MM-DDTHH:MM:SS.fff"**   
       The exact accepted timestamp pattern is:   
       `YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f]]]]]]` `[PM|AM]`    
       where the uppercase **`T`** is used as separator of date and time parts (*XML compliant timestamp format*).
-
-      > example:   
-      > tValue := t"2009-03-21**T**17:31:45.437"
+      ```Harbour
+      tValue := t"2009-03-21T17:31:45.437"
+      ```
 
    Characters that can be used as **date** delimiters are: `"-", "/", "."`   
    Characters that can be used as **time** delimiters are: `":"` for H(ours), M(inutes), S(econds) and `"."` for f(ractions) (i.e. milliseconds).   
-   If `PM` or `AM` suffix is used then `HH` is in range `< 1 : 12 >` otherwise in range `< 0 : 23 >`
+   If `PM` or `AM` suffix is used then `HH` is in range `< 1 : 12 >` otherwise is in range `< 0 : 23 >`
 
 ⬆️ [Back to Top](#Top)   
 
