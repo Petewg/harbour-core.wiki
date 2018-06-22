@@ -160,21 +160,24 @@ As CASE values Harbour supports numeric (integer) and string **constants**, f.e.
    1. the main SWITCH \<var> or \<expression> must evaluates to an acceptable `numeric` or `character` value.
    2. If the SWITCH value is of character type, comparison against CASE values is case sensitive and exact. (==)
    3. **[Fall-through](https://en.wikipedia.org/wiki/Switch_statement#Fallthrough)** behavior. If one CASE matches and no EXIT clause is present inside that code, all the following CASEs below and up to the next EXIT or ENDSWITCH, will be regarded as successful, which means their code will be processed! for example:
+   ```Harbour
+   x := 1
+   SWITCH x
+      CASE 0
+         ...
+         EXIT
 
-          x := 1
-          SWITCH x
-             CASE 0
-                ...
-                EXIT
-             CASE 1
-                ...   // this code is processed, but there is no EXIT clause, so..
-             CASE 2
-                ...   // ..this code is executed, as well, although it doesn't actually match!
-                EXIT  // and it's here where the execution flow is redirected outside
-                      // the SWITCH structure, towards code found after ENDSWITCH
-             CASE 3
-                ...
-          ENDSWITCH
+      CASE 1   // here we have a matching, so..
+         ...   // this code is executed, but since there is no EXIT clause..
+
+      CASE 2   // "Fall-through" effect
+         ...   // ..this code is also executed, although it doesn't actually match!
+         EXIT  // and it's here where the execution flow is redirected outside
+               // the SWITCH structure, towards code found after ENDSWITCH
+      CASE 3
+         ...
+   ENDSWITCH
+   ```
 
 :back: **[[Home]]**
 
