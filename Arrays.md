@@ -108,7 +108,7 @@ Sets the default value assinged to new keys in a hash table. Returns the previou
 Deletes the `<xKey>` key (as well as, its associated value) from the `<hHash>` hash table.
 If `<xKey>` doesn't exist then nothing happens, that is, `<hHash>` remains (and returned) unaltered.  
 
-   **NOTE: Unlike conventional arrays, the hash tables, after a successful deletion, get shrunk automatically and their length decreases by one.**
+   **Important Note: Unlike a conventional array, after a successful deletion of an item (key/value pair), the hash table <u>automatically shrinks</u> and its total length <u>decrements by one</u>.**
 
 * **hb_HDelAt(`<hHash>, <nPosition>`) *➜* hHash**         
 Removes (deletes) the item ('key,value' pair) found in `<nPosition>` (ordinal position) of the `<hHash>` table.  
