@@ -60,19 +60,24 @@ scans (right to left) for `<uValue>` into `<aArray>` and returns `<nPosition>` o
 
 ---
 
-#### <a name="hashes"></a>*Hash Arrays ([associative arrays](https://en.wikipedia.org/wiki/Associative_array), also known as "hash tables") manipulation functions*
+### <a name="hashes"></a>Hash Arrays functions 
+(also known as [associative arrays](https://en.wikipedia.org/wiki/Associative_array) and [hash tables](https://en.wikipedia.org/wiki/Hash_table))
 
 * **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hTable**       
 Creates a hash table and, optionally, populates it with elements (pairs of keys and values).  
-   - keys can be of type: number, date, datetime, string, pointer
-   - values can be of type: block, string, numeric, date/datetime, logical, nil, pointer, array, hash table   
+  - keys can be of type: **string, numeric, date, datetime, pointer**
+  - values can be of type: **string, numeric, date/datetime, logical, array, hash table, pointer, block, NIL**
 
   usage: `hHash := hb_Hash( xkey1, xValue1, xKey2, xValue2, ..., xKeyN, xValueN )`  
  
-  An alternative way to initialize (create) a hash table, is by using a direct in-line assignment like this:
-  `hHash := {=>}`  // creates an empty hash table   
-  or ` hHash := {xkey1 => xValue1, xKey2 => xValue2, ..., xKeyN => xValueN}`   
-  *This method might be the recommended one, since it helps out code clarity.*
+  An alternative method to create/initialize a hash table, might be to use a direct in-line assignment like below:
+  ```Harbour
+     // create an empty hash table
+     hHash := {=>}  
+     // create & initialize a hash
+     hHash := { 1 => "Apples", 2 => "Oranges", "D1" => 0d20180621 }
+  ```   
+  *This method is, apparently, the most recommended, since it helps out code clarity.*
 
 * **hb_HAllocate( `<hHash>, <nElements>`)**      
 Pre-allocates space (memory) for `<nElements>` hash items. It's useful when you intend to add a set of new items because you will save time spent in grabbing each new element separately; preallocating elements may improve speed execution of program.   
