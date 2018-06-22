@@ -105,13 +105,14 @@ Adds entries from the source hash table to the destination hash table.
 Sets the default value assinged to new keys in a hash table. Returns the previous default value (if any).
 
 * **hb_HDel(`<hHash>, <xKey>`) *➜* hHash**      
-Deletes the `<xKey>` key and it’s associated value from a hash table.
+Deletes the `<xKey>` key (as well as, its associated value) from the `<hHash>` hash table.
 If `<xKey>` doesn't exist then nothing happens, that is, `<hHash>` remains (and returned) unaltered.  
 
+   **NOTE: Unlike conventional arrays, the hash tables, after a successful deletion, get shrunk automatically and their length decreases by one.**
+
 * **hb_HDelAt(`<hHash>, <nPosition>`) *➜* hHash**         
-Removes (deletes) the item ('key,value' pair) found in `<nPosition>` of the `<hHash>` table.  
+Removes (deletes) the item ('key,value' pair) found in `<nPosition>` (ordinal position) of the `<hHash>` table.  
 Valid values for `<nPosition>` are in range `1 .. Len(hHash)`, which means that if `<nPosition>` is zero or greater than the length of hash, an RTE (Bound error: array assign) occurs.   
-_Unlike arrays_, after successful deletion, the hash table get shrunk automatically and its length decreases by one.  
 
 * **hb_HEval(`<hHash>, <bBlock>, [<nStart>], [<nCount>]`) *➜* hHash**      
 evaluates a code block across the contents of a hash table. It is similar to [AEval()](./A/#aeval) function but applied on hashes instead of plain arrays.
