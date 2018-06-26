@@ -1,8 +1,9 @@
 :back: **[[Home]]**
 
 ### [Multiple Threads and Mutexes](https://github.com/harbour/core/blob/master/src/vm/thread.c)
-   *For a quite detailed reference about Harbour multi thread programming, please visit [Alexander Kresin 's pages](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)*.   
-   *See also an [introduction](#intro) by Przemek (farther down in this page)* and *[Harbour/doc/xhb-diff.txt](https://raw.githubusercontent.com/harbour/core/master/doc/xhb-diff.txt)* (seek MULTI THREAD SUPPORT section); you might also try out a few *multi-thread samples* that can be found into [Harbour tests](https://github.com/harbour/core/tree/master/tests/mt) repository.       
+   *For a quite detailed reference about Harbour multi thread programming, please visit [Alexander Kresin 's pages](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)*;   
+   *see also an [introduction](#intro) by Przemek (farther down in this page)* and *[MULTI THREAD SUPPORT](https://github.com/Petewg/harbour-core/wiki/xhb-diff#multi-thread-support)* section of *\<xhb-diff.txt>*;\
+furthermore, you might want to try out a dozen of *multi-thread samples*, listed into Harbour [\tests](https://github.com/harbour/core/tree/master/tests/mt) sub-directory.       
 
 ---
 * **hb_threadStart(`[<nThreadAttrs>,] <@sStart()>|<bStart>|<cStart> [, <params,...>]` ) *➜* pThreadID|NIL**     
