@@ -234,7 +234,7 @@ this function **must** be called **always** when the `hPdf` document object is n
 - HPDF_ResetError
 - HPDF_ResetStream
 
-- **[HPDF_SaveToFile(`<hPdf>, <cFileName>`) ➜ nResult](https://github.com/libharu/libharu/wiki/API%3A-Document#hpdf_SaveToFile)**\
+- **[HPDF_SaveToFile(`<hPdf>, <cFileName>`) ➜ nResult](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_SaveToFile)**\
 saves the current document to a file.\
 `hPdf` - The handle of a document object.\
 `cFileName` - The name of file to save.\
