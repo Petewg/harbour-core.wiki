@@ -1,6 +1,8 @@
-Harbour's HBHPDF contrib library includes one-to-one wrappers to (almost all and **identically named**) functions of the Haru Free PDF Library (https://github.com/libharu/libharu).
+:back: [[Home]]    
 
-Below is an alphabetic list of the implemented functions.   
+Harbour's *hbHPDF* contrib library includes one-to-one wrappers to (almost all and **identically** named) functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
+
+Below is just an alphabetic list of the implemented functions.   
 See [**official libHaru Documentation wiki**](https://github.com/libharu/libharu/wiki) for syntax details and parameters.
 
 - [HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) -\> hPdf    
@@ -8,7 +10,6 @@ See [**official libHaru Documentation wiki**](https://github.com/libharu/libharu
 
 - [HPDF_AddPage( hPdf )](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPage) -\> hPage   
   *syntax:*    **`hPage := HPDF_AddPage( hPdf )`**
-
 
 - [HPDF_AddPageLabel](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPageLabel)
 - [HPDF_Annotation_SetBorderStyle](https://github.com/libharu/libharu/wiki/API%3A-Annotation#HPDF_Annotation_SetBorderStyle)
@@ -249,7 +250,7 @@ See [**official libHaru Documentation wiki**](https://github.com/libharu/libharu
 - HPDF_UseUTFEncodings
 - HPDF_VERSION_TEXT
 
-Harbour specific functions:
+<u>Harbour specific functions:</u>
 - **hb_HPDF_GetErrorString(`<nErrorCode>`) ➜ cErrorDefString**    
 returns the barely informative litteral definition of `<nErrorCode>` as defined into `\harbour\contrib\hbhpdf\harupdf.ch` header file.\
 For a more explanatory error description see [List of error codes](https://github.com/libharu/libharu/wiki/Error-handling#list-of-error-codes) at official Haru PDF Library documentation wiki.
@@ -257,5 +258,7 @@ For a more explanatory error description see [List of error codes](https://githu
 - **hb_HPDF_IsVersion(`<nMajorVer>, <nMinorVer>, <nBugFixVer>`) ➜ .T.|.F.**   
 returns `.T.` when the used Haru PDF Library version is equal to or greater than the given `<nMajorVer>, <nMinorVer>, <nBugFixVer>`, otherwise returns `.F.`
 
-- hb_HPDF_Version(`<@nMajorVer>, <@nMinorVer>, <@nBugFixVer>`) ➜ NIL**   
+- **hb_HPDF_Version(`<@nMajorVer>, <@nMinorVer>, <@nBugFixVer>`) ➜ NIL**   
 retrieves version info of the used Haru PDF Library, into the relevant variables that must be passed by reference.
+
+:back: [[Home]]    
