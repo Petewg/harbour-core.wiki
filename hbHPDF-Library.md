@@ -3,7 +3,7 @@
 Harbour's *hbHPDF* contrib library includes one-to-one wrappers to (almost all and **identically** named) functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
 
 Below is just an alphabetic list of the implemented functions.   
-See [**official libHaru Documentation wiki**](https://github.com/libharu/libharu/wiki) for syntax details and parameters.
+See [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wiki/API%3A-Document) for syntax details and parameters.
 
 - [HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) -\> hPdf    
   *syntax:*    **`hPdf := HPDF_New()`**   
@@ -47,7 +47,10 @@ See [**official libHaru Documentation wiki**](https://github.com/libharu/libharu
 - HPDF_Font_GetXHeight
 - HPDF_Font_MeasureText
 - HPDF_Font_TextWidth
-- HPDF_Free
+
+- [HPDF_Free( `hPdf` )](https://github.com/libharu/libharu/wiki/API%3A-Document#hpdf_free)\
+this function **must** be called when the `hPdf` document object is no more needed, in order to free all resources that were allocated for it. 
+
 - HPDF_FreeDoc
 - HPDF_FreeDocAll
 - HPDF_FreeTextAnnot_Set2PointCalloutLine
