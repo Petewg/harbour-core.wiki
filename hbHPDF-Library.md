@@ -250,7 +250,12 @@ See [**official libHaru Documentation wiki**](https://github.com/libharu/libharu
 - HPDF_VERSION_TEXT
 
 Harbour specific functions:
-- hb_HPDF_GetErrorString
-- hb_HPDF_IsVersion
-- hb_HPDF_Version
+- **hb_HPDF_GetErrorString(`<nErrorCode>`) ➜ cErrorDefString**    
+returns the barely informative litteral definition of `<nErrorCode>` as defined into `\harbour\contrib\hbhpdf\harupdf.ch` header file.\
+For a more explanatory error description see [List of error codes](https://github.com/libharu/libharu/wiki/Error-handling#list-of-error-codes) at official Haru PDF Library documentation wiki.
 
+- **hb_HPDF_IsVersion(`<nMajorVer>, <nMinorVer>, <nBugFixVer>`) ➜ .T.|.F.**   
+returns `.T.` when the used Haru PDF Library version is equal to or greater than the given `<nMajorVer>, <nMinorVer>, <nBugFixVer>`, otherwise returns `.F.`
+
+- hb_HPDF_Version(`<@nMajorVer>, <@nMinorVer>, <@nBugFixVer>`) ➜ NIL**   
+retrieves version info of the used Haru PDF Library, into the relevant variables that must be passed by reference.
