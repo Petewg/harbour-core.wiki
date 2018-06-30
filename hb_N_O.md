@@ -61,8 +61,7 @@ On Windows it'll return `:` (the colon character) while on OSes that do not supp
 returns the error code of last I/O operation, as it is identified/reported by OS.
 
 * **hb_osFileMask() *➜* cFileMask**      
-returns the constant character(s) sequence used as `ALL_FILEs` wildcard mask, suitable for the running OS,\
-(it is single asterisk `*` for NIXes and double dotted asterisks `*.*` for WIN).
+returns the constant character(s) sequence used as `ALL_FILEs` wildcard mask, suitable for the running OS, (it is a single asterisk `*` for 'NIXes and a dot separated double asterisk `*.*` for WIN).
 
 * **hb_osIs64bit() *➜* .T.|.F.**     
 
