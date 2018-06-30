@@ -2,17 +2,25 @@
 
 Harbour's *hbHPDF* contrib library includes one-to-one wrappers to (almost all and **identically** named) functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
 
-Below is just an alphabetic list of the implemented functions.   
+Below is just an refering list of the implemented functions.   
 See [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wiki/API%3A-Document) for syntax details and parameters.
 
-- [HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) -\> hPdf    
+- **[HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) ➜ hPdf**    
   *syntax:*    **`hPdf := HPDF_New()`**   
 
-- [HPDF_AddPage( hPdf )](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPage) -\> hPage   
-  *syntax:*    **`hPage := HPDF_AddPage( hPdf )`**
+- **[HPDF_AddPage(`<hPdf>`)](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPage) ➜ hPage**   
+  *syntax:*    **`hPage := HPDF_AddPage( hPdf )`**   
 
-- [HPDF_AddPageLabel](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPageLabel)
-- [HPDF_Annotation_SetBorderStyle](https://github.com/libharu/libharu/wiki/API%3A-Annotation#HPDF_Annotation_SetBorderStyle)
+- **[HPDF_NewDoc(`<hPdf>`)](https://github.com/libharu/libharu/wiki/API%3A-Document#hpdf_newdoc) ➜ nResult**   
+creates a new document. If `<hPdf>` object already has a document, the current document is revoked.\
+returns zero (`0`) on success, non-zero value on error. 
+
+
+- **[HPDF_AddPageLabel()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPageLabel) ➜ nResult**   
+
+- **[HPDF_Annotation_SetBorderStyle](https://github.com/libharu/libharu/wiki/API%3A-Annotation#HPDF_Annotation_SetBorderStyle) ➜ nResult**
+
+
 - HPDF_Annot_Set3DView
 - HPDF_Annot_SetCMYKColor
 - HPDF_Annot_SetGrayColor
@@ -48,8 +56,8 @@ See [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wi
 - HPDF_Font_MeasureText
 - HPDF_Font_TextWidth
 
-- [HPDF_Free( `hPdf` )](https://github.com/libharu/libharu/wiki/API%3A-Document#hpdf_free)\
-this function **must** be called when the `hPdf` document object is no more needed, in order to free all resources that were allocated for it. 
+- **[HPDF_Free(`<hPdf>`)](https://github.com/libharu/libharu/wiki/API%3A-Document#hpdf_free) ➜ NIL**\
+this function **must** be called **always** when the `hPdf` document object is no more needed, in order to free all resources that were allocated for it. 
 
 - HPDF_FreeDoc
 - HPDF_FreeDocAll
@@ -107,8 +115,8 @@ this function **must** be called when the `hPdf` document object is no more need
 - HPDF_MarkupAnnot_SetSubject
 - HPDF_MarkupAnnot_SetTitle
 - HPDF_MarkupAnnot_SetTransparency
-- HPDF_New
-- HPDF_NewDoc
+
+
 - HPDF_Outline_SetDestination
 - HPDF_Outline_SetOpened
 - HPDF_Page_Arc
@@ -225,7 +233,13 @@ this function **must** be called when the `hPdf` document object is no more need
 - HPDF_ReadFromStream
 - HPDF_ResetError
 - HPDF_ResetStream
-- HPDF_SaveToFile
+
+- **[HPDF_SaveToFile(`<hPdf>, <cFileName>`) ➜ nResult](https://github.com/libharu/libharu/wiki/API%3A-Document#hpdf_SaveToFile)**\
+saves the current document to a file.\
+`hPdf` - The handle of a document object.\
+`cFileName` - The name of file to save.\
+Returns zero (`0`) on success, non-zero value on error. 
+
 - HPDF_SaveToStream
 - HPDF_SetCompressionMode
 - HPDF_SetCurrentEncoder
