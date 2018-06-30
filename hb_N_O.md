@@ -57,7 +57,8 @@ returns CPU architecture specifier. E.g. `x86` for Intel's  8-16-32bit processor
 returns the character used by the OS as drive separator; (not sure whether the term 'separator' is accurate here, --perhaps 'suffix' or 'designator' it'd be more proper?).
 On Windows it'll return `:` (the colon character) while on OSes that do not support drive letter designators (e.g. Linux), it will return a `null` character. 
 
-* **hb_osError() *➜* nError**     
+* **hb_osError() *➜* nError**    
+returns the error code of last I/O operation, as it is identified/reported by OS.
 
 * **hb_osFileMask() *➜* cFileMask**      
 
