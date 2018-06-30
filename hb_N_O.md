@@ -61,6 +61,8 @@ On Windows it'll return `:` (the colon character) while on OSes that do not supp
 returns the error code of last I/O operation, as it is identified/reported by OS.
 
 * **hb_osFileMask() *➜* cFileMask**      
+returns the constant character(s) sequence used as `ALL_FILEs` wildcard mask, suitable for the running OS,\
+(it is single asterisk `*` for NIXes and double dotted asterisks `*.*` for WIN).
 
 * **hb_osIs64bit() *➜* .T.|.F.**     
 
@@ -79,7 +81,7 @@ when the Windows version is equal to or **upper** than the queried one. For exam
 See also the [**win_osIsXXX()**](https://github.com/Petewg/harbour-core/wiki/HBWIN/#win_osIs) relevant functions family, into HBWIN library.   
 
 * **hb_osNewLine() *➜* cEOL**     
-returns the character used as end-of-line marker. Deprecated! Use `hb_eol()` instead of this "exceptionally long and
+returns the character used as end-of-line marker. Deprecated! Use **`hb_eol()`** instead of this "exceptionally long and
 hard to type" function. 
 
 
