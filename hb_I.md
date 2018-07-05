@@ -19,6 +19,26 @@ signal that the user code is in idle state which practically means, evaluates a 
 
 ---
 
+* **hb_iniNew(`[<lAutoMain>]`) *➜* hIni**          
+returns a new hash table (array) to be properly populated and potentially saved to some `ini` file by other **`hb_ini***()`** functions.\
+If the optional `<lAutoMain>` argument is defined as `.T.` (which is the default value, if it is not passed at all) then a "Main" key is added to the hash with value an empty hash, which will be the `[Main]` *section* of `ini` file, if saved.
+
+* **hb_iniRead(`<cFileSpec>, [<lKeyCaseSens>], [<cSplitters]>, [<lAutoMain>]`) *➜* hIni**   
+this function actually calls the below `hb_iniReadStr()` and returns the hash table that recieves from it!\
+`<cFileSpec>` must be either a single `ini` filename or a path-list-separator separated list of `ini` files, in which case the first readable `ini` file, will be used for read.
+
+* **hb_iniReadStr(`[<cData>], [<lKeyCaseSens>], [<cSplitters>], [<lAutoMain>]`) *➜* hIni**   
+
+* **hb_iniSetComment(`[<cFullLineComment>], [<cHalfLineComment>]`) *➜* NIL**       
+sets (optionally) the characters which will be used to comment out a full line and a half (or up to end) line of `ini` file.\
+default values are **`;`** and **`#`** respectively.  
+
+* **hb_iniWrite(`<xFileName>, <hIni>, [<cCommentBegin>], [<cCommentEnd>], [<lAutoMain]>`)*➜* lSuccess**  
+        
+* **hb_iniWriteStr(`<hIni>, [<cCommentBegin>], [<cCommentEnd>], [<lAutoMain>]`) *➜* cBufferWritten**
+
+---
+
 * **hb_IsArray(`<xExp>`) *➜* lResult**     
 determines if `<xExp>` evaluates to an array value (valtype "A").
 
