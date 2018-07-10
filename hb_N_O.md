@@ -25,7 +25,7 @@ Returns "stringified" value of `<nValue>`, preserving all (or at least
     The above four functions convert the `<nTimeDiff>` time difference to hours, minutes, seconds and milliseconds respectively.   
     The returned value is a **floating point** number with fractional part representing the rest (decimal remainder) of conversion, except of `hb_NToMSec()` function which returns milliseconds as an **integer** value.   
     *NOTE 1:* **new functions,** available after [2016-12-15 12:51 UTC+0100 commit](https://github.com/harbour/core/commit/a52a2e57a46325c3eddec0dc3e83f6262e89ba66) (they are not available in earlier versions).   
-    *NOTE 2:* These functions must **not** be confused with similarly named **`hb_Hour(), hb_Minutes(), hb_Sec()`** since the above ones do convert the numeric time difference (divergence) between two timestamps while the other ones just extract specific members of a given timestamp.   
+    *NOTE 2:* These functions must **not** be confused with similarly named **`hb_Hour(), hb_Minutes(), hb_Sec()`** since the above ones do convert the numeric time difference (time span) between two timestamps while the other ones just extract specific members of a given timestamp.   
      example:
 ```Harbour
           t1 := hb_DateTime() - 0.3
