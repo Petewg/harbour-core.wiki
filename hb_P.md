@@ -9,7 +9,7 @@ otherwise,
 *returns:* `<cPathAbsolute>` properly joined with the `<cPathRelelative>` at the end. Both paths should be ending with path-separators, in order to be joined correctly. (to ensure this, use hb_DirSepAdd() if needed).
 
 * **hb_PCodeVer()*➜* cPCodeVersion**         
-see/use [hb_Version()](./hb_V/).
+compatibility function. please see/use [**hb_Version( HB_VERSION_PCODE_VER )**](./hb_V/).
 
 
 * **hb_PIsByRef( `<nParam>` ) *➜* lIsByRef**         
