@@ -8,6 +8,10 @@ otherwise,
 otherwise,     
 *returns:* `<cPathAbsolute>` properly joined with the `<cPathRelelative>` at the end. Both paths should be ending with path-separators, in order to be joined correctly. (to ensure this, use hb_DirSepAdd() if needed).
 
+* **hb_PCodeVer()*➜* cPCodeVersion**         
+see/use [hb_Version()](./hb_V/).
+
+
 * **hb_PIsByRef( `<nParam>` ) *➜* lIsByRef**         
 returns .T. if the `nParam` is passed by reference.
 
@@ -40,10 +44,10 @@ returns the executable program name.
 returns the character used as path separator; usually backslash `\` on Windows, slash `/` on  \*nixes.
 
 * **hb_PValue( `<nParam> [, <uNewValue> ]` ) *➜* uValue**       
-returns the value passed in the `<nParam>` parameter and optionally assigns a new value to it. It returns the *current* (not the original passed) parameter value.
+returns the value passed in the `<nParam>` parameter and optionally assigns a new value to it. It returns the <u>current</u> parameter value (which may not necessarily be the original value passed).
 
 * **hb_PWrite( `<nPipeHandle>, <cBuffer>, [<nBytes>], [<nTimeOut>]` ) *➜* nBytesWritten**     
 
-TODO: hb_PathNormalize(), hb_PathRelativize(), hb_PCodeVer()
+TODO: hb_PathNormalize(), hb_PathRelativize()
 
 [**:back:  Home**](./Home)   
