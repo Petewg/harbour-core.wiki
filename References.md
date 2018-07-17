@@ -8,15 +8,15 @@
     ▸  Harbour is 100% backward compatible with Clipper and shares common-named functions with exactly same syntax & functionality, so the *Guide To CA-Clipper - Norton Guide* is certainly a good way to get help for all legacy functions.    
     ▸  Alternatively, [***here***](http://www.itlnet.net/programming/program/) you can find Clipper 5.3 ng docs, as well as other useful doc. material like CA-Clipper Tools, Nanform Toolkit and more.   
  * [Harbour for beginners (by Alexander Kresin)](http://www.kresin.ru/en/hrbfaq_3.html)   
-    ▸ *well, not for newbies actually, yet an essential "must-read!", for any serious harbour-developer.* 
+    ▸ don't be misled by the "beginners" in the title! that's an essential **"must-read!"**, for any serious harbour-developer. 
  * [Juan Luis Gamero's `Sandbox`](https://github.com/zgamero/sandbox/wiki)    
-    ▸ *full of valuable docs, highly recommended!* 
+    ▸ *full of valuable docs, highly recommended!* In fact, it acted like a spark-lit that motivated the creation of this wiki here (as well as, a good source of documentation resources.)
  * [Viktor's *"Welcome to Harbour"* (all about Harbour installation/build/usage etc.)](https://github.com/vszakats/harbour-core#how-to-build)    
-    ▸ *although, some of the info in there, might not apply to official Harbour (3.2) version*    
+    ▸ although some of the info found there may not apply to *official Harbour (3.2)* version, it's a great source of high-quality info about harbour-project (language & compiler) evolution.
   * [Harbour Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
-    ▸ *Got questions? you might want to post a mesage there; chances are you get one or more good answers.* 🤓   
+    ▸ *Got questions? you might want to post a message there; chances are you get one or more good answers.* 🤓   
 
-    ▸ and here is the [old list on Mail-Archive](https://www.mail-archive.com/harbour@harbour-project.org/), useful when searcing for answers... (also there you can read a little "tense" (not really productive then) [thread](https://www.mail-archive.com/harbour@harbour-project.org/msg31027.html), regarding Harbour documentation :wink:)
+    ▸ and [**here is**](https://www.mail-archive.com/harbour@harbour-project.org/) the old list on ***Mail-Archive***, possibly useful when searcing answers for already asked questions... --also there you can read a somehow "intense" [thread](https://www.mail-archive.com/harbour@harbour-project.org/msg31027.html), regarding Harbour documentation (and judging from the nearly `null` result, was not a really productive one (like-wise many others)) :wink:
 
 #### See also: 
 
