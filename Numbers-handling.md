@@ -1,6 +1,6 @@
 **:back: [[Functions-by-category]]**   
 
-Numbers handling functions are those that receive a numeric argument, as their main parameter, and do things (or some kind of whatever processing) with this numeric value.
+Numbers handling functions are those that receive a numeric argument, for their main parameter, and do things (such as calculations, transforms or some other kind of processing) with this numeric value.
 
 ---
 * **Abs( `<nExp>` ) *➜* nPositive**       
