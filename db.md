@@ -1,6 +1,6 @@
 Back to [[Home]]   
 
-`db***` and `hb_db***` functions
+`db***()` and `hb_db***()` database functions
 ----
 * **dbAppend( `[<lUnLockAll>]` ) *➜* `<lSuccess>`**        
 adds a new empty record to the end of the database in the current or aliased work area. By default
