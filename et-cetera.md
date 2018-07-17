@@ -150,8 +150,8 @@ using the macro: **`HB_INLINE( [<params,...>] ) { C code like above }`**
 (for more, see [hbapi.h](https://github.com/harbour/core/blob/master/include/hbapi.h#L629) as well as any `hbapi*.h` into `harbour\include\` folder.)
 
 ⬆️ [Back to Top](#Top)   
+
 ---
-   
 ### Harbour compiler options (switches)<a name="Switches"></a>
 
 Notes:   
@@ -254,6 +254,8 @@ Options:
    @<file>          compile list of modules in <file>
 ```
 ⬆️ [Back to Top](#Top)   
+
+---
 ### About -gc3 harbour compiler switch<a name="gc3"></a>
 
 > Harbour can generate machine code instead of PCODE with -gc3
@@ -299,19 +301,21 @@ Also, below is an excerpt from [this relevant post.](https://groups.google.com/d
 
 ⬆️ [Back to Top](#Top)   
 
+---
 ### Parameters and Arguments, a terminology clarification<a name="ParamArg"></a>
-A **parameter** of a function or procedure is a defined ordinal placeholder for an expected\
-value that will be passed by the caller.\
-An **argument** is the actual current value used upon calling the function.
+A **parameter** of a function or procedure is a defined ordinal placeholder\
+for an *expected value* that will be passed by the caller.\
+An **argument** is the *actual curent value* that is used at a certain time, when the function is called.
 ```Harbour
 // function definition
-Function XYZ( nPar1, nPar2 )
+// our function designates two parameters: nPar1, nPar2
+Function Add( nPar1, nPar2 )
    return (par1+par2)
 
 // function calling
-Qout( XYZ(1, 7) ) // we're calling XYZ() with arguments: 1,7
+Qout( Add( 1, 7 ) ) // we're calling Add() with the arguments: 1,7
 ```
-
+⬆️ [Back to Top](#Top)   
 
 ---------------
 ### System Error Codes (win)<a name="DosCodes"></a>
