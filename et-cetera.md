@@ -5,6 +5,7 @@
 * [Predefined Macros](#dynamic_constants)
 * [Embed C-code into .prg file](#c_code) 
 * [About -gc3 harbour compiler switch](#gc3)
+* [Parameters and Arguments, a terminology clarification](#ParamArg)
 * [Harbour compiler options (switches)](#Switches)
 * [System Error Codes](#DosCodes) (win)
 * [Harbour build settings](./Build-settings/) (envars)
@@ -297,6 +298,20 @@ Also, below is an excerpt from [this relevant post.](https://groups.google.com/d
 
 
 ⬆️ [Back to Top](#Top)   
+
+### Parameters and Arguments, a terminology clarification<a name="ParamArg"></a>
+A **parameter** of a function or procedure is a defined ordinal placeholder for an expected\
+value that will be passed by the caller.\
+An **argument** is the actual current value used upon calling the function.
+```Harbour
+// function definition
+Function XYZ( nPar1, nPar2 )
+   return (par1+par2)
+
+// function calling
+Qout( XYZ(1, 7) ) // we're calling XYZ() with arguments: 1,7
+```
+
 
 ---------------
 ### System Error Codes (win)<a name="DosCodes"></a>
