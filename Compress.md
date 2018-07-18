@@ -18,12 +18,12 @@ The optional `[dDate] [cTime] [nInternalAttr, nExternalAttr]` file properties wi
 `<cComment>` is comment to applied for the compressed and encrypted data. It's meaningful only if `[<cPassword>, <ulFileCRC32>`] have used.          
 The function returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
-* **hb_zipFileWrite( `<hZip>, <cData> [, <nLen>]` ) *➜* nError**     
+* **hb_zipFileWrite(`<hZip>, <cData> [, <nLen>]`) *➜* nError**     
 compresses and writes (adds) `<cData>` into currently processed file, created by last 'hb_zipFileCreate()' invocation.
 `<hZip>` is the handler of Archive. `<nLen>` is the length of `<cData>` to be compressed/written.
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
-* **hb_zipFileClose( <hZip> ) *➜* nError**       
+* **hb_zipFileClose(`<hZip>`) *➜* nError**       
 closes the current already compressed/stored file (not the Archive!), created by last 'hb_zipFileCreate()' invocation.    
 `<hZip>` is the handler of Archive, into which has been stored the file that is being closed.
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
@@ -44,53 +44,53 @@ directly compresses and stores into Archive, entire content of an **opened** fil
 `<cPassword>` is optional password used to encrypt compressed file while `<cComment>` is optional comment for that specific file (comment ignored (i.e. not stored) if no password used).           
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
-* **hb_zipClose( `<hZip> [, cGlobalComment ]` ) *➜* nError**         
+* **hb_zipClose(`<hZip> [, cGlobalComment ]`) *➜* nError**         
 closes an already created/opened Archive after archiving operations have finished.
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 'hb_zipErrorStr( nError )' can be used to get a clue about error happened (if any).
 
-* **hb_zipDeleteFile( `<cZipFile>, <cFileMask>` ) *➜* nError**          
+* **hb_zipDeleteFile(`<cZipFile>, <cFileMask>`) *➜* nError**          
 removes compressed files from an Archive.     
 `<cZipFile>` is the Archive filename from which files will be removed (e.g. "test.zip" ).       
 `<cFileMask>` is the file or group of files that will be removed. Wildcards are supported (e.g. "*.prg").         
 returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 'hb_zipErrorStr( nError )' can be used to get 
 clue about error happened (if any).   
 
-* **hb_zipErrorStr( `<nError>` ) *➜* cErrorDescription**    
+* **hb_zipErrorStr(`<nError>`) *➜* cErrorDescription**    
 returns a descriptive abbreviation of `nError`, that is somehow useful to get a clue about error happened during zip operations.
     
 
-* **hb_zipFileCRC32( `<cFileName>` ) *➜* CRC32 | 0**        
+* **hb_zipFileCRC32(`<cFileName>`) *➜* CRC32 | 0**        
 calculates and returns `CRC32` checksum for `<cFileName>` or `0` on error.
 can be used in 'hb_zipFileCreate()' to calculate, *on the fly*, checksum of file being compressed.
 
-* **hb_unzipClose( `hUnzip` ) *➜* nError**        
+* **hb_unzipClose(`hUnzip`) *➜* nError**        
 
-* **hb_unzipErrorStr( `<nError>` ) *➜* cErrorDescription**    
+* **hb_unzipErrorStr(`<nError>`) *➜* cErrorDescription**    
 returns a descriptive abbreviation of `nError`, that is somehow useful to get a clue about error happened during unzip operations.
         
-* **hb_unzipExtractCurrentFile( `hUnzip, [ cFileName ], [ cPassword ]` ) *➜* nError**         
+* **hb_unzipExtractCurrentFile(`hUnzip, [ cFileName ], [ cPassword ]`) *➜* nError**         
 
-* **hb_unzipExtractCurrentFileToHandle( `hZip, fhnd, [ cPassword ]` ) *➜* nError**         
+* **hb_unzipExtractCurrentFileToHandle(`hZip, fhnd, [ cPassword ]`) *➜* nError**         
 
-* **hb_unzipFileClose( `hUnzip` ) *➜* nError**   
+* **hb_unzipFileClose(`hUnzip`) *➜* nError**   
 
-* **hb_unzipFileFirst( `hUnzip` ) *➜* nError**       
+* **hb_unzipFileFirst(`hUnzip`) *➜* nError**       
 
-* **hb_unzipFileGoto( `hUnzip, nPosition` ) *➜* nError**         
+* **hb_unzipFileGoto(`hUnzip, nPosition`) *➜* nError**         
 
 * **hb_unzipFileInfo(`hUnzip, @cZipName, @tDateTime, @cTime, @nInternalAttr, @nExternalAttr,  @nMethod, @nSize, @nCompressedSize, @lCrypted, @cComment`) *➜* nError**           
 
-* **hb_unzipFileNext( `hUnzip` ) *➜* nError**           
+* **hb_unzipFileNext(`hUnzip`) *➜* nError**           
 
-* **hb_unzipFileOpen( `hUnzip, [ cPassword ]` ) *➜* nError**             
+* **hb_unzipFileOpen(`hUnzip, [ cPassword ]`) *➜* nError**             
 
-* **hb_unzipFilePos( `hUnzip` ) *➜* nPosition**         
+* **hb_unzipFilePos(`hUnzip`) *➜* nPosition**         
 
-* **hb_unzipFileRead( `hUnzip, @cBuf [, nLen ]` ) *➜* nRead**         
+* **hb_unzipFileRead(`hUnzip, @cBuf [, nLen ]`) *➜* nRead**         
 
-* **hb_unzipGlobalInfo( `hUnzip, @nEntries, @cGlobalComment` ) *➜* nError**          
+* **hb_unzipGlobalInfo(`hUnzip, @nEntries, @cGlobalComment`) *➜* nError**          
 
-* **hb_unzipOpen( `cFileName` ) *➜* hUnzip | NIL**        
+* **hb_unzipOpen(`cFileName`) *➜* hUnzip | NIL**        
 Attempts to open `cFileName` for unzip operations. Returns handler of `cFileName` on success or NIL on failure.
 
 :back: **[[Home]]**
@@ -147,20 +147,20 @@ returns pointer to `<hFile>` or NIL on Error.
 
 ---   
 
-* **hb_ZLibVersion( `[<nType>]` ) *➜* <ZlibVersion**        
+* **hb_ZLibVersion(`[<nType>]`) *➜* <ZlibVersion**        
 
 * **hb_ZUncompress(`<cCompressedData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>]`) *➜* cUnCompressedData**       
 returns uncompressed data or NIL on error.
 
-* **hb_ZUncompressLen( `<cCompressedData>, [<@nResult>]` ) *➜* nLen**        
+* **hb_ZUncompressLen(`<cCompressedData>, [<@nResult>]`) *➜* nLen**        
 returns the length of uncompressed data or `-1` on error.
 
 * **hb_ZCompress(`<cData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>], [<nLevel>]`) *➜* cCompressedData** 
 returns compressed data or NIL on Error.
 
-* **hb_ZCompressBound( `<cData>|<nDataLen>` ) *➜* nMaxCompressLen**       
+* **hb_ZCompressBound(`<cData>|<nDataLen>`) *➜* nMaxCompressLen**       
 
-* **hb_ZError( `<nError>` ) *➜* cErrorDescription**    
+* **hb_ZError(`<nError>`) *➜* cErrorDescription**    
 
 :back: **[[Home]]**
 
