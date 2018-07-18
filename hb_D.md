@@ -17,8 +17,10 @@ Harbour extension to the DtoC() function. It converts a date value `<dDate>` (or
 * **hb_DtoT(`<dDate> [, <cnTime>]`) *➜* tTimeStamp**     
 returns a `timestamp` from the date and time values. `<dDate>` is a date value and `<cnTime>` is the time part and could be a number (as from Seconds()) or a string (as from Time()), (see time string format).
 
-* **hb_Default(`<@xVar>, <xValue>`) *➜* NIL**      
-Sets the value of `<xVar>` to `<xValue>` **if either** `<xVar>` value is NIL or the types of both values doesn't match. `<xVar>` must passed by refernce!
+* **hb_Default(`<@xVar>, [<xValue>]`) *➜* NIL**      
+Sets the value of variable `<xVar>` to `<xValue>` **if either** the current `<xVar>` value is NIL or its type is different than `<xValue>`. If no `<xValue>` specified, the `<xVar>` becomes, evidently, `NIL`.\
+Note: `<xVar>` must be passed by reference and be an **existing** variable (if not exists an RTE occurs).
+
 
 * **hb_DefaultValue(`<xValue>, <xDefaultValue>`) *➜* xReturn**      
 returns `<xDefaultValue>` if `<xValue>` is NIL or different type of `<xDefaultValue>`, otherwise returns `<xValue>`. It's similar to hb_Default() but **not** modifying the variable.
