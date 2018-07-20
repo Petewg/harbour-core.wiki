@@ -1,10 +1,9 @@
 :back: [[Home]]    
 
-Harbour's *hbHPDF* contrib library includes one-to-one wrappers to (almost all and **identically** named) functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
+Harbour's *hbHPDF* contrib library includes one-to-one wrappers, with identical names, of (almost) all functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
+See the quite complete [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wiki/API%3A-Document) for details on parameters, returned values and syntax of these functions.
 
-Below is just an refering list of the implemented functions.   
-See [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wiki/API%3A-Document) for syntax details and parameters.
-
+Below is a referencing list of the implemented functions.   
 - **[HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) ➜ hPdf**    
   *syntax:*    **`hPdf := HPDF_New()`**   
 
@@ -276,6 +275,6 @@ For a more explanatory error description see [List of error codes](https://githu
 returns `.T.` when the used Haru PDF Library version is equal to or greater than the given `<nMajorVer>, <nMinorVer>, <nBugFixVer>`, otherwise returns `.F.`
 
 - **hb_HPDF_Version(`<@nMajorVer>, <@nMinorVer>, <@nBugFixVer>`) ➜ NIL**   
-retrieves version info of the used Haru PDF Library, into the relevant variables that must be passed by reference.
+retrieves version info of the used Haru PDF Library, into the corresponding variables that must be passed by reference.
 
 :back: [[Home]]    
