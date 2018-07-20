@@ -14,7 +14,7 @@
 
 ***    
 
-#### C Readings
+### C reading material
   * [C Programming wikiBook](https://en.wikibooks.org/wiki/C_Programming)
   * [C Programming](http://www.eskimo.com/~scs/cclass/) 
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
@@ -35,7 +35,7 @@
   * [15 Most Frequently Used GCC Compiler Command Line Options](http://www.thegeekstuff.com/2012/10/gcc-compiler-options/)
 
 ---
-#### C-source code snipets etc.
+### C-source code snipets etc.
   * [C All-In-One!](http://c-for-dummies.com/caio/sourcecode/)
   * [C For Dummies Source Code](http://c-for-dummies.com/cfordummies/sourcecode/)
   * ["Where is some C code I can study and learn from?"(0)](http://ecomputernotes.com/c-program)
@@ -71,19 +71,21 @@
 
   * [**Exercism**](http://exercism.io/languages/c/about)
 ---
-#### C Q&A
+### C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
   * [Infrequently Asked Questions (...)](http://www.seebs.net/faqs/c-iaq.html)
   * [stackoverflow](https://stackoverflow.com/tags/c/info)
   * [reddit](https://www.reddit.com/r/C_Programming/)
+  
+  * [**C Programming Questions and Answers**](https://www.sanfoundry.com/c-programming-questions-answers-variable-names-1/)
 ---
  * Q: Do ['Women Who Code'](https://github.com/WomenWhoCode) write better code?
  * A: [Probably yes!](https://github.com/WomenWhoCode/CProgrammingCurriculum) (and certainly, more cute... :grin:)
 
 ---
 
-#### C-pointers 
-  * The great hassle...while trying to  🚵 ["*ride the bicycle!*"](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html) 😈    
+### C-pointers
+  * ["Just when you think that you'll never learn..." (cycling 😈)](http://publications.gbdirect.co.uk/c_book/chapter5/pointers.html)     
   * [C Pointers Fundamentals](http://www.thegeekstuff.com/2011/12/c-pointers-fundamentals/)
   * [Pointers --Cower In Fear!](http://beej.us/guide/bgc/output/html/multipage/pointers.html)
   * [Pointers Explained](http://nuclear.mutantstargoat.com/articles/pointers_explained.pdf) (PDF)
@@ -96,7 +98,7 @@
   * [**Notes on Data Structures and Programming Techniques**](http://www.cs.yale.edu/homes/aspnes/classes/223/notes.html#pointers)
 
 ---
-#### Miscellaneous (likely interesting) articles about C-language
+### Miscellaneous (likely interesting) articles about C-language
 
   - *How it all started...*       
     - [The Development of the C Language](http://csapp.cs.cmu.edu/3e/docs/chistory.html) (by [Dennis M. Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie))   
@@ -121,7 +123,7 @@
 
 
 ---
-# Non-C-related topics   
+# **Non-C-related topics**   
 
 #### Books (documents & documentation)
   * [📚 **Freely available programming books** 📚](https://github.com/EbookFoundation/free-programming-books)
