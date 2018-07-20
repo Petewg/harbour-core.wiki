@@ -139,6 +139,13 @@
   *  [DocOnce](https://hplgit.github.io/doconce/doc/web/index.html) <sub><sup> A lightweight markup language - document once, include anywhere</sup></sub>
 
 ---
+  * [Producing Open Source Software](https://unglue.it/download_ebook/1129/), by Karl Fogel \
+<sup>How to Run a Successful Free Software Project</sup>
+
+  * [The Open Revolution](https://openrevolution.net/) by Rufus Pollock
+
+
+---
 #### Languages
   * [**Go: It Mostly Doesn't Suck!**](https://athornton.github.io/go-it-mostly-doesnt-suck/#/step-1)   
 <sup>An interesting presentation about [GO programming language](https://golang.org/).</sup>
