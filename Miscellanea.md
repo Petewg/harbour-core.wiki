@@ -1,10 +1,8 @@
  This is a draft page, with links to articles/forum-messages/blog-posts/documentation-excerpts etc. They're mostly *C-oriented*, and are cited here with no particular order.   
-<sub>**[** so far as you being a *Harbour programmer*, the next step (and a great favour you might want do to yourself) is to learn **<em>C language</em>**,</sub>   
-<sup> -if you haven't done this, already. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it. **]** </sup>
 
    <details>
       <summary>Contents</summary>   
-         <p><a href="./Miscellanea#c-readings">C Readings</a></p>
+         <p><a href="./Miscellanea#c-readings">C reading material</a></p>
          <p><a href="./Miscellanea#c-pointers">Pointers</a></p>
          <p><a href="./Miscellanea#c-source-code-snipets-etc">C-code-snipets</a></p>
          <p><a href="./Miscellanea#c-qa">C Q&A </a></p>
@@ -249,5 +247,10 @@
 :back: [[References]]
 
 ----------------
+<!--
+<sub>**[** so far as you being a *Harbour programmer*, the next step (and a great favour you might want do to yourself) is to learn **<em>C language</em>**,</sub>   
+<sup> -if you haven't done this, already. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it. **]** </sup>
+
      <sub><sub>[*«... intuitively speaking, **`C`** might be regarded as being for the programming languages, what the **`ancient Greek`** is for most human (western) languages: vigorously concise,</sub></sub>  
          <sup><sup>rigorously severe, inviolably perfect; indeed a constant, diachronic, almost atavistic point of retroactive reference, each one in their own area.»* (~08/2017)]</sup></sup>
+-->
