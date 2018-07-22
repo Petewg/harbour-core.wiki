@@ -11,7 +11,7 @@
     ▸ don't be misled by the "beginners" in the title! that's an essential **"must-read!"**, for any serious harbour programmer. 
  * [**Sandbox**](https://github.com/zgamero/sandbox/wiki) (by Juan Luis Gamero)    
     ▸ *full of valuable docs, highly recommended!* In fact, it was the spark-lit that motivated the creation of this dictionary, as well as, a rich source of documentation resources, parts of which have been used here.
- * [**"Welcome to Harbour"**](https://github.com/vszakats/harbour-core#how-to-build) (by Viktor Szakats)       
+ * [**"Welcome to Harbour"**](https://github.com/vszakats/harbour-core#welcome-to-harbour) (by Viktor Szakats)       
     ▸ this is a great source of high-quality info about Harbour-project evolution (language & compiler) and deployment (installation/build/usage et.c.), although some of the info cited there may not apply to *official Harbour (3.2)* version.
    #
   * [Harbour Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
