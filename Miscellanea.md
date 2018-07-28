@@ -50,7 +50,6 @@
 
   * [GitHub Gist 1 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+size%3A%3E1000&utf8=%E2%9C%93) and [2 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+anon%3Atrue+size%3A%3E1000&utf8=%E2%9C%93)
 
-  * [OSDN pastbin](https://osdn.net/pastebin/list/?display-type=C)
 
   * [C Programming Examples and Tutorials](http://www.dailyfreecode.com/Tutorial/Easy-C_Programming-15.aspx)
 
