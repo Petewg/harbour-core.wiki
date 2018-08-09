@@ -214,6 +214,7 @@
 ### Linux learning material
   * [Unix - Linux indroduction](https://bootlin.com/doc/legacy/command-line/unix_linux_introduction.pdf) (pdf file, found [here!](https://bootlin.com/doc/legacy/command-line/))
   * [GNU/Linux Summary of most useful commands](https://bootlin.com/doc/legacy/command-line/command_memento.pdf) (nicely grouped summary, in a handy 1-page pdf file, from the [same source](https://bootlin.com/doc/legacy/command-line/)).
+  * [Linux Filesystem Hierarchy Standard](http://www.pathname.com/fhs/2.2/fhs-6.1.html) (to get a clue about "where is what" (or where it _should be_, anyway))
 ---
 ### Miscellaneous links & tools 
   * [ImDisk Virtual Disk Driver](http://www.ltr-data.se/opencode.html/#ImDisk) (see also  [ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/))   
