@@ -78,7 +78,7 @@ FOR EACH  ...  NEXT
                   //         3 c
                   //         4 d
       NEXT
-      ? a, b       // prints: A B (the values they had before 'For Each .. Next' loop)
+      ? a, b      // prints: A B (values they had before 'For Each .. Next' loop)
    ```
 - unlike array and hashes where their elements are passed by reference, elements of a string are being passed by value
    ```Harbour
