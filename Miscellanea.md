@@ -3,9 +3,10 @@
    <details>
       <summary>Contents</summary>   
          <p><a href="./Miscellanea#c-readings">C reading material</a></p>
-         <p><a href="./Miscellanea#c-pointers">Pointers</a></p>
-         <p><a href="./Miscellanea#c-source-code-snipets-etc">C-code-snipets</a></p>
-         <p><a href="./Miscellanea#c-qa">C Q&A </a></p>
+            <ul><p><a href="./Miscellanea#c-pointers">Pointers</a></p>
+                <p><a href="./Miscellanea#c-source-code-snipets-etc">C-code-snipets</a></p>
+                <p><a href="./Miscellanea#c-qa">C Q&A </a></p> 
+            </ul>
          <p><a href="./Miscellanea#non-c-related-topics">Non-C-related topics</a></p>
          <p><a href="./Miscellanea#miscellaneous-links--tools">Miscellaneous links</a></p>
    </details>
@@ -208,6 +209,11 @@
 * [See here](http://browserspy.dk/) how much information can be retrieved from your browser just by visiting a page.
 
 * [Restore Privacy](https://restoreprivacy.com/) (ONLINE PRIVACY RESOURCE CENTER)
+
+---
+### Linux learning material
+  * [Unix - Linux indroduction](https://bootlin.com/doc/legacy/command-line/unix_linux_introduction.pdf) (pdf file, found [here!](https://bootlin.com/doc/legacy/command-line/))
+  * [GNU/Linux Summary of most useful commands](https://bootlin.com/doc/legacy/command-line/command_memento.pdf) (nicely grouped summary, in a handy 1-page pdf file, from the [same source](https://bootlin.com/doc/legacy/command-line/)).
 ---
 ### Miscellaneous links & tools 
   * [ImDisk Virtual Disk Driver](http://www.ltr-data.se/opencode.html/#ImDisk) (see also  [ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/))   
