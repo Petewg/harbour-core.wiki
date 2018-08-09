@@ -33,9 +33,7 @@ FOR EACH  ...  NEXT
 - enumerator variable `<expr1>` can be a string, an array, an hash array or an object with
    custom `FOR EACH` action
 
-- enumerator variable `<varN>` stores a reference to the element of
-   an hash, array or a string specified by `<exprN>` thus assignments
-   to the enumerator changes the value of given element of iterated item. (however, this not apply to strings, unless they have passed explicitly by reference. --see bellow) 
+- enumerator variable `<varN>` stores _a reference_ to the element of an hash or array specified by `<exprN>` and thus assignments to the enumerator changes the value of given element of iterated item. (however, this not apply to strings, unless they have passed explicitly by reference. --see bellow) 
 - Up to 255 `<var>` `<exp>` pairs can be used.
 
 - the enumerator variable supports the following properties:
@@ -54,22 +52,9 @@ FOR EACH  ...  NEXT
          :__enumSkip
          :__enumStop
 
-- If FOR EACH is used to iterate string items, them assignment to enumerator item 
-  changes the original string only if it was passed to FOR EACH statement by reference, i.e.:
-
-   ```Harbour
-         FOR EACH c IN @string
-            IF ! isAlpha( c )
-               c := "*"
-            ELSE
-               c := upper( c )
-            ENDIF
-         NEXT
-   ```
 - after the loop the controlling variable(s) restore the value which
   they had before entering the loop
    ```Harbour
-
       a := 'A'
       b := 'B'
       FOR EACH a, b IN { 1, 2, 3, 4 }, "abcd"
@@ -80,7 +65,7 @@ FOR EACH  ...  NEXT
       NEXT
       ? a, b      // prints: A B (values they had before 'For Each .. Next' loop)
    ```
-- unlike array and hashes where their elements are passed by reference, elements of a string are being passed by value
+- array and hashes elements are always passed _by reference_ while elements of a string are being passed _by value_ (although, passing a string by reference is still possible -see next note).
    ```Harbour
         string := "abc"
         arr := { 1, 2, 3 }
@@ -90,11 +75,20 @@ FOR EACH  ...  NEXT
         NEXT
         // now  'arr' stores { 2, 4, 6 }
         // but  'string' still stores "abc" and not "ABC"
-        // however, using `FOR EACH c, e IN @string, arr`
-        // string changes to "ABC"
    ```
-- By default FOR EACH iterate all object instance variables
-  but you can use EXIT statement inside the loop to stop iteration 
+- when the FOR ... EACH loop is used to iterate string items and the string is passed *by reference* any assignment to enumerated items affects (changes) the original string, i.e.:
+   ```Harbour
+         cString := "abcd2qwer"
+         FOR EACH c IN @cString
+            IF ! isAlpha( c )
+               c := "*"
+            ELSE
+               c := upper( c )
+            ENDIF
+         NEXT
+         ? cString  // --> ABCD*QWER
+   ```
+- By default the `FOR ... EACH` iterates (that is, goes through) **all** members of the given object but you can use `EXIT` statement inside the loop to stop iteration 
    ```Harbour
         FOR EACH a IN { 1, 2, 3, 4 }
            IF a:__enumindex == 3
