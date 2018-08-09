@@ -17,21 +17,21 @@
 FOR EACH  ...  NEXT
 =========
 - Harbour supports `For Each ... Next` enumeration loop with the following syntax:
-
+   ```Harbour
         FOR EACH <var1> [, <varN>] IN <expr1> [, <exprN>] [DESCEND]
            <code...>
-           [if condition]
-              [EXIT]
-           [endif]
+           [IF condition]
+              [ EXIT ]
+           [ENDIF]
           
-           [if condition]
-              [LOOP]
-           [endif]
+           [IF condition]
+              [ LOOP ]
+           [ENDIF]
            <code...>
         NEXT
-
+   ```
 - enumerator variable `<expr1>` can be a string, an array, an hash array or an object with
-   custom FOR EACH action
+   custom `FOR EACH` action
 
 - enumerator variable `<varN>` stores a reference to the element of
    an hash, array or a string specified by `<exprN>` thus assignments
@@ -50,7 +50,6 @@ FOR EACH  ...  NEXT
 - defining new class or overloading existing one, the user can define his own behavior 
   of FOR EACH iterating overloading chosen of above methods and/or the following ones:
 
-
          :__enumStart
          :__enumSkip
          :__enumStop
@@ -58,7 +57,7 @@ FOR EACH  ...  NEXT
 - If FOR EACH is used to iterate string items, them assignment to enumerator item 
   changes the original string only if it was passed to FOR EACH statement by reference, i.e.:
 
-
+   ```Harbour
          FOR EACH c IN @string
             IF ! isAlpha( c )
                c := "*"
@@ -66,10 +65,10 @@ FOR EACH  ...  NEXT
                c := upper( c )
             ENDIF
          NEXT
-
+   ```
 - after the loop the controlling variable(s) restore the value which
   they had before entering the loop
-
+   ```Harbour
 
       a := 'A'
       b := 'B'
@@ -80,10 +79,9 @@ FOR EACH  ...  NEXT
                   //         4 d
       NEXT
       ? a, b       // prints: A B (the values they had before 'For Each .. Next' loop)
-
-
+   ```
 - unlike array and hashes where their elements are passed by reference, elements of a string are being passed by value
-
+   ```Harbour
         string := "abc"
         arr := { 1, 2, 3 }
         FOR EACH c, e IN string, arr
@@ -94,31 +92,31 @@ FOR EACH  ...  NEXT
         // but  'string' still stores "abc" and not "ABC"
         // however, using `FOR EACH c, e IN @string, arr`
         // string changes to "ABC"
-
+   ```
 - By default FOR EACH iterate all object instance variables
   but you can use EXIT statement inside the loop to stop iteration 
-
+   ```Harbour
         FOR EACH a IN { 1, 2, 3, 4 }
            IF a:__enumindex == 3
               ? a
               EXIT
            ENDIF
         NEXT
-
+   ```
 - Special note: (notice the difference when iterator is enclosed in parenthesis)
-
-
+   ```Harbour
         FOR EACH a IN someValue
            ? a:__enumindex   // prints current value of the index
            ? (a):__enumindex // sends '__enumindex' message to the current value
         NEXT
-
+   ```
 :back: **[[Home]]**
 
+---
 SWITCH  ...  ENDSWITCH
 =======
 Harbour supports `SWITCH  ...  ENDSWITCH` statement with the following syntax:
-
+   ```Harbour
        SWITCH <Var>|<expression>
 
           CASE <val>
@@ -128,11 +126,11 @@ Harbour supports `SWITCH  ...  ENDSWITCH` statement with the following syntax:
              ...
              EXIT 
 
-          [OTHERWISE] 
+          [ OTHERWISE ] 
              ...
 
        END[SWITCH]
-
+   ```
 It is somehow similar to `DO CASE ...  ENDCASE` with two major differences.
  - `CASE` values must be either numeric or string **constants** (other value types are rejected by compiler)
  - All the code below the first successful CASE is executed *up to* the `ENDSWITCH`, if an `EXIT` clause is not present in between (**fall-through**). In other words, an `EXIT` clause is mandatory to avoid executing code encapsulated into no-matching CASEs, unless such an effect is intentional by design.
@@ -141,7 +139,7 @@ Due the fact that in a SWITCH statement Harbour uses a *jump table* with **prede
 If no matching CASE value is found, then code covered by OTHERWISE clause (if any) is always executed.
 
 As CASE values Harbour supports numeric (integer) and string **constants**, f.e.:
-
+   ```Harbour
       SWITCH x
          case 1         
             ...
@@ -155,7 +153,7 @@ As CASE values Harbour supports numeric (integer) and string **constants**, f.e.
          otherwise
             ...
       ENDSWITCH
-
+   ```
 <u>NOTES:</u>  
    1. the main SWITCH \<var> or \<expression> must evaluates to an acceptable `numeric` or `character` value.
    2. If the SWITCH value is of character type, comparison against CASE values is case sensitive and exact. (==)
@@ -181,10 +179,11 @@ As CASE values Harbour supports numeric (integer) and string **constants**, f.e.
 
 :back: **[[Home]]**
 
+---
 BEGIN SEQUENCE  ...  END [SEQUENCE]   
 ==============   
    The syntax is:   
-
+   ```Harbour
            BEGIN SEQUENCE
 
               <code>
@@ -199,18 +198,18 @@ BEGIN SEQUENCE  ...  END [SEQUENCE]
 
            END [ SEQUENCE ]      
 
-
+   ```
  It's guaranteed that `<alwaysCode>` is _ALWAYS_ executed, even if
       inside `<code>` or `<recoverCode>` some new exceptions like RETURN,
       BREAK or QUIT will appear.
       Please note that when the following code is executed:
-
+   ```Harbour
            BEGIN SEQUENCE
               <code>
            ALWAYS
               <alwaysCode>
            END   
-
+   ```
  (without RECOVER clause) then BREAK exception inside `<code>` is not
       recovered, `<alwaysCode>` is executed and then BREAK exception is
       passed to outer BEGIN SEQUENCE. This is the same semantic as
@@ -218,15 +217,15 @@ BEGIN SEQUENCE  ...  END [SEQUENCE]
       Those of you who prefer to use `TRY / CATCH / FINALLY / END` instead
       of `BEGIN SEQUENCE / RECOVER / ALWAYS / END` can simply add to your
       source code:
-
+   ```Harbour
            #command TRY               => BEGIN SEQUENCE
            #command CATCH [ oErr ]    => RECOVER [ USING <oErr> ]   
-
+   ```
  and:   
-
+   ```Harbour
            errorBlock( {|oErr| break( oErr ) } )    
-
- Though instead of 'break( oErr )' it is suggested to use some small function
+   ```
+ Though instead of `break( oErr )` it is suggested to use some small function
       which will support some basic recovery/substitute operations like in
       default errorsys() and LockErrHandler() to not break existing code
       which may depends on the default behavior.
@@ -246,47 +245,44 @@ BEGIN SEQUENCE  ...  END [SEQUENCE]
 
 :back: **[[Home]]**
 
+---
 WITH OBJECT  ...  ENDWITH
 ===========
 Harbour supports the following statement:
-
-
+   ```Harbour
           WITH OBJECT <object>
             ...
           ENDWITH
-
-- Inside this WITH OBJECT ... END enclosure you can use the simplified form of sending messages to the object.  
+   ```
+- Inside this `WITH OBJECT ... END` enclosure you can use the simplified form of sending messages to the object.  
 You can use the syntax:
-
+   ```Harbour
         :message( [params] )
         :property
-
+   ```
  to send messages to the object specified by `<object>`, for example:
-
-
+   ```Harbour
        WITH OBJECT myobj:a[ 1 ]:myitem
           :message( 1 )
           :value := 9
-       ENDWITH
-
+       END[WITH]
+   ```
  The above code is equivalent to:
-
-
+   ```Harbour
        myobj:a[ 1 ]:myitem:message( 1 )
        myobj:a[ 1 ]:myitem:value := 9
-
+   ```
 
 - Inside WITH OBJECT/END you can access (or even assign a new object) using a special reserved property:   
-
-
+   ```Harbour
         :__withobject
-
+   ```
 - Note:
   A runtime error will be generated at the time of message sending (or property access/assign) if <object>
   is not a value of type object.
 
  Example usage:
-
+   ```Harbour
         CREATE CLASS foo
            VAR name INIT 'FOO'
         ENDCLASS
@@ -300,8 +296,8 @@ You can use the syntax:
            ? :__withobject:name    // also prints 'FOO'
            ? :__withobject := bar():new()
            ? :name                 // prints 'BAR'
-        ENDWITH
-
-
+        END[WITH]
+   ```
+---
 :back: **[[Home]]**
 
