@@ -63,7 +63,7 @@ do that regardless of the limit, i.e. using code like:
 ### Memvar (public, private variables) handling
 
 * **__mvPublic(`<cVarName>, [<cVarNameN>], [{"cVar1","cVar2", ...}]`) *➜* NIL**     
-attemps to create one or more Public variable(s) with names passed; note that besides of single var names, an one-dimensional array with var names can be used also (solely or along with sinlge names).
+attempts to create one or more Public variable(s) with names passed; note that besides of single var names, an one-dimensional array with var names can be used also (solely or along with sinlge names).
 
 * **__mvPrivate(`<cVarName>, [<cVarNameN>], [{"cVar1","cVar2", ...}]`) *➜* NIL**     
 same as public vars creation (see above) but used for private vars creation.
@@ -88,17 +88,21 @@ Frees all Public and Private variables, implements the CLEAR MEMORY
 * **__mvDbgInfo(`<nScope> [,nPosition [,@cVarName]]`) *➜* xValue**	   
 Returns information about the variables corresponding to the range of nScope ( HB_MV_PUBLIC,... - look description __mvScope() ) for debugger; nPosition - the position of the requested variable in the range nScope, cVarName is passed by reference, the name of the variable is written it it , if nPositionis set. The value returned by the function depends on the transmitted parameters. If only the first parameter is passed, it returns the number of variables set by nScopeif the second too ( nPosition ), then the value of the corresponding variable. If the requested variable does not exist (nPosition) more than the number of variables, then NIL returns, and in the cVarName "?" is written.
 
-* **__mvExist( cVarName )  *➜* lExists**     
-returns `.T.` if the variable cVarName ( Private or Public ) exists, otherwise `.F.`
+* **__mvExist(`<cVarName>`)  *➜* lExists**     
+returns `.T.` if exists a public or private variable with name `cVarName`, otherwise `.F.`
+
+
+* **__mvGet(`<cVarName>`) *➜* xValue**   
+if the given (public or private) `<cVarName>` variable exists, this function returns the value that is assigned to it or `NIL` if no value is assigned. If the variable does not exist, a **recoverable** error is raised, that can be handled by properly prepared custom error handler (into which, for example, could be created _"on the fly"_ the missing variable, thus allowing to continue the processing).
+
+
+* **__mvPut(`<cVarName>, <xValue>`) *➜* xValue**    
+sets (assigns) a value `<xValue>` to the (public or private) variable `<cVarName>`. If the variable `<cVarName>` does not exist, it is created as _private_ and the value `<xValue>` assigned to it, unless the value type of `<cVarName>` is not of string type (hence cannot form a valid variable name), in which case a recoverable error is raised.
 
 <!--
-xVal := __mvGet( cVarName ) 	Returns the value of a variable cVarName ( Private or Public )
-
-xVal := __mvPut( cVarName, xVal ) 	Sets the value of the xVal variable cVarName ( Private or Public )
-
 lIsByRef := hb_IsByRef( @cVarName ) 	Checks whether cVarName was transferred on the link, it must be passed by reference in the function hb_IsByRef().
 
-__mvSetBase() 	This is the so called hacking functionit should be used very carefully and with full understanding of what you are doing, because it breaks the standard, the correct behavior of the program - changes the basic drift of the list of Private variables. The call of this function causes the fact that the Private variables created in the current function, are not released on a way out of it, but are inherited by the function, from which the current one was called. 
+__mvSetBase() 	This is the so called hacking function; it should be used very carefully and with full understanding of what you are doing, because it breaks the standard, the correct behavior of the program - changes the basic drift of the list of Private variables. The call of this function causes the fact that the Private variables created in the current function, are not released on a way out of it, but are inherited by the function, from which the current one was called. 
 -->
 
 (to be completed soon ...)
