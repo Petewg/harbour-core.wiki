@@ -72,7 +72,7 @@ same as public vars creation (see above) but used for private vars creation.
 returns the functional scope (operative range, i.e. visibility and accessibility level) of a variable, public or private.\
 Values returned are defined in [hbmemvar.ch](https://raw.githubusercontent.com/harbour/core/master/include/hbmemvar.ch); for convenience they are shown in the table below:
 
-   identifier|constant value|description/meaning
+   identifier |constant value|description/meaning
    ----------|:--------------:|-------
    HB_MV_NOT_FOUND     |   -2 | not found in the symbols table
    HB_MV_UNKNOWN       |   -1 | not created yet
