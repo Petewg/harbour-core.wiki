@@ -69,8 +69,8 @@ attemps to create one or more Public variable(s) with names passed; note that be
 same as public vars creation (see above) but used for private vars creation.
 
 * **__mvScope(`<cVarName>`) *➜* nScope**   
-returns the functional scope (visibility, operating extent) of a variable (public or private).
-Values returned are defined in [hbmemvar.ch](https://raw.githubusercontent.com/harbour/core/master/include/hbmemvar.ch); for convenience they are shown in the table below
+returns the functional scope (operative range, i.e. visibility and accessibility level) of a variable, public or private.\
+Values returned are defined in [hbmemvar.ch](https://raw.githubusercontent.com/harbour/core/master/include/hbmemvar.ch); for convenience they are shown in the table below:
 
    identifier|constant value|description/meaning
    ----------|:--------------:|-------
