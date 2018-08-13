@@ -60,4 +60,47 @@ do that regardless of the limit, i.e. using code like:
 ```
 <hr width="100%" background-color="red" size=2>
 
+### Memvar (public, private variables) handling
+
+* **__mvPublic(`<cVarName>, [<cVarNameN>], [{"cVar1","cVar2", ...}]`) *➜* NIL**     
+attemps to create one or more Public variable(s) with names passed; note that besides of single var names, an one-dimensional array with var names can be used also (solely or along with sinlge names).
+
+* **__mvPrivate(`<cVarName>, [<cVarNameN>], [{"cVar1","cVar2", ...}]`) *➜* NIL**     
+same as public vars creation (see above) but used for private vars creation.
+
+* **__mvScope(`<cVarName>`) *➜* nScope**   
+returns the functional scope (visibility, operating extent) of a variable (public or private).
+Values returned are defined in [hbmemvar.ch](https://raw.githubusercontent.com/harbour/core/master/include/hbmemvar.ch); for convenience they are shown in the table below
+
+   identifier|constant value|description/meaning
+   ----------|:--------------:|-------
+   HB_MV_NOT_FOUND     |   -2 | not found in the symbols table
+   HB_MV_UNKNOWN       |   -1 | not created yet
+   HB_MV_ERROR         |    0 | information cannot be obtained
+   HB_MV_PUBLIC        |    1 | PUBLIC variable
+   HB_MV_PRIVATE_GLOBAL|    2 | PRIVATE created outside of current function/procedure
+   HB_MV_PRIVATE_LOCAL |    4 | PRIVATE created in current function/procedure 
+   HB_MV_PRIVATE       |    6 | PRIVATE variable 
+
+* **__mvClear() *➜* NIL**     
+Frees all Public and Private variables, implements the CLEAR MEMORY
+
+* **__mvDbgInfo(`<nScope> [,nPosition [,@cVarName]]`) *➜* xValue**	   
+Returns information about the variables corresponding to the range of nScope ( HB_MV_PUBLIC,... - look description __mvScope() ) for debugger; nPosition - the position of the requested variable in the range nScope, cVarName is passed by reference, the name of the variable is written it it , if nPositionis set. The value returned by the function depends on the transmitted parameters. If only the first parameter is passed, it returns the number of variables set by nScopeif the second too ( nPosition ), then the value of the corresponding variable. If the requested variable does not exist (nPosition) more than the number of variables, then NIL returns, and in the cVarName "?" is written.
+
+* **__mvExist( cVarName )  *➜* lExists**     
+returns `.T.` if the variable cVarName ( Private or Public ) exists, otherwise `.F.`
+
+<!--
+xVal := __mvGet( cVarName ) 	Returns the value of a variable cVarName ( Private or Public )
+
+xVal := __mvPut( cVarName, xVal ) 	Sets the value of the xVal variable cVarName ( Private or Public )
+
+lIsByRef := hb_IsByRef( @cVarName ) 	Checks whether cVarName was transferred on the link, it must be passed by reference in the function hb_IsByRef().
+
+__mvSetBase() 	This is the so called hacking functionit should be used very carefully and with full understanding of what you are doing, because it breaks the standard, the correct behavior of the program - changes the basic drift of the list of Private variables. The call of this function causes the fact that the Private variables created in the current function, are not released on a way out of it, but are inherited by the function, from which the current one was called. 
+-->
+
+(to be completed soon ...)
+
 :back: **[[Home]]**
