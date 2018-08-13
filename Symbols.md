@@ -98,6 +98,7 @@ if the given (public or private) `<cVarName>` variable exists, this function ret
 
 * **__mvPut(`<cVarName>, <xValue>`) *➜* xValue**    
 sets (assigns) a value `<xValue>` to the (public or private) variable `<cVarName>`. If the variable `<cVarName>` does not exist, it is created as _private_ and the value `<xValue>` assigned to it, unless the value type of `<cVarName>` is not of string type (hence cannot form a valid variable name), in which case a recoverable error is raised.   
+The function, when successful, returns the assigned `<xValue>`.   
 Note: in documentation of [__mvPut()](https://harbour.github.io/doc/harbour.html#__mvput) into [Harbour Reference Guide](https://harbour.github.io/doc/index.html) it is stated, IMHO incorrectly, that if the variable `<cVarName>` does not exist "it generates a runtime error".
 
 <!--
