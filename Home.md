@@ -84,7 +84,7 @@
   <tr>
     <td>[[MultiThreading]]</td>
     <td>[[Statements]]</td>
-    <td> [[Symbols]]</td> 
+    <td> [[Symbols]] (and memvar handling)</td> 
   </tr>
   <tr>
     <td> [[Regular Expressions]]</td>
