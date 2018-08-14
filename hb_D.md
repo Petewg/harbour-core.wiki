@@ -57,7 +57,7 @@ This function attempts to remove entire `<cDir>` directory.
    ```    
    can remove all files and directories (**even those marked as *hidden, system or read-only***) from current working disk! 
 
-* **hb_DirScan(`<cPath>, [<cFileMask>], [<cAttr>]`) *➜* aFiles**        
+* <a name="hb_DirScan"></a>**hb_DirScan(`<cPath>, [<cFileMask>], [<cAttr>]`) *➜* aFiles**        
 similar to 'hb_Directory()' (refer to it for more..) with the difference that it scans not only `<cPath>` but also all subdirectories below `<cPath>` (recursively).
 
 * **hb_DirSepAdd(`<cDir>`) *➜* cDir**        
