@@ -22,6 +22,8 @@ Returns "stringified" value of `<nValue>`, preserving all (or at least
 * **hb_NToSec ( `<nTimeDiff>` ) *➜* nSeconds**   
 (see below)
 * **hb_NToMSec( `<nTimeDiff>` ) *➜* nMilliseconds**   
+(see below)
+
     The above four functions convert the `<nTimeDiff>` time difference to hours, minutes, seconds and milliseconds respectively.   
     The returned value is a **floating point** number with fractional part representing the rest (decimal remainder) of conversion, except of `hb_NToMSec()` function which returns milliseconds as an **integer** value.   
     *NOTE 1:* **new functions,** available after [2016-12-15 12:51 UTC+0100 commit](https://github.com/harbour/core/commit/a52a2e57a46325c3eddec0dc3e83f6262e89ba66) (they are not available in earlier versions).   
@@ -43,7 +45,7 @@ converts any numeric value to a string, trimming all the surplus spaces, equival
 Returns either "stringified" (converted to string) `<nValue>` or a **null string**, if the `<nValue>` passed is not numeric or NIL (i.e.: not passed). Worth noting that **no** RTE occurs when improper values passed.     
 
 * **hb_NtoT(` <nValue> `) *➜* tTimeStamp**      
-converts a numeric value `nValue` (which is evaluated as if being a [Unix time](https://en.wikipedia.org/wiki/Unix_time) value) to a timestamp.
+converts the given numeric time-value `nValue` (which, supposedly, is a [Unix time](https://en.wikipedia.org/wiki/Unix_time) value) to a timestamp (i.e. `valtype == T`).
 
 * **hb_NumToHex(` <nDecNumber> [, <nHexDigits> ] `) *➜* cHexNumber**      
 converts a decimal number into a hexadecimal number. You can specify the length of the resulting hexadecimal number with `<nHexDigits>`.
