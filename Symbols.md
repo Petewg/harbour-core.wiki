@@ -62,7 +62,7 @@ do that regardless of the limit, i.e. using code like:
 
 ### MemVar (public, private variables) handling
 *Note: all the functions below, do work with public and/or private variables only; they have no effect and cannot be used to manipulate other types of variables, like LOCALs, STATICs e.t.c.*\
-*Interestingly, in Harbour Reference Guide there is <u>quite a good documentation</u> for these functions you can read about, starting from [**here**](https://harbour.github.io/doc/harbour.html#__mvclear), (just beware a few inaccuracies, due to core-code changes done during years of development).* 
+*Interestingly, in Harbour Reference Guide there is <u>quite a good documentation</u> for these functions you can read about, starting from [**here**](https://harbour.github.io/doc/harbour.html#__mvclear), (just ignore a few inaccuracies that ensued due to core-code changes done during years of development).* 
 
 * **__mvPublic(`<cVarName>, [<cVarNameN>], [{"cVar1","cVar2", ...}]`) *➜* NIL**     
 attempts to create one or more *PUBLIC* variable(s) with name(s) passed; note that besides of single var names, an one-dimensional array, filled with (valid) variable names, can be used, also.
@@ -111,6 +111,6 @@ lIsByRef := hb_IsByRef( @cVarName ) 	Checks whether cVarName was transferred on 
 __mvSetBase() 	This is the so called hacking function; it should be used very carefully and with full understanding of what you are doing, because it breaks the standard, the correct behavior of the program - changes the basic drift of the list of Private variables. The call of this function causes the fact that the Private variables created in the current function, are not released on a way out of it, but are inherited by the function, from which the current one was called. 
 -->
 
-(to be completed soon ...)
+(to be completed...)
 
 :back: **[[Home]]**
