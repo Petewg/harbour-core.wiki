@@ -62,7 +62,7 @@ do that regardless of the limit, i.e. using code like:
 
 ### MemVar (public, private variables) handling
 *Note: all the functions below, do work with public and/or private variables only; they have no effect and cannot be used to manipulate other types of variables, like LOCALs, STATICs e.t.c.*\
-Interestingly, in Harbour Reference Guide there is quite a good documentation for these functions you can read about, starting from [**here**](https://harbour.github.io/doc/harbour.html#__mvclear), (just beware a few inaccuracies, due to core-code changes done during years of development). 
+*Interestingly, in Harbour Reference Guide there is <u>quite a good documentation</u> for these functions you can read about, starting from [**here**](https://harbour.github.io/doc/harbour.html#__mvclear), (just beware a few inaccuracies, due to core-code changes done during years of development).* 
 
 * **__mvPublic(`<cVarName>, [<cVarNameN>], [{"cVar1","cVar2", ...}]`) *➜* NIL**     
 attempts to create one or more *PUBLIC* variable(s) with name(s) passed; note that besides of single var names, an one-dimensional array, filled with (valid) variable names, can be used, also.
@@ -80,11 +80,12 @@ Scope constants, returned by this function, are defined in [hbmemvar.ch](https:/
    HB_MV_UNKNOWN       |   -1 | not created yet
    HB_MV_ERROR         |    0 | information cannot be obtained
    HB_MV_PUBLIC        |    1 | PUBLIC variable
-   HB_MV_PRIVATE_GLOBAL|    2 | PRIVATE [*] created outside of current function/procedure
-   HB_MV_PRIVATE_LOCAL |    4 | PRIVATE [**] created in current function/procedure 
-   HB_MV_PRIVATE       |    6 | PRIVATE [**] variable 
-   [*] Practically, every value greater `1` (which stands for publics), may consider PRIVATE. 
-   [**] In my tests for privates, I failed to see any other value than `2`, regrdless the creation area (inside or outside of testing function/procedure).   
+   HB_MV_PRIVATE_GLOBAL|    2 | PRIVATE <b>[*]</b> created outside of current function/procedure
+   HB_MV_PRIVATE_LOCAL |    4 | PRIVATE <b>[**]</b> created in current function/procedure 
+   HB_MV_PRIVATE       |    6 | PRIVATE <b>[**]</b> variable 
+
+   *<b>[\*]</b> Practically, any value equal to or greater than `2`, may consider denoting a PRIVATE.*\
+   *<b>[**]</b> In my tests for privates, regrdless of the creation area (inside or outside of testing function/procedure), I failed to see any other value than `2`*...   
 
 * **__mvClear() *➜* NIL**     
 this function clean-ups working memory, by *destroying* every memory variable visible. (*see more at [__mvClear()](https://harbour.github.io/doc/harbour.html#__mvclear) entry, in Harbour Reference Guide*).
