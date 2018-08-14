@@ -60,33 +60,36 @@ do that regardless of the limit, i.e. using code like:
 ```
 <hr width="100%" background-color="red" size=2>
 
-### Memvar (public, private variables) handling
+### MemVar (public, private variables) handling
+*Note: all the functions below, do work with public and/or private variables only; they have no effect and cannot be used to manipulate other types of variables, like LOCALs, STATICs e.t.c.*
 
 * **__mvPublic(`<cVarName>, [<cVarNameN>], [{"cVar1","cVar2", ...}]`) *➜* NIL**     
-attempts to create one or more Public variable(s) with names passed; note that besides of single var names, an one-dimensional array with var names can be used also (solely or along with sinlge names).
+attempts to create one or more *PUBLIC* variable(s) with name(s) passed; note that besides of single var names, an one-dimensional array, filled with (valid) variable names, can be used, also.
 
 * **__mvPrivate(`<cVarName>, [<cVarNameN>], [{"cVar1","cVar2", ...}]`) *➜* NIL**     
 same as public vars creation (see above) but used for private vars creation.
 
 * **__mvScope(`<cVarName>`) *➜* nScope**   
 returns the functional scope (operative range, i.e. visibility and accessibility level) of a variable, public or private.\
-Values returned are defined in [hbmemvar.ch](https://raw.githubusercontent.com/harbour/core/master/include/hbmemvar.ch); for convenience they are shown in the table below:
+Scope constants, returned by this function, are defined in [hbmemvar.ch](https://raw.githubusercontent.com/harbour/core/master/include/hbmemvar.ch); for reader's convenience, they are shown in the table below:
 
-   identifier |constant value|description/meaning
+   identifier|constant value|meaning/description
    ----------|:--------------:|-------
    HB_MV_NOT_FOUND     |   -2 | not found in the symbols table
    HB_MV_UNKNOWN       |   -1 | not created yet
    HB_MV_ERROR         |    0 | information cannot be obtained
    HB_MV_PUBLIC        |    1 | PUBLIC variable
-   HB_MV_PRIVATE_GLOBAL|    2 | PRIVATE created outside of current function/procedure
-   HB_MV_PRIVATE_LOCAL |    4 | PRIVATE created in current function/procedure 
-   HB_MV_PRIVATE       |    6 | PRIVATE variable 
+   HB_MV_PRIVATE_GLOBAL|    2 | PRIVATE [*] created outside of current function/procedure
+   HB_MV_PRIVATE_LOCAL |    4 | PRIVATE [**] created in current function/procedure 
+   HB_MV_PRIVATE       |    6 | PRIVATE [**] variable 
+   [*] Practically, every value greater `1` (which stands for publics), may consider PRIVATE. 
+   [**] In my tests for privates, I failed to see any other value than `2`, regrdless the creation area (inside or outside of testing function/procedure).   
 
 * **__mvClear() *➜* NIL**     
-Frees all Public and Private variables, implements the CLEAR MEMORY
+this function clean-ups working memory, by *destroying* every memory variable visible. (*see more at [__mvClear()](https://harbour.github.io/doc/harbour.html#__mvclear) entry, in Harbour Reference Guide*).
 
 * **__mvDbgInfo(`<nScope> [,nPosition [,@cVarName]]`) *➜* xValue**	   
-Returns information about the variables corresponding to the range of nScope ( HB_MV_PUBLIC,... - look description __mvScope() ) for debugger; nPosition - the position of the requested variable in the range nScope, cVarName is passed by reference, the name of the variable is written it it , if nPositionis set. The value returned by the function depends on the transmitted parameters. If only the first parameter is passed, it returns the number of variables set by nScopeif the second too ( nPosition ), then the value of the corresponding variable. If the requested variable does not exist (nPosition) more than the number of variables, then NIL returns, and in the cVarName "?" is written.
+retrieves informations about memvar variables. (*see more at [__mvDbgInfo()](https://harbour.github.io/doc/harbour.html#__mvdbginfo) entry, in Harbour Reference Guide*).
 
 * **__mvExist(`<cVarName>`)  *➜* lExists**     
 returns `.T.` if exists a public or private variable with name `cVarName`, otherwise `.F.`
@@ -97,9 +100,8 @@ if the given (public or private) `<cVarName>` variable exists, this function ret
 
 
 * **__mvPut(`<cVarName>, <xValue>`) *➜* xValue**    
-sets (assigns) a value `<xValue>` to the (public or private) variable `<cVarName>`. If the variable `<cVarName>` does not exist, it is created as _private_ and the value `<xValue>` assigned to it, unless the value type of `<cVarName>` is not of string type (hence cannot form a valid variable name), in which case a recoverable error is raised.   
-The function, when successful, returns the assigned `<xValue>`.   
-Note: in documentation of [__mvPut()](https://harbour.github.io/doc/harbour.html#__mvput) into [Harbour Reference Guide](https://harbour.github.io/doc/index.html) it is stated, IMHO incorrectly, that if the variable `<cVarName>` does not exist "it generates a runtime error".
+sets (assigns) a value `<xValue>` to the (public or private) variable `<cVarName>`. If the variable `<cVarName>` does not exist, it is created as _private_ and the value `<xValue>` assigned to it, unless the value type of `<cVarName>` is not of string type (hence cannot form a valid variable name), in which case a recoverable error is raised. The function, when successful, returns the assigned `<xValue>`.    
+<u>Note:</u> in the entry of [__mvPut()](https://harbour.github.io/doc/harbour.html#__mvput) into [Harbour Reference Guide](https://harbour.github.io/doc/index.html) it is stated, incorrectly, that if the variable `<cVarName>` does not exist "it generates a runtime error".
 
 <!--
 lIsByRef := hb_IsByRef( @cVarName ) 	Checks whether cVarName was transferred on the link, it must be passed by reference in the function hb_IsByRef().
