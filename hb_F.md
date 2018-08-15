@@ -59,11 +59,11 @@ f.e.:
 ```
 
 * **hb_FNameExists(`<cFileName>`) *➜* lExists**          
-return true if **any kind** of *directory entry* exists with the given name. It doesn't matter if it's a regular file, directory, device, symbolic link or whatever is considered as directory entry, in the file system of host OS. It is somehow similar to [*hb_FileExists()*](./hb_F/#fileexist), which however doesn't take into account directories.
+return true if **any kind** of *directory entry* exists with the given name. It doesn't matter if it's a regular file, directory, device, symbolic link or whatever is considered as directory entry, in the file system of host OS. It is somehow similar to [*hb_FileExists()*](./hb_F/#fileexist), which, however, doesn't take into account directories.
 
-* **hb_FNameExt(`<cFileName>`) *➜* cExt**     
+* **hb_FNameExt(`<cFileName>`) *➜* .cExtension**     
 returns the extension of `<cFileName>`, if any, including a leading dot separator. e.g. `.txt`        
-If no extension exists an empty string returned.
+If the elaborated `<cFileName>` has no extension, an empty string is returned.
 
 * **hb_FNameExtSet(`<cFileName>, <cExt>`) *➜* cFileName**        
 sets the extension `<cExt>` of `<cFileName>` replacing the old one (if any).
