@@ -42,7 +42,8 @@ attempts to create `<cDir>`. returns `0` on success, or a `nFError` code on fail
 attempt to delete `<cDir>`. returns `0` on success, or a `nFError` code on failure.
 
 * <a name="hb_Directory"></a>**hb_Directory(`<cDirSpec>, [<cAttributes>]`) *➜* aDirectory**      
-Returns an array of files matching the `<cDirspec>` and `<cAttributes>` (if any) filters. The structure of array is identical to that of [**'Directory()'**](./D#directory) except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in *'Directory()'* it is a date (`D`).
+Returns an array of files matching the `<cDirspec>` and `<cAttributes>` (if any) filters. The structure of array is identical to that of [*Directory()*](./D#directory) function, except of the `F_DATE` element, which here is a `timestamp` value (valtype: `T`) whereas in *Directory()* value is a `date` (valtype: `D`).\
+See also [**hb_DirScan()**](./hb_D/#hb_DirScan) function, which scans recursively entire working directory tree including subdirectories that may exist inside (or below) it.
 
 * **hb_DirExists(`<cDir>`) *➜* lExists**          
 checks if `<cDir>` exists. Note: it won't work with wild-cards.       
@@ -58,7 +59,7 @@ This function attempts to remove entire `<cDir>` directory.
    can remove all files and directories (**even those marked as *hidden, system or read-only***) from current working disk! 
 
 * <a name="hb_DirScan"></a>**hb_DirScan(`<cPath>, [<cFileMask>], [<cAttr>]`) *➜* aFiles**        
-similar to 'hb_Directory()' (refer to it for more..) with the difference that it scans not only `<cPath>` but also all subdirectories below `<cPath>` (recursively).
+similar to  [**hb_Directory()**](./hb_D/#hb_Directory) (refer to it for more..) with the difference that it scans not only `<cPath>` but also all subdirectories below `<cPath>` (recursively).
 
 * **hb_DirSepAdd(`<cDir>`) *➜* cDir**        
 returns `<cDir>` with a path separator added to the end of it. (if `<cDir>` already has an ending path separator, nothing added). see also: hb_DirSepDel().
