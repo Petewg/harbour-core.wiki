@@ -92,21 +92,24 @@ After execution and provided that relevant parameters have been passed by refere
    NOTE: The validity of `<cFileName>` is not checked, which means incorrectly formed or invalid filenames will give   invalid results (effect mainly seen in cFullPathWithDrive content).
 
 * **hb_ForNext(`[<nStart>], <nEnd>|<bEnd>, <bCode> [, nStep ]`) *➜* NIL|nEnd**        
-This function is similar to `for(initStatement; testExpression; updateStatement)` loop in **C-language**.    
+This function is a "functionification" of the FOR ... NEXT traditional loop.\
+It is similar to `for(initStatement; testExpression; updateStatement)` loop in *C-language* but it's more self-contained, since it includes the processing code that shall be executed during loop.\
 Executes (evaluates) iteratively the `<bCode>` code-block until the iteration counter reaches the `<nEnd>` value, starting from `<nStart>`. The `<bCode>` code-block receives iteratively the successive value of the internal iteration counter as a parameter. If a `bEnd` code-block (instead of `nEnd`) is passed as 2nd parameter, it is evaluated first and the value returned by evaluation is used as `<nEnd>`. This means that `<bEnd>` should return numeric value, otherwise the function will break-exit immediately, without neither warning or error. When needed, the value returned by `hb_ForNext()` can be examined to identify the result of `<bEnd>`.   
-NOTES:
-    1. when the 2nd parameter is numeric (and not a code-block) the hb_ForNext() returns NIL.       
-    2. If `<nStart>` is NIL or non-numeric, defaults to 0 (zero).
+    - NOTES:
+      - when the 2nd parameter is numeric (and not a code-block) the hb_ForNext() returns NIL.       
+      - If `<nStart>` is NIL or non-numeric, defaults to 0 (zero).
+
+     Example usage:
+
+```Harbour 
+   // print the squares of numbers 1...10 , using the value returned 
+   // by <bEnd> code-block as ending value.
+   ? hb_ForNext( 1, { || Iif( .T., 10, 0 ) }, { | i | Qout( i^2 ) }, 1 ) 
    
-   Example usage: 
-````Harbour 
-// print the squares of numbers 1...10 , using the value returned 
-// by <bEnd> code-block as ending value.
-? hb_ForNext( 1, { || Iif( .T., 10, 0 ) }, { | i | Qout( i^2 ) }, 1 ) 
-// print all extended ASCII characters (codes 0...255)
-// note the absence of the <nStart> -- it becomes zero by default
-? hb_ForNext( , 255, { | i | QQout( Chr( i ) ) } ) 
-````
+   // print all extended ASCII characters (codes 0...255)
+   // note the absence of the <nStart> -- it becomes zero by default
+    ? hb_ForNext( , 255, { | i | QQout( Chr( i ) ) } ) 
+```   
 
 * **hb_FReadLen(`<nFHandle>, <nBytesToRead>`) *➜* cBytesRead**          
 returns a string with length equal or less than `<nBytesToRead>` or null string if invalid parameters have been passed.
@@ -128,7 +131,7 @@ Creates and opens a temporary file. The file name of the newly created file is u
 similar to 'hb_FTempCreate()'. Main differences are:    
    - convenient recomposition of arguments.   
    - added the `<cExtension>` parameter, so no default `.tmp` extension  
-     - NOTE: when `<cExtension>` it's passed, in order to make sense, it must include a leading extension separator (f.e.: a dot character `.`)  otherwise `<cExtension>` will be shown concatenated with filename. (a meaningful extension could be: `".temp"` while a 'fuzzy' one just "temp")
+   - NOTE: when `<cExtension>` is passed, in order to make a sense, it must include a leading extension separator (f.e.: a dot character `.`) otherwise it will be joined with filename in a single word; (a meaningful extension might be: `".temp"` while a 'fuzzy' one just "temp").
 
 * **hb_FUnlock(`<nHandle>, <nOffset>, <nBytes>`) *➜* lSuccess**     
 Unlocks part or all of a file with `<nHandle>` handler.   
