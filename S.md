@@ -32,7 +32,9 @@ For example:
 
 
 * **Set(`<nSpecifier>, [<expNewSetting>], [<lOpenMode>]`) *➜* lCurrentSetting**    
-returns `<nSpecifier>` setting and optionally changes it. Refer to `set.ch` header file for available settings.
+Inspects and / or changes a system setting; returns the current (old) setting.\
+Refer to [**`set.ch`**](https://raw.githubusercontent.com/harbour/core/master/include/set.ch) header file for (plenty of) available settings.\
+*In fact, to document all settings (or at least the most significant of them), this function requires a separate page!* (currently started [here)](./Set()-function/)
 
 * **SetBlink(`[<lToggle>]`) *➜* lCurrentSetting**       
 toggles blink state by changes the meaning of the asterisk (*) in a color string. When `.T.` blinking is on, when `.F.` background intensity is on. (Default=.T.)
