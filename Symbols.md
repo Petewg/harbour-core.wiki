@@ -61,8 +61,7 @@ do that regardless of the limit, i.e. using code like:
 <hr width="100%" background-color="red" size=2>
 
 ### MemVar (public & private memory variables) handling
-*Note: all the functions below, do work with public and/or private variables only; they are literally "blind" to other type of variables, like LOCALs, STATICs et.c., thereby they can't and won't operate with such variables.*\
-*Worth noting that in Harbour Reference Guide there is <u>quite a good documentation</u> for these functions you can read about, starting from [**:point_right: here**](https://harbour.github.io/doc/harbour.html#__mvclear), (just ignore a few inaccuracies that ensued due to source-code changes made during years of development).* 
+*Note: all the functions below, do work with PUBLIC and/or PRIVATE variables only; they are literally "blind" to other type of variables, such as LOCALs, STATICs et.c., thereby they can't and won't operate with them. Worth noting that in Harbour Reference Guide there is <u>quite a good documentation</u> for these functions you can read about, starting from [**:point_right: here**](https://harbour.github.io/doc/harbour.html#__mvclear), (just ignore a few inaccuracies that ensued due to source-code changes made during years of development).* 
 
 * **__mvPublic(`<cVarName>, [<cVarNameN>], [{"cVar1","cVar2", ...}]`) *➜* NIL**     
 attempts to create one or more *PUBLIC* variable(s) with name(s) passed; note that besides of single var names, an one-dimensional array, filled with (valid) variable names, can be used, also.
