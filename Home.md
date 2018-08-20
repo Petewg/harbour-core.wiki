@@ -84,7 +84,7 @@
   <tr>
     <td>[[MultiThreading]]</td>
     <td>[[Statements]]</td>
-    <td> [[Symbols]] (and memvar handling)</td> 
+    <td> [[Symbols]] and [MemVar](https://github.com/Petewg/harbour-core/wiki/Symbols#memvar-public--private-memory-variables-handling) handling</td> 
   </tr>
   <tr>
     <td> [[Regular Expressions]]</td>
