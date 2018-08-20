@@ -60,9 +60,9 @@ do that regardless of the limit, i.e. using code like:
 ```
 <hr width="100%" background-color="red" size=2>
 
-### MemVar (public, private variables) handling
-*Note: all the functions below, do work with public and/or private variables only; they have no effect and cannot be used to manipulate other types of variables, like LOCALs, STATICs e.t.c.*\
-*Interestingly, in Harbour Reference Guide there is <u>quite a good documentation</u> for these functions you can read about, starting from [**here**](https://harbour.github.io/doc/harbour.html#__mvclear), (just ignore a few inaccuracies that ensued due to core-code changes done during years of development).* 
+### MemVar (public & private memory variables) handling
+*Note: all the functions below, do work with public and/or private variables only; they are literally "blind" to other type of variables, like LOCALs, STATICs et.c., thereby they can't and won't operate with such variables.*\
+*Worth noting that in Harbour Reference Guide there is <u>quite a good documentation</u> for these functions you can read about, starting from [**:point_right: here**](https://harbour.github.io/doc/harbour.html#__mvclear), (just ignore a few inaccuracies that ensued due to source-code changes made during years of development).* 
 
 * **__mvPublic(`<cVarName>, [<cVarNameN>], [{"cVar1","cVar2", ...}]`) *➜* NIL**     
 attempts to create one or more *PUBLIC* variable(s) with name(s) passed; note that besides of single var names, an one-dimensional array, filled with (valid) variable names, can be used, also.
@@ -85,7 +85,7 @@ Scope constants, returned by this function, are defined in [hbmemvar.ch](https:/
    HB_MV_PRIVATE       |    6 | PRIVATE <b>[**]</b> variable 
 
    *<b>[\*]</b> Practically, any value equal to or greater than `2`, may consider denoting a PRIVATE.*\
-   *<b>[**]</b> In my tests for privates, regrdless of the creation area (inside or outside of testing function/procedure), I failed to see any other value than `2`*...   
+   *<b>[\*\*]</b> In my tests for privates vars, I didn't see any other value except `2`, regardless of their creation area, that is, inside or outside of testing function/procedure; perhaps the use of those #defines (4,6) was planned, yet never implemented?*
 
 * **__mvClear() *➜* NIL**     
 this function clean-ups working memory, by *destroying* every memory variable visible. (*see more at [__mvClear()](https://harbour.github.io/doc/harbour.html#__mvclear) entry, in Harbour Reference Guide*).
@@ -105,10 +105,17 @@ if the given (public or private) `<cVarName>` variable exists, this function ret
 sets (assigns) a value `<xValue>` to the (public or private) variable `<cVarName>`. If the variable `<cVarName>` does not exist, it is created as _private_ and the value `<xValue>` assigned to it, unless the value type of `<cVarName>` is not of string type (hence cannot form a valid variable name), in which case a recoverable error is raised. The function, when successful, returns the assigned `<xValue>`.    
 <u>Note:</u> in the entry of [__mvPut()](https://harbour.github.io/doc/harbour.html#__mvput) into [Harbour Reference Guide](https://harbour.github.io/doc/index.html) it is stated, incorrectly, that if the variable `<cVarName>` does not exist "it generates a runtime error".
 
+
+* **__mvSetBase() *➜* NIL**     
+ This is a "hacking" function, which changes base private offset, so all PRIVATE variables created inside the function that calls the `__mvSetBase()`, they not only **won't be released** upon exiting the function, but rather they **shall be inherited** by its caller.\
+Needless to say that since this behavior breaks the standard which suggests that *every PRIVATE (and LOCAL) variable created inside a function is released (and cleared) upon exit off that function*, this __mvSetBase() function must be used with extreme care and only when you know what you're doing. 
+
 <!--
+__mvSetBase() 
+This is the so called hacking function; it should be used very carefully and with full understanding of what you are doing, because it breaks the standard, the correct behavior of the program - changes the basic drift of the list of Private variables. The call of this function causes the fact that the Private variables created in the current function, are not released on a way out of it, but are inherited by the function, from which the current one was called. 
+
 lIsByRef := hb_IsByRef( @cVarName ) 	Checks whether cVarName was transferred on the link, it must be passed by reference in the function hb_IsByRef().
 
-__mvSetBase() 	This is the so called hacking function; it should be used very carefully and with full understanding of what you are doing, because it breaks the standard, the correct behavior of the program - changes the basic drift of the list of Private variables. The call of this function causes the fact that the Private variables created in the current function, are not released on a way out of it, but are inherited by the function, from which the current one was called. 
 -->
 
 (to be completed...)
