@@ -117,6 +117,5 @@ lIsByRef := hb_IsByRef( @cVarName ) 	Checks whether cVarName was transferred on 
 
 -->
 
-(to be completed...)
 
 :back: **[[Home]]**
