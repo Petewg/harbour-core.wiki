@@ -60,7 +60,7 @@ do that regardless of the limit, i.e. using code like:
 ```
 <hr width="100%" background-color="red" size=2>
 
-### MemVar (public & private memory variables) handling
+### Memory Variables handling
 *Note: all the functions below, do work with PUBLIC and/or PRIVATE variables only; they are literally "blind" to other type of variables, such as LOCALs, STATICs et.c., thereby they can't and won't operate with them. Worth noting that in Harbour Reference Guide there is <u>quite a good documentation</u> for these functions you can read about, starting from [**:point_right: here**](https://harbour.github.io/doc/harbour.html#__mvclear), (just ignore a few inaccuracies that ensued due to source-code changes made during years of development).* 
 
 * **__mvPublic(`<cVarName>, [<cVarNameN>], [{"cVar1","cVar2", ...}]`) *➜* NIL**     
