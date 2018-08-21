@@ -23,7 +23,7 @@ Scope constants, returned by this function, are defined in [hbmemvar.ch](https:/
    HB_MV_PRIVATE       |    6 | PRIVATE <b>[**]</b> variable 
 
    *<b>[\*]</b> Practically, any value equal to or greater than `2`, may consider denoting a PRIVATE.*\
-   *<b>[\*\*]</b> In my tests for privates vars, I didn't see any other value except `2`, regardless of their creation area, that is, inside or outside of testing function/procedure; perhaps the use of those #defines (4,6) was planned, yet never implemented?*
+   *<b>[\*\*]</b> While testing this function, I didn't managed to see any other value except `2`, no matter what the variable creation area was, that is, inside or outside of testing function/procedure; perhaps the use of those additional #defines (4,6) was planned, but never implemented?*
 
 * **__mvClear() *➜* NIL**     
 this function clean-ups working memory, by *destroying* every memory variable visible. (*see more at [__mvClear()](https://harbour.github.io/doc/harbour.html#__mvclear) entry, in Harbour Reference Guide*).
