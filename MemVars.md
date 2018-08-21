@@ -40,13 +40,13 @@ if the given (public or private) `<cVarName>` variable exists, this function ret
 
 
 * **__mvPut(`<cVarName>, <xValue>`) *➜* xValue**    
-sets (assigns) a value `<xValue>` to the (public or private) variable `<cVarName>`. If the variable `<cVarName>` does not exist, it is created as _private_ and the value `<xValue>` assigned to it, unless the value type of `<cVarName>` is not of string type (hence cannot form a valid variable name), in which case a recoverable error is raised. The function, when successful, returns the assigned `<xValue>`.    
+sets (assigns) a value `<xValue>` to the (public or private) variable `<cVarName>`. If the variable `<cVarName>` does not exist, it is created as _private_ and the value `<xValue>` assigned to it, unless the value type of `<cVarName>` is not of string type (hence, it cannot be used as a valid variable name), in which case a recoverable error is raised. The function, when successful, returns the assigned `<xValue>`.    
 <u>Note:</u> in the entry of [__mvPut()](https://harbour.github.io/doc/harbour.html#__mvput) into [Harbour Reference Guide](https://harbour.github.io/doc/index.html) it is stated, incorrectly, that if the variable `<cVarName>` does not exist "it generates a runtime error".
 
 
 * **__mvSetBase() *➜* NIL**     
  This is a "hacking" function, which changes base private offset, so all PRIVATE variables created inside the function that calls the `__mvSetBase()`, they not only **won't be released** upon exiting the function, but rather they **shall be inherited** by its caller.\
-Needless to say that since this behavior breaks the standard which suggests that *every PRIVATE (and LOCAL) variable created inside a function is released (and cleared) upon exit off that function*, this __mvSetBase() function must be used with extreme care and only when you know what you're doing. 
+Obviously, this unconventional behavior violates the standard, according to which *every PRIVATE (and LOCAL) variable created inside a function is released (and cleared out) upon exit off that function*. Therfore, this function must be used with caution and only when the developer knows what exactly is doing. 
 
 <!--
 __mvSetBase() 
