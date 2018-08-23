@@ -3,8 +3,10 @@
 Harbour's *hbHPDF* contrib library includes one-to-one wrappers, with identical names, of (almost) all functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
 See the quite complete [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wiki/API%3A-Document) for details on parameters, returned values and syntax of these functions.
 
-* Some Notes\
-[Note 1:](https://github.com/libharu/libharu/issues/179#issuecomment-392067984) All Haru units are printer's points (72 points/inch). Not pixels. PDF is independent of resolution. For example, 14400 units (points) is 200 inches, the maximum size of a PDF document.
+* **Some collected (possibly useful) notes**
+   - [Note 1:](https://github.com/libharu/libharu/issues/179#issuecomment-392067984) All Haru units are printer's points (72 points/inch). Not pixels. PDF is independent of resolution. For example, 14400 units (points) is 200 inches, the maximum size of a PDF document.
+   - [Note 2:](https://groups.google.com/d/msg/libharu/bl8Z8N22dp4/yjrVtviSAgAJ) How to simulate bold/italic font styles...
+
 
 Below is a referencing list of the available functions.   
 - **[HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) ➜ hPdf**    
