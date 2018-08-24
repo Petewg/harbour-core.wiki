@@ -42,7 +42,7 @@ depreciated compatibility function! use 'DbSTruct()' which retrieves all structu
 assigns the value of `<xValue>` to the `<nCount>` elements, beginning at position `<nStart>`. Multi-dimensional arrays cannot be filled using 'AFill()'. Default values for `<nStart>/<nCount>` optional parameters: `<nStart>` = 1, `<nCount>` = Len( aArray ) (i.e. all elements).
 
 * **AIns( `<aArray>, <nPosition>` ) *➜* aArray**       
-Inserts a new element at `<nPosition>` into the array `<aArray>`. All subsequent elements are shifted down by one position so that the last element is lost. The number of elements remain unchanged. See `hb_AIns()` which allows auto-sizing of array.
+Inserts a new element at `<nPosition>` into the array `<aArray>`. All subsequent elements are shifted down by one position so that the last element is lost. The number of elements remain unchanged. See [hb_AIns()](./hb_A#hb_AIns) which allows auto-sizing of array.
 
 * **Alert(`<cMessage>, [<aOptions>]`) *➜* nChoice**       
 displays a simple modal dialog box with a message and one or more options the user can select.
