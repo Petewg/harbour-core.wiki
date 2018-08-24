@@ -8,7 +8,7 @@ See the quite complete [**official Haru Documentation wiki**](https://github.com
    - [Note 2:](https://groups.google.com/d/msg/libharu/bl8Z8N22dp4/yjrVtviSAgAJ) See how to simulate bold/italic font styles. (not personally tested, dunno whether it works or not..)
    - [Haru-users group](https://groups.google.com/forum/#!forum/libharu)
 
-Below is a referencing list of the available functions.   
+<u>Below is a reference list of the available functions in **hbhpdf** library.</u>   
 - **[HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) ➜ hPdf**    
   *syntax:*    **`hPdf := HPDF_New()`**   
 
