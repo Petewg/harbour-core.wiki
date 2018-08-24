@@ -19,7 +19,7 @@ returns an array with all the days names in the selected current language.\
 (note: that's a *hbMisc* contrib library function)
 
 * **ADel(`<aArray>, <nPosition>`) *➜* aArray**       
-deletes the element at position `<nPosition>` from the array `<aArray>`. All subsequent elements are shifted up by one position so that the last element contains the value `NIL`.
+deletes the element at position `<nPosition>` from the array `<aArray>`. All subsequent elements are shifted up by one position so that the last element contains the value `NIL`. See [hb_Adel()](./hb_A#hb_adel) for extra functionality.
 
 * **ADir(`[<cFileSpec>], [<aFilenames>], [<aSizes>], [<aDates>], [<aTimes>], [<aAttributes>]`) *➜* nFiles**       
 depreciated compatibility function! use `Directory()` or `hb_Directory()` instead.
@@ -42,7 +42,7 @@ depreciated compatibility function! use 'DbSTruct()' which retrieves all structu
 assigns the value of `<xValue>` to the `<nCount>` elements, beginning at position `<nStart>`. Multi-dimensional arrays cannot be filled using 'AFill()'. Default values for `<nStart>/<nCount>` optional parameters: `<nStart>` = 1, `<nCount>` = Len( aArray ) (i.e. all elements).
 
 * **AIns( `<aArray>, <nPosition>` ) *➜* aArray**       
-Inserts a new element at `<nPosition>` into the array `<aArray>`. All subsequent elements are shifted down by one position so that the last element is lost. The number of elements remain unchanged. See [hb_AIns()](./hb_A#hb_AIns) which allows auto-sizing of array.
+Inserts a new element at `<nPosition>` into the array `<aArray>`. All subsequent elements are shifted down by one position so that the last element is lost. The number of elements remain unchanged. See [hb_AIns()](./hb_A#hb_ains) which allows auto-sizing of array.
 
 * **Alert(`<cMessage>, [<aOptions>]`) *➜* nChoice**       
 displays a simple modal dialog box with a message and one or more options the user can select.
