@@ -9,7 +9,7 @@ Deletes the value at position `<nPos>` of array `<aArray>` moving all the follow
 * **hb_Adler32(`<cValue> [, <nStart>]`) *➜* nChkSum**    
 calculates and returns the checksum of `<cValue>` using the [*Adler-32*](https://en.wikipedia.org/wiki/Adler-32)  checksum algorithm.
 
-* **hb_AIns(`<aArray> [, <nPos>, <uValue>, <lAutoSize>]` ) *➜* aArray**    
+* **<a name="hb_AIns"></a>hb_AIns(`<aArray> [, <nPos>, <uValue>, <lAutoSize>]` ) *➜* aArray**    
 Inserts `<uValue>` in the `<nPos>` position of the array, moving all the items to the next position. If `<lAutoSize>` is .T., a new element will be added, making room for the previous last element, else the size of `<aArray>` won't change and the last item of `<aArray>` will be lost. Default values for optional parameters: `<nPos>` = 1, `<uValue>` = NIL, `<lAutoSize>` = .F. 
 
 * **hb_Alert(`[xMessage], <aOptions>, [<cColorNorm>] [, <nDelay>]`) *➜* nSelection**   
