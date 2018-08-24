@@ -3,13 +3,13 @@
 It returns array with all command line parameters. Unlike 'hb_AParams(__dbgProcLevel() - 1)', 
 hb_ACmdLine() returns all parameters also hidden ones, just like 'hb_CmdLine()' function and 'hb_argv()/hb_argc()'.
 
-* **hb_ADel(`<aArray> [, <nPos>, <lAutoSize>]`) *➜* aArray**     
+* **<a name="hb_adel"></a>hb_ADel(`<aArray> [, <nPos>, <lAutoSize>]`) *➜* aArray**     
 Deletes the value at position `<nPos>` of array `<aArray>` moving all the following values to the previous position.    If `<lAutoSize>` is .T., then the last element is deleted and the size of the array is decreased by one, otherwise `NIL` will be stored in the last element of the array, as in 'ADel()'. Default values for optional parameters: `<nPos>` = 1, `<lAutoSize>` = .F. 
 
 * **hb_Adler32(`<cValue> [, <nStart>]`) *➜* nChkSum**    
 calculates and returns the checksum of `<cValue>` using the [*Adler-32*](https://en.wikipedia.org/wiki/Adler-32)  checksum algorithm.
 
-* **<a name="hb_AIns"></a>hb_AIns(`<aArray> [, <nPos>, <uValue>, <lAutoSize>]` ) *➜* aArray**    
+* **<a name="hb_ains"></a>hb_AIns(`<aArray> [, <nPos>, <uValue>, <lAutoSize>]` ) *➜* aArray**    
 Inserts `<uValue>` in the `<nPos>` position of the array, moving all the items to the next position. If `<lAutoSize>` is .T., a new element will be added, making room for the previous last element, else the size of `<aArray>` won't change and the last item of `<aArray>` will be lost. Default values for optional parameters: `<nPos>` = 1, `<uValue>` = NIL, `<lAutoSize>` = .F. 
 
 * **hb_Alert(`[xMessage], <aOptions>, [<cColorNorm>] [, <nDelay>]`) *➜* nSelection**   
