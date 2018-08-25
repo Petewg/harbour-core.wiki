@@ -1,6 +1,6 @@
 [**:back:  Home**](./Home)   
 
-(Note: for **hb_Thread\*\*\*** family functions look at [MultiThreading](https://github.com/Petewg/harbour-core/wiki/MultiThreading) specific page.)
+   Note: The **hb_Thread\*\*\*()** functions have been moved in a separate [MultiThreading](https://github.com/Petewg/harbour-core/wiki/MultiThreading) page.
 
 * **hb_TokenCount( `<cString> [, <cDelimiter>, <lSkipStrings>, <lDoubleQuoteOnly> ]` ) *➜* nTokens**       
 returns the number of tokens (i.e. number of individual words  in the string, being separated by `<cDelimiter>` or by a space, if no delimiter given).   
