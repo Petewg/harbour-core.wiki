@@ -74,7 +74,7 @@ returns the `ASCII` value of the leftmost character of any character expression.
 
 * **AScan( `<aArray>, <xSearch>, [<nStart>], [<nCount>]` ) *➜* nStoppedAt**       
 search into `<aArray>` for `<xSearch>` value starting from `<nStart>` up to `<nCount>]`. (default values are: `nStart=1`, `nCount=All elements`).      
-returns the position of element that matches the searched value or `0` if no match is found. See also [hb_AScan()](./hb_A/#hb_ascan)
+returns the position of element that matches the searched value or `0` if no match is found. See also [hb_AScan()](./hb_A/#hbascan)
 
 
 * **ASize(`<aArray>, <nLength>`) *➜* aArray**       
