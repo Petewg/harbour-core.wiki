@@ -60,7 +60,8 @@ returns the `<nArg>`-th command line argument passed to the application. Calling
 * **hb_ArrayToParams(`<aValue>`) *➜* aValue[ 1 ] [, aValue>[ N ] ]**    
 converts array into list of items which can be used as function parameters, array-values or array-indexes in the same way as `...` operator.
 
-* <a name="#hbascan"></a>**hb_AScan(`<aArray>, <uValue> [, <nStart>, <nCount>, <lExact> ]`) *➜* nPosition**     
+<a name="hbascan"></a>
+* **hb_AScan(`<aArray>, <uValue> [, <nStart>, <nCount>, <lExact> ]`) *➜* nPosition**     
 Scans (left to right) for `<uValue>` into `<aArray>` and returns `nPosition` of found or `zero` if nothing found. If `<lExact>` is given, overrides the `_SET_EXACT` setting.
 
 * **<a name="hb_At"></a>hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition | 0**  
