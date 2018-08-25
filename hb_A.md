@@ -79,9 +79,9 @@ returns an array filled with all individual [tokens of a string](https://en.wiki
    - If `<lSkipStrings>` is .T. (default=.F.), the quoted sub-strings (if any, inside cString) are not tokenized (i.e. are not searched for `<cDelimiter>`).   
    - If `<lDoubleQuoteOnly>` is .T. only the double quote `"` is considered as a quote sign. This argument is meaningful only when `<lSkipStrings>=.T.`      
 
-   - NOTES:  
-     - 1) tokenization is case sensitive, in the (rare) case that `<cDelimiter>` is a letter-character.  
-     - 2) The delimiters are removed from tokens.   
+   - <u>NOTES:</u>  
+      i.  Tokenization is case sensitive, in the (rare) case where `<cDelimiter>` is a letter-character.  
+      ii. The delimiters are removed from tokens.   
 
    - See also: [more tokenization functions](./hb_T/)
 
