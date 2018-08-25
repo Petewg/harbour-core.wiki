@@ -9,7 +9,8 @@ Deletes the value at position `<nPos>` of array `<aArray>` moving all the follow
 * **hb_Adler32(`<cValue> [, <nStart>]`) *➜* nChkSum**    
 calculates and returns the checksum of `<cValue>` using the [*Adler-32*](https://en.wikipedia.org/wiki/Adler-32)  checksum algorithm.
 
-* **<a name="hb_ains"></a>hb_AIns(`<aArray> [, <nPos>, <uValue>, <lAutoSize>]` ) *➜* aArray**    
+<a name="hb_ains"></a>
+* **hb_AIns(`<aArray> [, <nPos>, <uValue>, <lAutoSize>]` ) *➜* aArray**    
 Inserts `<uValue>` in the `<nPos>` position of the array, moving all the items to the next position. If `<lAutoSize>` is .T., a new element will be added, making room for the previous last element, else the size of `<aArray>` won't change and the last item of `<aArray>` will be lost. Default values for optional parameters: `<nPos>` = 1, `<uValue>` = NIL, `<lAutoSize>` = .F. 
 
 * **hb_Alert(`[xMessage], <aOptions>, [<cColorNorm>] [, <nDelay>]`) *➜* nSelection**   
@@ -64,13 +65,15 @@ converts array into list of items which can be used as function parameters, arra
 * **hb_AScan(`<aArray>, <uValue> [, <nStart>, <nCount>, <lExact> ]`) *➜* nPosition**     
 Scans (left to right) for `<uValue>` into `<aArray>` and returns `nPosition` of found or `zero` if nothing found. If `<lExact>` is given, overrides the `_SET_EXACT` setting.
 
-* **<a name="hb_At"></a>hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition | 0**  
+<a name="hb_At"></a>h
+* **b_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition | 0**  
  returns the position in the string `<cIntoString>` where the entire (and exact) string `<cSearchFor>` first occurs, or zero if it does not. Search is **case sensitive** and  starts from `<nStart>` (*default=1*) up to `<nEnd>` (*default=Len(cIntoString)*).
 
 * **hb_AtI(`<cSearch>, <cString>, [<nStart>], [<nEnd>]`) *➜* nPos**     
 Same as hb_At(), but **case-Insensitive**.   
 
-* **<a name="atoken"></a>hb_ATokens(`<cString>, [<cDelimiter>|lEOL], [<lSkipStrings>], [<lDoubleQuoteOnly>]`) *➜* aTokens**      
+<a name="atoken"></a>
+* **hb_ATokens(`<cString>, [<cDelimiter>|lEOL], [<lSkipStrings>], [<lDoubleQuoteOnly>]`) *➜* aTokens**      
 returns an array filled with all individual [tokens of a string](https://en.wikipedia.org/wiki/Lexical_analysis#Tokenization), that is, all the separate sub-strings that are delimited by either `<cDelimiter>` or by `EOL` (end of line) if (instead of `<cDelimiter>`) `<lEOL>` has been passed and evaluates to `.T.`   
    - If neither `<cDelimiter>` nor `<lEOL>` specified, then as delimiter is used, by default, an empty space (ASCII char 32).   
    - If `<lSkipStrings>` is .T. (default=.F.), the quoted sub-strings (if any, inside cString) are not tokenized (i.e. are not searched for `<cDelimiter>`).   
