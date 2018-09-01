@@ -49,12 +49,6 @@ converts an unsigned numeric value to a value of type pointer.
 converts a value of type pointer to unsigned numeric value.   
 :grey_exclamation:**REMARK:** removed from hb 3.4 (see above remark).
 
-* **win_osNetRegOk(`[<lSetIt>], [<lDoVista>]`) *➜* .T. | .F.**   
-This function checks and optionally sets [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry) settings, for safe LAN networking.\
-If `<lSetIt>` defined .T. (when omitted, it defaults to .F.) then this function attempts to create/set the appropriate registry key-values, needed to resolve [**opportunistic locking**](https://support.microsoft.com/en-us/help/296264/configuring-opportunistic-locking-in-windows) issues encounterd on **all** versions of Windows! The `<lDoVista>` flag (default is .T.) determines whether the function will operate on VISTA (or later) windows versions.\
-:exclamation:IMPORTANT: To change the relevant registry settings **'Administrator rights'** are required!\
-See also [this thread](https://groups.google.com/forum/#!msg/harbour-users/RyjXKmlQqWw/mdrSRXYNAkAJ) on habour-users group.
-
 * <a name="win_osIs"></a> **win_osIsVistaOrUpper() *➜* .T. | .F.**   
    check if windows version is **Vista** or a later (higher) version.
 * **win_osIsWinXPOrUpper()  *➜* .T. | .F.**     
@@ -80,6 +74,15 @@ See also [this thread](https://groups.google.com/forum/#!msg/harbour-users/RyjXK
    ```
 
    Note2: Viktor's fork 3.4 includes also **`win_osIs10()`** function.
+
+
+* **win_osNetRegOk(`[<lSetIt>], [<lDoVista>]`) *➜* .T. | .F.**   
+This function checks and optionally sets [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry) settings, for safe LAN networking.\
+If `<lSetIt>` defined .T. (when omitted, it defaults to .F.) then this function attempts to create/set the appropriate registry key-values, needed to resolve [**opportunistic locking**](https://support.microsoft.com/en-us/help/296264/configuring-opportunistic-locking-in-windows) issues encounterd on **all** versions of Windows! The `<lDoVista>` flag (default is .T.) determines whether the function will operate on VISTA (or later) windows versions.\
+:exclamation:IMPORTANT: To change the relevant registry settings **'Administrator rights'** are required!\
+See also [this thread](https://groups.google.com/forum/#!msg/harbour-users/RyjXKmlQqWw/mdrSRXYNAkAJ) on habour-users group.
+
+* **win_osNetVRedirOk( @nResult ) *➜* .T. | .F.**   
 
 
 * **win_osVersionInfo() *➜* aInfo**     
