@@ -83,7 +83,7 @@ If `<lSetIt>` defined .T. (when omitted, it defaults to .F.) then this function 
 See also [this thread](https://groups.google.com/forum/#!msg/harbour-users/RyjXKmlQqWw/mdrSRXYNAkAJ) on habour-users group.
 
 * **win_osNetVRedirOk( @nResult ) *➜* .T. | .F.**   
-
+Checks legacy Win9x systems if they are `vredir.vxd` ready. 
 
 * **win_osVersionInfo() *➜* aInfo**     
 returns array with version info elements: `{ nMajorVersion, nMinorVersion, nBuildNumber, nPlatformId, cServicePack}`. 
