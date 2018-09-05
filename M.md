@@ -14,7 +14,11 @@ returns the date as a string in `Month DD, YY` or `Month DD, YYYY`. If `<dDate>`
 
 * **MemoEdit(`<cString>, [<nTop>], [<nLeft>], [<nBottom>], [<nRight>], [<lEditMode>], [<cUserFunction>], [<nLineLength>], [<nTabSize>], [<TextBufferRow>], [<nTextBufferColumn>], [<nWindowRow>], [<nWindowColumn>]`) *➜* cTextBuffer**        
 
-* **MemoLine(`<cString>, [<nLineLength>], [<nLineNumber>], [<nTabSize>], [<lWrap>]`) *➜* cLine**      
+* **MemoLine(`<cString>, [<nLineLength>], [<nLineNumber>], [<nTabSize>], [<lWrap>], [<cEOL>|<acEOLs>], [<lPad>]`) *➜* cLine**      
+extracts the `<nLineNumber>` line from `<cString>`.   
+Default values for optional parameters: `<nLineLength>=79`, `<nLineNumber>=1`, `<nTabSize>=4`, `<lWrap>=.T.`, `<cEOL>|acEOLs>=??`, `<lPad>=.T.`   
+The `<cEOL>|acEOLs>` and  `<lPad>` parameters are Harbour extensions.
+
 
 * **MemoRead( `<cFileName>` ) *➜* cString**       
 Returns the contents of `<cFileName>` (file of any size limited only by system memory rersouces) as a character string or empty string if `<cFileName>` not found. If `<cFileName>` does not contain a path, **only** the current directory is searched, (SET DEFAULT or SET PATH are ignored).
@@ -31,7 +35,11 @@ writes (or save) a memo field or character string to a text file on disk. If not
 * **MemvarBlock(`<cMemvarName>`) *➜* bMemvarBlock**       
 returns a set-get code block for a given memory variable.
 
-* **MLCount(`<cString>, [<nLineLength>], [<nTabSize>], [<lWrap>]`) *➜* nLines**    
+* **MLCount(`<cString>, [<nLineLength>], [<nTabSize>], [<lWrap>], [<cEOL>|<acEOLs>]`) *➜* nLines**   
+returns the number of lines of `<cString>`, according to `<nLineLength>`, `<nTabSize>`, `<lWrap>`
+and `<cEOL> or <acEOLs>` optionally given parammeters.   
+Default values: `<nLineLength>=79`, <nTabSize>=4`, `<lWrap>=.T.`, `<cEOL>|<acEOLs>]=?? (OS_EOL?)`   
+The `<cEOL>|acEOLs>` parameter is a Harbour extension (not exists in Cl*pper).
 
 * **MLCToPos(`<cText>, <nWidth>, <nLine>, <nCol>, [<nTabSize>], [<lWrap>]`) *➜* nPosition**      
 
