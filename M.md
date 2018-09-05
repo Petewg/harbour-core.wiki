@@ -37,8 +37,8 @@ returns a set-get code block for a given memory variable.
 
 * **MLCount(`<cString>, [<nLineLength>], [<nTabSize>], [<lWrap>], [<cEOL>|<acEOLs>]`) *➜* nLines**   
 returns the number of lines of `<cString>`, according to `<nLineLength>`, `<nTabSize>`, `<lWrap>`
-and `<cEOL> or <acEOLs>` optionally given parammeters.   
-Default values: `<nLineLength>=79`, <nTabSize>=4`, `<lWrap>=.T.`, `<cEOL>|<acEOLs>]=?? (OS_EOL?)`   
+and `<cEOL> or <acEOLs>` optional parammeters.   
+Default values for optional parammeters when not given: `<nLineLength>=79`, <nTabSize>=4`, `<lWrap>=.T.`, `<cEOL>|<acEOLs>]=?? (OS_EOL?)`   
 The `<cEOL>|acEOLs>` parameter is a Harbour extension (not exists in Cl*pper).
 
 * **MLCToPos(`<cText>, <nWidth>, <nLine>, <nCol>, [<nTabSize>], [<lWrap>]`) *➜* nPosition**      
