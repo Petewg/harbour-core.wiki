@@ -17,7 +17,8 @@ returns the date as a string in `Month DD, YY` or `Month DD, YYYY`. If `<dDate>`
 * **MemoLine(`<cString>, [<nLineLength>], [<nLineNumber>], [<nTabSize>], [<lWrap>], [<cEOL>|<acEOLs>], [<lPad>]`) *➜* cLine**      
 extracts the `<nLineNumber>` line from `<cString>`.   
 Default values for optional parameters: `<nLineLength>=79`, `<nLineNumber>=1`, `<nTabSize>=4`, `<lWrap>=.T.`, `<cEOL>|acEOLs>=??`, `<lPad>=.T.`   
-The `<cEOL>|acEOLs>` and  `<lPad>` parameters are Harbour extensions.
+The `<cEOL>|acEOLs>` and  `<lPad>` parameters are Harbour extensions.   
+(I can only guess that with `<cEOL>|acEOLs>` one can specify custom EOLs to be used by the function in determining lines.)
 
 
 * **MemoRead( `<cFileName>` ) *➜* cString**       
