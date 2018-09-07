@@ -110,8 +110,8 @@ converts a timestamp string to timestamp value (valtype=T). By default it uses t
 
 * **hb_CurDrive(`[<cNewDrive>]`) *➜* cCurrentDrive**         
 returns the current working disk drive as a single capital letter (e.g. `C` ) and optionally changes it to `<cNewDrive>`.
-
-* <a name="hbcwd"></a>**hb_CWD(`[<cNewDir>]`) *➜* cCurrentDir**    
+<a name="hbcwd"></a> 
+* **hb_CWD(`[<cNewDir>]`) *➜* cCurrentDir**    
 returns the full current working directory (including the drive letter and a trailing path separator) and optionally changes it to `<cNewDir>`.
 
 **:arrow_backward:[[Home]] [:arrow_forward: hb_D](./hb_D/)**    
