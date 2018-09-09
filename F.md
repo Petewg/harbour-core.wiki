@@ -74,7 +74,8 @@ the current directory or in the specified path.  Any SET DEFAULT or SET PATH are
 If the source directory is different from the target directory, the file is moved to the target directory.
 In the instance that either `<cNewFile>` exists or is currently open, function fails and returns `-1`. 
 Use FError() to determine the exact error.
-**Warning!** Files must be CLOSEd before renaming.  Attempting to rename an open file will produce unpredictable results. When a database file is renamed, the associated memo file (if any) must also be renamed otherwise you may compromise the integrity of your databases.
+**Warning!** Files must be CLOSEd before renaming.  Attempting to rename an open file will produce unpredictable results. When a database file is renamed, the associated memo file (if any) must also be renamed otherwise the integrity of database(s) may be compromised.    
+See also: [hb_vfRename()](./hb_V/#vfRename)
 
 * **FSeek(`<nHandle>, <nOffset>, [<nOrigin>]`) *➜* nPosition**         
 moves the file pointer forward or backward in an open binary file without actually reading the contents.
