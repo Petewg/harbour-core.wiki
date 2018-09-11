@@ -13,10 +13,13 @@
     ▸ *full of valuable docs, highly recommended!* In fact, it was the spark-lit that motivated the creation of this dictionary, as well as, a rich source of documentation resources, parts of which have been used here.
  * [**"Welcome to Harbour"**](https://github.com/vszakats/harbour-core#welcome-to-harbour) (by Viktor Szakats)       
     ▸ this is a great source of high-quality info about Harbour-project evolution (language & compiler) and deployment (installation/build/usage et.c.), although some of the info cited there may not apply to *official Harbour (3.2)* version.
-   #
+
+### Mailing Lists
   * [Harbour Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
     ▸ Got questions? you might want to post a message there; chances are you get one or more *good answers.* 🤓   
     ▸ and [**here is**](https://www.mail-archive.com/harbour@harbour-project.org/) the old list on [***Mail-Archive***](https://www.mail-archive.com/harbour@harbour-project.org/), possibly useful when searcing answers for already asked questions... --also there you can read a somehow "intense" [thread](https://www.mail-archive.com/harbour@harbour-project.org/msg31027.html), regarding Harbour documentation (and judging from the nearly `null` result, was not a really productive one). :wink:
+ * [Harbour Developers Mailing List](https://groups.google.com/forum/#!forum/harbour-devel)   
+Mailing list on developing Harbour itself (in English language). No much traffic, nowadays...
 
 ### See also: 
 
