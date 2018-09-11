@@ -30,6 +30,7 @@
  * [Harbourdoc](http://www.harbourdoc.com.br/) (by José Quintas)
  * [Harbour Language programming](http://harbourlanguage.blogspot.com/) (by Massimo Belgrano)
  * [My journey with Harbour - "From Clipper 87 to Harbour running on… everything"](http://www.mozzarellaincarrozza.it/harbour/converting-a-clipper-87-application-to-harbour/) (by Francesco Perillo)
+ * [Programando xBase](https://programandoxbase.wordpress.com/) (lang.: Portuguese)
 
  #
  * [Viktor's "Automated, reproducible, transparent, Windows builds for curl, nghttp2, brotli, libssh2 and OpenSSL 1.1"](https://github.com/vszakats/curl-for-win), needed to build and/or use the relevant Harbour contrib libraries.
