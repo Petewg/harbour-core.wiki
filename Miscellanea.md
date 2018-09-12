@@ -248,6 +248,9 @@
      <sup><sub><hr size="1" width="50%" align="LEFT"></hr></sub></sup>     
   * [The Good, The Bad and The Accountant](https://jplusplus.github.io/the-accountant/) ("Can you resist the sirens of easy money?" The game.)
   * [40 Recipes for Cooking...](http://www.cookingbudgets.com/) (public budgets)    
+
+---        
+
   * [Why `42` ?](https://groups.google.com/forum/#!topic/alt.fan.douglas-adams/595nPukE-Jo) (in case you ever wondered... :-))
 
 
