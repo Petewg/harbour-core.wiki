@@ -172,7 +172,9 @@ Harbour extensions
 Generates and opens a new `.dbf` file with a temporary filename in exclusive mode, deletes it automatically when closed. All indexes created for this table, should ideally have the temporary flag on, so those get deleted too, when closed.
 
 * **hb_dbDetach(`[<nWorkArea>|<cAlias>], [<xCargo>]`) *➜* lSuccess**     
-detach workarea from current thread and move it to special hidden holder. Before detaching all relations (parent and child) to detached workarea are cleared. Detached workarea can be restored from holder using hb_dbRequest() function (see bellow). For a working sample of "dbDetach/dbRequest" functions, see this [**sample**](https://raw.githubusercontent.com/harbour/core/master/tests/mt/mttest09.prg) found into Harbour/tests/mt/ folder).
+the function detaches a work-area from current thread and move it to special hidden holder. 
+If no `<nWorkArea>|<cAlias>` specified, then the current work-area is used by default; if no work-area is in use (i.e. no file is open in area), a runtime error occurs (RTE: DBCMD/2001). 
+Before detaching all relations (parent and child) to detached workarea are cleared. Detached work-area can be restored from holder using hb_dbRequest() function (see bellow). For a working sample of "*dbDetach/dbRequest*" functions, see this [**sample**](https://raw.githubusercontent.com/harbour/core/master/tests/mt/mttest09.prg) found into Harbour/tests/mt/ folder).
 
 * **hb_dbDrop(`<cDbf>, [<cIndex>], [<cRDD>], [<nConnection>]`) *➜* lSuccess**      
 Deletes database files and/or indexes. To delete a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
@@ -190,7 +192,8 @@ packs (i.e. physically removes records marked for deletion) a `.dbf` opened in c
 Renames a .dbf and/or index. To rename a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
 
 * **hb_dbRequest(`[<cAlias>], [<lFreeArea>], [<@xCargo>], [<lWait>]`) *➜* lSuccess**      
-restores area from the holder (see `hb_dbDetach()`) and attach it to calling thread. 
+restores `<cAlias>` area from the holder (see `hb_dbDetach()` above) and attach it to calling thread.
+If no `<cAlias>` specified, then the oldest detached area in holders's queue (FIFO method) is restored.
 
 * **hb_dbZap() *➜* NIL**    
 zaps (i.e physically removes all records of) a `.dbf` file opened in current work area.
