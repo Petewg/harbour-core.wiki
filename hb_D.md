@@ -6,7 +6,7 @@ Harbour extension to the Date() function that returns a date value from the supp
 Returns a timestamp value from the supplied day, month, year, hour, minute, second and second-fragment values. If none of them is supplied, the current date and time is returned.
 
    ---
- * **hb_db\*\*\*() function family** 
+ * **[hb_db\*\*\*()](./db/) function family** 
    * All _`'hb_db'`_ related functions have been moved in a separate page (along with legacy clipper `db***()` functions)
       * Please [look here](./db/)
    ---
