@@ -172,7 +172,7 @@ Harbour extensions
 Generates and opens a new `.dbf` file with a temporary filename in exclusive mode, deletes it automatically when closed. All indexes created for this table, should ideally have the temporary flag on, so those get deleted too, when closed.
 
 * **hb_dbDetach(`[<nWorkArea>|<cAlias>], [<xCargo>]`) *➜* lSuccess**     
-detach workarea from current thread and move it to special hidden holder. Before detaching all relations (parent and child) to detached workarea are cleared. Detached workarea can be restored from holder using hb_dbRequest() function (see bellow). For a working sample of detaching /requesting see this [sample](https://raw.githubusercontent.com/harbour/core/master/tests/mt/mttest09.prg) found into Harbour/tests/mt/ folder).
+detach workarea from current thread and move it to special hidden holder. Before detaching all relations (parent and child) to detached workarea are cleared. Detached workarea can be restored from holder using hb_dbRequest() function (see bellow). For a working sample of "dbDetach/dbRequest" functions, see this [**sample**](https://raw.githubusercontent.com/harbour/core/master/tests/mt/mttest09.prg) found into Harbour/tests/mt/ folder).
 
 * **hb_dbDrop(`<cDbf>, [<cIndex>], [<cRDD>], [<nConnection>]`) *➜* lSuccess**      
 Deletes database files and/or indexes. To delete a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
