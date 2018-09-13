@@ -174,7 +174,7 @@ Generates and opens a new `.dbf` file with a temporary filename in exclusive mod
 * **hb_dbDetach(`[<nWorkArea>|<cAlias>], [<xCargo>]`) *➜* lSuccess**     
 the function detaches a work-area from current thread and move it to special hidden holder. 
 If no `<nWorkArea>|<cAlias>` specified, then the current work-area is used by default; if no work-area is in use (i.e. no file is open in area), a runtime error occurs (RTE: DBCMD/2001). 
-Before detaching all relations (parent and child) to detached workarea are cleared. Detached work-area can be restored from holder using hb_dbRequest() function (see bellow). For a working sample of "*dbDetach/dbRequest*" functions, see this [**sample**](https://raw.githubusercontent.com/harbour/core/master/tests/mt/mttest09.prg) found into Harbour/tests/mt/ folder).
+Before detaching, all relations (parent and child) to detached workarea are cleared. Detached work-area can be restored from holder using hb_dbRequest() function (see bellow). For a working sample of "*dbDetach/dbRequest*" functions, see this [**sample**](https://raw.githubusercontent.com/harbour/core/master/tests/mt/mttest09.prg) found into Harbour/tests/mt/ folder).
 
 * **hb_dbDrop(`<cDbf>, [<cIndex>], [<cRDD>], [<nConnection>]`) *➜* lSuccess**      
 Deletes database files and/or indexes. To delete a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
