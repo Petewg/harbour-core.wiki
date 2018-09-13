@@ -193,7 +193,10 @@ Renames a .dbf and/or index. To rename a `<cIndex>` only, `<cDbf>` must defined 
 
 * **hb_dbRequest(`[<cAlias>], [<lFreeArea>], [<@xCargo>], [<lWait>]`) *➜* lSuccess**      
 restores `<cAlias>` area from the holder (see `hb_dbDetach()` above) and attach it to calling thread.
-If no `<cAlias>` specified, then the oldest detached area in holders's queue (FIFO method) is restored.
+If no `<cAlias>` specified, then the oldest detached area into holder's queue (FIFO method) is tried to be restored 
+and if there is no area in the queue, function fails and returns `.F.`
+On success the restored workarea becomes current.    
+The `<lFreeArea>` argument determines whether a new area or the current one will be used for restore. Default is `.F.`, which means the restore will be done in the current work area, and any other file that might be open in this area, will be closed (and worth to note that this closing will be done even if the function fails to restore the requested alias, --presumably because it's being performed before the restore attempt).
 
 * **hb_dbZap() *➜* NIL**    
 zaps (i.e physically removes all records of) a `.dbf` file opened in current work area.
