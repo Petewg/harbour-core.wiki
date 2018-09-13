@@ -166,7 +166,7 @@ releases all file and record locks, in all opened work areas.
 This function is same, in functionality, with the standard `USE` command but quite more efficient.
 Returns `.T.` on sucess, otherwise `.F.`
 
-Harbour extensions
+Harbour db\* extensions
 ----
 * **hb_dbCreateTemp(`<cAlias>, <aStruct>, <cRDD>, <cCodePage>, <nConnection>`) *➜* lSuccess**        
 Generates and opens a new `.dbf` file with a temporary filename in exclusive mode, deletes it automatically when closed. All indexes created for this table, should ideally have the temporary flag on, so those get deleted too, when closed.
@@ -198,7 +198,8 @@ If either the `<cAlias>` specified cannot be found or there is no area in the qu
 The `<lFreeArea>` argument determines whether a new area or the current one will be used for restore. Default is `.F.`, which means the restore will be done in the current work area, and any other file that might be open in this area, will be closed (worth to note that this closing will be done even if the function fails to restore the requested alias, --presumably because it's always being performed, before the restore attempt).
 
 * **hb_dbZap() *➜* NIL**    
-zaps (i.e physically removes all records of) a `.dbf` file opened in current work area.
+Unconditional (!) zapping (i.e physically removing all existing records of) a `.dbf` file, that's been opened in current work area.
+
 ---
 
 
