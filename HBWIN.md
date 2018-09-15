@@ -51,9 +51,9 @@ converts a value of type pointer to unsigned numeric value.
 
 <a name="win_osIs"></a> 
 * **Windows version checking functions**    
-these functions check whether the Windows version used, conforms to a specific (required) version or not.
+The functions referenced in the table below, are used to check whether the Windows version running, conforms to the inquired specific version or not. They return `.T.` or `.F.` respectively.
 
-   Function|Returns .T. when Window is
+   Function name|Returns .T. when Windows version is
    :-------|:---------------
    win_osIs95()| Windows '95
    win_osIs98()| Windows '98
