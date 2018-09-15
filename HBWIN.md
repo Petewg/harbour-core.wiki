@@ -49,6 +49,34 @@ converts an unsigned numeric value to a value of type pointer.
 converts a value of type pointer to unsigned numeric value.   
 :grey_exclamation:**REMARK:** removed from hb 3.4 (see above remark).
 
+<a name="win_osIs"></a> 
+* Windows version checking functions
+these functions check whether the Windows version used, conforms to a specific (required) version or not.
+   Function|Returns .T. when Window is
+   :-------|:---------------
+   win_osIs95()| Windows '95
+   win_osIs98()| Windows '98
+   win_osIs9x()| Windows '95 or '98
+   win_osIsME()| Windows Millenium
+   win_osIs2000()| Windows 2000
+   win_osIs2000OrUpper()| Windows 2000 or later
+   win_osIs2003()| Windows Server 2003
+   win_osIsXP()| Windows XP
+   win_osIsWinXPOrUpper()| Windows XP or later
+   win_osIsVista()| Windows Vista
+   win_osIsVistaOrUpper()| Windows Vista or later
+   win_osIs7()| Windows 7
+   win_osIs8()| Windows 8
+   win_osIs81()| Windows 8.1
+   win_osIs10()| Windows 10
+   ------------|-----------
+   win_osIsNT()| Windows NT
+   win_osIsNT351()| Windows NT 3.51
+   win_osIsNT4()| Windows NT 4.0
+   win_osIsTSClient()|Terminal Services client session
+  
+
+<!--
 * <a name="win_osIs"></a> **win_osIsVistaOrUpper() *➜* .T. | .F.**   
    check if windows version is **Vista** or a later (higher) version.
 * **win_osIsWinXPOrUpper()  *➜* .T. | .F.**     
@@ -74,7 +102,7 @@ converts a value of type pointer to unsigned numeric value.
    ```
 
    Note2: Viktor's fork 3.4 includes also **`win_osIs10()`** function.
-
+-->
 
 * **win_osNetRegOk(`[<lSetIt>], [<lDoVista>]`) *➜* .T. | .F.**   
 This function checks and optionally sets [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry) settings, for safe LAN networking.\
