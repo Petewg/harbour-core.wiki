@@ -50,8 +50,9 @@ converts a value of type pointer to unsigned numeric value.
 :grey_exclamation:**REMARK:** removed from hb 3.4 (see above remark).
 
 <a name="win_osIs"></a> 
-* Windows version checking functions
+* **Windows version checking functions**    
 these functions check whether the Windows version used, conforms to a specific (required) version or not.
+
    Function|Returns .T. when Window is
    :-------|:---------------
    win_osIs95()| Windows '95
@@ -74,6 +75,7 @@ these functions check whether the Windows version used, conforms to a specific (
    win_osIsNT351()| Windows NT 3.51
    win_osIsNT4()| Windows NT 4.0
    win_osIsTSClient()|Terminal Services client session
+   For detailed version info, see **win_osVersionInfo()** below
   
 
 <!--
