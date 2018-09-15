@@ -36,8 +36,10 @@ returns `.T.` if exists a public or private variable with name `cVarName`, other
 
 
 * **__mvGet(`<cVarName>`) *➜* xValue**   
-if the given (public or private) `<cVarName>` variable exists, this function returns the value that is assigned to it or `NIL` if no value is assigned. If the variable does not exist, a **recoverable** error is raised, that can be handled by properly prepared custom error handler (into which, for example, could be created _"on the fly"_ the missing variable, thus allowing to continue the processing).
+if the given (public or private) `<cVarName>` variable exists, this function returns the value that is assigned to it or `NIL` if no value is assigned. If the variable does not exist, a **recoverable** run-time error is raised, that can be handled by properly prepared custom error handler (into which, for example, could be created _"on the fly"_ the missing variable, thus allowing to continue the processing).
 
+* **__mvGetDef(`<cVarName> [,<xDefault>]`) *➜* xValue**   
+it works in similar way to __mvGet() above, but if `<cVarName>` does not exist then it returns `<xDefault>` or `NIL` (if no default value specified) instead of run-time error.
 
 * **__mvPut(`<cVarName>, <xValue>`) *➜* xValue**    
 sets (assigns) a value `<xValue>` to the (public or private) variable `<cVarName>`. If the variable `<cVarName>` does not exist, it is created as _private_ and the value `<xValue>` assigned to it, unless the value type of `<cVarName>` is not of string type (hence, it cannot be used as a valid variable name), in which case a recoverable error is raised. The function, when successful, returns the assigned `<xValue>`.    
