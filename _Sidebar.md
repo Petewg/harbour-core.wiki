@@ -24,7 +24,7 @@
 * **Contrib libs**   
    **[[HBWIN]]**   
    **[[Compress]]** *(hbmzip etc)*   
-   **[[hbHPDF-Library]]**
+   **[PDF-Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**
 ---
 
 * **praeterea lectio...**   
