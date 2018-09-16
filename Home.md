@@ -95,7 +95,7 @@
 
 ---
 ### **Graphical user interface(s)**
-   * [**Harbour GUI libraries**](https://github.com/Petewg/harbour-core/wiki/References#harbour-guis-related-links) (links)
+   * [**Harbour GUI libraries**](https://github.com/Petewg/harbour-core/wiki/References#harbour-gui-related-links) (links)
 ---
 ### See also: 
    * the **[[References]]** page (*additional documentation links and more..*).   
