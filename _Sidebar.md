@@ -24,7 +24,7 @@
 * **Contrib libs**   
    **[[HBWIN]]**   
    **[[Compress]]** *(hbmzip etc)*   
-
+   **[[hbHPDF-Library]]**
 ---
 
 * **praeterea lectio...**   
