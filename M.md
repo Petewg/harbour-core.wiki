@@ -25,7 +25,7 @@ The `<cEOL>|acEOLs>` and  `<lPad>` parameters are Harbour extensions.
 Returns the contents of `<cFileName>` (file of any size limited only by system memory rersouces) as a character string or empty string if `<cFileName>` not found. If `<cFileName>` does not contain a path, **only** the current directory is searched, (SET DEFAULT or SET PATH are ignored).
 
 * **Memory( `<nType>` ) *➜* nKBytes**     
-returns an integer value representing (in Kbytes) the amount of memory used/available. The returned memory type, is determined by `<nType>`. Constants for various memory types, are  defined into `hbmem.ch` header file. Note that some of the defined types, may not supported on all platforms.
+returns an integer value representing (in Kbytes) the amount of memory used/available. The returned memory type, is determined by `<nType>`. Constants for various memory types, are  defined into [`hbmem.ch`](https://raw.githubusercontent.com/harbour/core/master/include/hbmemory.ch) header file. Note that some of the defined types, may not supported on all platforms.
 
 * **MemoTran(`<cString>, [<cReplaceHardCR>], [<cReplaceSoftCR>]`) *➜* cNewString**     
 returns a copy of `<cString>` where all `CR/LF` (carriage return / line feed) pairs are replaced. If `<cReplaceHardCR>` not specified defaults to semicolon. If `<cReplaceSoftCR>` not specified, defaults to single space.
