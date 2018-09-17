@@ -57,8 +57,9 @@ If no database file is opened in current or given work area, it returns `null` s
 * **AllTrim( `<cString>` ) *➜* cTrimString**       
 removes leading and trailing spaces from `<cString>`.
 
-* **AltD( `[<nAction>]` ) *➜* NIL**       
-Invokes debugger.
+* **AltD(`[<nAction>]`) *➜* NIL**       
+Invokes debugger. Optional argument `[<nAction>]` can be `1=enable debuger` or `0=disable debugger`.
+In order the debugger to be activated, the ` -b` compiler switch must have been used during building.
 
 * **AMPM(`[<cTime>]`) *➜* cTime**       
 returns the `[<cTime>]` time string in 12-hour format (`HH:MM:SS pm/am`), that is, the hour (`HH`) part is displayed as  a `<=` `12` value and an added suffix which is either ` am` if `[<cTime>]` is an 'ante meridiem' (before midday) hour or ` pm` if it is 'post meridiem' (after midday). If `[<cTime>]` is not given the function returns `12 am`.
