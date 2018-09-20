@@ -65,6 +65,7 @@ attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1` value 
 Returns space info for the given `<cDirName>`.\
 If no `<nInfoType>` supplied it defaults to `HB_DISK_AVAIL` (i.e. returns available free space).\
 Other `<nInfoType>` specifiers are `HB_DISK_FREE`, `HB_DISK_USED`and `HB_DISK_TOTAL`.      
+See also: [hb_DiskSpace()](./hb_D/#hb_diskspace)   
 
 * **hb_vfEof( `<pHandle>` ) *➜* lEOF**        
 returns `.T.` if the seeking pointer has reached the end of file (`EOF`), otherwise `.F.`   
