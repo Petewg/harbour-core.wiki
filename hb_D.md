@@ -85,10 +85,10 @@ If `<nDrive>` is used, then `1 is A:` .. `3 is C:` and so on.
 
      |nType|Returned value|   
      |:---:|:---|   
-     |HB_DISK_AVAIL|  The amount of space available to the user making the request. This value could be less than HB_DISK_FREE if disk quotas are supported by the O/S in use at runtime, and disk quotas are in effect. Otherwise, the value will be equal to that returned for HB_DISK_FREE.|
-     |HB_DISK_FREE|  The actual amount of free disk space on the drive.|
-     |HB_DISK_USED|  The number of bytes in use on the disk.|
-     |HB_DISK_TOTAL|  The total amount of space allocated for the user if disk quotas are in effect, otherwise, the actual size of the drive.|     
+     |HB_DISK_AVAIL (`0`)|  The amount of space available to the user making the request. This value could be less than HB_DISK_FREE if disk quotas are supported by the O/S in use at runtime, and disk quotas are in effect. Otherwise, the value will be equal to that returned for HB_DISK_FREE.|
+     |HB_DISK_FREE (`1`)|  The actual amount of free disk space on the drive.|
+     |HB_DISK_USED (`2`)|  The number of bytes in use on the disk.|
+     |HB_DISK_TOTAL (`3`)|  The total amount of space allocated for the user if disk quotas are in effect, otherwise, the actual size of the drive.|     
           
      See also: **`hb_vfDirSpace()`** with similar syntax.
 
