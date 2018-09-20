@@ -79,7 +79,7 @@ the operation acts down-to-top, i.e. at first, attempts to delete the lowermost 
 (might be seen as the inverse of hb_DirBuild())
 
 
-* <a name="hb_diskspace"></a>**hb_DiskSpace([`<cDrive>|<nDrive>`] [,`<nType>`]) *➜* nDiskbytes**       
+* <a name="diskspace"></a>**hb_DiskSpace([`<cDrive>|<nDrive>`] [,`<nType>`]) *➜* nDiskbytes**       
 returns the free space (in bytes) of `<cDrive>` (default: current working drive) or **the type** of space specified by `<nType>`.   
 If `<nDrive>` is used, then `1 is A:` .. `3 is C:` and so on.   
    Supported types as defined in [fileio.ch](https://raw.githubusercontent.com/harbour/core/master/include/fileio.ch) header file:      
@@ -91,7 +91,7 @@ If `<nDrive>` is used, then `1 is A:` .. `3 is C:` and so on.
      |HB_DISK_USED (`2`)|  The number of bytes in use on the disk.|
      |HB_DISK_TOTAL (`3`)|  The total amount of space allocated for the user if disk quotas are in effect, otherwise, the actual size of the drive.|     
           
-     See also: [**hb_vfDirSpace()**](./hb_V#dirspace/) with similar syntax.
+     See also: [**hb_vfDirSpace()**](./hb_V/#dirspace/) with similar syntax.
 
 * **hb_DispBox(`<nTop>,<nLeft>,<nBottom>,<nRight>,[<cBoxChars>],[<cnColor>]`) *➜* NIL**         
 displays a box at `<nTop>, <nLeft>, <nBottom>, <nRight>` drawn using `<cBoxChars>` or defaults box-chars and optionally colored with `<cnColor>` which can be either a color template string or numeric color values.
