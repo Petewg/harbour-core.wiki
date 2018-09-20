@@ -78,8 +78,8 @@ attempts to remove `<cDir>` and all subdirectories inside it.
 the operation acts down-to-top, i.e. at first, attempts to delete the lowermost subdirectory. If succeeds, will continue deleting upper directories until either all subdirectories (including topmost) have been deleted, in which case it will return `.T.`, or until a subdirectory cannot be deleted, for some reason (e.g. because it is not empty or is read-only et.c.) and hence it will return `.F.`      
 (might be seen as the inverse of hb_DirBuild())
 
-<a name="hb_diskspace"></a>
-* **hb_DiskSpace([`<cDrive>|<nDrive>`] [,`<nType>`]) *➜* nDiskbytes**       
+
+* <a name="hb_diskspace"></a>**hb_DiskSpace([`<cDrive>|<nDrive>`] [,`<nType>`]) *➜* nDiskbytes**       
 returns the free space (in bytes) of `<cDrive>` (default: current working drive) or **the type** of space specified by `<nType>`.   
 If `<nDrive>` is used, then `1 is A:` .. `3 is C:` and so on.   
    Supported types as defined in [fileio.ch](https://raw.githubusercontent.com/harbour/core/master/include/fileio.ch) header file:      
