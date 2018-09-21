@@ -33,6 +33,7 @@ Flushes the memory buffer and performs a hard-disk write for all work areas. IOW
 `<aStruct>` is an array that contains the structure of database as a series of sub-arrays, one per field.  Each sub-array contains the definition of each field's attributes and has the following structure:
 
      Field Definition Subarray\
+
      |Position|     Metasymbol|     Dbstruct.ch|
      |:-------:|:-------------------|:------------|
      1|            cName|          DBS_NAME
