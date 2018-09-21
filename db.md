@@ -32,13 +32,13 @@ Flushes the memory buffer and performs a hard-disk write for all work areas. IOW
 `<cFileName> is the name of the database file to be created. If an extension is not specified, `.dbf` is assumed.\
 `<aStruct>` is an array that contains the structure of database as a series of sub-arrays, one per field.  Each sub-array contains the definition of each field's attributes and has the following structure:
 
-     Field Definition Subarray
+     Field Definition Subarray\
      Position     Metasymbol     Dbstruct.ch
-     :-------:-------------------:----------------------------------------------
-     1            cName          DBS_NAME
-     2            cType          DBS_TYPE
-     3            nLength        DBS_LEN
-     4            nDecimals      DBS_DEC
+     :-------:-------------------:------------
+     1|            cName|          DBS_NAME
+     2 |           cType |         DBS_TYPE
+     3  |          nLength|        DBS_LEN
+     4   |         nDecimals|      DBS_DEC
 
 
 4-th argument `<lKeepOpen>` is Boolean flag indicating if file should stay open (any Boolean value will enable this behavior). 5-th is alias and if not given then the work area will stay open but **without** any alias, not even the filename of created database (this is a notably different behavior than what happens when `USE` command or `dbUseaArea()` function are invoked, where if no alias provided, by default, the name of database file is used as alias).  
