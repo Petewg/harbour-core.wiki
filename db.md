@@ -214,7 +214,7 @@ If either the `<cAlias>` specified cannot be found or there is no area in the qu
 The `<lFreeArea>` argument determines whether a new area or the current one will be used for restore. Default is `.F.`, which means the restore will be done in the current work area, and any other file that might be open in this area, will be closed (worth to note that this closing will be done even if the function fails to restore the requested alias, --presumably because it's always being performed, before the restore attempt).   
 `<@xCargo>` can be used to retrieve a possibly transmitted message/data between threads / processes.   
 4-th parameter `<lWait>` flag specifies whether the function should wait (when lWait == `.T.`) until the requested working area becomes available or return immediately, (when lWait == `.F.`, which is the default). 
-Alternatively, instead of a Boolean flag, this 4-th parameter accepts a numeric value specifying * timeout in seconds * waiting for the requested area to become available, before returning.   
+Alternatively, instead of a Boolean flag, this 4-th parameter accepts a numeric value specifying *timeout in seconds * waiting for the requested area to become available, before returning.   
 
 
 * **hb_dbZap() *➜* NIL**    
