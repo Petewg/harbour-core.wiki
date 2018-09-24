@@ -73,7 +73,9 @@ returns `.T.` if the seeking pointer has reached the end of file (`EOF`), otherw
 
 * <a name="vfErase"></a>**hb_vfErase( `<cFileName>` ) *➜* nResult**      
 attempts to remove (delete) file `<cFileName>` from disk.   
-returns zero `0` on success, `-1` on failure. See also: [hb_FileDelete()](./hb_F/#filedelete)
+returns zero `0` on success, `-1` on failure. To determine exact reason of failure, the [FError()](./F/#FError) function can be used.\
+Typically, hb_vfErase() function shall fail to erase a "Read-Only" file. In that case, in place of hb_vfErase(), could be used the [hb_FileDelete()](./hb_F/#filedelete) function which can delete such a Read-Only file, by removing "R" attribute before the erase. (Worth to note that hb_FileDelete() itself, calls internally the hb_vfErase() function to finally do the deletion). 
+See also: [FErase()](./F/)
 
 * <a name="vfExist"></a>**hb_vfExists( `<cFileName> [, @<cDestFileName>]` ) *➜* lExists**       
 checks if `<cFileName>` exists.   
