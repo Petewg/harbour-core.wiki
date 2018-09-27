@@ -26,10 +26,10 @@
 ---   
 * **Contrib libs** 
 
-           |  
-   :------:|:-----:  
-   **[[HBWIN]]** | **[[Compress]]** 
-   **[PDF-Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**
+        |  
+:------:|:-----:  
+**[[HBWIN]]** | **[[Compress]]** 
+**[PDF-Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**
 ---
 
 * **praeterea lectio...**   
