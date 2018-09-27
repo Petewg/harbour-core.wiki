@@ -33,7 +33,7 @@
 ---
 
 * **praeterea lectio...**   
-   *[[Miscellaneous Readings|Miscellanea]]*   
+   **[[Miscellaneous Readings|Miscellanea]]**   
 
 ---
 
