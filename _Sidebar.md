@@ -24,9 +24,11 @@
    **[[hb_V]]**   | **[[V]] [[W]]**
    **[[hb_W]]**   | **[[X]] [[Y]]**
 ---   
-* **Contrib libs**   
-   **[[HBWIN]]**   
-   **[[Compress]]** *(hbmzip etc)*   
+* **Contrib libs** 
+
+           |  
+   :------:|:-----:  
+   **[[HBWIN]]** | **[[Compress]]** 
    **[PDF-Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**
 ---
 
