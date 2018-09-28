@@ -237,9 +237,9 @@
   * [ Complete list of github markdown emoji markup](https://gist.github.com/rxaviers/7360908)
 ---
 
-#### Teach yourself! (chances are, you'd make it to include yourself in the [list](https://en.wikipedia.org/wiki/List_of_autodidacts#Engineers_and_inventors).)
-  * **[Learn to code for free](https://www.freecodecamp.org/)**  :new:
-  * **[The Odin Project](https://www.theodinproject.com/courses)
+### Teach yourself! (chances are, you'd make it to include yourself in the [list](https://en.wikipedia.org/wiki/List_of_autodidacts#Engineers_and_inventors):-)) :new:
+  * **[Learn to code for free](https://www.freecodecamp.org/)** 
+  * **[The Odin Project](https://www.theodinproject.com/courses)**
 ---        
 
 #### ..a few -supposedly "different" (and funny, occasionally)- links.
