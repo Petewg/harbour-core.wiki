@@ -238,8 +238,8 @@
 ---
 
 ### Teach yourself! 
-[Self education](https://en.wikipedia.org/wiki/Autodidacticism) on software development.   
-<sup>(and chances are, you'd make it to put yourself into the [list](https://en.wikipedia.org/wiki/List_of_autodidacts))</sup> 😎
+[Self education](https://en.wikipedia.org/wiki/Autodidacticism) on software development. 😎   
+<sup>(and chances are, you'd make it to put yourself into the [list](https://en.wikipedia.org/wiki/List_of_autodidacts))</sup>
   * **[Learn to code for free](https://www.freecodecamp.org/)**
   * **[The Odin Project](https://www.theodinproject.com/courses)**  :new:
 ---        
