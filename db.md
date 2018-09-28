@@ -67,7 +67,8 @@ depreciated! use 'hb_dbExists()' instead.
 returns the alias name of the currently selected work area. Compatibility function superseded by the Alias() 
 
 * **dbFieldInfo(`<nInfoType>, <nFieldPos>`) -*➜* xFieldInfo**         
-returns a field information from the replaceable database driver (RDD). Refer to 'dbinfo.ch' and 'dbstruct.ch' header files for available `<nInfoTypes>`.
+returns a field information from the replaceable database driver (RDD).\
+Refer to [**dbinfo.ch**](https://raw.githubusercontent.com/harbour/core/master/include/dbinfo.ch) and [**dbstruct.ch**](https://raw.githubusercontent.com/harbour/core/master/include/dbstruct.ch) header files for available `<nInfoTypes>`.
 
 * **dbFileGet(`<nFieldPos>, <cTargetFile>, <nMode>`) *➜* lSuccess**         
 `<nFieldPos>` is the position of the field in the database file, `<cTargetFile>` is the name of the file where the field data will be written, including an optional drive, directory and extension. If `<cTargetFile>` does not exist, it is created. If it exists and can be opened in exclusive mode the file is written to without warning or error. (check NetErr()).      
@@ -92,7 +93,8 @@ Position record pointer to a specific identity which for Xbase `.dbf`s is record
 Move to the first logical record.
 
 * **dbInfo(`<nInfoType>, [<expNewSetting>]`) *➜* uCurrentSetting**         
-return and optionally change information about a database file opened in a work area. `<nInfoType>` determines the type of information, as specified by constants defined in the `dbinfo.ch` header file. Not all constants are supported for all RDDs.
+return and optionally change information about a database file opened in a work area.\
+The `<nInfoType>` argument determines the type of information, as specified by constants defined in the [**dbinfo.ch**](https://raw.githubusercontent.com/harbour/core/master/include/dbinfo.ch) header file. Worth to note that not all those constants (and the supplied by them info) are supported on all RDDs.
 
 * **dbOrderInfo(`<nInfoType>, [<cIndexFile>], [<cOrder> | <nPosition>], [<expNewSetting>]`) *➜* uCurrentSetting**         
 return and optionally change information about orders and index files. Refer to 'dbinfo.ch' header file for more.
