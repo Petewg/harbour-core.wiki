@@ -14,6 +14,7 @@
 ***    
 
 ### C reading material
+  * **[C Programming Language]**(https://devdocs.io/c/) on [DevDocs](https://devdocs.io/)
   * [C Programming wikiBook](https://en.wikibooks.org/wiki/C_Programming)
   * [C Programming](http://www.eskimo.com/~scs/cclass/) 
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
