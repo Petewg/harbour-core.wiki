@@ -23,8 +23,9 @@ Mailing list on developing Harbour itself (in English language). No much traffic
 
 ### See also: 
 
- * [Harbour list on GitHub](https://github.com/rjopek/harbour-list) (by Rafał Jopek)   
+ * **[Harbour list on GitHub](https://github.com/rjopek/harbour-list) (by Rafał Jopek)**   
 "a list of open source Harbour-related projects that can be found on GitHub" 
+ #
  * [Harbour Playground!](https://os.allcom.pl/harbour/) (by Aleksander Czajczynski)   
   *"a web service that receives a Harbour program (code snippet), compiles, links, and runs the program inside a sandbox, then returns the output."*
  * [Harbour Reference Guide](http://www.elektrosoft.it/tutorials/Harbour-Reference-Guide/harbour-reference-guide.htm) (by Giovanni Di Maria)
@@ -37,6 +38,7 @@ Mailing list on developing Harbour itself (in English language). No much traffic
 
  #
  * [Viktor's "Automated, reproducible, transparent, Windows builds for curl, nghttp2, brotli, libssh2 and OpenSSL 1.1"](https://github.com/vszakats/curl-for-win), needed to build and/or use the relevant Harbour contrib libraries.
+ #
  * [Harbour Magazine](https://medium.com/harbour-magazine)   
    *"Publication about Harbour programming language"*, by José Luis Sánchez
 
