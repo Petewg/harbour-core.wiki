@@ -236,7 +236,7 @@
   * [Github Emoji Icons](https://github.com/scotch-io/All-Github-Emoji-Icons)
   * [ Complete list of github markdown emoji markup](https://gist.github.com/rxaviers/7360908)
 ---
-  * :new: **[Learn to code for free](https://www.freecodecamp.org/)**
+  * **[Learn to code for free](https://www.freecodecamp.org/)**  :new:
 ---        
 
 #### ..a few -supposedly "different" (and funny, occasionally)- links.
