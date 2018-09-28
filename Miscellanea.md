@@ -237,11 +237,11 @@
   * [ Complete list of github markdown emoji markup](https://gist.github.com/rxaviers/7360908)
 ---
 
-### Teach yourself!  :new: 
-[Self education](https://en.wikipedia.org/wiki/Autodidacticism) on software development.
-<sup>(and chances are, you could make it to put yourself in the [list](https://en.wikipedia.org/wiki/List_of_autodidacts) :grin:)</sup>
+### Teach yourself! 
+[Self education](https://en.wikipedia.org/wiki/Autodidacticism) on software development.   
+<sup>(and chances are, you could make it to put yourself in the [list](https://en.wikipedia.org/wiki/List_of_autodidacts) :smile:)</sup>
   * **[Learn to code for free](https://www.freecodecamp.org/)** 
-  * **[The Odin Project](https://www.theodinproject.com/courses)**
+  * **[The Odin Project](https://www.theodinproject.com/courses)**  :new:
 ---        
 
 #### ..a few -supposedly "different" (and funny, occasionally)- links.
