@@ -5,6 +5,7 @@ aArray := hb_ACmdLine()
 ```
 It returns array with all command line parameters. Unlike 'hb_AParams(__dbgProcLevel() - 1)', 
 hb_ACmdLine() returns all parameters also hidden ones, just like 'hb_CmdLine()' function and 'hb_argv()/hb_argc()'.
+#
 <a name="hb_adel"></a>
 #### hb_ADel() 
 ```Harbour
@@ -12,22 +13,22 @@ aArray := hb_ADel(<aArray> [, <nElement>, <lAutoSize>])
 ```
 Deletes the value of `<nElement>` of array `<aArray>` moving all the following values to the previous position. If `<lAutoSize>` is `.T.`, the last element is removed and _the size of array is decreased by one_, otherwise if `<lAutoSize>` is `.F.` or not passed at all, the size of array won't change and a `NIL` value will be stored in the last element (same functionality as in `ADel()` legacy function).\
 Default values for optional parameters: `<nElement => 1`, `<lAutoSize> => .F.` 
-
+#
 #### hb_Adler32()
 ```Harbour
 nChkSum := hb_Adler32(<cValue> [, <nStart>])
 ```    
 Calculates and returns the checksum of `<cValue>` using the [*Adler-32*](https://en.wikipedia.org/wiki/Adler-32)  checksum algorithm.
-
+#
 <a name="hb_ains"></a>
 #### hb_AIns(`<aArray> [, <nPos>, <uValue>, <lAutoSize>]` ) *➜* aArray    
 Inserts `<uValue>` in the `<nPos>` position of the array, moving all the items to the next position. If `<lAutoSize>` is .T., a new element will be added, making room for the previous last element, else the size of `<aArray>` won't change and the last item of `<aArray>` will be lost. Default values for optional parameters: `<nPos>` = 1, `<uValue>` = NIL, `<lAutoSize>` = .F. 
-
+#
 #### hb_Alert(`[xMessage], <aOptions>, [<cColorNorm>] [, <nDelay>]`) *➜* nSelection   
 returns the `nSelection`, which is the ordinal position of the selected option into `aOptions[...]` array, or `0` if `Esc` key has pressed, or `1` if the `nDelay` seconds has passed without user action.\
 `xMessage` is the displayed message and can be either a string or an 1-dim array filled with values of **any type**. This way, in the alert message can be displayed data of all valid types, recognized by Harbour (e.g. numbers, dates, et.c.).\
 The optional `cColorNorm` is a color pair for painting box, message and options, while the `nDelay` is optional number of seconds to wait for user response before **abort** (default value is `0 => wait forever`). Please note that if the user attempts to move-through available options by using right or left arrow key, the `nDelay` shall be reset to `0`, which in fact means "wait forever" and thus voiding the time-outed abort functionality.
-
+#
 <!-- bellow function is not shown since it's commented
 * **hb_ANSIToOEM() *➜* (depreciated!)**)  
 [comment]:  ❌ use [hb_Translate()](./hb_T/#translate) instead.
@@ -35,11 +36,11 @@ The optional `cColorNorm` is a color pair for painting box, message and options,
 #### hb_AParams(`[<nUpLevel>]`) *➜* aParamList     
 returns an array with the parameters passed to a function. `<nLevel>` lets you obtain the parameter list of the caller functions up in the call tree.\
 § *NOTE: returns current value of parameters which might have been changed by user code, so potentially they may be different than original parameters passed to given function.*
-
+#
 #### hb_argc() *➜* nArgs     
 returns the number of command line arguments passed to the application, including the internal arguments;   
 Note: the number returned doesn't include the hb_argv(0) (i.e. the name of executable).
-
+#
 #### hb_argCheck(`<cArg>`) *➜* lSet      
 Check if an **internal** switch has been set when the program started. Internal switch is a command line argument prefixed with a double slash `//`.   
 Example of starting a program in command line and setting internal switch:\
@@ -48,37 +49,36 @@ Example of starting a program in command line and setting internal switch:\
   ? hb_argCheck("SWITCH1") // -> .T.
   ? hb_argCheck("SWITCH2") // -> .F.
   ```   
-
+#
 #### hb_argShift(`[<lShift>]`) *➜* NIL      
 updates the parameters list (that are retrieved/utilized by 'hb_arg*()' family functions) by removing the 1-st one and replacing it by others. If `<lShift>` is `.T.` then first non internal parameter is moved to hb_argv(0) (i.e. hb_progname()) and all next are shifted.
-
+#
 #### hb_argString( `<cArg>` ) *➜* cValue      
-  returns the value assigned to `<cArg>` **internal** switch. If the `<cArg>` is not set or has not assigned a value   to it, the function returns a NULL string. 
-
+  returns the value assigned to `<cArg>` **internal** switch. If the `<cArg>` is not set or has not assigned a value   to it, the function returns a NULL string.   
    example command line: **myprogram.exe //SWITCH1somevalue //SWITCH2**   
   ```Harbour
   ? hb_argString("SWITCH1") // --> "somevalue"
   ? hb_argString("SWITCH2") // --> "" (null string, no value assigned to SWITCH2)
   ? hb_argString("SWITCH3") // --> "" (null string, SWITCH3 is not set)
   ```
-
+#
 #### hb_argv(`[<nArg>]`) *➜* cArg     
 returns the `<nArg>`-th command line argument passed to the application. Calling it with the parameter `zero` (or no parameter at all) it will return the name of the executable, as written in the command line (including full path).   
-
+#
 #### hb_ArrayToParams(`<aValue>`) *➜* aValue[ 1 ] [, aValue[ N ] ]    
 converts array into list of items which can be used as function parameters, array-values or array-indexes in the same way as `...` operator.
-
+#
 <a name="hbascan"></a>
 #### hb_AScan(`<aArray>, <uValue> [, <nStart>, <nCount>, <lExact> ]`) *➜* nPosition     
 Scans (left to right) for `<uValue>` into `<aArray>` and returns `nPosition` of found or `zero` if nothing found. If `<lExact>` is given, overrides the `_SET_EXACT` setting.
-
+#
 <a name="hb_At"></a>
 #### hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition | 0  
  returns the position in the string `<cIntoString>` where the entire (and exact) string `<cSearchFor>` first occurs, or zero if it does not. Search is **case sensitive** and  starts from `<nStart>` (*default=1*) up to `<nEnd>` (*default=Len(cIntoString)*).
-
+#
 #### hb_AtI(`<cSearch>, <cString>, [<nStart>], [<nEnd>]`) *➜* nPos     
 Same as above `hb_At()`, but, as the `I` suffix hints,  this one is **case-Insensitive**.   
-
+#
 <a name="atoken"></a>
 #### hb_ATokens(`<cString>, [<cDelimiter>|lEOL], [<lSkipStrings>], [<lDoubleQuoteOnly>]`) *➜* aTokens      
 returns an array filled with all individual [**tokens**](https://en.wikipedia.org/wiki/Lexical_analysis#Tokenization)  of given `<cString>` string, that is, all the separate sub-strings that are delimited by either `<cDelimiter>` or by `EOL` (end of line) if (instead of `<cDelimiter>`) `<lEOL>` has been passed and evaluates to `.T.`   
