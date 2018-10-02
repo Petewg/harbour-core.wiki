@@ -7,8 +7,8 @@ Returns a timestamp value from the supplied day, month, year, hour, minute, seco
 
    ---
  * **[hb_db\*\*\*()](./db/) function family** 
-   * All _`'hb_db'`_ related functions have been moved in a separate page (along with legacy clipper `db***()` functions)
-      * Please [look here](./db/)
+   * All _`hb_db***()`_ functions have been moved in a separate page (along with related legacy clipper _`db***()`_ functions)
+      * Please [look **here**](./db/)
    ---
 
 * **hb_DtoC(`<dDate>|<tTimeStamp> [, <cDateFormat>]`) *➜* cDate**      
