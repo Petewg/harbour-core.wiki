@@ -254,21 +254,19 @@
   * [40 Recipes for Cooking...](http://www.cookingbudgets.com/) (public budgets)    
 #
   * [Why **\`42\`** ?!](https://groups.google.com/forum/#!topic/alt.fan.douglas-adams/595nPukE-Jo) (in case you ever wondered... :-))
-
-<sup><sub><hr size="1" width="100%" align="LEFT"></hr></sub></sup>     
+#
+<!-- <sup><sub><hr size="1" width="100%" align="LEFT"></hr></sub></sup> -->     
   * [xkcd](https://xkcd.com/)
   * [jokideo](https://jokideo.com/)
   * [dilbert](http://dilbert.com/)
   * [Saturday Morning Breakfast Cereal](https://www.smbc-comics.com/index.php)
      <sup><sub><hr size="1" width="50%" align="LEFT"></hr></sub></sup>     
-#
 
----
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
 
+#
 :back: [[References]]
 
-----------------
 <!--
 <sub>**[** so far as you being a *Harbour programmer*, the next step (and a great favour you might want do to yourself) is to learn **<em>C language</em>**,</sub>   
 <sup> -if you haven't done this, already. In fact, there are good reasons <u>[why](https://en.wikibooks.org/wiki/C_Programming/Why_learn_C%3F)</u> you have to do it. **]** </sup>
