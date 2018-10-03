@@ -248,15 +248,19 @@
   * ["dad jokes"](https://icanhazdadjoke.com/)   
   * [The best way to write secure and reliable applications 😂 ](https://github.com/kelseyhightower/nocode)   
   * [wtf?!](https://feross.org/hacks/ahh-windows/) :see_no_evil: (don't panic! it's a prank --kind of..)
-  * [xkcd](https://xkcd.com/)
-  * [Saturday Morning Breakfast Cereal](https://www.smbc-comics.com/index.php)
-     <sup><sub><hr size="1" width="50%" align="LEFT"></hr></sub></sup>     
   * [Mind uploading](https://en.wikipedia.org/wiki/Mind_uploading)
      <sup><sub><hr size="1" width="50%" align="LEFT"></hr></sub></sup>     
   * [The Good, The Bad and The Accountant](https://jplusplus.github.io/the-accountant/) ("Can you resist the sirens of easy money?" The game.)
   * [40 Recipes for Cooking...](http://www.cookingbudgets.com/) (public budgets)    
      <sup><sub><hr size="1" width="50%" align="LEFT"></hr></sub></sup>     
   * [Why **\`42\`** ?!](https://groups.google.com/forum/#!topic/alt.fan.douglas-adams/595nPukE-Jo) (in case you ever wondered... :-))
+#
+  * [xkcd](https://xkcd.com/)
+  * [jokideo](https://jokideo.com/)
+  * [dilbert](http://dilbert.com/)
+  * [Saturday Morning Breakfast Cereal](https://www.smbc-comics.com/index.php)
+     <sup><sub><hr size="1" width="50%" align="LEFT"></hr></sub></sup>     
+#
 
 ---
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
