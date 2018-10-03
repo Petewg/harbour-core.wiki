@@ -244,7 +244,7 @@
   * **[The Odin Project](https://www.theodinproject.com/courses)**  :new:
 ---        
 
-#### ..a few -supposedly "different" (and funny, occasionally)- links.
+### A few (totally irrelevant and, occasionally, funny) links.
   * ["dad jokes"](https://icanhazdadjoke.com/)   
   * [The best way to write secure and reliable applications 😂 ](https://github.com/kelseyhightower/nocode)   
   * [wtf?!](https://feross.org/hacks/ahh-windows/) :see_no_evil: (don't panic! it's a prank --kind of..)
