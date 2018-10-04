@@ -177,6 +177,7 @@
 * [HTML Tags Ordered Alphabetically](https://www.w3schools.com/tags/default.asp)
 * [DosTips - The DOS Batch Guide](https://www.dostips.com/)
 * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
+* [File Extensions](https://www.file-extensions.org/)
 ---
 #### Uncategorized (yet)
  * [The Jargon File](http://www.catb.org/jargon/html/index.html)
