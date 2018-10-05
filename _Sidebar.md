@@ -1,7 +1,7 @@
 **[[Index|Home]]**  
 * **Core functions**   
 
-   Harbour Extensions| Cl\*pper Legacy
+   Harbour| Cl\*pper
    :-----------:|:-------:
    **[[hb_A]]**   | **[[A]]**
    **[[hb_B]]**   | **[[B]]**
