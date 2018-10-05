@@ -110,10 +110,10 @@ returns `TRUE` if `<cString>` string is `UTF-8 encoded`, or `FALSE` if `<cString
 
 * **hb_StrReplace( `<cString>, [<cSource>|<acSource>|<hReplace>, [<cDest>|<acDest>]` ) *➜* cResult**      
 replaces different sub-strings in given string.    
-   - If 2nd parameter is a *string* then each character in `<cString>` which exists in `<cSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`.  (a bit tricky, huh? 😱 )  
-   - If 2nd parameter is an *array* then each `<cString>` sub-string which exists in `<acSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If `<n>` is longer then LEN() of `<cDest>` or `<acDest>` then given character/sub-string is removed from result. ( a little-bit less tricky... 😐 )   
+   - If 2nd parameter is a *string* then each character in `<cString>` which exists in `<cSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`.  (a little-bit tricky, huh? 😐 )  
+   - If 2nd parameter is an *array* then each `<cString>` sub-string which exists in `<acSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If `<n>` is longer then LEN() of `<cDest>` or `<acDest>` then given character/sub-string is removed from result. ( a little-bit *less* tricky, still tricky though... 😐 )   
    - If 2nd parameter is a **hash table** then each sub-string into `<cString>` matching a hash key it's replaced by key-value.   
-Any not matching or non-character key is ignored while a matching key but with improper value (i.e. not character type value) removes the matched sub-string. ( now, this one makes better sense! 😉 )   
+Any not matching or non-character key is ignored while a matching key but with improper value (i.e. not character type value) removes the matched sub-string. ( now hopefully, this one makes (some) sense! 😉 )   
 Example code:   
       ```Harbour
       cString := "abcdefghijklmnopqrstuvwxyz0"
@@ -129,7 +129,7 @@ Example code:
      - the `'b' => 2` pair has a numeric value so the matched 'b' is removed from `cString`.   
      - the `32 => 'X'` pair is ignored.   
      - the `'ab' => '<abVALUE>'` pair fails to match (unlike the `'qr' => '<qrKEYVAL>'` which indeed does) because the 'a' has already become 'A' and the 'b' got already removed.   
-     - (the rest are self-explanatory!)
+     - all the other are (maybe!) self-explanatory...
 
 
 * **hb_StrShrink( `<cString> [, <nCount>]` ) *➜* cNewString**        
