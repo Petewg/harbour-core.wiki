@@ -2,6 +2,7 @@
 * **Core functions**   
 
    Harbour | Cl\*pper
+   Extensions| Legacy
    :-----------:|:-------:
    **[[hb_A]]**   | **[[A]]**
    **[[hb_B]]**   | **[[B]]**
