@@ -14,7 +14,8 @@
 ***    
 
 ### C reading material
-  * **[C Programming Language](https://devdocs.io/c/)** at [DevDocs](https://devdocs.io/) (great "fast, organized, and searchable interface", highly recommended!)
+  * **[C Programming Language](https://devdocs.io/c/)** at [DevDocs](https://devdocs.io/) ("fast, organized, and searchable interface", highly recommended!)
+  * [**C Tutorials @ CodingUnit Programming Tutorials**](https://www.codingunit.com/category/c-tutorials) (another good C-tutorial, quite complete and highly recommended too!)
   * [C Programming wikiBook](https://en.wikibooks.org/wiki/C_Programming)
   * [C Programming](http://www.eskimo.com/~scs/cclass/) 
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
@@ -47,7 +48,7 @@
   * [The Snippets Collection (outdated, yet useful somehow)](http://www8.cs.umu.se/~isak/snippets/)
   * [Rosetta Code](https://rosettacode.org/wiki/Category:C)
   * [CCAN](http://ccodearchive.net/) (also in [GitHub](https://github.com/rustyrussell/ccan))
-  * [C Tutorials (with some interesting C-samples)](https://www.codingunit.com/category/c-tutorials)
+
   * [C Algorithms](https://github.com/fragglet/c-algorithms) (see also the many forks of this repo).
 
   * [GitHub Gist 1 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+size%3A%3E1000&utf8=%E2%9C%93) and [2 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+anon%3Atrue+size%3A%3E1000&utf8=%E2%9C%93)
