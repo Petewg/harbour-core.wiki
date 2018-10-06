@@ -25,7 +25,7 @@
   * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf) (PDF document)
   * [C libraries indexed](http://www.codecogs.com/library/computing/c/index.php)
   * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)
-  * [Beej's Guide to C Programming](http://beej.us/guide/bgc/output/html/multipage/index.html) : to some degree lengthy and verbose, yet quite good (and amusing... ;-))    
+  * [Beej's Guide to C Programming](https://beej.us/guide/bgc/html/multi/index.html) : to some degree lengthy and verbose, yet quite good (and amusing... ;-) )    
   * [C For Dummies Blog](http://c-for-dummies.com/blog/)
 ---
   * [C-language list of (free) books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (by Free Ebook Foundation.)   
@@ -53,7 +53,6 @@
 
   * [GitHub Gist 1 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+size%3A%3E1000&utf8=%E2%9C%93) and [2 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+anon%3Atrue+size%3A%3E1000&utf8=%E2%9C%93)
 
-
   * [C Programming Examples and Tutorials](http://www.dailyfreecode.com/Tutorial/Easy-C_Programming-15.aspx)
 
   * [C Programming Examples](https://www.programiz.com/c-programming/examples)
@@ -65,6 +64,8 @@
 
   * [**GeeksforGeeks - A computer science portal for geeks** (seems good!)](http://www.geeksforgeeks.org/c/)
 
+  * [The International Obfuscated C Code Contest](http://www.ioccc.org/years.html) "..And they lived happily ever after. The End."
+
   * [Pastebin.com](https://pastebin.com/archive/c) (see and [this](https://pastebin.com/search?q=C))
 
   * [Codeblog](https://github.com/thradams/thradams.github.io/blob/master/codeblog.md)
@@ -72,6 +73,8 @@
   * [**Learn C - Free Interactive C Tutorial**](https://www.learn-c.org/)
 
   * [**Exercism**](http://exercism.io/languages/c/about)
+
+
 ---
 ### C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
