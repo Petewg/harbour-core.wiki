@@ -64,7 +64,7 @@
 
   * [**GeeksforGeeks - A computer science portal for geeks** (seems good!)](http://www.geeksforgeeks.org/c/)
 
-  * [The International Obfuscated C Code Contest](http://www.ioccc.org/years.html) "..And they lived happily ever after. The End."
+  * [The International Obfuscated C Code Contest](http://www.ioccc.org/years.html) "..And they lived happily ever after. The End." (or a good way to (over)reach boiling limit of your brain while you still think you're learning C-programming or something...) :grin:
 
   * [Pastebin.com](https://pastebin.com/archive/c) (see and [this](https://pastebin.com/search?q=C))
 
