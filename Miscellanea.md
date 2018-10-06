@@ -14,8 +14,8 @@
 ***    
 
 ### C reading material
-  * **[C Programming Language](https://devdocs.io/c/)** at [DevDocs](https://devdocs.io/) ("fast, organized, and searchable interface", highly recommended!)
-  * [**C Tutorials @ CodingUnit Programming Tutorials**](https://www.codingunit.com/category/c-tutorials) (another good C-tutorial, quite complete and highly recommended too!)
+  * **[C Programming Language](https://devdocs.io/c/)** at [DevDocs](https://devdocs.io/) "fast, organized, and searchable interface", highly recommended!)
+  * [**C Tutorials**](https://www.codingunit.com/category/c-tutorials) at [CodingUnit](https://www.codingunit.com/) Programming Tutorials**] another very well organized site, along with a quite complete [C Language Reference](https://www.codingunit.com/category/c-language-reference), highly recommended too!
   * [C Programming wikiBook](https://en.wikibooks.org/wiki/C_Programming)
   * [C Programming](http://www.eskimo.com/~scs/cclass/) 
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
