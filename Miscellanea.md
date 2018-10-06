@@ -16,6 +16,8 @@
 ### C reading material
   * **[C Programming Language](https://devdocs.io/c/)** at [DevDocs](https://devdocs.io/) : "fast, organized, and searchable interface", highly recommended!)
   * [**C Tutorials**](https://www.codingunit.com/category/c-tutorials) at [CodingUnit Programming Tutorials](https://www.codingunit.com/) : another very well organized site, along with a quite complete [C Language Reference](https://www.codingunit.com/category/c-language-reference), that "may inspire you to write some good programs"; highly recommended too!
+
+  * [Beej's Guide to C Programming](https://beej.us/guide/bgc/html/multi/index.html) : to some degree lengthy and verbose, yet quite good (and at any rate, very enjoyable reading ;-)). Part of [**Beej's Guides**](http://beej.us/guide/) (recommended!)    
   * [C Programming wikiBook](https://en.wikibooks.org/wiki/C_Programming)
   * [C Programming](http://www.eskimo.com/~scs/cclass/) 
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
@@ -25,7 +27,6 @@
   * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf) (PDF document)
   * [C libraries indexed](http://www.codecogs.com/library/computing/c/index.php)
   * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)
-  * [Beej's Guide to C Programming](https://beej.us/guide/bgc/html/multi/index.html) : to some degree lengthy and verbose, yet quite good (and amusing... ;-) )    
   * [C For Dummies Blog](http://c-for-dummies.com/blog/)
 ---
   * [C-language list of (free) books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (by Free Ebook Foundation.)   
