@@ -116,12 +116,12 @@ When used without parameter, returns the full **C**urrent **W**orking **D**irect
 If `<cNewDir>` argument is passed, then sets the working directory to `<cNewDir>`. In this case, understandably,the value returned refers not the current but the previous working directory.
 Whether the new directory setting was successful, can be checked using FError():
    ```Harbour
-            cOldPath := hb_CWD( cNewPath )
-            IF FError() != 0
-               ? "Cannot set working directory to " + cNewPath
-            ELSE
-               ? "Working directory changed from " + cOldPath + " to " + cNewPath
-            ENDIF
+         cOldPath := hb_CWD( cNewPath )
+         IF FError() != 0
+            ? "Cannot set working directory to " + cNewPath
+         ELSE
+            ? "Working directory changed from " + cOldPath + " to " + cNewPath
+         ENDIF
    ```
 #
 **:arrow_backward:[[Home]] [:arrow_forward: hb_D](./hb_D/)**    
