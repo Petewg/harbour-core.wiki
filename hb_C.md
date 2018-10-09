@@ -111,15 +111,17 @@ converts a timestamp string to timestamp value (valtype=T). By default it uses t
 * **hb_CurDrive(`[<cNewDrive>]`) *➜* cCurrentDrive**         
 returns the current working disk drive as a single capital letter (e.g. `C` ) and optionally changes it to `<cNewDrive>`.
 <a name="hbcwd"></a> 
-* **hb_CWD(`[<cNewDir>]`) *➜* cCurrentDir**    
-returns the full **C**urrent **W**orking **D**irectory (including the drive letter and a trailing path separator) and _optionally_ changes it to `<cNewDir>`.\
-Directory change success can be checked using FError():
-```Harbour
-            HB_CWD( cNewPath )
+* **hb_CWD(`[<cNewDir>]`) *➜* cCurrentDir|PrevDir**    
+When used without parameter, returns the full **C**urrent **W**orking **D**irectory (including the drive letter and a trailing path separator).\
+If `<cNewDir>` argument is passed, then sets the working directory to `<cNewDir>`. In this case, understandably,the value returned refers not the current but the previous working directory.
+Whether the new directory setting was successful, can be checked using FError():
+   ```Harbour
+            hb_CWD( cNewPath )
             IF FError() != 0
                ? "Cannot set working directory to:", cNewPath
             ELSE
                // stuff
             ENDIF
-```
+   ```
+#
 **:arrow_backward:[[Home]] [:arrow_forward: hb_D](./hb_D/)**    
