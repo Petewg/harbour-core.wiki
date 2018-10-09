@@ -114,7 +114,7 @@ returns the current working disk drive as a single capital letter (e.g. `C` ) an
 * **hb_CWD(`[<cNewDir>]`) *➜* cCurrentDir|PrevDir**    
 When used without parameter, returns the full **C**urrent **W**orking **D**irectory (including the drive letter and a trailing path separator).\
 If `<cNewDir>` argument is passed, then sets the working directory to `<cNewDir>`. In this case, understandably,the value returned refers not the current but the previous working directory.
-Whether the new directory setting was successful, can be checked using FError():
+Whether the new working directory setting was successful or not, can be checked using FError():
    ```Harbour
          cOldPath := hb_CWD( cNewPath )
          IF FError() != 0
