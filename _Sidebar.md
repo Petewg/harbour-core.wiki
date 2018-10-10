@@ -30,6 +30,7 @@
 |:------:|:-----:|
 |**[[HBWIN]]**|**[[Compress]]**| 
 |**[PDF-Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**|[[MultiThreading]]| 
+|[[Harbour Socket API]]||
 
 #
 
