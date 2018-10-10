@@ -34,7 +34,8 @@ Below is a sample code iplementing hb_Get() to create a password Get object:
    hb_Default( @nRow, 0 )
    hb_Default( @nCol, 0 )
 
-   oGet := hb_Get():New( nRow, nCol+Len( cPrompt )+2 , {|x| IIf( x == NIL, cPass, cPass := x )}, "cPass" )
+   oGet := hb_Get():New( nRow, nCol+Len( cPrompt )+2 , ;
+                         {|x| IIf( x == NIL, cPass, cPass := x )}, "cPass" )
    oGet:PostBlock := {|| ! Empty(cPass)} // valid block: Empty pass not allowed!
    oGet:Picture := "@S10"  //  // the get picture: modify as needed.
    oGet:ColorSpec := "w/b,r/w" // color
