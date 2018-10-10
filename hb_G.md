@@ -5,7 +5,53 @@ Scans the memory and releases all garbage memory blocks.
 
 * **hb_gcStep()**   
 
-* **hb_Get()**   
+* **hb_Get() *➜* oGet**        
+Creates a new Get object. For more inspect [**tget.prg**](https://raw.githubusercontent.com/harbour/core/master/src/rtl/tget.prg) and [**tgethb.prg**](https://raw.githubusercontent.com/harbour/core/master/src/rtl/tgethb.prg) Harbour source files.
+Below is a sample code iplementing hb_Get() to create a password Get object:
+   ```Harbour
+   PROCEDURE Main()
+   LOCAL cValidPass := "Top Secret"
+   LOCAL cPass := GetPassword()
+   LOCAL GetList
+   
+   CLS
+   IF ! (cPass == cValidPass)
+      ? "Access not allowed!"
+   ELSE
+      ? "Access granted!"
+   ENDIF
+   ? "---"
+   ? "password expected: " + cValidPass
+   ? "password entered : " + cPass
+
+
+   FUNCTION GetPassword( cPrompt, nRow , nCol )
+   LOCAL GetList := {}
+   LOCAL cPass   := Space(30)
+   LOCAL oGet
+
+   hb_Default( @cPrompt, "Enter password:" )
+   hb_Default( @nRow, 0 )
+   hb_Default( @nCol, 0 )
+
+   oGet := hb_Get():New( nRow, nCol+Len( cPrompt )+2 , {|x| IIf( x == NIL, cPass, cPass := x )}, "cPass" )
+   oGet:PostBlock := {|| ! Empty(cPass)} // valid block: Empty pass not allowed!
+   oGet:Picture := "@S10"  //  // the get picture: modify as needed.
+   oGet:ColorSpec := "w/b,r/w" // color
+   oGet:HideInput := .T. // this one does the real trick!
+   oGet:Style := Chr(7)
+
+   AAdd(GetList, oGet)
+
+   SAVE SCREEN
+   CLS
+   @ nRow, nCol SAY cPrompt
+   ReadModal(GetList)
+   RESTORE SCREEN
+
+   RETURN RTrim( cPass )
+   ```
+
 
 * **hb_GetReadVar()**   
 
