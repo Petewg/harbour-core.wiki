@@ -26,10 +26,10 @@
 
 #
 
- <span>|
-:------:|:-----:
-**[[HBWIN]]**|**[[Compress]]** 
-**[PDF-Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**| 
+| <span> | <span>| 
+|:------:|:-----:|
+|**[[HBWIN]]**|**[[Compress]]**| 
+|**[PDF-Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**|| 
 
 #
 
