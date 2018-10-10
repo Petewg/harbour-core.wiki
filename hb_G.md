@@ -7,7 +7,7 @@ Scans the memory and releases all garbage memory blocks.
 
 * **hb_Get() *➜* oGet**        
 Creates a new Get object. For more, inspect [**tget.prg**](https://raw.githubusercontent.com/harbour/core/master/src/rtl/tget.prg) and [**tgethb.prg**](https://raw.githubusercontent.com/harbour/core/master/src/rtl/tgethb.prg) Harbour source files.\
-Below is a sample code iplementing hb_Get() to create a password Get object:
+Below is a sample code utilizing `hb_Get()` to create a password-like Get object:
    ```Harbour
    PROCEDURE Main()
    LOCAL cValidPass := "Top Secret"
