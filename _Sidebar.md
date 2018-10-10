@@ -33,12 +33,12 @@
 #
 <table>
   <tr>
-    <td>**[[HBWIN]]**</td>
+    <td>[[HBWIN]]</td>
     <td>[[Compress]]</td>
   </tr>
   <tr>
-    <td>**[PDF-Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**</td>
-    <td>[[]]</td>
+    <td>[PDF-Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)</td>
+    <td></td>
   </tr>
 </table>
 
