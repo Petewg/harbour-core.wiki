@@ -42,6 +42,7 @@ permanently writes any pending data (memory buffers) of `<pHandle>` file to disk
 -- for details, please contact the [**author**](https://github.com/druzus) of this comment (Przemek), who happens to be the creator of the function! :-)  
 
 * **hb_vfCopyFile( `<cFileSrc>, <cFileDst>` ) *➜* nResult**        
+attempts to copy `<cFileSrc>` sorce file to `<cFileDst>` destination file. Both arguments can contain full path designator. Wildcard characters are not allowed.
 returns `0` on success, `-1` on failure. Use FError() to retrieve exact O/S error code.    
 If `<cDestinationFile>` exists, it will be overwritten, unless it is _read only_, in which case the function will fail with `-1` and `FError()` should return `05` (Access denied).   
 see also: `hb_FCopy()`
