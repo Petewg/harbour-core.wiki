@@ -23,13 +23,16 @@
    **[[hb_U]]**   | **[[U]]**
    **[[hb_V]]**   | **[[V]] [[W]]**
    **[[hb_W]]**   | **[[X]] [[Y]]**
-#
-* **Contrib libs**   
 
+#
+
+* **Contrib libs**   
+ 
         |  
 :------:|:-----:
-**[[HBWIN]]** | **[[Compress]]** 
-**[PDF-Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**
+**[[HBWIN]]**|**[[Compress]]** 
+**[PDF-Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**| 
+
 #
 <table>
   <tr>
