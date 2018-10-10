@@ -91,6 +91,9 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
      * [Biblioteca gráfica com sintaxe similar à sintaxe da HWGUI](https://github.com/marcosgambeta/HWGUIQt)
      * [Users-group](https://groups.google.com/forum/?hl=pt-BR#!forum/qtxhb-br) (Language: mainly in portuguese, but also english and spanish)
 
+   * **WoopGUI**
+     * [A Win32 OOP GUI Library for Harbour](http://woopgui.sourceforge.net/)
+
    #
    * **and while engaged with gui things**   
      ▸ let read an interesting article about [user interface design.](https://msdn.microsoft.com/en-us/library/windows/desktop/dn742486.aspx)
