@@ -42,9 +42,9 @@ permanently writes any pending data (memory buffers) of `<pHandle>` file to disk
 -- for details, please contact the [**author**](https://github.com/druzus) of this comment (Przemek), who happens to be the creator of the function! :-)  
 
 * **hb_vfCopyFile( `<cFileSrc>, <cFileDst>` ) *➜* nResult**        
-returns `0` on success, nFError on failure.    
-If `<cDestinationFile>` exists, it will be overwritten, unless it is "read only",   
-in which case hb_vfCopyFile() will fail with -1.  (see also: `hb_FCopy()`)
+returns `0` on success, `-1` on failure. Use FError() to retrieve exact O/S error code.    
+If `<cDestinationFile>` exists, it will be overwritten, unless it is _read only_, in which case the function will fail with `-1` and `FError()` should return `05` (Access denied).   
+see also: `hb_FCopy()`
 
 
 * **hb_vfDirectory( `[<cDirSpec>], [<cAttr>]` ) *➜* aDirectory**      
