@@ -1,4 +1,5 @@
-Back to [[Home]]   
+:back: [[Home]]    
+
 * **Date() *➜* dCurDate**        
 returns the current system date as reported by the system clock.
 
@@ -92,4 +93,5 @@ converts a date value to string. returned value is formatted in the current date
 
 * **DToS( `<dDate>` ) *➜* cDate**         
 returns a character string in `YYYYMMDD` format. If `<dDate>` is empty returns an eight spaces long string.     
-Back to [[Home]]   
+#
+:back: [[Home]]    
