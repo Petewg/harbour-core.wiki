@@ -98,7 +98,7 @@ currently the format specifiers that are recognized/processed are: **`%d`, `%f`,
    example usage: 
 
    ```Harbour
-  ? hb_StrFormat( "- an integer : %d " + hb_eol() + ;
+  ? hb_StrFormat("- an integer : %d " + hb_eol() + ;
                   "- a float    : %3.5f " + hb_eol() + ; // 3.5 is int. & dec. digits
                   "- a hex      : %x " + hb_eol() + ;
                   "- a HEX      : %X " + hb_eol() + ;
