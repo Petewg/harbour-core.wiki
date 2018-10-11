@@ -83,28 +83,28 @@ decodes a string containing `\` escape sequences.
 
 * **hb_StrFormat( `<%cFormat1...%cFormatN>, <nParam1, ..., nParamN>` ) *➜* cString**        
 returns a string with the values of the `nParam1, ..., nParamN` embedded and formatted according to `<%cFormat1...%cFormatN>` [format specifiers.](https://en.wikipedia.org/wiki/Printf_format_string)
-It is like the `printf()` function in `C-language`, but stripped down to fit the Harbour data types;
+It is similar to `sprintf()` function in `C-language`, but stripped down to fit the Harbour data types;
 currently the format specifiers that are recognized/processed are: **`%d`, `%f`, `%x`, `%X`, `%s`** and **`%c`**.
 
    | Specifier | Parameter type/value description |
    |:------:|:--------|
-   | `d` | integer as a signed decimal number |
-   | `f` | non integer (float) decimal number in normal fixed-point notation. |
-   | `x`, `X` | unsigned integer as a hexadecimal number. `x` uses lower-case letters and `X` uses upper-case. |
-   | `s` | string |
-   | `c` | ASCII code (numeric) of single character |
+   | `%d` | integer as a signed decimal number |
+   | `%f` | non integer (float) decimal number in normal fixed-point notation. |
+   | `%x`, `X` | unsigned integer as a hexadecimal number. `x` uses lower-case letters and `X` uses upper-case. |
+   | `%s` | string |
+   | `%c` | ASCII code (numeric) of single character |
 
+   Note: the percent character `%` is a template character which is removed from the resulting string. 
    example usage: 
 
    ```Harbour
-   ? hb_StrDecodEscape( ;
-       hb_StrFormat( "- an integer:\t %d\n" + ;
-                     "- a float:\t %3.5f\n" + ;
-                     "- a hex:\t %x\n" + ;
-                     "- a HEX:\t %X\n" +;
-                     "- a string:\t %s\n" + ;
-                     "- a character:\t %c", ;   
-                     12345, 42.421, 65535, 65535, "Hello harbour!", 122 ) ) 
+   ? hb_StrFormat( "- an integer : %d " + hb_eol() + ;
+                   "- a float    : %3.5f " + hb_eol() + ; // 3.5 is int. & dec. specifier
+                   "- a hex      : %x " + hb_eol() + ;
+                   "- a HEX      : %X " + hb_eol() + ;
+                   "- a string   : %s " + hb_eol() + ;
+                   "- a character: %c " + hb_eol() , ;
+                  12345, 42.421, 65535, 65535, "Hello harbour!", 65 )
 
    ```
    (copy above code and paste in [Harbour Plyground](https://os.allcom.pl/harbour/) to run it).
