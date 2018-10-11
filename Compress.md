@@ -1,6 +1,6 @@
 :back: **[[Home]]**
 
-### hbmzip library
+### hbmzip library (minizip)
 
 * **hb_zipOpen(`<cArchive>, [nMode], [@cGlobalComment]`) *➜* hZip**      
 This function attempts to create or open an archive file with name `cArchive`, for further archiving operations. Whether it will be created or opened, depends on `nMode` value.         
@@ -98,7 +98,7 @@ Attempts to open `cFileName` for unzip operations. Returns handler of `cFileName
 
 ---   
 
-### Harbour-core compress (zlib) functions
+### Harbour-core compress (zlib etc) functions
 
 * **hb_gzClearErr(`<pGZipStream>`) *➜* NIL**       
 
@@ -143,8 +143,6 @@ returns pointer to `<hFile>` or NIL on Error.
 * **hb_gzUnGetC(`<nByte>, <pGZipStream>`) *➜* nByte**         
 
 * **hb_gzWrite(`<pGZipStream>, <cData>, [<nLen>]`) *➜* nResult**           
-
-:back: **[[Home]]**
 #
 * **hb_ZLibVersion(`[<nType>]`) *➜* <ZlibVersion**        
 
@@ -166,7 +164,7 @@ returns compressed data or NIL on Error.
 ---   
 
 ### hbZiparc library
-(The use of this library is not highly recommended, due to some reported glitches..)
+
 * **hb_ZipFile(`<cFile>, <cFileToCompress>|<aFiles>, <nLevel>, <bBlock>, <lOverWrite>, <cPassword>, <lWithPath>, <lWithDrive>, <bFileProgress>`) *➜* lSuccess**       
 creates a zip file and returns .T. on success, .F. on failure.    
 <u>ARGUMENTS</u>       
