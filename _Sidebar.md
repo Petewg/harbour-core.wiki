@@ -28,7 +28,7 @@
 
 |<span> |<span> | 
 |:-----:|:-----:|
-|**[[HBWIN]]** *WinAPI Library* |**[[Compress]]**| 
+|*WinAPI* **[[HBWIN]]** *Library* |**[[Compress]]**| 
 |**[HBHPDF Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**|[[MultiThreading]]| 
 |[[Harbour Socket API]]||
 
