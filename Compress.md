@@ -145,9 +145,7 @@ returns pointer to `<hFile>` or NIL on Error.
 * **hb_gzWrite(`<pGZipStream>, <cData>, [<nLen>]`) *➜* nResult**           
 
 :back: **[[Home]]**
-
----   
-
+#
 * **hb_ZLibVersion(`[<nType>]`) *➜* <ZlibVersion**        
 
 * **hb_ZUncompress(`<cCompressedData>, [<nDstBufLen>|<@cBuffer>], [<@nResult>]`) *➜* cUnCompressedData**       
