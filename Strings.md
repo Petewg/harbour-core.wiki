@@ -99,13 +99,12 @@ currently the format specifiers that are recognized/processed are: **`%d`, `%f`,
 
    ```Harbour
    ? hb_StrFormat( "- an integer : %d " + hb_eol() + ;
-                   "- a float    : %3.5f " + hb_eol() + ; // 3.5 is int. & dec. specifier
+                   "- a float    : %3.5f " + hb_eol() + ; // 3.5 is int. & dec. digits
                    "- a hex      : %x " + hb_eol() + ;
                    "- a HEX      : %X " + hb_eol() + ;
                    "- a string   : %s " + hb_eol() + ;
                    "- a character: %c " + hb_eol() , ;
                   12345, 42.421, 65535, 65535, "Hello harbour!", 65 )
-
    ```
    (copy above code and paste in [Harbour Plyground](https://os.allcom.pl/harbour/) to run it).
 
