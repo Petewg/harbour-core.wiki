@@ -1,6 +1,6 @@
  :back:**[[Home]]**    
 #### HBWIN library documentation.
-For a complete list of available functions (names only), see [hbwin.hbx](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/hbwin.hbx), --unfortunately, not all of them are, by now, documented here. However, since most of these functions are wrappers to MS homonymous functions, searching at MS sites (f.e.: [here](https://social.msdn.microsoft.com/Search/en-US) or [here](https://docs.microsoft.com/en-us/windows/desktop/api/)) can bring some good info about their usage.
+For a complete list of available functions (names only), see [hbwin.hbx](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/hbwin.hbx), --unfortunately, currently, not all of them are documented here. However, given that most of these functions are actually wrappers for namesake [WinAPI](https://en.wikipedia.org/wiki/Windows_API) functions, searching at various [MS docs](https://docs.microsoft.com/en-us/) sites (f.e.: [here](https://social.msdn.microsoft.com/Search/en-US) or [here](https://docs.microsoft.com/en-us/windows/desktop/api/)) can provide helpful info about their usage.
 
 ---
 
