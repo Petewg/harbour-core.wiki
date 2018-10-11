@@ -30,7 +30,7 @@
 |:-----:|:-----:|
 |*WinAPI* **[[HBWIN]]** Library |**[[Compress]]** Libraries| 
 |**[HBHPDF Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**|[[MultiThreading]]| 
-|[[Harbour Socket API]]||
+|[[Harbour Socket API]]|[hbCT](https://harbour.github.io/doc/#hbct) (aka Cl\*pper tools)|
 
 #
 
