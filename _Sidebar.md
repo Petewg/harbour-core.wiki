@@ -31,6 +31,8 @@
 |*WinAPI* **[[HBWIN]]** Library |**[[Compress]]** Libraries| 
 |**[HBHPDF Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)**|[[MultiThreading]]| 
 |[[Harbour Socket API]]|[hbCT](https://harbour.github.io/doc/#hbct) (aka Cl\*pper tools)|
+|[[Serial Communication API]]|[hbNF](https://harbour.github.io/doc/#hbnf) (aka NanForum library)|
+
 
 #
 
