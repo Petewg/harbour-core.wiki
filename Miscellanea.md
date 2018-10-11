@@ -279,11 +279,3 @@
      <sub><sub>[*«... intuitively speaking, **`C`** might be regarded as being for the programming languages, what the **`ancient Greek`** is for most human (western) languages: vigorously concise,</sub></sub>  
          <sup><sup>rigorously severe, inviolably perfect; indeed a constant, diachronic, almost atavistic point of retroactive reference, each one in their own area.»* (~08/2017)]</sup></sup>
 -->
-```
-╔═══════════════════════════════════╦════════════╦════════╗
-║ Col1                              ║ Col2       ║ NumCol ║
-║ Value 1                           ║ Value 2    ║ 123    ║
-║ This is a row with only one cell  ║            ║        ║
-║ This row is testing html entities ║ Te<br />st ║ 45     ║
-╚═══════════════════════════════════╩════════════╩════════╝
-```
