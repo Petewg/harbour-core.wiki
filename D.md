@@ -20,7 +20,8 @@ return total number of days from first of Jan to beginning of `<nMonth>`. (`xhb`
       * Please [look here](./db/)
    ---
 * **DefPath() *➜* cDefaultPath**         
-returns the current default path, if it has been set, or empty string otherwise. synonym to `__DefPath()`.
+returns the current default path, if it has been set, or empty string otherwise.\
+a synonym to `__DefPath()`.
 
 * **Deleted() *➜* lDeleted**         
 returns .T. or .F. if the current record is marked for deletion or not.
