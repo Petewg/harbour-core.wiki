@@ -100,9 +100,10 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
 
 ---
 #### More Harbour...
-  * Interested for more?  
+  * search  
     * [Search for Harbour related Repositories on GitHub](https://github.com/search?l=xBase&q=harbour&type=Repositories)
     #
+  * accounting ;-)
     * [Harbour Project Estimated Cost](https://www.openhub.net/p/harbour/estimated_cost)
 
 ---
