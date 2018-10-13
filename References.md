@@ -99,6 +99,7 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
      ▸ let read an interesting article about [user interface design.](https://msdn.microsoft.com/en-us/library/windows/desktop/dn742486.aspx)
 
 ---
+#### More Harbour...
   * Interested for more?  
     * [Search for Harbour related Repositories on GitHub](https://github.com/search?l=xBase&q=harbour&type=Repositories)
     #
