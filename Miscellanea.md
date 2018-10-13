@@ -27,6 +27,7 @@
   * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf) (PDF document)
   * [C libraries indexed](http://www.codecogs.com/library/computing/c/index.php)
   * [C Programming tutorial](http://gd.tuwien.ac.at/languages/c/programming-bbrown/cstart.htm)
+  * [**C Tutorial**](https://www.sitesbay.com/cprogramming/index)
   * [C For Dummies Blog](http://c-for-dummies.com/blog/)
 ---
   * [C-language list of (free) books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#c) (by Free Ebook Foundation.)   
