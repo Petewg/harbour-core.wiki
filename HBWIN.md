@@ -167,7 +167,7 @@ for example:
    ?? win_QPCounter2Sec( nCounterEnd - nCounterStart ), " sec."
 ```
 #
-Windows registry functions\
+Windows registry functions (TODO!)\
 **NOTE:** _Useful test-code, demonstrating the usage of several registry functions, can be found into `/contrib/hbwin/tests/` folder, [**here.**](https://github.com/harbour/core/blob/master/contrib/hbwin/tests/registry.prg)_
 
 * **win_regCloseKey() *➜* xVal** 
