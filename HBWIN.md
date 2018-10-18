@@ -166,6 +166,9 @@ for example:
    // convert the difference into seconds
    ?? win_QPCounter2Sec( nCounterEnd - nCounterStart ), " sec."
 ```
+#
+Windows registry functions\
+**NOTE:** _Useful test-code, demonstrating the usage of several registry functions, can be found into `/contrib/hbwin/tests/` folder, [**here.**](https://github.com/harbour/core/blob/master/contrib/hbwin/tests/registry.prg)_
 
 * **win_regCloseKey() *➜* xVal** 
 
@@ -194,10 +197,8 @@ for example:
 * **win_regSetValueEx() *➜* xVal** 
 
 * **win_regWrite( cRegPath, xValue, nType, nRegSam ) *➜* lResult** 
-   * **NOTE:** _Useful test-code, demonstrating the usage of several registry functions, can be found into `/contrib/hbwin/tests/
-` folder [**here.**](https://github.com/harbour/core/blob/master/contrib/hbwin/tests/registry.prg)_
 
-
+#
 
 * **win_ShellNotifyIcon(`[<hWnd>], [<nUID>], [<nMessage>], [<hIcon>], [<cTooltip>], [<lAddDel>]`) *➜* lOK**    
 
