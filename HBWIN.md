@@ -197,7 +197,6 @@ Windows registry functions (TODO!)\
 * **win_regSetValueEx() *➜* xVal** 
 
 * **win_regWrite( cRegPath, xValue, nType, nRegSam ) *➜* lResult** 
-
 #
 
 * **win_ShellNotifyIcon(`[<hWnd>], [<nUID>], [<nMessage>], [<hIcon>], [<cTooltip>], [<lAddDel>]`) *➜* lOK**    
