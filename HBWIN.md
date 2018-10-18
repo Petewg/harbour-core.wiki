@@ -167,6 +167,35 @@ for example:
    ?? win_QPCounter2Sec( nCounterEnd - nCounterStart ), " sec."
 ```
 
+* **win_regCloseKey() *➜* xVal** 
+
+* **win_regCreateKeyEx() *➜* xVal** 
+
+* **win_regDelete( cRegPath, nRegSam ) *➜* lResult** 
+
+* **win_regDeleteKey() *➜* xVal** 
+
+* **win_regDeleteValue() *➜* xVal** 
+
+* **win_regGet( nHKEY, cKeyName, cEntryName, xDefault, nRegSam ) *➜* xValue** 
+
+* **win_regOpenKeyEx() *➜* xVal** 
+
+* **win_regPathSplit( cRegPath, @nHKEY, @cKey, @cEntry ) *➜* (Nothing)** 
+
+* **win_regQuery( nHKEY, cKeyName, cEntryName, xValue, lSetIt, nRegSam ) *➜* lResult** 
+
+* **win_regQueryValueEx() *➜* xVal** 
+
+* **win_regRead( cRegPath, xDefault, nRegSam ) *➜* xVal** 
+
+* **win_regSet( nHKEY, cKeyName, cEntryName, xValue, nValueType, nRegSam ) *➜* lResult** 
+
+* **win_regSetValueEx() *➜* xVal** 
+
+* **win_regWrite( cRegPath, xValue, nType, nRegSam ) *➜* lResult** 
+
+
 * **win_ShellNotifyIcon(`[<hWnd>], [<nUID>], [<nMessage>], [<hIcon>], [<cTooltip>], [<lAddDel>]`) *➜* lOK**    
 
 * **win_SysRefresh(`<nMilisecs>`) *➜* 0**     
