@@ -176,19 +176,19 @@ Windows registry functions (TODO!)\
 
 * **win_regDelete( cRegPath, nRegSam ) *➜* lResult** 
 
-* **win_regDeleteKey() *➜* xVal** 
-
-* **win_regDeleteValue() *➜* xVal** 
+* **win_regDeleteKey( nHKEY, cKey ) *➜* lResult** 
+    
+* **win_regDeleteValue( pKeyHandle, cEntry ) *➜* lResult** 
 
 * **win_regGet( nHKEY, cKeyName, cEntryName, xDefault, nRegSam ) *➜* xValue** 
-
-* **win_regOpenKeyEx() *➜* xVal** 
+    
+* **win_regOpenKeyEx( nHKEY, cKey, 0, nSamDesired, @pKeyHandle ) *➜* lResult** 
 
 * **win_regPathSplit( cRegPath, @nHKEY, @cKey, @cEntry ) *➜* (Nothing)** 
 
 * **win_regQuery( nHKEY, cKeyName, cEntryName, xValue, lSetIt, nRegSam ) *➜* lResult** 
-
-* **win_regQueryValueEx() *➜* xVal** 
+    
+* **win_regQueryValueEx( pKeyHandle, cEntryName, 0, @nValueType, @xRetVal ) *➜* NIL** 
 
 * **win_regRead( cRegPath, xDefault, nRegSam ) *➜* xVal** 
 
