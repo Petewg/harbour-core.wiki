@@ -43,11 +43,11 @@
   * [C For Dummies Source Code](http://c-for-dummies.com/cfordummies/sourcecode/)
   * **Question:** *"Where is some C code I can study and learn from?"*      
      * Answers:\
-          [**Here!**](http://ecomputernotes.com/c-program)\
-          [and here!](http://www.eskimo.com/~scs/src/)\
-          [and here!](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)\
-          [and here!](http://os.camden.rutgers.edu/c_resources/c_manual/C/EXAMPLES/examples.html)\
-          [and here!(zip file)](ftp://ftp.eskimo.com/home/scs/c-faq.com/book/cfaq.zip)
+          -[**Here!**](http://ecomputernotes.com/c-program)\
+          -[..here!](http://www.eskimo.com/~scs/src/)\
+          -[..here!](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)\
+          -[..here!](http://os.camden.rutgers.edu/c_resources/c_manual/C/EXAMPLES/examples.html)\
+          -[and here!(zip file)](ftp://ftp.eskimo.com/home/scs/c-faq.com/book/cfaq.zip)
      #
      * More answers:\
         [...programming exercises and solutions in C](http://www.codeforwin.in/2015/05/basic-programming-practice-problems.html)\
