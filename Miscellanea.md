@@ -41,9 +41,9 @@
 ### C-source code snipets etc.
   * [C All-In-One!](http://c-for-dummies.com/caio/sourcecode/)
   * [C For Dummies Source Code](http://c-for-dummies.com/cfordummies/sourcecode/)
-  * Question: "Where is some C code I can study and learn from?"\
-     * Answers:\
-        [**Here!**]((http://ecomputernotes.com/c-program)\
+  * Question: **"Where is some C code I can study and learn from?"**      
+     * Answers:
+        [**Here!**](http://ecomputernotes.com/c-program)\
         [and here!](http://www.eskimo.com/~scs/src/)\
         [and here!](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)\
         [and here!](http://os.camden.rutgers.edu/c_resources/c_manual/C/EXAMPLES/examples.html)\
