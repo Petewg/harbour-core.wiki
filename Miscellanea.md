@@ -42,43 +42,43 @@
   * [C All-In-One!](http://c-for-dummies.com/caio/sourcecode/)
   * [C For Dummies Source Code](http://c-for-dummies.com/cfordummies/sourcecode/)
   * **Question:** *"Where is some C code I can study and learn from?"*      
-     * Answers:\
-        - [**Here!**](http://ecomputernotes.com/c-program)\
-        - [here!](http://www.eskimo.com/~scs/src/)\
-        - [here!](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)\
-        - [here!](http://os.camden.rutgers.edu/c_resources/c_manual/C/EXAMPLES/examples.html)\
+     * Answers:
+        - [**Here!**](http://ecomputernotes.com/c-program)
+        - [here!](http://www.eskimo.com/~scs/src/)
+        - [here!](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)
+        - [here!](http://os.camden.rutgers.edu/c_resources/c_manual/C/EXAMPLES/examples.html)
         - [and here!(zip file)](ftp://ftp.eskimo.com/home/scs/c-faq.com/book/cfaq.zip)
      #
-     * More answers:\
-        [...programming exercises and solutions in C](http://www.codeforwin.in/2015/05/basic-programming-practice-problems.html)\
-        [The Snippets Collection (outdated, yet useful somehow)](http://www8.cs.umu.se/~isak/snippets/)\
-        [Rosetta Code](https://rosettacode.org/wiki/Category:C)\
-        [CCAN](http://ccodearchive.net/) (also in [GitHub](https://github.com/rustyrussell/ccan))\
-  * See Also:
-     * [C Algorithms](https://github.com/fragglet/c-algorithms) (see also the many forks of this repo).
+     * More answers:
+        - [...programming exercises and solutions in C](http://www.codeforwin.in/2015/05/basic-programming-practice-problems.html)\
+        - [The Snippets Collection (outdated, yet useful somehow)](http://www8.cs.umu.se/~isak/snippets/)\
+        - [Rosetta Code](https://rosettacode.org/wiki/Category:C)\
+        - [CCAN](http://ccodearchive.net/) (also in [GitHub](https://github.com/rustyrussell/ccan))\
+     * See Also:
+        - [C Algorithms](https://github.com/fragglet/c-algorithms) (see also the many forks of this repo).
 
-     * [GitHub Gist 1 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+size%3A%3E1000&utf8=%E2%9C%93) and [2 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+anon%3Atrue+size%3A%3E1000&utf8=%E2%9C%93)
+        - [GitHub Gist 1 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+size%3A%3E1000&utf8=%E2%9C%93) and [2 <img src="https://gist.github.com/fluidicon.png" width="24" height="24"> ](https://gist.github.com/search?p=24&q=language%3Ac+anon%3Atrue+size%3A%3E1000&utf8=%E2%9C%93)
 
-     * [C Programming Examples and Tutorials](http://www.dailyfreecode.com/Tutorial/Easy-C_Programming-15.aspx)
+        - [C Programming Examples and Tutorials](http://www.dailyfreecode.com/Tutorial/Easy-C_Programming-15.aspx)
 
-     * [C Programming Examples](https://www.programiz.com/c-programming/examples)
+        - [C Programming Examples](https://www.programiz.com/c-programming/examples)
 
-     * [C Programming Examples (2)](http://www.sanfoundry.com/c-programming-examples/)
+        - [C Programming Examples (2)](http://www.sanfoundry.com/c-programming-examples/)
 
-  * MUST see Also:
-     * [**lemoda.net**](https://www.lemoda.net/c/index.html) (a lot of samples and other *«worth-to-read»* **C-stuff**.)
+    * MUST see Also:
+        - [**lemoda.net**](https://www.lemoda.net/c/index.html) (a lot of samples and other *«worth-to-read»* **C-stuff**.)
 
-     * [**GeeksforGeeks - A computer science portal for geeks** (seems good!)](http://www.geeksforgeeks.org/c/)
+        - [**GeeksforGeeks - A computer science portal for geeks** (seems good!)](http://www.geeksforgeeks.org/c/)
 
-     * [The International Obfuscated C Code Contest](http://www.ioccc.org/years.html) "..And they lived happily ever after. The End." (or a good way to (over)reach boiling limit of your brain while you still think you're learning C-programming or something...) :grin:
+        - [The International Obfuscated C Code Contest](http://www.ioccc.org/years.html) "..And they lived happily ever after. The End." (or a good way to (over)reach boiling limit of your brain while you still think you're learning C-programming or something...) :grin:
 
-     * [Pastebin.com](https://pastebin.com/archive/c) (see and [this](https://pastebin.com/search?q=C))
+        - [Pastebin.com](https://pastebin.com/archive/c) (see and [this](https://pastebin.com/search?q=C))
 
-     * [Codeblog](https://github.com/thradams/thradams.github.io/blob/master/codeblog.md)
+        - [Codeblog](https://github.com/thradams/thradams.github.io/blob/master/codeblog.md)
 
-     * [**Learn C - Free Interactive C Tutorial**](https://www.learn-c.org/)
+        - [**Learn C - Free Interactive C Tutorial**](https://www.learn-c.org/)
 
-     * [**Exercism**](http://exercism.io/languages/c/about)
+        - [**Exercism**](http://exercism.io/languages/c/about)
 
 
 ---
