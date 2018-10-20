@@ -50,10 +50,10 @@
         - [and here!(zip file)](ftp://ftp.eskimo.com/home/scs/c-faq.com/book/cfaq.zip)
      #
      * More answers:
-        - [...programming exercises and solutions in C](http://www.codeforwin.in/2015/05/basic-programming-practice-problems.html)\
-        - [The Snippets Collection (outdated, yet useful somehow)](http://www8.cs.umu.se/~isak/snippets/)\
-        - [Rosetta Code](https://rosettacode.org/wiki/Category:C)\
-        - [CCAN](http://ccodearchive.net/) (also in [GitHub](https://github.com/rustyrussell/ccan))\
+        - [...programming exercises and solutions in C](http://www.codeforwin.in/2015/05/basic-programming-practice-problems.html)
+        - [The Snippets Collection (outdated, yet useful somehow)](http://www8.cs.umu.se/~isak/snippets/)
+        - [Rosetta Code](https://rosettacode.org/wiki/Category:C)
+        - [CCAN](http://ccodearchive.net/) (also in [GitHub](https://github.com/rustyrussell/ccan))
      * See Also:
         - [C Algorithms](https://github.com/fragglet/c-algorithms) (see also the many forks of this repo).
 
@@ -65,7 +65,7 @@
 
         - [C Programming Examples (2)](http://www.sanfoundry.com/c-programming-examples/)
 
-    * MUST see Also:
+    * **MUST** see also:
         - [**lemoda.net**](https://www.lemoda.net/c/index.html) (a lot of samples and other *«worth-to-read»* **C-stuff**.)
 
         - [**GeeksforGeeks - A computer science portal for geeks** (seems good!)](http://www.geeksforgeeks.org/c/)
@@ -80,8 +80,8 @@
 
         - [**Exercism**](http://exercism.io/languages/c/about)
 
-
 ---
+
 ### C Q&A
   * [Frequently Asked Questions (comp.lang.c)](http://c-faq.com/)
   * [Infrequently Asked Questions (...)](http://www.seebs.net/faqs/c-iaq.html)
