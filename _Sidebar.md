@@ -24,8 +24,6 @@
    **[[hb_V]]**   | **[[V]] [[W]]**
    **[[hb_W]]**   | **[[X]] [[Y]]**
 ---
-#
-
 * **Contrib. Libraries**   
 
 |<span> |<span> | 
