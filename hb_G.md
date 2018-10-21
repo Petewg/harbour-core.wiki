@@ -90,7 +90,8 @@ unlocks previously locked console output.
 * **hb_GtVersion() *➜* cGtID**       
 returns GT identifier, e.g.: `WVT`
 
-**NOTE:** there is a group of **HB_GZ\*\*\*()** core function which, alphabetically, should probably be placed here. However, I thought to move them at [**Compress**](https://github.com/Petewg/harbour-core/wiki/Compress#harbour-core-compress-zlib-etc-functions) dedicated page, for to be along with the other (contrib) compression functions.
+**NOTE:** there is a group of **HB_GZ\*\*\*()** core function which, alphabetically, should probably be placed here. However, I thought to move them at [**Compress**](https://github.com/Petewg/harbour-core/wiki/Compress#harbour-core-compress-zlib-etc-functions) dedicated page, for to be along with the other (contrib) compression functions. 
+(Also there, have been included the relevant **HB_ZLib\*\*\*()** core functions).
 
 :back: [[Home]]   
 
