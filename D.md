@@ -52,8 +52,9 @@ See also: [**hb_Directory()**](./hb_D/#hb_Directory)
 * **DirRemove(`<cDirName>`) *➜* nSuccess**         
 removes a specified directory. Returns `0` if successful or `-1` if there is an argument error. Otherwise, the `DOS error` code. Note that you must have sufficient rights to delete a directory. A directory must be empty in order to be deleted.
 
-* **DiskChange(`<cDrive>`) *➜* lSuccess**         
-returns true (.T.) if successful; otherwise, it returns false (.F.). `<cDrive>` specifies the letter of the disk drive to change to.
+* **DiskChange(`<cNewDrive>`) *➜* lSuccess**         
+returns true (.T.) if an attempt to change current drive to `<cNewDrive>` was successful, otherwise returns false (.F.).\
+`<cNewDrive>` specifies the letter of the target disk drive to change to.
 
 * **DiskName() *➜* cDrive**         
 Returns the letter of the current DOS drive, without a trailing colon.
