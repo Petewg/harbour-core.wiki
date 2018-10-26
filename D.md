@@ -53,8 +53,7 @@ See also: [**hb_Directory()**](./hb_D/#hb_Directory)
 removes a specified directory. Returns `0` if successful or `-1` if there is an argument error. Otherwise, the `DOS error` code. Note that you must have sufficient rights to delete a directory. A directory must be empty in order to be deleted.
 
 * **DiskChange(`<cNewDrive>`) *➜* lSuccess**         
-returns true (.T.) if an attempt to change current drive to `<cNewDrive>` was successful, otherwise returns false (.F.).\
-`<cNewDrive>` specifies the letter of the target disk drive to change to.
+returns true `.T.` if an attempt to change current drive to `<cNewDrive>` was successful, otherwise returns false `.F.`. Valid values for `<cNewDrive>`, which specifies the letter of the target disk drive to change to, are in range `A-Z` or `a-z`.
 
 * **DiskName() *➜* cDrive**         
 Returns the letter of the current DOS drive, without a trailing colon.
