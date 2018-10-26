@@ -54,6 +54,9 @@ determines if `<xExp>` evaluates to date value (valtype "D").
 * **hb_IsDateTime(`<xExp>`) *➜* lResult**    
 determines if `<xExp>` evaluates to a timestamp (valtype "T") or a date (valtype "D") value.
 
+* **IsDisk(`<cLetter>`) *➜* lResult**    
+returns `.T.` if a disk drive with given `<cLetter>` letter (in range `A-Z` or `a-z`) is attached and visible to system. This is an undocumented Cl*pper function, hence it's probably better to put it here and not into `'I'` legacy  group.
+
 * **hb_IsEvalItem(`<xExp>`) *➜* lResult**    
 determines if `<xExp>` can be evaluated with the Eval() function (f.e. returns .T. for code-blocks and symbols) (valtypes "B" and "S").
 
