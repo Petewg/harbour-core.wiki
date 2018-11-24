@@ -235,6 +235,8 @@
   * [Process Hacker](https://github.com/processhacker/processhacker)
   * [libarchive](https://github.com/libarchive/libarchive) Multi-format archive and compression library 
   ---
+  * [**SILEX** a free website builder](https://www.silex.me/)
+  ---
   * [**awesome lists**](https://github.com/sindresorhus/awesome)
   * [Awesome & Marvelous Amas](https://github.com/sindresorhus/amas) ("Ask Me Anything" list).
   * [ Free Fonts](https://fontlibrary.org/)
