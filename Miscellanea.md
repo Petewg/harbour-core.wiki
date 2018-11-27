@@ -48,7 +48,6 @@
         - [here!](https://github.com/ronreiter/interactive-tutorials/tree/master/tutorials/learn-c.org/en)
         - [here!](http://os.camden.rutgers.edu/c_resources/c_manual/C/EXAMPLES/examples.html)
         - [and here!(zip file)](ftp://ftp.eskimo.com/home/scs/c-faq.com/book/cfaq.zip)
-     #
      * More answers:
         - [...programming exercises and solutions in C](http://www.codeforwin.in/2015/05/basic-programming-practice-problems.html)
         - [The Snippets Collection (outdated, yet useful somehow)](http://www8.cs.umu.se/~isak/snippets/)
