@@ -268,6 +268,8 @@
 #
   * [Why **\`42\`** ?!](https://groups.google.com/forum/#!topic/alt.fan.douglas-adams/595nPukE-Jo) (in case you ever wondered... :-))
 #
+  * [Why numbering should start at zero](http://www.cs.utexas.edu/users/EWD/transcriptions/EWD08xx/EWD831.html)
+#
 <!-- <sup><sub><hr size="1" width="100%" align="LEFT"></hr></sub></sup> -->     
   * [xkcd](https://xkcd.com/)
   * [jokideo](https://jokideo.com/)
