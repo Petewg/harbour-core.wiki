@@ -23,6 +23,7 @@
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
   * [*The Ten Commandments for C Programmers*](https://web.cs.dal.ca/~jamie/UWO/C/the10fromHenryS.html) : old and <s>perhaps</s> "rusty" (like all "Commandments"), still useful though.
   * [Notes on Programming in C](http://www.lysator.liu.se/c/pikestyle.html)
+  * [C Coding Standard (_Coding Rules_)](https://tics.tiobe.com/viewerC/index.php?CSTD=Rule)
   * [Modern C (pdf)](http://icube-icps.unistra.fr/img_auth.php/d/db/ModernC.pdf) *recommended*, particularly for local off-line use.
   * [ISO C documentation](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf) (PDF document)
   * [C libraries indexed](http://www.codecogs.com/library/computing/c/index.php)
