@@ -69,7 +69,7 @@
   </tr>
 </table>
 
-### **Harbour contrib libraries etc.**
+### **Harbour supplemental libraries (contrib) and tool-set**
 <table>
   <tr>
     <td>[[HBWIN]] (Windows API)</td>
