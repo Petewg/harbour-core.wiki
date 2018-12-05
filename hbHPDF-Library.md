@@ -7,6 +7,8 @@ See the quite complete [**official Haru Documentation wiki**](https://github.com
    - [Note 1:](https://github.com/libharu/libharu/issues/179#issuecomment-392067984) All Haru units are printer's points (72 points/inch). Not pixels. PDF is independent of resolution. For example, 14400 units (points) is 200 inches, the maximum size of a PDF document.
    - [Note 2:](https://groups.google.com/d/msg/libharu/bl8Z8N22dp4/yjrVtviSAgAJ) See how to simulate bold/italic font styles. (not personally tested, dunno whether it works or not..)
    - [Haru-users group](https://groups.google.com/forum/#!forum/libharu)
+#
+[**pdf2htmlEX** Publishing PDF Online](https://github.com/coolwanglu/pdf2htmlEX/wiki/Download)
 
 <u>Below is a reference list of the available functions in **hbhpdf** library.</u>   
 - **[HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) ➜ hPdf**    
