@@ -2,14 +2,6 @@
 
 Harbour's *hbHPDF* contrib library includes one-to-one wrappers, with identical names, of (almost) all functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
 See the quite complete [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wiki/API%3A-Document) for details on parameters, returned values and syntax of these functions.
-
-   #### Some randomly collected (possibly useful) notes and links*
-   - [Note 1:](https://github.com/libharu/libharu/issues/179#issuecomment-392067984) All Haru units are printer's points (72 points/inch). Not pixels. PDF is independent of resolution. For example, 14400 units (points) is 200 inches, the maximum size of a PDF document.
-   - [Note 2:](https://groups.google.com/d/msg/libharu/bl8Z8N22dp4/yjrVtviSAgAJ) See how to simulate bold/italic font styles. (not personally tested, dunno whether it works or not..)
-   - [Haru-users group](https://groups.google.com/forum/#!forum/libharu)
-   #### other useful pdf tools
-   - [**pdf2htmlEX** Publishing PDF Online](https://github.com/coolwanglu/pdf2htmlEX/wiki/Download)
-
 ### <u>Reference list of the available functions in **hbhpdf** library.</u>   
 - **[HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) ➜ hPdf**    
   *syntax:*    **`hPdf := HPDF_New()`**   
@@ -275,13 +267,20 @@ Returns zero (`0`) on success, non-zero value on error.
 
 <u>Harbour specific functions:</u>
 - **hb_HPDF_GetErrorString(`<nErrorCode>`) ➜ cErrorDefString**    
-returns the barely informative litteral definition of `<nErrorCode>` as defined into `\harbour\contrib\hbhpdf\harupdf.ch` header file.\
-For a more explanatory error description see [List of error codes](https://github.com/libharu/libharu/wiki/Error-handling#list-of-error-codes) at official Haru PDF Library documentation wiki.
+returns the (barely informative) literal constant of `<nErrorCode>` as it's #define(d) into `\harbour\contrib\hbhpdf\harupdf.ch` header file. For a 'human-friendly' error description see [List of error codes](https://github.com/libharu/libharu/wiki/Error-handling#list-of-error-codes) at official Haru PDF Library documentation wiki.
 
 - **hb_HPDF_IsVersion(`<nMajorVer>, <nMinorVer>, <nBugFixVer>`) ➜ .T.|.F.**   
 returns `.T.` when the used Haru PDF Library version is equal to or greater than the given `<nMajorVer>, <nMinorVer>, <nBugFixVer>`, otherwise returns `.F.`
 
 - **hb_HPDF_Version(`<@nMajorVer>, <@nMinorVer>, <@nBugFixVer>`) ➜ NIL**   
 retrieves version info of the used Haru PDF Library, into the corresponding variables that must be passed by reference.
+#
+   #### Some randomly collected (possibly useful) notes and links
+   - [Note 1:](https://github.com/libharu/libharu/issues/179#issuecomment-392067984) All Haru units are printer's points (72 points/inch). Not pixels. PDF is independent of resolution. For example, 14400 units (points) is 200 inches, the maximum size of a PDF document.
+   - [Note 2:](https://groups.google.com/d/msg/libharu/bl8Z8N22dp4/yjrVtviSAgAJ) See how to simulate bold/italic font styles. (not personally tested, dunno whether it works or not..)
+   - [Haru-users group](https://groups.google.com/forum/#!forum/libharu)
+   #### other useful pdf tools
+   - [**pdf2htmlEX** Publishing PDF Online](https://github.com/coolwanglu/pdf2htmlEX/wiki/Download)
+
 
 :back: [[Home]]    
