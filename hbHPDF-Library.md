@@ -275,12 +275,17 @@ returns `.T.` when the used Haru PDF Library version is equal to or greater than
 - **hb_HPDF_Version(`<@nMajorVer>, <@nMinorVer>, <@nBugFixVer>`) ➜ NIL**   
 retrieves version info of the used Haru PDF Library, into the corresponding variables that must be passed by reference.
 #
-   #### Some randomly collected (possibly useful) notes and links
+   #### Some randomly collected (possibly useful) notes and links about Haru PDF library 
    - [Note 1:](https://github.com/libharu/libharu/issues/179#issuecomment-392067984) All Haru units are printer's points (72 points/inch). Not pixels. PDF is independent of resolution. For example, 14400 units (points) is 200 inches, the maximum size of a PDF document.
    - [Note 2:](https://groups.google.com/d/msg/libharu/bl8Z8N22dp4/yjrVtviSAgAJ) See how to simulate bold/italic font styles. (not personally tested, dunno whether it works or not..)
    - [Haru-users group](https://groups.google.com/forum/#!forum/libharu)
-   #### other useful pdf tools
-   - [**pdf2htmlEX** Publishing PDF Online](https://github.com/coolwanglu/pdf2htmlEX/wiki/Download)
+   #### Other useful PDF related tools
+   - [**SumatraPDF** Reader](https://www.sumatrapdfreader.org/free-pdf-reader.html)   
+     PDF viewer of choice!
+   - [**pdf2htmlEX** Publishing PDF Online](https://github.com/coolwanglu/pdf2htmlEX/wiki/Download)   
+     Convert PDF files to html pages.
+   - [PDFGen](https://github.com/AndreRenaud/PDFGen)   
+     Simple C PDF Creation/Generation library.   
 
 
 :back: [[Home]]    
