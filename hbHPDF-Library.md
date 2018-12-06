@@ -10,7 +10,7 @@ See the quite complete [**official Haru Documentation wiki**](https://github.com
    #### other useful pdf tools
    - [**pdf2htmlEX** Publishing PDF Online](https://github.com/coolwanglu/pdf2htmlEX/wiki/Download)
 
-### <u>Below is a reference list of the available functions in **hbhpdf** library.</u>   
+### <u>Reference list of the available functions in **hbhpdf** library.</u>   
 - **[HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) ➜ hPdf**    
   *syntax:*    **`hPdf := HPDF_New()`**   
 
