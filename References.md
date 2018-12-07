@@ -69,9 +69,14 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
       * [HMG Thinking](https://hmgthinking.wordpress.com/)
       * [JMG (Javascript Mini GUI)](https://github.com/jmgweb/main)
 
-   * **HwGUI** (GUI library for Harbour, supporting Windows and Linux platforms)
+   * **HwGUI** by [Alexander Kresin](http://www.kresin.ru/en/index.html)\
+     GUI library for Harbour, supporting Windows and Linux platforms
      * [HwGUI official page](http://kresin.ru/en/hwgui.html)
      * [HwGUI forum (Brazilian)](https://br.groups.yahoo.com/neo/groups/hwguibr/info)
+
+     * [**GuiServer**](http://www.kresin.ru/en/guisrv.html) :new: \
+       A server application, providing GUI service.
+
 
    * **QtContribs - Harbour Qt Projects**
      * [Sourceforge repository](https://sourceforge.net/projects/qtcontribs/)
