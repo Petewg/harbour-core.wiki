@@ -1,7 +1,13 @@
 :back: **[[Home]]**
 
 ### [Multiple Threads and Mutexes](https://github.com/harbour/core/blob/master/src/vm/thread.c)
-   *For a quite detailed reference about Harbour multi thread programming, please visit Alexander Kresin's [pages](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)*;  *see also Przemek's [introduction](#intro) on multitrhreading* and *[MULTI THREAD SUPPORT](https://github.com/Petewg/harbour-core/wiki/xhb-diff#multi-thread-support)* section of *\<xhb-diff.txt>* (by same author); furthermore, you might want to try out a dozen of *multi-thread samples*, listed into Harbour [/tests](https://github.com/harbour/core/tree/master/tests/mt) sub-directory.       
+#
+<img src="https://raw.githubusercontent.com/Petewg/harbour-core/2c4b4eeed61cc5a6e2d042e354fb8bd72a64ddd3/tests/mt/timeSharing.png" alt="time sharing pic" width="200" height="233">     
+
+#
+
+ *For a quite detailed reference about Harbour multi thread programming, please visit Alexander Kresin's [pages](http://www.kresin.ru/en/hrbfaq_3.html#Doc11)*;  *see also Przemek's [introduction](#intro) on multitrhreading* and *[MULTI THREAD SUPPORT](https://github.com/Petewg/harbour-core/wiki/xhb-diff#multi-thread-support)* section of *\<xhb-diff.txt>* (by same author);
+furthermore, you might want to try out a dozen of *multi-thread samples*, listed into Harbour [/tests](https://github.com/harbour/core/tree/master/tests/mt) sub-directory.       
 
 ---
 * **hb_threadStart(`[<nThreadAttrs>,] <@sStart()>|<bStart>|<cStart> [, <params,...>]` ) *➜* pThreadID|NIL**     
