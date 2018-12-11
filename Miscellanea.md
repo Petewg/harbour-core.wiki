@@ -189,7 +189,7 @@
 * [File Extensions](https://www.file-extensions.org/)
 ---
 #### Uncategorized (yet)
- * [The Jargon File](http://www.catb.org/jargon/html/index.html) [(framed version).](http://catb.org/jargon/html/frames.html)
+ * [The Jargon File](http://www.catb.org/jargon/html/index.html) (also in a [framed](http://catb.org/jargon/html/frames.html) version).
  * [The Computer Jargon Dictionary](http://www.netmeg.net/)   
  * [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
  * [FOLDOC](http://foldoc.org/) computing dictionary.
