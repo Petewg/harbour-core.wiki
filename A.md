@@ -28,11 +28,11 @@ depreciated compatibility function! use `Directory()` or `hb_Directory()` instea
 (note: that's a *hbct* contrib library function) 
 
 * **<a name="aeval"></a>AEval(`<aArray>, <bBlock>, [<nStart>], [<nCount>]`) *➜* aArray**       
-Evaluates the `<bBlock>` for each element into `<aArray>`, starting from `<nStart>` and  continues until `<nCount>`**[<sup>1</sup>]** elements (or all array elements) have been processed.\
+Evaluates the `<bBlock>` for each element into `<aArray>`, starting from `<nStart>` and  continues until `<nCount>`**[<sup>1</sup>]** elements or all array elements have been evaluated (i.e. processed).\
  Default values for `<nStart> & <nCount>` parameters are: `nStart=1`, `nCount=Len(aArray)`.\
- The code-block receives two argument values: the current element being evaluated (value may be of whatever type) and its position (numeric index) into the array.\
+ The code-block receives two argument values: 1) the current element being evaluated (value may be of whatever type) and 2) the numeric position (index) of that element into the array.\
  Example: **`AEval( aArray, {|e,n| Qout(n, e)} )`**\
- **[<sup>1</sup>]** _please note that it does **not** generates any kind of *'out of range'* error in case the `<nCount>` exceeding array elements. This behavior stands also for other array functions._  
+ **[<sup>1</sup>]** _please note that in case the `<nCount>` exceeding the array elements the function does **not** issue any kind of *'out of range'* error (practically, it means that the number of evaluations may not necessarily be equal to `<nCount>`). This behavior stands also for other array functions._
 
 * **AFields(`[<aFieldsnames>], [<aTypes>], [<aWidths>], [<aDecimals>], [<aFlags>]`) *➜* nFields**       
 depreciated compatibility function! use 'DbSTruct()' which retrieves all structural information in a multi-dimensional array.
