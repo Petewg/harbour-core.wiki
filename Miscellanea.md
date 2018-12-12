@@ -193,6 +193,8 @@
  * [The Computer Jargon Dictionary](http://www.netmeg.net/)   
  * [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
  * [FOLDOC](http://foldoc.org/) computing dictionary.
+ #
+ * [Edsger W. Dijkstra Archive](http://www.cs.utexas.edu/users/EWD/welcome.html) The Manuscripts
 #
  * [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
  * [Minisign](https://github.com/jedisct1/minisign) "A dead simple tool to sign files and verify digital signatures."
@@ -256,8 +258,12 @@
   * **[Learn to code for free](https://www.freecodecamp.org/)**
   * **[The Odin Project](https://www.theodinproject.com/courses)**  :new:
 #
-[Edsger W. Dijkstra Archive](http://www.cs.utexas.edu/users/EWD/welcome.html) The Manuscripts
----
+### Fund yourself!   <sub><sup>(or, if you wish/can, make a donation to another open source developer)</sup></sub>
+  * [Bountysource](https://www.bountysource.com/)
+     (_"hunting for bounties.."_)
+  * [Liberapay](https://liberapay.com/) 
+    (_a recurrent donations platform._)
+
 ---        
 
 ### A few (totally irrelevant and, occasionally, funny) links.
