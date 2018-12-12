@@ -258,11 +258,13 @@
   * **[Learn to code for free](https://www.freecodecamp.org/)**
   * **[The Odin Project](https://www.theodinproject.com/courses)**  :new:
 #
-### Fund yourself!   <sub><sup>(or, if you wish/can, make a donation to another open source developer)</sup></sub>
-  * [Bountysource](https://www.bountysource.com/)
-     (_"hunting for bounties.."_)
-  * [Liberapay](https://liberapay.com/) 
-    (_a recurrent donations platform._)
+### Fund yourself!   <sub><sup>(or, if you want/can, make donation(s) to other open source developer(s))</sup></sub>
+  * [Bountysource](https://www.bountysource.com/)   
+     <sup>(_"hunting for bounties.."_)</sup>
+  * [Liberapay](https://liberapay.com/)    
+    <sup>(_a recurrent donations platform_)</sup>
+  * [IssueHunt](https://issuehunt.io/)    
+    <sup>(_Earn rewards from communities_)</sup>
 
 ---        
 
