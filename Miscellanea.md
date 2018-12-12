@@ -1,15 +1,13 @@
- This is a draft page, with links to articles/forum-messages/blog-posts/documentation-excerpts etc. They're mostly *C-oriented*, and are cited here with no particular order.   
+ <sup>This is a draft page, with links to articles/forum-messages/blog-posts/documentation-excerpts etc. They're mostly ***C-oriented***, and are cited here with no particular order.</sup>   
 
-   <details>
-      <summary>Contents</summary>   
-         <p><a href="./Miscellanea#c-readings">C reading material</a></p>
-            <ul><p><a href="./Miscellanea#c-pointers">Pointers</a></p>
-                <p><a href="./Miscellanea#c-source-code-snipets-etc">C-code-snipets</a></p>
-                <p><a href="./Miscellanea#c-qa">C Q&A </a></p> 
-            </ul>
-         <p><a href="./Miscellanea#non-c-related-topics">Non-C-related topics</a></p>
-         <p><a href="./Miscellanea#miscellaneous-links--tools">Miscellaneous links</a></p>
-   </details>
+   <p><a href="./Miscellanea#c-readings">C reading material</a></p>
+   <ul><p><a href="./Miscellanea#c-pointers">Pointers</a></p>
+   <p><a href="./Miscellanea#c-source-code-snipets-etc">C-code-snipets</a></p>
+   <p><a href="./Miscellanea#c-qa">C Q&A </a></p> 
+   </ul>
+   <p><a href="./Miscellanea#non-c-related-topics">Non-C-related topics</a></p>
+   <p><a href="./Miscellanea#miscellaneous-links--tools">Miscellaneous links</a></p>
+
 
 ***    
 
