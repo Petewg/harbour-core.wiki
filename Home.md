@@ -99,7 +99,7 @@
 ---
 ### See also: 
    * the **[[References]]** page (*additional documentation links and more..*).   
-<img src="http://www.hawking.org.uk/uploads/1/2/2/1/12210141/8458875.jpg" alt="Into a Black Hole" width="64" height="48">
 ----
+<img src="http://www.hawking.org.uk/uploads/1/2/2/1/12210141/8458875.jpg" alt="Into a Black Hole" width="64" height="48">
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type"> Harbour Functions Dictionary</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://github.com/Petewg" property="cc:attributionName" rel="cc:attributionURL">Pete D.</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
 
