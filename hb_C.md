@@ -31,7 +31,7 @@ Set/get current code-page being used by application.
 Important: before invoking the function (for set), you must, previously, **REQUEST** the linkage of proper code-page object you intend to use; this can be done using the statement:    
    `REQUEST HB_CODEPAGE_ITWIN`    (for italian "win" code page.)   
 The function returns the previous (old) code-page.   
-NOTE: The hb_cdpSelect() function has the same functionality as **Set()** function (see below).   
+NOTE: The hb_cdpSelect() function has the same functionality as **Set(_SET_CODEPAGE)** function (cited below for convenience).   
 
     * **SET(`_SET_CODEPAGE, [<cCDP>]`) *➜* `<cPrevCDP>`**    
    set/get internal HVM codepage which is used in string comparison operation
