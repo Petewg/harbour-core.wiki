@@ -3,7 +3,7 @@
 Harbour's *hbHPDF* contrib library includes one-to-one wrappers, with identical names, of (almost) all functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
 See the quite complete [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wiki/API%3A-Document) for details on parameters, returned values and syntax of these functions.
 
-A probably important note (made by fellow Maurizio la Cecilia in [this post](https://groups.google.com/forum/#!topic/harbour-devel/CzEiQI3cygQ)) about using hbhpdf library: *"... if hbhpdf is linked with hbwin and/or xhb it needs that hbhpdf is referenced before each of the latter in hbp/hbc file."*
+A probably important note (made by Maurizio la Cecilia in [this post](https://groups.google.com/forum/#!topic/harbour-devel/CzEiQI3cygQ)) regarding hbHPDF library usage: *"... if **hbhpdf** is linked with **hbwin** and/or **xhb** it needs that hbhpdf is referenced **before* each of the latter in hbp/hbc file."*
 
 
 ### <u>Reference list of the available functions in **hbhpdf** library.</u>   
