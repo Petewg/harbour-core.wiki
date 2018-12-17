@@ -33,10 +33,11 @@ reconstructs the `<cSerialized>` byte sequence, previously created (serialized) 
 The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.  
  
 * **hb_SetClsHandle(`<oObject>, <nClassHandle>`) *➜* nPrevClassHandle**   
-  "Real dirty function, though very usefull under certain circunstances:
+  “Real dirty function, though very usefull under certain circunstances:
   It allows to change the class handle of an object into another class handle,
-  so the object behaves like a different Class of object.
-  Based on objects.lib SetClsHandle()." :qouote:
+  so the object behaves like a different Class of object. Based on objects.lib SetClsHandle().”    
+Note: *renamed to **__objSetClassHandle()** while the `hb_setClsHandle()` old function name covered by `HB_LEGACY_LEVEL5` macro (it means, both names co-exists so long as the LEVEL5 is not enabled).*
+
 
 * **hb_SetCodepage( `[<cCodepageID>]` )** *➜* cOldCodepageID   
    :x: depreciated! use [**hb_cdpSelect()**](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpSelect) instead of this function.
