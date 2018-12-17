@@ -30,7 +30,13 @@ The serialized data can be **rebuilt**, later, to **its original form** using th
 
 * **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) *➜* xValue**          :gem:   
 reconstructs the `<cSerialized>` byte sequence, previously created (serialized) by 'hb_Serialize()', and returns the data in their original structure, (f.e. array, timestamp, object etc).
-The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.   
+The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for code-page translation in serialization and de-serialization operations. By default `VM's` code-page is used.  
+ 
+* **hb_SetClsHandle(`<oObject>, <nClassHandle>`) *➜* nPrevClassHandle**   
+  "Real dirty function, though very usefull under certain circunstances:
+  It allows to change the class handle of an object into another class handle,
+  so the object behaves like a different Class of object.
+  Based on objects.lib SetClsHandle()." :qouote:
 
 * **hb_SetCodepage( `[<cCodepageID>]` )** *➜* cOldCodepageID   
    :x: depreciated! use [**hb_cdpSelect()**](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpSelect) instead of this function.
