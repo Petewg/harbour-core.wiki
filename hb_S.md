@@ -40,7 +40,8 @@ Note: *renamed to **__objSetClassHandle()** while the `hb_setClsHandle()` old fu
 
 
 * **hb_SetCodepage( `[<cCodepageID>]` )** *➜* cOldCodepageID   
-   :x: depreciated! use [**hb_cdpSelect()**](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpSelect) instead of this function.
+   :x: depreciated! (in fact, has been covered by HB_LEGACY_LEVEL2 which means that <s>will be</s> currently has been removed.   
+ NOTE to users: use [**hb_cdpSelect()**](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpSelect) or **Set(_SET_CODEPAGE)** instead of this function.
 
 * **hb_setEnv( `<cEnvName>, [<cNewVal>]`) *➜* lOK**    
 sets or deletes (when `<cNewVal>` is NIL) <u>process</u> environment variable `<cEnvName>`.
