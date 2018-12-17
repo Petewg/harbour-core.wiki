@@ -28,7 +28,7 @@ returns O/S code-page ID.
 * <a name="hb_cdpSelect"/>**hb_cdpSelect(`[<cNewCPID>]`) *➜* `<cPrevCDP>`**        
 Set/get current code-page being used by application.   
 `<cNewCPID>` (must be in uppercase!) is an optional code-page ID to become current.      
-Before invoking the function (for set), you must have **REQUEST**ed the relevant code-page module that you intend to use, taht cann be done using the statement:    
+Important: before invoking the function (for set), you must, previously, **REQUEST** the linkage of proper code-page object you intend to use; this can be done using the statement:    
    `REQUEST HB_CODEPAGE_ITWIN`    (for italian "win" code page.)   
 The function returns the previous (old) code-page.   
 NOTE: The hb_cdpSelect() function has the same functionality as **Set()** function (see below).   
