@@ -366,7 +366,7 @@ See complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/
 Sets the show state of the the window pointed out by `<hWnd>`, according to `<nShowCmd>` parameter.
 Possible values for `<nShowCmd>` are *SW_HIDE, SW_NORMAL, SW_MINIMIZE, SW_MAXIMIZE, SW_RESTORE* etc.\
 The function returns `TRUE` if the window was previously visible, otherwise `FALSE`(if window was hidden). Use *wapi_GetLastError()* to determine whether the function succeeded or not to set the new show state.\
-:exclamation:NOTE: *this function is new, provided with [this Dec 29, 2018](https://github.com/harbour/core/commit/039fb78b466ebdc6c6e4177d4f2c45d34c857243) commit, therefore is not available in earlier versions.\ 
+:exclamation:NOTE: *this function is new, provided with [this Dec 29, 2018](https://github.com/harbour/core/commit/039fb78b466ebdc6c6e4177d4f2c45d34c857243) commit, therefore is not available in earlier versions.\
 See also: [ShowWindow function](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-showwindow) at MSDN.
 
 
