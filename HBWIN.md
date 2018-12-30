@@ -227,7 +227,7 @@ This function attempts to copy an existing file to a new one.
 \- If `<lNoOverwrite>` is FALSE (or not passed at all) and the new file specified by `<cDestinationFileName>` already exists, the function **overwrites** the existing file. If it's TRUE and the new file already exists, the function fails. 
 In any case (and regardless of `<lNoOverwrite>`), if the destination file already exists and has the FILE_ATTRIBUTE_HIDDEN or FILE_ATTRIBUTE_READONLY attribute set, the function will fail with ERROR_ACCESS_DENIED.   
 \- Returns `.T.` on success or `.F.` on failure. Use wapi_GetLastError() to retrieve a specific error description.  
-:exclamation:NOTE: *this function is available on [Harbour 3.4 fork](https://vszakats.github.io/harbour-core/) only! (I've put it here because it's a nice function :-) and should be merged into 3.2)*     
+:exclamation:NOTE: *this function is available on [Harbour 3.4 fork](https://vszakats.github.io/harbour-core/) only! (I've put it here because it's a nice function :-) and should be adapted for and merged into 3.2)*     
 
 * **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
 
@@ -317,8 +317,8 @@ Multiplies two 32-bit values (`<nNumber>, <nNumerator>`) and then divides the 64
 If the function succeeds, the return value is the result of the multiplication and division, **rounded** to the nearest integer. If either an overflow occurred or `nDenominator` was `0` (zero), the return value is -1.\
 Remark: I think this function is **buggy!** Try this:
   ```Harbour
-  ? wapi_MulDiv( 1234567890, 3, 1 ) // --> -1
   ? 1234567890 * 3 / 1              // --> 3703703670.00
+  ? wapi_MulDiv( 1234567890, 3, 1 ) // --> -1
   ```
   Given that the function is an one-line-wrapper for [MulDiv()](https://msdn.microsoft.com/en-us/library/windows/desktop/aa383718(v=vs.85).aspx), seems that the "bug" isn't actually originating from HBWIN library.
 
@@ -361,6 +361,14 @@ Sets the last-error code for the calling thread.
 Returns a value `>=32` on success, or `<32` on failure.    
 Possible values for `<cOperation>` is 'edit', 'explore', 'open', 'print', 'play(?)', 'properties(?)'.   
 See complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb762153(v=vs.85).aspx)
+
+* **wapi_ShowWindow(`<hWnd>, [<nShowCmd>]`) *➜* lPrevShowState**    
+Sets the show state of the the window pointed out by `<hWnd>, according to `<nShowCmd>` parameter.
+Possible values for `<nShowCmd>` are `SW_HIDE, SW_NORMAL, SW_MINIMIZE, SW_MAXIMIZE, SW_RESTORE` etc.
+The function returns `TRUE` if the window was previously visible, otherwise (window was hidden) returns FALSE. Use wapi_GetLastError() to determine whether the function succeeded or not to set the new show state.\
+:exclamation:NOTE: *this function is new, provided with [this Dec 29, 2018](https://github.com/harbour/core/commit/039fb78b466ebdc6c6e4177d4f2c45d34c857243)* not available in earlier versions.\
+See also: [ShowWindow function](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-showwindow) @ MS
+
 
 * **wapi_Sleep(`<nMilliseconds>`) *➜* NIL**    
 suspends the execution of the current thread until the `<nMilliseconds>` (expressed in [milliseconds](https://en.wikipedia.org/wiki/Millisecond)) time-out interval elapsing.
