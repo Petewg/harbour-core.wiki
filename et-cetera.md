@@ -11,6 +11,8 @@
 * [Harbour build settings](./Build-settings/) (envars)
 
 * [xhb-diff.txt](https://github.com/Petewg/harbour-core/wiki/xhb-diff) ("Must read" #1)
+
+* [How to build and use pCode DLL with hbmk2](http://harbour-devel.1590103.n2.nabble.com/How-to-build-and-use-pCode-DLL-with-hbmk2-td4533647.html#none) (an interesting thread in old `harbour-devel` mailing list)
 ---------------------------   
 
 ### Extended Literals<a name="literals"></a>
