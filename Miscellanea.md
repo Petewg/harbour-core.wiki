@@ -15,7 +15,7 @@
   * **[C Programming Language](https://devdocs.io/c/)** at [DevDocs](https://devdocs.io/) : "fast, organized, and searchable interface", highly recommended!)
   * [**C Tutorials**](https://www.codingunit.com/category/c-tutorials) at [CodingUnit Programming Tutorials](https://www.codingunit.com/) : another very well organized site, along with a quite complete [C Language Reference](https://www.codingunit.com/category/c-language-reference), that "may inspire you to write some good programs"; highly recommended too!
 
-  * [Beej's Guide to C Programming](https://beej.us/guide/bgc/html/multi/index.html) : to some degree lengthy and verbose, yet quite good (and at any rate, very enjoyable reading ;-)). Part of [**Beej's Guides**](http://beej.us/guide/) (recommended!)    
+  * [Beej's Guide to C Programming](https://beej.us/guide/bgc/html/multi/index.html) : although the author alleges thtat "this is completely incomplete", I found it to some degree extensive and verbose, yet quite good (and at any rate, very enjoyable reading ;-)). Part of [**Beej's Guides**](http://beej.us/guide/) (recommended!)    
   * [C Programming wikiBook](https://en.wikibooks.org/wiki/C_Programming)
   * [C Programming](http://www.eskimo.com/~scs/cclass/) 
   * [C Programming Reference Guide](http://os.camden.rutgers.edu/c_resources/c_manual/C/)
@@ -227,6 +227,9 @@
   * [Unix - Linux indroduction](https://bootlin.com/doc/legacy/command-line/unix_linux_introduction.pdf) (pdf file, found [here!](https://bootlin.com/doc/legacy/command-line/))
   * [GNU/Linux Summary of most useful commands](https://bootlin.com/doc/legacy/command-line/command_memento.pdf) (nicely grouped summary, in a handy 1-page pdf file, from the [same source](https://bootlin.com/doc/legacy/command-line/)).
   * [Linux Filesystem Hierarchy Standard](http://www.pathname.com/fhs/2.2/fhs-6.1.html) (to get a clue about "where is what" (or where it _should be_, anyway))
+
+  * [**antiX Linux**](https://antixlinux.com/),  a light, but fully functional and flexible free operating system for both newcomers and experienced users of Linux.
+
 ---
 ### Miscellaneous links & tools 
   * [ImDisk Virtual Disk Driver](http://www.ltr-data.se/opencode.html/#ImDisk) (see also  [ImDisk Toolkit](https://sourceforge.net/projects/imdisk-toolkit/))   
