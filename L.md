@@ -27,7 +27,7 @@ returns the number of digits plus the decimal point, the decimal digits and the 
 returns the natural logarithm of a number.
 
 * **Lower(`<cString>`) *➜* cLowerString**       
-returns a replica of <cString> but with all alphabetic characters converted to lowercase. All other characters remain the same as in the original string.
+returns a replica of `<cString>` but with all alphabetic characters converted to lowercase. All other characters remain the same as in the original string.
 
 * **LTrim(`<cString>`) *➜* cTrimString**       
 removes all leading spaces of `<cString>`. If the string contains spaces only, a null string (`""`) is returned.
