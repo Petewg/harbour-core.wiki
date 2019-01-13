@@ -16,7 +16,8 @@
 #
  * [A Harbour Project How-To](http://gnosis.cx/publish/programming/harbour.html)\
     "A gentle introduction to an open-source implementation of the Clipper language"\
-    An interesting article dated back at very early stage of Harbour (circa 2000 (!)). It's being cited here for historical reasons (or as it's said, “to let the younger know, and the elders to remember.”). 
+    An interesting article dated back at very early stage of Harbour (April 2000 :!:). It's being cited here for historic reasons (or as it's said, “to let the younger know, and the elders to remember.”). 
+#
 
 ### Mailing Lists
   * [Harbour Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
