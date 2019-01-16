@@ -113,9 +113,9 @@
     - [The Development of the C Language](http://csapp.cs.cmu.edu/3e/docs/chistory.html) (by [Dennis M. Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie))   
   - *...and how it might end!*   
     - [The long goodbye to C](http://esr.ibiblio.org/?p=7711)
-  - yet, the question still standing
+  - yet, the question still standing:
     - ["Why does the C programming language refuse to die?"](https://groups.google.com/forum/#!topic/comp.lang.c/_FnvR6WVnwY)
-
+#
   * [Improving and Fixing C Code](https://web.cs.dal.ca/~jamie/UWO/C/improvecode.html)
 
   * [Format-string spefifiers (*printf()* etc.)](https://wpollock.com/CPlus/PrintfRef.htm#printfConv)
