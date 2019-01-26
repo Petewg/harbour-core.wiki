@@ -293,8 +293,7 @@
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
 
 ### Off-topic (<sub><sup>rather uninteresting, out-of-place/context</sup></sub>) links
-  * [Curricular Resources in English as a Second Language](https://www.cln.org/subjects/esl_cur.html)
-  * [Common Errors in English Usage](https://brians.wsu.edu/common-errors-in-english-usage/)
+  * [Common Errors in English Usage](https://brians.wsu.edu/common-errors/)
 
 #
 :back: [[References]]
