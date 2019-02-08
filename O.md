@@ -47,10 +47,10 @@ returns the current key number (positional).
 * **ordKeyRelPos( [nNewPos] ) *➜* nOldPos**      
 returns relative position in index file (in a range from 0.0 to 1.0).
 
-* **ordKeyVal() *➜* uKeyValue**   
-returns the current record's key value. The data type of the value is the same as that of the key expression used to
-create the order.
-The function shall return NIL if:   
+* **ordKeyVal() *➜* uKeyValue|NIL**   
+returns the current record's _**key value**_.   
+The _data type_ of the value is the same as that of the key expression used to
+create the order. However, the function returns **NIL** when:   
    - There is no controlling order   
    - The record pointer is at the end of file (in which case, the `Eof()` function returns true `.T.`)   
    - There is no key defined for this record (for example, the record pointer has been moved to a record that does not meet the order's **`'for'`** condition or that lies outside of its specified scope)   
