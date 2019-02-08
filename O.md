@@ -12,12 +12,12 @@ Returns the number of indexes that are open in a work area.
 creates an index for the database open in the current work area.
 
 * **ordIsUnique(`[<cOrder> | <nPosition>], [<cIndexFile>]`) *➜* lUnique**   
-     `<cOrder> | <nPosition>` is the name of the order or a number
-     representing its position in the order list. If omitted or NIL, the controlling
-     order is assumed. Specifying an invalid order will raise a runtime error.
-     `<cIndexFile>` is the name of an index file, including an optional
-     drive and directory (no extension should be specified). If `<cIndexFile>` is not open by the current process, a runtime error is raised. Use this argument with `<cOrder>` to remove ambiguity when there are two or more orders with the same name in different index files.
-The function returns the status of the indicated order's unique flag as a logical value.
+The function returns the status of the indicated order's unique flag as a logical value.   
+`<cOrder> | <nPosition>` is either the name of the order or its position in the order list. If omitted or NIL, the controlling
+order is assumed. Specifying an invalid order will raise a runtime error.
+`<cIndexFile>` is the name of an index file, including an optional
+drive and directory (no extension should be specified). If `<cIndexFile>` is not open by the current process, a runtime error is raised. Use this argument with `<cOrder>` to remove ambiguity when there are two or more orders with the same name in different index files.
+
 
 * **ordKey( `<cOrderName>|<nOrder> [, <cOrderBagName>]` ) *➜* cIndexKey**     
 returns the key expression of an order.      
@@ -31,12 +31,12 @@ adds keys to a custom built order which is an order that is
      create such an order, it is initially empty.  You must then manually add
      and delete keys using ORDKEYADD() and ORDKEYDEL().
 
+* **ordKeyCount(`[cOrderName] [, cOrderBagName]`) *➜* TotalKeys**     
+returns total number of order keys.
+
 * **ordKeyDel(`[<cOrder>|<nPosition>],[<cIndexFile>],[<expKeyValue>]`) *➜* lOk**     
 deletes a key from a custom built order which is an order
      that is not automatically maintained by the DBFCDX driver.
-
-* **ordKeyCount(`[cOrderName] [, cOrderBagName]`) *➜* TotalKeys**     
-returns total number of order keys.
 
 * **ordKeyGoto(`<nOrderKeyPos>`) *➜* lOk**       
 moves order key-pointer to a new order position.
@@ -46,6 +46,16 @@ returns the current key number (positional).
 
 * **ordKeyRelPos( [nNewPos] ) *➜* nOldPos**      
 returns relative position in index file (in a range from 0.0 to 1.0).
+
+* **ordKeyVal() *➜* uKeyValue**   
+returns the current record's key value. The data type of the value is the same as that of the key expression used to
+create the order.
+The function shall return NIL if:   
+   - There is no controlling order   
+   - The record pointer is at the end of file (in which case, the `Eof()` function returns true `.T.`)   
+   - There is no key defined for this record (for example, the record pointer has been moved to a record that does not meet the order's **`'for'`** condition or that lies outside of its specified scope)   
+
+  The value returned by `ordKeyVal()` is retrieved from the controlling order, which is faster than accessing the actual record into database file.
 
 * **ordListAdd(`<cOrderBagName>,[<cOrderName>]`) *➜* NIL**       
 opens an index file in a used work area and adds all contained indexes to the list of open indexes. Does not affect the controlling index, unless it is the first opening index file in the work area.
