@@ -45,7 +45,7 @@ moves order key-pointer to a new order position.
 returns the current key number (positional).      
 
 * **ordKeyRelPos( [nNewPos] ) *➜* nOldPos**      
-returns relative position in index file (in a range from 0.0 to 1.0).
+returns relative position in index file (in the range from `> 0.0` to `< 1.0`). Returned value is same as the result of division `ordKeyNo() / ordKeyCount()`  but much faster.
 
 * **ordKeyVal() *➜* uKeyValue|NIL**   
 returns the current record's _**key value**_.   
@@ -55,13 +55,18 @@ create the order. However, the function returns **NIL** when:
    - The record pointer is at the end of file (in which case, the `Eof()` function returns true `.T.`)   
    - There is no key defined for this record (for example, the record pointer has been moved to a record that does not meet the order's **`'for'`** condition or that lies outside of its specified scope)   
 
-  The value returned by `ordKeyVal()` is retrieved from the controlling order, action which is **faster** than accessing the actual record into database file.
+  The value returned by `ordKeyVal()` is retrieved from the controlling order, action which is **faster** than accessing the actual record into database file.   
+*NOTE: This function is a Harbour function (does not exist in the original CA-Cl\*pper).*
 
 * **ordListAdd(`<cOrderBagName>,[<cOrderName>]`) *➜* NIL**       
 opens an index file in a used work area and adds all contained indexes to the list of open indexes. Does not affect the controlling index, unless it is the first opening index file in the work area.
 
 * **ordListClear() *➜* NIL**      
 closes all indexes opened in a work area.
+
+* **ordListRebuild() *➜* NIL**      
+This function rebuilds (recreates) **all** the orders (indexes) in the current or aliased order list.
+It is equivalent to _REINDEX_ command. To rebuild a single order, _ordCreate()_ should be used.
 
 * **ordName( `[<nOrder>] [,<cIndexFile>]` ) *➜* cIndexName**       
 returns the name of the specified order in the current order list or the specified order bag if opened in the current order list.
@@ -74,6 +79,12 @@ selects an index opened in a work area as the `controlling` index.
 
 * **ordSetRelation(`<nArea>|<cAlias>, <bKey>, [<cKey>]`) *➜* NIL**       
 creates a relation between the current work area (parent) and a secondary work area (Child) specified with `<nArea>` or `<cAlias>`. 
+
+* **ordSkipRaw()** *➜* ???**       
+(TODO!)
+
+* **ordSkipUnique()** *➜* ???**       
+(TODO!)
 
 * **ordWildSeek( `<cWildCardString>, [<lCurrentRec>], [<lBackwards>]` ) *➜* lFound**       
 returns .T. if a record matching `<cWildCardString>` found in the controlling index, or .F. otherwise.
