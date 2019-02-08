@@ -85,7 +85,7 @@ creates a relation between the current work area (parent) and a secondary work a
 
 * **ordSkipUnique(`[<nDirection>]`)** *➜* lSuccess**       
 Move the record pointer to the next or previous **unique key** in the controlling order.   
-`<nDirection>` specifies whether the function will skip to the next or previous key. Omitting this value or specifying it as 1 causes the record pointer to skip forward to the next unique key. Specifying a negative value makes it skip backward to the previous key.   
+`<nDirection>` specifies whether the function will skip to the next or previous key. If omitted or specified as `1` causes the record pointer to skip forward to the next unique key. A negative value forces a backward move towards previous unique key.   
 Returns `.T.` (true) on success or `.F.` (false) otherwise.   
 This function allows to make a non-unique order look like a unique order. Each time it's used, record pointer is moving to the next (or previous) unique key exactly as if was skipping through a unique order. This function eliminates the problems associated with maintaining a unique order, while provides fast access to unique keys.
 
