@@ -55,7 +55,7 @@ create the order. However, the function returns **NIL** when:
    - The record pointer is at the end of file (in which case, the `Eof()` function returns true `.T.`)   
    - There is no key defined for this record (for example, the record pointer has been moved to a record that does not meet the order's **`'for'`** condition or that lies outside of its specified scope)   
 
-  The value returned by `ordKeyVal()` is retrieved from the controlling order, which is faster than accessing the actual record into database file.
+  The value returned by `ordKeyVal()` is retrieved from the controlling order, action which is **faster** than accessing the actual record into database file.
 
 * **ordListAdd(`<cOrderBagName>,[<cOrderName>]`) *➜* NIL**       
 opens an index file in a used work area and adds all contained indexes to the list of open indexes. Does not affect the controlling index, unless it is the first opening index file in the work area.
