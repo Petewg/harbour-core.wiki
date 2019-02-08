@@ -8,8 +8,16 @@ Returns the number of indexes that are open in a work area.
          original CA-Cl\*pper namespace. This should have been
          marked as HB_EXTENSION, but it's not.*
 
-* **ordCreate(`<cIndexFile>,[<cIndexName>],<cIndexExpr>,<bIndexExpr>,[<lUnique>]` ) *➜* NIL**     
+* **ordCreate(`<cIndexFile>,[<cIndexName>],<cIndexExpr>,<bIndexExpr>,[<lUnique>]`) *➜* NIL**     
 creates an index for the database open in the current work area.
+
+* **ordIsUnique(`[<cOrder> | <nPosition>], [<cIndexFile>]`) *➜* lUnique**   
+     `<cOrder> | <nPosition>` is the name of the order or a number
+     representing its position in the order list. If omitted or NIL, the controlling
+     order is assumed. Specifying an invalid order will raise a runtime error.
+     `<cIndexFile>` is the name of an index file, including an optional
+     drive and directory (no extension should be specified). If `<cIndexFile>` is not open by the current process, a runtime error is raised. Use this argument with `<cOrder>` to remove ambiguity when there are two or more orders with the same name in different index files.
+The function returns the status of the indicated order's unique flag as a logical value.
 
 * **ordKey( `<cOrderName>|<nOrder> [, <cOrderBagName>]` ) *➜* cIndexKey**     
 returns the key expression of an order.      
