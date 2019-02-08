@@ -4,9 +4,7 @@ set the condition and scope for an order and returns true on success, false on e
 
 * **ordCount(`[<cOrderBagName>]`) *➜* nOpenIndexes**   
 Returns the number of indexes that are open in a work area.   
-*NOTE: This function is a new Harbour function implemented in the
-         original CA-Cl\*pper namespace. This should have been
-         marked as HB_EXTENSION, but it's not.*
+*NOTE: This function is a new Harbour function implemented in the original CA-Cl\*pper namespace. This should have been marked as HB_EXTENSION, but it's not.*
 
 * **ordCreate(`<cIndexFile>,[<cIndexName>],<cIndexExpr>,<bIndexExpr>,[<lUnique>]`) *➜* NIL**     
 creates an index for the database open in the current work area.
@@ -56,7 +54,7 @@ create the order. However, the function returns **NIL** when:
    - There is no key defined for this record (for example, the record pointer has been moved to a record that does not meet the order's **`'for'`** condition or that lies outside of its specified scope)   
 
   The value returned by `ordKeyVal()` is retrieved from the controlling order, action which is **faster** than accessing the actual record into database file.   
-*NOTE: This function is a Harbour function (does not exist in the original CA-Cl\*pper).*
+*NOTE: This function is a new Harbour function (does not exist in the original CA-Cl\*pper).*
 
 * **ordListAdd(`<cOrderBagName>,[<cOrderName>]`) *➜* NIL**       
 opens an index file in a used work area and adds all contained indexes to the list of open indexes. Does not affect the controlling index, unless it is the first opening index file in the work area.
@@ -80,7 +78,7 @@ selects an index opened in a work area as the `controlling` index.
 * **ordSetRelation(`<nArea>|<cAlias>, <bKey>, [<cKey>]`) *➜* NIL**       
 creates a relation between the current work area (parent) and a secondary work area (Child) specified with `<nArea>` or `<cAlias>`. 
 
-* **ordSkipRaw()** *➜* ???**       
+* **ordSkipRaw() *➜* ???**       
 (TODO!)
 
 * **ordSkipUnique(`[<nDirection>]`)** *➜* lSuccess**       
@@ -90,8 +88,10 @@ Returns `.T.` (true) on success or `.F.` (false) otherwise.
 This function allows to make a non-unique order look like a unique order. Each time it's used, record pointer is moving to the next (or previous) unique key exactly as if was skipping through a unique order. This function eliminates the problems associated with maintaining a unique order, while provides fast access to unique keys.
 
 * **ordWildSeek( `<cWildCardString>, [<lCurrentRec>], [<lBackwards>]` ) *➜* lFound**       
-returns .T. if a record matching `<cWildCardString>` found in the controlling index, or .F. otherwise.
+returns `.T.` if a record matching `<cWildCardString>` found in the controlling index, or `.F.` otherwise.   
+*NOTE: This function is a new Harbour function (does not exist in the original CA-Cl\*pper).*
 
+#
 * **OS() *➜* cOSName**       
 returns the operating system name as a character string.
 
