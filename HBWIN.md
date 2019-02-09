@@ -167,7 +167,7 @@ for example:
 ```
 #
 Windows registry functions (incomplete...)\
-**NOTE:** _Useful test-code, demonstrating the usage of several registry functions, can be found into `/contrib/hbwin/tests/` folder, [**here.**](https://github.com/harbour/core/blob/master/contrib/hbwin/tests/registry.prg)_
+**NOTE:** _Useful sample code, that demonstrates the usage of various registry functions, can be found into `/contrib/hbwin/tests/` folder, [**here.**](https://github.com/harbour/core/blob/master/contrib/hbwin/tests/registry.prg)_
 
 * **win_regCloseKey() *➜* x???** (TODO!) 
 
@@ -206,7 +206,17 @@ Forces system events processing which may means that it "dispatches incoming sen
 * **win_Unicode() *➜* .T.|.F.**   
 checks if UNICODE encoding is in use or not.
 
------------      
+* **win_UuidCreateString(`<@nRPCStatus>`)  *➜* cUUID**   
+If succeed, returns a stringified UUID (Universally Unique Identifier) or empty string on failure.\
+Possible values acquired via passed by reference `<nRPCStatus>` include:
+
+   Value | Meaning
+   :----|:---------
+   RPC_S_OK (0) | The call to function succeeded. A valid UUID created.
+   RPC_S_UUID_LOCAL_ONLY (1824) | The UUID is guaranteed to be unique to this computer only.
+   RPC_S_UUID_NO_ADDRESS (1739) | Cannot get Ethernet or token-ring hardware address for this computer. 
+
+#
 
 * **wapi_AddFontResourceEx(`<cFontFile>, <nLoadFlag>`) *➜* nResult**   
 adds (loads) the font resource(s) from the specified `<cFontFile>` file to the system. Fonts added with this function can be marked as private and not enumerable by utilizing `<nLoadFlag>`.  
