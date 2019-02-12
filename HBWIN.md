@@ -47,7 +47,7 @@ Returns either the width or height (when `<lHeight>` is not NIL and defined as `
 * **win_GetDocumentProperties() *➜* (TODO!)**   
 
 * **win_GetTextSize(`<hDC>, <cString>, [<nLength>], [<lWidth>]`) *➜* nWidth|nHeight**    
-Calculates, in device units, the width or height that will be needed to show up on device `<hDC>`, either the entire string `<cString>` or a portion of it, as defined by `<nLength>` which must be lesser than Len() of `<cString>` otherwise defaults to that. If, for whatever reason, the function fail, zero is returned.
+Calculates, in device units, the width or height that will be needed to show up on device `<hDC>`, either the entire string `<cString>` or a portion of it, as defined by `<nLength>` which, if it's bigger than Len() of `<String>`, is reasonably reduced to equal that. If `<lWidth>` specified as .T. or ommited (in which case defaults to `.T.`) the value returned represents width otherwise the height of text. If, for whatever reason, the function fail, zero is returned.
 
 
 * **win_LoadBitmapFile(`<cBMPFile>`) *➜* cBMPbuffer**    
