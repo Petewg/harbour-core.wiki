@@ -255,6 +255,12 @@ In any case (and regardless of `<lNoOverwrite>`), if the destination file alread
 
 * **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
 
+* **wapi_DrawText(`<hDC>, <cText>, <ahRECT>`, [<nFormatMethod>]) *➜* hDC** 
+Draws formatted text in the specified rectangle. It formats the text according to the specified format (expanding tabs, justifying characters, breaking lines, and so forth) (see **hbwin.ch** for available formats).    
+If the function succeeds, the return value is the height of the text in logical units. If DT_VCENTER or DT_BOTTOM is specified, the return value is the offset from lpRect->top to the bottom of the drawn text
+
+If the function fails, the return value is zero.
+
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) *➜* hWnd**    
  returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
 :exclamation:<u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (`valtype == P`).   
