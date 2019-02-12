@@ -400,8 +400,8 @@ suspends the execution of the current thread until the `<nMilliseconds>` (expres
 
 * **__wapi_DEVMODE_Get(`<pDEVMODE>, <hashToReadInto>`) *➜* NIL**    
 
-* **__wapi_DEVMODE_New(`<cPrinterName>`) *➜* pDEVMODE**    
-Returns pointer to a [DEVMODE](https://docs.microsoft.com/en-us/windows/desktop/api/Wingdi/ns-wingdi-_devicemodea) structure for the printer `<cPrinterName>` specified.
+* **__wapi_DEVMODE_New(`<cDeviceName>`) *➜* pDEVMODE**    
+Returns pointer to a [DEVMODE](https://docs.microsoft.com/en-us/windows/desktop/api/Wingdi/ns-wingdi-_devicemodea) structure for the device (printer or screen) `<cDeviceName>` specified.
 
 * **__wapi_DEVMODE_Set(`<pDEVMODE>, <hashToWriteFrom>`) *➜* NIL**    
 
