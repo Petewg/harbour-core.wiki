@@ -256,7 +256,7 @@ In any case (and regardless of `<lNoOverwrite>`), if the destination file alread
 * **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
 
 * **wapi_DrawText(`<hDC>, <cText>, <ahRECT>, [<nFormatMethod>]`) *➜* nHeight**   
-Draws formatted text in the specified rectangle. It formats the text according to the specified format (i.e. expanding tabs, justifying characters, breaking lines, et.c.). See [**hbwin.ch**](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#277) and [**DrawText**](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-drawtext) documentation at MS, for available formats (they can be used in any valid combination).    
+Draws formatted text in the specified rectangle. It formats the text according to the specified format (i.e. expanding tabs, justifying characters, breaking lines, et.c.). See [**hbwin.ch**](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#L277) and [**DrawText**](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-drawtext) documentation at MS, for available formats (they can be used in any valid combination).    
 `<ahRECT>` is an array or hash table with structure ['left', 'top', 'right', 'bottom'] that specifies the rectangle in logical coordinates, in which the text is to be formatted.   
 If the function succeeds, the return value is the height of the text in logical units. If WIN_DT_VCENTER or WIN_DT_BOTTOM is specified with `<nFormatMethod>`, the return value is the offset from 'top' to the 'bottom' of the drawn text. If the function fails, the return value is zero.
 
