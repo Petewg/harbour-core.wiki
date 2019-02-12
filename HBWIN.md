@@ -398,12 +398,16 @@ See also: [ShowWindow function](https://docs.microsoft.com/en-us/windows/desktop
 * **wapi_Sleep(`<nMilliseconds>`) *➜* NIL**    
 suspends the execution of the current thread until the `<nMilliseconds>` (expressed in [milliseconds](https://en.wikipedia.org/wiki/Millisecond)) time-out interval elapsing.
 
+#
+
 * **__wapi_DEVMODE_Get(`<pDEVMODE>, <hashToReadInto>`) *➜* NIL**    
 
 * **__wapi_DEVMODE_New(`<cDeviceName>`) *➜* pDEVMODE**    
-Returns pointer to a [DEVMODE](https://docs.microsoft.com/en-us/windows/desktop/api/Wingdi/ns-wingdi-_devicemodea) structure for the device (printer or screen) `<cDeviceName>` specified.
+Returns pointer to a [DEVMODE](https://docs.microsoft.com/en-us/windows/desktop/api/Wingdi/ns-wingdi-_devicemodea) structure for the device (printer or screen) `<cDeviceName>` specified.\
+Note that not all members (fields) of this quite big `DEVMODE` structure are supported. Currently the supported fields include: *"dmOrientation", "dmPaperSize", "dmPaperLength", "dmPaperWidth", "dmScale", "dmCopies", "dmDefaultSource", "dmPrintQuality", "dmDuplex"*.       
+
 
 * **__wapi_DEVMODE_Set(`<pDEVMODE>, <hashToWriteFrom>`) *➜* NIL**    
-
+Note: for a sample code showing the usage of above "wapi_DEVMODE_***" functions, see [**this** hbwin test program](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/tests/prngdi.prg)
 
 :back: **[[Home]]**   
