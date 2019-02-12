@@ -255,8 +255,8 @@ In any case (and regardless of `<lNoOverwrite>`), if the destination file alread
 
 * **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
 
-* **wapi_DrawText(`<hDC>, <cText>, <ahRECT>`, [<nFormatMethod>]) *➜* hDC** 
-Draws formatted text in the specified rectangle. It formats the text according to the specified format (expanding tabs, justifying characters, breaking lines, and so forth) (see **hbwin.ch** for available formats).    
+* **wapi_DrawText(`<hDC>, <cText>, <ahRECT>`, [<nFormatMethod>]) *➜* nHeight** 
+Draws formatted text in the specified rectangle. It formats the text according to the specified format (expanding tabs, justifying characters, breaking lines, and so forth) (see [**hbwin.ch**](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#277) and [**DrawText**](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-drawtext) documentation at MS, for available formats).    
 If the function succeeds, the return value is the height of the text in logical units. If DT_VCENTER or DT_BOTTOM is specified, the return value is the offset from lpRect->top to the bottom of the drawn text
 
 If the function fails, the return value is zero.
