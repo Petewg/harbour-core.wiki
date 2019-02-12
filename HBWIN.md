@@ -9,6 +9,9 @@ For a complete list of available functions (names only), see [hbwin.hbx](https:/
 * **win_bitmapType(`<cBMPbuffer>`) *➜* nType**      
     returned values: `1=BMP, 2=JPEG, 3=PNG, 0=UNKNOWN`.   
 
+* **win_DrawBitmap(`<hDC>, <cBMPbuffer>, nLeft, nTop, nRight, nBottom, nWidth, nHeight`) *➜* lSuccess**   
+   *(further documentation/syntax verification(?) is needed..)*
+
 * **win_EnumFonts( [`<hDC>`] ) *➜* aFonts**    
 enumerates the fonts available on a specified `<hDC>` device.   
 returns *array of sub-arrays* of all available fonts for the device given, where each sub-array corresponds to each enumerated font instance. Structure of sub-array is: `{cFacename, lFixedPitch, lTrueType, nCharset}`       
@@ -20,9 +23,6 @@ Returns *array of sub-arrays* of the given font instances, if available, (or all
 If no `<hDC>` specified, default is screen.\
 Worth to note that MS is suggesting the usage of this function, instead of win_EnumFonts(), which "is provided only for compatibility with 16-bit versions of Windows".
 
-* **win_DrawBitmap(`<hDC>, <cBMPbuffer>, nLeft, nTop, nRight, nBottom, nWidth, nHeight`) *➜* lSuccess**   
-   *(further documentation/syntax verification(?) is needed..)*
-
 * **win_GetCommandLineParam() *➜* cParams**   
 returns a string with command line parameters that have been passed upon program startup or empty string if no params passed.
 
@@ -32,9 +32,23 @@ Opens a file selection dialog and lets user to select a file or files. It return
        *➜* a <u>**cList**</u> of items delimited by a null char `Chr(0)` containing the FilePath (first item) and the filenames (following items without path), *if more than one file selected*, or   
        *➜* **empty** string *if no file selected* (e.g. when dialog canceled by user).
 
+* **win_GetPrinterFontName(`<hPrinterDC>`) *➜* cFontName**   
+Get the font name that Windows actually used.
+
 * **win_GetSaveFileName(`[[@]<nFlags>], [<cTitle>], [<cInitDir>], [<cDefExt>], [<acFilter>], [[@]<nFilterIndex>], [<nBufferSize>], [<cDefName>]`) *➜* cFilePath | cPath + e"\0" + <cFile1> [ + e"\0" + cFileN ] | ""**    
 Opens a Save file dialog box and lets the user specify the drive, directory, and name of a file to save.   
 Returns same value(s) as the above *win_GetOpenFileName()* function.
+
+* **win_GetCharSize(`<hDC>, [<lHeight>]`) *➜* nWidth|nHeight**   
+Returns either the width or height (when `<lHeight>` is not NIL and defined as `.T.`) of font characters in used. If, for whatever reason, the function fail, zero is returned. ( see also: `wapi_CreateDC()` )
+
+* **win_GetDeviceCaps() *➜* (TODO!)**   
+
+* **win_GetDocumentProperties() *➜* (TODO!)**   
+
+* **win_GetTextSize(`<hDC>, <cString>, [<nLength>], [<lWidth>] ) *➜* nWidth|nHeight**   
+Calculates, in device units, the width or height that will be needed to show up on device `<hDC>`, either the entire string `<cString>` or a portion of it, as defined by `<nLength>` which must be lesser than Len() of `<cString>` otherwise defaults to that Len(). If, for whatever reason, the function fail, zero is returned.
+
 
 * **win_LoadBitmapFile(`<cBMPFile>`) *➜* cBMPbuffer**    
 * **win_LoadResource(` [<cResourceName>]|[, <cResourceType>]`) *➜* hResourceHanle**      
@@ -325,7 +339,7 @@ similar to above function, but with timeout option.
 * **wapi_MulDiv(`<nNumber>, <nNumerator>, <nDenominator>`) *➜* nResult**   
 Multiplies two 32-bit values (`<nNumber>, <nNumerator>`) and then divides the 64-bit result by a third 32-bit value (`<nDenominator>`).\
 If the function succeeds, the return value is the result of the multiplication and division, **rounded** to the nearest integer. If either an overflow occurred or `nDenominator` was `0` (zero), the return value is -1.\
-Remark: I think this function is **buggy!** Try this:
+Remark: Chances are this function is **buggy?!** Try this:
   ```Harbour
   ? 1234567890 * 3 / 1              // --> 3703703670.00
   ? wapi_MulDiv( 1234567890, 3, 1 ) // --> -1
@@ -383,6 +397,13 @@ See also: [ShowWindow function](https://docs.microsoft.com/en-us/windows/desktop
 
 * **wapi_Sleep(`<nMilliseconds>`) *➜* NIL**    
 suspends the execution of the current thread until the `<nMilliseconds>` (expressed in [milliseconds](https://en.wikipedia.org/wiki/Millisecond)) time-out interval elapsing.
+
+* **__wapi_DEVMODE_Get(`<pDEVMODE>, <hashToReadInto>`) *➜* NIL**    
+
+* **__wapi_DEVMODE_New(`<cPrinterName>`) *➜* pDEVMODE**    
+Returns pointer to a [DEVMODE](https://docs.microsoft.com/en-us/windows/desktop/api/Wingdi/ns-wingdi-_devicemodea) structure for the printer `<cPrinterName>` specified.
+
+* **__wapi_DEVMODE_Set(`<pDEVMODE>, <hashToWriteFrom>`) *➜* NIL**    
 
 
 :back: **[[Home]]**   
