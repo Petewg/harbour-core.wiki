@@ -113,7 +113,7 @@ returns the current working disk drive as a single capital letter (e.g. `C` ) an
 
 <a name="hbcwd"></a> 
 * **hb_cwd(`[<cNewDir>]`) *➜* cCurrentDir|PrevDir**    
-Get/Set the **C**urrent **W**orking **D**irectory. 
+Get/Set the **C**urrent **W**orking **D**irectory.\
 If a `<cNewDir>` argument has been passed, the function attempts to set it as (current) working directory. 
 Whether the new working directory setting was successful or not, can be checked either
 by using FError():
@@ -126,15 +126,15 @@ by using FError():
             ? "Working directory changed from " + cOldPath + " to " + cNewPath
          ENDIF
    ```
-or by using hb_cwd() itself: :-)
+   or by using hb_cwd() itself: :wink:
    ```Harbour
          cOldPath := hb_cwd( cNewPath )
-         IF cOldPath == hb_cwd()
+         IF cOldPath == hb_cwd()  // directory didn't change!
             ? "Cannot set working directory to " + cNewPath
          ELSE
             ? "Working directory changed from " + cOldPath + " to " + cNewPath
          ENDIF
    ```
-
+   The function always returns the full path of directory that is current upon invocation, (i.e. the path before the possible change is made, when a change is aimed), including drive letter (if the O/S supports that) and a trailing slash (or back-slash).
 #
 **:arrow_backward:[[Home]] [:arrow_forward: hb_D](./hb_D/)**    
