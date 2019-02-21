@@ -110,18 +110,31 @@ converts a timestamp string to timestamp value (valtype=T). By default it uses t
 
 * **hb_CurDrive(`[<cNewDrive>]`) *➜* cCurrentDrive**         
 returns the current working disk drive as a single capital letter (e.g. `C` ) and optionally changes it to `<cNewDrive>`.
+
 <a name="hbcwd"></a> 
-* **hb_CWD(`[<cNewDir>]`) *➜* cCurrentDir|PrevDir**    
-When used without parameter, returns the full **C**urrent **W**orking **D**irectory (including the drive letter and a trailing path separator).\
-If `<cNewDir>` argument is passed, then sets the working directory to `<cNewDir>`. In this case, understandably,the value returned refers not the current but the previous working directory.
-Whether the new working directory setting was successful or not, can be checked using FError():
+* **hb_cwd(`[<cNewDir>]`) *➜* cCurrentDir|PrevDir**    
+Get/Set the **C**urrent **W**orking **D**irectory. 
+If a `<cNewDir>` argument has been passed, the function attempts to set it as (current) working directory. 
+Whether the new working directory setting was successful or not, can be checked either
+by using FError():
+
    ```Harbour
-         cOldPath := hb_CWD( cNewPath )
+         cOldPath := hb_cwd( cNewPath )
          IF FError() != 0
             ? "Cannot set working directory to " + cNewPath
          ELSE
             ? "Working directory changed from " + cOldPath + " to " + cNewPath
          ENDIF
    ```
+or by using hb_cwd() itself: :-)
+   ```Harbour
+         cOldPath := hb_cwd( cNewPath )
+         IF cOldPath == hb_cwd()
+            ? "Cannot set working directory to " + cNewPath
+         ELSE
+            ? "Working directory changed from " + cOldPath + " to " + cNewPath
+         ENDIF
+   ```
+
 #
 **:arrow_backward:[[Home]] [:arrow_forward: hb_D](./hb_D/)**    
