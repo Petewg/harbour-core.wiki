@@ -135,7 +135,10 @@ for more see [OSVERSIONINFO @ msdn](https://msdn.microsoft.com/en-us/library/win
 * **win_PrintDataRaw(`<cPrinter>, <cData> [,<cDocName>]`) *➜* nBytesPrinted**    
  It's similar to *'win_PrintFileRaw()'* (see below) but sends to the given `<cPrinter>` printer the data specified by the 2nd parameter `<cData>`, instead of the file body. It returns the number of printed bytes, or negative value on error.
 
-* **win_PrintDlgDC(`[@<cDevice>],[<nFromPage>],[<nToPage>],[<nCopies>]`)*➜* hDC**   
+* **win_PrintDlgDC(`[@<cDevice>],[<nFromPage>],[<nToPage>],[<nCopies>]`)*➜* hDC**  
+Opens a [Print Dialog Box](https://docs.microsoft.com/en-us/windows/desktop/dlgbox/print-dialog-box) allowing user to select printer and/or print settings. When succeeds, the function returns a `hDC` (handle to a [Device Context]
+(https://docs.microsoft.com/en-us/windows/desktop/gdi/device-contexts)) for the selected device (printer). If `<cDevice>` parameter is passed by reference will receive the name of selected printer. If dialog canceled by user or the function, for whatever reason, failed, returned value shall be zero and cDevice NIL! 
+ 
 
 * **win_printerExists(`<cPrinterName>`) *➜* lExists**    
 checks if `cPrinterName` printer is present. Won't check (i.e. returns .F.) legacy device names like `"LPTn[:]"`, `"COMn[:]"`.
