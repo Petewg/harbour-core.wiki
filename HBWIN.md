@@ -420,5 +420,6 @@ Note that not all members (fields) of this quite big `DEVMODE` structure are sup
 * **__wapi_DEVMODE_Set(`<pDEVMODE>, <hashToWriteFrom>`) *➜* NIL**    
 Note: for a sample code showing the usage of above "wapi_DEVMODE_***" functions, see [**this** hbwin test program](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/tests/prngdi.prg)   
 
-:top:[[HBWIN]]   
+[:top:](https://github.com/Petewg/harbour-core/wiki/HBWIN#win_bitmapissupported)   
+
 :back: **[[Home]]**   
