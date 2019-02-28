@@ -136,8 +136,8 @@ for more see [OSVERSIONINFO @ msdn](https://msdn.microsoft.com/en-us/library/win
  It's similar to *'win_PrintFileRaw()'* (see below) but sends to the given `<cPrinter>` printer the data specified by the 2nd parameter `<cData>`, instead of the file body. It returns the number of printed bytes, or negative value on error.
 
 * **win_PrintDlgDC(`[@<cDevice>],[<nFromPage>],[<nToPage>],[<nCopies>]`)*➜* hDC**  
-Opens a [Print Dialog Box](https://docs.microsoft.com/en-us/windows/desktop/dlgbox/print-dialog-box) allowing user to select printer and/or print settings. When succeeded, the function returns a `hDC` (handle to a [Device Context
-](https://docs.microsoft.com/en-us/windows/desktop/gdi/device-contexts)) for the selected device (printer). If `<cDevice>` parameter is passed by reference will receive the name of selected printer. If the dialog canceled by user or, for whatever reason, the function failed, the returned value is zero and if `<cDevice>` was used it will not affected (i.e. it shall retain its initial value). 
+Opens a [Print Dialog Box](https://docs.microsoft.com/en-us/windows/desktop/dlgbox/print-dialog-box), allowing user to select printer and/or change print settings. If device selection succeeded, the function returns a `hDC`, which is handle (pointer) to a [Device Context](https://docs.microsoft.com/en-us/windows/desktop/gdi/device-contexts), for the selected device (printer). The `<cDevice>` parameter, when passed by reference, will receive the name of selected printer.\
+If the Dialog Box canceled by user or, for whatever reason, the function failed, then the returned value is NULL pointer (zero) and if `<cDevice>` had been passed by reference, it is not affected (i.e. it retains its initial value). 
  
 
 * **win_printerExists(`<cPrinterName>`) *➜* lExists**    
