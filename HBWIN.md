@@ -1,9 +1,7 @@
  :back:**[[Home]]**    
 ### HBWIN library documentation.   
 For a complete list of available functions (names only), see [hbwin.hbx](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/hbwin.hbx), --unfortunately, currently, not all of them are documented here. However, given that most of these functions are actually wrappers for namesake [WinAPI](https://en.wikipedia.org/wiki/Windows_API) functions, searching at various [MS docs](https://docs.microsoft.com/en-us/) sites (f.e.: [here](https://social.msdn.microsoft.com/Search/en-US) or [here](https://docs.microsoft.com/en-us/windows/desktop/api/)) can provide helpful info about their usage. _Update:_ here is an <s>interesting</s> repository of [**Windows classic samples**](https://github.com/Microsoft/Windows-classic-samples) "that demonstrate the API used in Windows classic desktop applications."
-###### *
 #
-
 ###### <sub>win_bitmapIsSupported()</sub> 
 - **win_bitmapIsSupported(`<hDC>, <cBMPbuffer>`) *➜* nRetval**   
 returns `0` if supported, `< 0` otherwise.
@@ -422,5 +420,5 @@ Note that not all members (fields) of this quite big `DEVMODE` structure are sup
 * **__wapi_DEVMODE_Set(`<pDEVMODE>, <hashToWriteFrom>`) *➜* NIL**    
 Note: for a sample code showing the usage of above "wapi_DEVMODE_***" functions, see [**this** hbwin test program](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/tests/prngdi.prg)   
 
-:top:[[*]]   
+:top:[[HBWIN]]   
 :back: **[[Home]]**   
