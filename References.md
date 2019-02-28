@@ -95,7 +95,7 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
      * [Web site (documentation)](http://www.marinas-gui.org/projects/marinas-gui/_Index_help_marinas-gui.htm)
      * [Users-group](https://ar.groups.yahoo.com/neo/groups/marinas-gui/info)
    * **ooHG**
-     * [Web site](http://www.oohg.org/)
+     * [GitHub repository](https://github.com/oohg/core)
 
    * **HWGUIQt**
      * [Biblioteca gráfica com sintaxe similar à sintaxe da HWGUI](https://github.com/marcosgambeta/HWGUIQt)
