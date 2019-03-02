@@ -136,7 +136,7 @@
 ---
 # **Non-C-related topics**   
 
-#### Books (documents & documentation)
+### Books (documents & documentation)
   * [📚 **Freely available programming books** 📚](https://github.com/EbookFoundation/free-programming-books)
   * [📜 Papers We Love](http://paperswelove.org/) (also on [GitHub](https://github.com/papers-we-love/papers-we-love))
   * <img src="https://openclipart.org/image/72px/svg_to_png/252317/DatabaseOrange.png" width="16" height="18"/></a>[ **SQL Tutorial**](https://www.w3schools.com/sql/default.asp)
@@ -157,7 +157,7 @@
 
 
 ---
-#### Languages
+### Languages
   * [**Go: It Mostly Doesn't Suck!**](https://athornton.github.io/go-it-mostly-doesnt-suck/#/step-1)   
 <sup>An interesting presentation about [GO programming language](https://golang.org/).</sup>
   * [Go Resources / An Introduction to Programming in Go](http://www.golang-book.com/books/intro)
@@ -168,11 +168,11 @@
     <sup>- (although wouldn't be a surprise if they both might end up waiting on a shelf close to [**D**](https://dlang.org/) (and deep into the foreseeable future) 😈) </sup>
 
 ---
-#### Software
+### Software
  * [The Free Software Directory](https://directory.fsf.org/wiki/Main_Page)
 
 ---
-#### Feeding The Curiosity (do you ever wondered...)  
+### Feeding The Curiosity (do you ever wondered...)  
 * [How to run a program without an operating system?](https://stackoverflow.com/questions/22054578/how-to-run-a-program-without-an-operating-system/32483545#32483545)
 
 * [what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
@@ -181,14 +181,19 @@
      - Furthermore, an **\*.bat** file takes execution **precedence**, when inside the hosting folder there exist both a **.bat** and a **.cmd**, with identical filenames. (e.g.: when into the working folder an **xyz.bat** coexists with an **xyz.cmd** then typing just **xyz** it is the **xyz.bat** that will be run. In order to run **xyz.cmd**, requires to type its name along with its extension: **xyz.cmd**.
 
 ---
-#### Frequently Needed (and clicked) Links
+### Frequently Needed (and clicked) Links
+
+* **Remote control services**
+   - [**DWService**](https://www.dwservice.net/en/overview.html)
+   - [AnyDesk](https://www.anydesk.com/)
+
 * [**SS64** (Command line reference – Database and OS scripting)](https://ss64.com/)
 * [HTML Tags Ordered Alphabetically](https://www.w3schools.com/tags/default.asp)
 * [DosTips - The DOS Batch Guide](https://www.dostips.com/)
 * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
 * [File Extensions](https://www.file-extensions.org/)
 ---
-#### Uncategorized (yet)
+### Uncategorized (yet)
  * [The Jargon File](http://www.catb.org/jargon/html/index.html) (also in a [framed](http://catb.org/jargon/html/frames.html) version).
  * [The Computer Jargon Dictionary](http://www.netmeg.net/)   
  * [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
@@ -270,6 +275,8 @@
     <sup>(_Earn rewards from communities_)</sup>
 
 ---        
+
+
 
 ### A few (totally irrelevant and, occasionally, funny) links.
   * ["dad jokes"](https://icanhazdadjoke.com/)   
