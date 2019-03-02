@@ -182,9 +182,8 @@
 
 ---
 ### Frequently Needed (and clicked) Links
-
 * **Remote control services**
-   - [**DWService**](https://www.dwservice.net/en/overview.html) [[image]](https://github.com/dwservice/agent/blob/master/ui/images/logo.png)
+   - <img src="https://github.com/dwservice/agent/blob/master/ui/images/logo.png" alt="DWS logo" width="32" height="32"> [**DWService**](https://www.dwservice.net/en/overview.html)
       Free, open source (partially, [Client only](https://github.com/dwservice/agent))
 
 * [**SS64** (Command line reference – Database and OS scripting)](https://ss64.com/)
