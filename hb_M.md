@@ -12,7 +12,7 @@ same as above function, but used to calculate the checksum of a file instead of 
 * **hb_MD5Encrypt(`<cText>, <cPasswd>`) *➜* cCipher**      
 this function encrypts the given `<cText>` and returns a cipher (encrypted text).   
 `<cPasswd>` is the password used to encrypt/decrypt text.   
-Warning! on wrong call (i.e., when a param(s) omitted or their value types are wrong) the function returns NIL (the same apply to below hb_MD5Decrypt(), as well).
+Warning! on wrong call (f.e., when a param(s) omitted or their value types are improper (i.e., not char) the function returns NIL and the same apply to below hb_MD5Decrypt(), as well.
 
 * **hb_MD5Decrypt(`<cCipher>, <cPasswd>`) *➜* cText**      
 decrypts the `<cCipher>` created by *hb_MD5Encrypt()* (see above) and returns original text.   
