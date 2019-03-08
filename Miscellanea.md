@@ -189,6 +189,7 @@
 * [DosTips - The DOS Batch Guide](https://www.dostips.com/)
 * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
 * [File Extensions](https://www.file-extensions.org/)
+* [Portable console emulator for Windows](https://cmder.net/)(not tested! yet...)
 ---
 ### Uncategorized (yet)
  * [The Jargon File](http://www.catb.org/jargon/html/index.html) (also in a [framed](http://catb.org/jargon/html/frames.html) version).
