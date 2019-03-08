@@ -183,13 +183,16 @@
 ### Frequently Needed (and clicked) Links
 * **Remote control services**   
    <img src="https://github.com/dwservice/agent/blob/master/ui/images/logo.png" alt="DWS logo" width="16" height="16"> [**DWService**](https://www.dwservice.net/en/overview.html) Free, open source (partially, [Client only](https://github.com/dwservice/agent)) 
-
-* [**SS64** (Command line reference – Database and OS scripting)](https://ss64.com/)
 * [HTML Tags Ordered Alphabetically](https://www.w3schools.com/tags/default.asp)
 * [DosTips - The DOS Batch Guide](https://www.dostips.com/)
 * [ASCII control codes](https://en.wikipedia.org/wiki/C0_and_C1_control_codes#C0_.28ASCII_and_derivatives.29)
 * [File Extensions](https://www.file-extensions.org/)
+
+---
+### Command-line interface & scripting
 * [Portable console emulator for Windows](https://cmder.net/)(not tested! yet...)
+* [**SS64** (Command line reference – Database and OS scripting)](https://ss64.com/)
+
 ---
 ### Uncategorized (yet)
  * [The Jargon File](http://www.catb.org/jargon/html/index.html) (also in a [framed](http://catb.org/jargon/html/frames.html) version).
