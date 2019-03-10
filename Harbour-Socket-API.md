@@ -23,7 +23,8 @@ Enables or disables automatic shutdown, when connected socket is closed.
 attempts to associate an address with an existing socket.   
 arguments:   
    - `<pSocket>`, a pointer to a socket that has been opened (created) using hb_socketOpen().
-    - `<aAddr>`,  array defining the address to be used. Structure of array is { SOCKET_FAMILY, ADDRESS, PORT }   
+    - `<aAddr>`,  array defining the address to be used. Structure of array is { nSOCKET_FAMILY, cADDRESS, nPORT }   
+
 returns: True on success, false otherwise.   
 
 * **hb_socketClose(`pSocket`) *➜* lSuccess**     
