@@ -16,8 +16,8 @@ Automatic flushing can help in adopting existing code anyhow it may strongly red
 compression filters like ZSOCK have to add special data to the stream after each flush operation so it's suggested to call
 flush explicitly when we want to force delivering written data to the peer.
          
-* **hb_socketAutoShutdown(`pSocket, [lNewSetting]`) *➜* lPrevSetting**     
-Enables or disables automatic shutdown, when connected socket is closed.
+* **hb_socketAutoShutdown(`<pSocket>,[<lNewSetting>]`) *➜* lPrevSetting**     
+Allows to enable/disable automatic shutdown, when the connected socket is closed.
 
 * **hb_socketBind(`<pSocket>, <aAddr>`) *➜* lSuccess**   
 attempts to associate an address with an existing socket.   
@@ -83,10 +83,10 @@ arguments (*all optional*):
    HB_SOCKET_PT_SEQPACKET (reliable sequenced packet service)
    HB_SOCKET_PT_RAW (raw protocols atop the network layer)
    HB_SOCKET_PT_RDM (Reliably Delivered Messages)
-   default: = HB_SOCKET_PT_STREAM   
+   default: HB_SOCKET_PT_STREAM   
 **nProtocol**, specifying the actual transport protocol to use. The most common are:   
-    HB_SOCKET_IPPROTO_TCP, HB_SOCKET_IPPROTO_SCTP, IPPROTO_UDP, IPPROTO_DCCP.  Default value is `0` (zero) (which is HB_SOCKET_IPPROTO_IP --> Dummy protocol for TCP) and may be used to select a default protocol from the specified nDomain and nType.   
-returns: **pointer** to created socket or NIL.
+    HB_SOCKET_IPPROTO_TCP, HB_SOCKET_IPPROTO_SCTP, HB_SOCKET_IPPROTO_UDP, HB_SOCKET_IPPROTO_DCCP.  Default value is `0` (zero) (which is HB_SOCKET_IPPROTO_IP --> Dummy protocol for TCP) and may be used to select a default protocol from the specified nDomain and nType.   
+returns: **pointer** to created socket (or null pointer on failure).
 
 
 
