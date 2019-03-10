@@ -68,25 +68,25 @@ arguments:
    `<nQueueLen>`, optional number defining maximum pending connections that can be queued (if not specified, default is 10). Once a connection has been accepted, it is removed from queue, so the length of connection queue is not constant.   
 returns: True on success, false otherwise.   
 
-* **hb_socketOpen(`[nDomain], [nType], [nProtocol = 0]`) *➜* pSocket**     
-Windows docs: "The socket function creates a socket that is bound to a specific transport service provider."   
-Unix manual: "The function socket() creates an endpoint for communication and returns a file descriptor for the socket.  The file descriptor returned by a successful call will be the lowest-numbered file descriptor not currently open for the process."   
-arguments (all optional):
-nDomain, specifies the protocol family of the created socket. For example:   
+* **hb_socketOpen(`[<nDomain>],[<nType>],[<nProtocol>]`) *➜* pSocket**     
+Windows docs: "The function creates a socket that is bound to a specific transport service provider."   
+Unix manual: "The function creates an endpoint for communication and returns a file descriptor for the socket.  The file descriptor returned by a successful call will be the lowest-numbered file descriptor not currently open for the process."   
+arguments (*all optional*):   
+**nDomain**, specifies the protocol family of the created socket. For example:   
    HB_SOCKET_AF_INET for network protocol IPv4 (IPv4-only)
    HB_SOCKET_AF_INET6 for IPv6 (and in some cases, backward compatible with IPv4)
    HB_SOCKET_AF_UNIX for local socket (using a file)
    default: HB_SOCKET_AF_INET   
-nType, type of socket that can be one of:   
+**nType**, type of socket that can be one of:   
    HB_SOCKET_PT_STREAM (reliable stream-oriented service or Stream Sockets)
    HB_SOCKET_PT_DGRAM (datagram service or Datagram Sockets)
    HB_SOCKET_PT_SEQPACKET (reliable sequenced packet service)
    HB_SOCKET_PT_RAW (raw protocols atop the network layer)
    HB_SOCKET_PT_RDM (Reliably Delivered Messages)
    default: = HB_SOCKET_PT_STREAM   
-nProtocol, specifying the actual transport protocol to use. The most common are:   
+**nProtocol**, specifying the actual transport protocol to use. The most common are:   
     HB_SOCKET_IPPROTO_TCP, HB_SOCKET_IPPROTO_SCTP, IPPROTO_UDP, IPPROTO_DCCP.  Default value is `0` (zero) (which is HB_SOCKET_IPPROTO_IP --> Dummy protocol for TCP) and may be used to select a default protocol from the specified nDomain and nType.   
-returns: pointer to created socket or NIL.
+returns: **pointer** to created socket or NIL.
 
 
 
