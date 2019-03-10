@@ -3,7 +3,8 @@
 
 ### Harbour Socket API
 For those not conversant in Socket programming (like myself, for example), here are some quite good sources of info to start with:      
-*[Beej's Guide to Network Programming](http://beej.us/guide/bgnet/html/multi/intro.html)* and *[Winsock Programmer’s FAQ](https://tangentsoft.net/wskfaq/)*
+*[Beej's Guide to Network Programming](http://beej.us/guide/bgnet/html/multi/intro.html)* and *[Winsock Programmer’s FAQ](https://tangentsoft.net/wskfaq/)* and *[Berkeley sockets](https://en.wikipedia.org/wiki/Berkeley_sockets).*
+
 #
 
 * **hb_socketAccept(`pSocket, [@aAddr], [nTimeout = FOREVER]`) *➜* hConnectionSocket**     
