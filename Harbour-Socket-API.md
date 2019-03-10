@@ -65,7 +65,7 @@ Returns a filter name used by the `<pSocket>` socket.
 this function marks `<pSocket>` as a "passive socket", i.e. prepares the socket for incoming connections. It must be called so that the socket be able to accept connections.   
 arguments:   
    `<pSocket>`, a pointer to a socket that has been opened (created) using hb_socketOpen().
-   `<nQueueLen>`, optional number defining maximum pending connections that can be queued up (default is 10). The length of connection queue varies, because when a connection has been accepted, is removed form queue.   
+   `<nQueueLen>`, optional number defining maximum pending connections that can be queued (if not specified, default is 10). Once a connection has been accepted, it is removed from queue, so the length of connection queue is not constant.   
 returns: True on success, false otherwise.   
 
 * **hb_socketOpen(`[nDomain = HB_SOCKET_AF_INET], [nType = HB_SOCKET_PT_STREAM], [nProtocol = 0]`) *➜* pSocket**     
