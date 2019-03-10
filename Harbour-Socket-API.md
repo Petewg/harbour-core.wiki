@@ -3,7 +3,8 @@
 
 ### Harbour Socket API
 
-###### *TODO: Add brief descriptions; few existing data have been found so far, although there are some info, scattered inside Changelog, that might be gleaned!*     **(Help is needed...)**
+###### *A quite good source of info on sockets is [Beej's Guide to Network Programming](http://beej.us/guide/bgnet/html/multi/intro.html)*
+###### *An other interesting one (Windows oriented) source is [Winsock Programmer’s FAQ](https://tangentsoft.net/wskfaq/)*
 ---
 
 * **hb_socketAccept(`pSocket, [@aAddr], [nTimeout = FOREVER]`) *➜* hConnectionSocket**     
