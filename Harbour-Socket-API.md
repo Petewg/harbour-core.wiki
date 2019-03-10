@@ -7,7 +7,10 @@ For those not conversant in Socket programming (like myself, for example), here 
 
 #
 
-* **hb_socketAccept(`pSocket, [@aAddr], [nTimeout = FOREVER]`) *➜* hConnectionSocket**     
+* **hb_socketAccept(`pSocket, [@aAddr], [nTimeout = FOREVER]`) *➜* hConnectionSocket**    
+creates a new socket for each incoming connection and removes the connection from the listening queue. returns the new socket descriptor for the accepted connection, or null pointer on failure. All further communication with the remote host now occurs via this new socket.
+ 
+
 
 * **hb_socketAutoFlush(`<pSocket>, [<nTimeout>]`) *➜* nPrevTimeout**     
 Enables or disables automatic flushing of written data.\
@@ -32,6 +35,7 @@ causes the system to release resources allocated to a socket. In case of TCP, th
 In Changelog.txt we read that this function also "executes automatically shutdown() for connected sockets, which is important in windows only, where transmitted data can be lost, without explicit call to shutdown() before close". However, is a good idea, methinks, to explicitly "call hb_socketShutdown() before hb_socketClose() to force output buffer flush in systems like MS-Windows".  
 
 * **hb_socketConnect(`pSocket, aAddr, [nTimeout = FOREVER]`) *➜* lSuccess**     
+establishes a direct communication link to a specific remote host identified by its address via a socket.
 
 * **hb_socketErrorString(`[nSocketErrror = hb_socketGetError()], [pSocket]`) *➜* cError**     
 
