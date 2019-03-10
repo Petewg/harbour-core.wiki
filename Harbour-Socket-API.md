@@ -27,6 +27,8 @@ arguments:
 returns: True on success, false otherwise.   
 
 * **hb_socketClose(`pSocket`) *➜* lSuccess**     
+causes the system to release resources allocated to a socket. In case of TCP, the connection is terminated.
+In Changelog.txt we read that this function also "executes automatically shutdown() for connected sockets, which is important in windows only, where transmitted data can be lost, without explicit call to shutdown() before close". However, is a good idea, methinks, to explicitly "call hb_socketShutdown() before hb_socketClose() to force output buffer flush in systems like MS-Windows".  
 
 * **hb_socketConnect(`pSocket, aAddr, [nTimeout = FOREVER]`) *➜* lSuccess**     
 
