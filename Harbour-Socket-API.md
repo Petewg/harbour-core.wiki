@@ -19,7 +19,12 @@ flush explicitly when we want to force delivering written data to the peer.
 * **hb_socketAutoShutdown(`pSocket, [lNewSetting]`) *➜* lPrevSetting**     
 Enables or disables automatic shutdown, when connected socket is closed.
 
-* **hb_socketBind(`pSocket, aAddr`) *➜* lSuccess**     
+* **hb_socketBind(`<pSocket>, <aAddr>`) *➜* lSuccess**   
+attempts to associate an address with an existing socket
+arguments:   
+   `<pSocket>`, a pointer to a socket that has been opened (created) using hb_socketOpen().
+    `<aAddr>`,  array defining the address to be used. Structure of array is { SOCKET_FAMILY, ADDRESS, PORT }
+returns: True on success, false otherwise.   
 
 * **hb_socketClose(`pSocket`) *➜* lSuccess**     
 
