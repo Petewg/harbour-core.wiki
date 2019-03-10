@@ -2,7 +2,7 @@
 
 
 ### Harbour Socket API
-For those not too much experienced with Socket programming (like myself, for example) here are some quite good sources of info, like:      
+For those not conversant in Socket programming (like myself, for example), here are some quite good sources of info to start with:      
 *[Beej's Guide to Network Programming](http://beej.us/guide/bgnet/html/multi/intro.html)* and *[Winsock Programmer’s FAQ](https://tangentsoft.net/wskfaq/)*
 #
 
