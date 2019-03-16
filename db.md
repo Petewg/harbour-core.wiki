@@ -34,7 +34,6 @@ Create a database file (a dbf) from a database structure array.\
 `<aStruct>` is an array that contains the structure of database as a series of sub-arrays, one per field. Each sub-array contains the definition of each field's attributes and has the following structure:
 
      |Position| Metasymbol| Dbstruct.ch|
-     |        |           |            |
      |:------:|:----------|:-----------|
       1       | cName     | DBS_NAME   |
       2       | cType     | DBS_TYPE   |
