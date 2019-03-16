@@ -6,8 +6,15 @@ set the condition and scope for an order and returns true on success, false on e
 Returns the number of indexes that are open in a work area.   
 *NOTE: This function is a new Harbour function implemented in the original CA-Cl\*pper namespace. This should have been marked as HB_EXTENSION, but it's not.*
 
-* **ordCreate(`<cIndexFile>,[<cIndexName>],<cIndexExpr>,<bIndexExpr>,[<lUnique>]`) *➜* NIL**     
-creates an index for the database open in the current work area.
+* **ordCreate(`<cOrderBagName>,[<cOrderName>],<cKeyExpr>,<bKeyExpr>,[<lUnique>]`) *➜* NIL**     
+creates an order in an order-bag for the database open in the current work area.   
+`<cOrderBagName>` is the name of the index file on disk, containing one or more orders. If no extension specified then is used the default extension of the used RDD (f.e.: `.ntx` for DBFNTX RDD)    
+`<cOrderName>` is the name of the order; optional if `<cOrderBagName>` has specified.   
+`<cKeyExpr>` is an expression that returns the key value which identifies the order and can represent *character, date, logical*, or *numeric* data types.    
+`<bKeyExpr>` optional code block that evaluates to a key value that is placed in the order; it is macro-compiled from *cKeyExpr*, if omitted.    
+`<lUnique>` is an optional logical value that specifies whether a unique order is to be created. If omitted, defaults to the current global _SET_UNIQUE.   
+**NOTE:** this function accepts an other four (undocumented) arguments! To the best of my knowledge, they're used for `relational integrity constraint`, perhaps intended to RDDs (?) that support  such functionality; I've put it here, just as a reference: cConstrName --\> Name of relational integrity constraint, cTargetName --\> Name of target relation table, aRelationKey --\> Array of columns in source table to match target primary key, lEnabled --\> Is constraint enabled?    
+
 
 * **ordIsUnique(`[<cOrder> | <nPosition>], [<cIndexFile>]`) *➜* lUnique**   
 The function returns the status of the indicated order's unique flag as a logical value.   
