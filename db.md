@@ -45,8 +45,8 @@ Flushes the memory buffer and performs a hard-disk write for all work areas. IOW
 Note 1: the dbCreate() function does not check for duplicate field names. It could perfectly create fields with the same name, without any warning, with all unpredictable consequences of such an action. Developer alone has the responsibility to not use the same field name twice.\
 Note 2: If `<cRDD>` is different than default `DBFNTX`, it must have been explicitly requested to be linked (using a REQUEST statement in source code), before can it be used.
 
-* **dbCreateIndex(`<cIndexName>, <cKeyExpr>, <bKeyExpr>, [<lUnique>], [<cOrderName>]`) *➜* NIL**         
-see **ordCreate()** function.
+* **dbCreateIndex(`<cIndexName>,<cKeyExpr>,<bKeyExpr>,[<lUnique>],[<cOrderName>]`) *➜* NIL**   
+Legacy function that directly does call of **ordCreate()** function.
 
 * **dbDelete() *➜* NIL**         
 Mark a record for deletion in a database. In network enabled applications record lock is required before invoke dbDelete()
