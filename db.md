@@ -35,10 +35,10 @@ Create a database file (a dbf) from a database structure array.\
 
      |Position| Metasymbol| Dbstruct.ch|
      |:------:|:----------|:-----------|
-      1       | cName     | DBS_NAME   |
-      2       | cType     | DBS_TYPE   |
-      3       | nLength   | DBS_LEN    |
-      4       | nDecimals | DBS_DEC    |
+     | 1      | cName     | DBS_NAME   |
+     | 2      | cType     | DBS_TYPE   |
+     | 3      | nLength   | DBS_LEN    |
+     | 4      | nDecimals | DBS_DEC    |
 
      `<cRDD>` specifies the replaceable database driver (RDD) to use, specified as a character expression. If not specified `DBFNTX` is used.\
    4-th argument `<lKeepOpen>` is Boolean flag indicating if file should stay open (any Boolean value will enable this behavior). 5-th is alias and if not given then the work area will stay open but **without** any alias, not even the filename of created database (this is a notably different behavior than what happens when `USE` command or `dbUseaArea()` function are invoked, where if no alias provided, by default, the name of database file is used as alias).\
