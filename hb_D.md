@@ -5,10 +5,10 @@ Harbour extension to the Date() function that returns a date value from the supp
 * **hb_DateTime(`[<nYear>, <nMonth>, <nDay>, <nHour>, <nMinute>, <nSecond>, <nFragment>]`) *➜* tTimeStamp**     
 Returns a timestamp value from the supplied day, month, year, hour, minute, second and second-fragment values. If none of them is supplied, the current date and time is returned.
 
-   ---
- * **[hb_db\*\*\*()](./db/) function family** 
+#
+ * **[hb_db\*\*\*()](./db/) function family**   
    All _`hb_db***()`_ functions have been moved in a separate page (along with related legacy clipper _`db***()`_ functions). Please see [**this page**](./db/)
-   ---
+#
 
 * **hb_DtoC(`<dDate>|<tTimeStamp> [, <cDateFormat>]`) *➜* cDate**      
 Harbour extension to the DtoC() function. It converts a date value `<dDate>` (or the date value of `<tTimeStamp>`) to a string. If no date format is supplied the `_SET_DATEFORMAT` format will be used.
