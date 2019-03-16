@@ -117,6 +117,12 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
   * [Harbour Project Estimated Cost](https://www.openhub.net/p/harbour/estimated_cost) (and some accounting) :-)
 
 ---
+#### 3rd-party "Harbour" (commercial)
+  * [FiveTech Software](https://github.com/FiveTechSoft)
+  * [Advantage Developer Zone](http://devzone.advantagedatabase.com/dz/)
+
+
+---
 #### <u>**_Additional reading_**</u>
   * Random collection of [[worth to read programming articles|Miscellanea]], mostly related to **C** programming language.
 
