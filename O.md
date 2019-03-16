@@ -6,7 +6,7 @@ set the condition and scope for an order and returns true on success, false on e
 Returns the number of indexes that are open in a work area.   
 *NOTE: This function is a new Harbour function implemented in the original CA-Cl\*pper namespace. This should have been marked as HB_EXTENSION, but it's not.*
 
-* **ordCreate(`<cOrderBagName>,[<cOrderName>],<cKeyExpr>,<bKeyExpr>,[<lUnique>]`) *➜* NIL**     
+* **ordCreate(`<cOrderBagName>,[<cOrderName>],<cKeyExpr>,[<bKeyExpr>],[<lUnique>]`) *➜* NIL**     
 creates an order in an order-bag for the database open in the current work area.   
 `<cOrderBagName>` is the name of the index file on disk, containing one or more orders. If no extension specified then is used the default extension of the used RDD (f.e.: `.ntx` for DBFNTX RDD)    
 `<cOrderName>` is the name of the order; optional if `<cOrderBagName>` has specified.   
