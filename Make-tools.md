@@ -5,7 +5,7 @@
 * [HbIDE](https://sourceforge.net/projects/qtcontribs/files/HbIDE/) (Qt based IDE)
 * [**xMate IDE** (binaries)](https://github.com/Petewg/MgM/tree/master/comp/ide) and [users-group at yahoo](https://groups.yahoo.com/neo/groups/xmate_users/info)
 
-* **[DBU binaries](https://github.com/Petewg//harbour-core/extras/dbu/dbu.exe)**   
+* **[DBU binaries](https://github.com/Petewg/harbour-core/tree/master/extras/dbu)**   
 
 ---
 #### Editors with Harbour support
