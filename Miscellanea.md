@@ -256,6 +256,7 @@
   * [ Free Fonts](https://fontlibrary.org/)
   * [IT terms definitons](http://whatis.techtarget.com/) (Search for definitions about information technology (IT))
   * [**Public APIs**](https://github.com/toddmotto/public-apis#dictionaries) A collective list of free APIs for use in web development.
+  * [World countries](https://github.com/stefangabos/world_countries) Constantly updated lists of world countries.
   ####  GitHub & Git specific
   * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
   * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
