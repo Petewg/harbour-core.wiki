@@ -85,7 +85,7 @@ returns the constant character(s) sequence used as `ALL_FILEs` wildcard mask, su
    NOTE 1: all the above `hb_osIsWinXXX()` (with the exception of `hb_osIsWinCE()`) will actually return `.T.`
 when the Windows version is equal to or **upper** than the queried one. For example: `hb_osIsWin2K()` returns `.T.` on a machine running Win2k or **any later** version (e.g.: WinXP, Vista or Win7). Likewise, `hb_osIsWinNT()` returns .T. for all windows versions from Win2K and following.   
    NOTE 2: Function `hb_osIsWin7()` and later, was included in `19688 revision 2019-02-11 13:43`, hence they're not available in earlier versions.    
-   NOTE 3: There exists a similar `win_osIsXXX()` function family, into HBWIN library. Take a look at them [**here**](https://github.com/Petewg/harbour-core/wiki/HBWIN/#win_osIs)     
+   NOTE 3: There exists a similar [`win_osIsXXX()`](https://github.com/Petewg/harbour-core/wiki/HBWIN/#win_osIs) function family, into [HBWIN](https://github.com/Petewg/harbour-core/wiki/HBWIN) library.     
 
 * **hb_osNewLine() *➜* cEOL**     
 returns the character used as end-of-line marker. Deprecated! Use **`hb_eol()`** instead of this "exceptionally long and
