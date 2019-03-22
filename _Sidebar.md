@@ -2,7 +2,7 @@
 * **Core functions**   
 
     Harbour functions | Clipper legacy functions
-|<span> |<span> | 
+   |<span> |<span> | 
    :-----------:|:-------:
    **[[hb_A]]**   | **[[A]]**
    **[[hb_B]]**   | **[[B]]**
