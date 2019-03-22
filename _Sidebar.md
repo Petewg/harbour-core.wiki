@@ -1,7 +1,7 @@
 **[[Index|Home]]**  
 * **Core functions**   
 
-    Harbour     | Clipper
+    Harbour core functions | Clipper legacy functions
    :-----------:|:-------:
    **[[hb_A]]**   | **[[A]]**
    **[[hb_B]]**   | **[[B]]**
