@@ -1,7 +1,7 @@
 **[[Index|Home]]**  
 * **Core functions**   
 
-   Harbour| Cl\*pper
+   Harbour   | Cl\*pper   
    :-----------:|:-------:
    **[[hb_A]]**   | **[[A]]**
    **[[hb_B]]**   | **[[B]]**
