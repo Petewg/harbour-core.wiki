@@ -1,6 +1,6 @@
 #### Harbour Libraries summary
-(page just started)
-List of Harbour **core** libraries:
+(page just started...)\
+* List of Harbour **core** libraries:
 
          hbcommon
          hbpp
