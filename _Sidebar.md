@@ -1,5 +1,5 @@
 **[[Index|Home]]**  
-* **Core functions**   
+**Core functions**   
 
     Harbour functions | Clipper legacy functions
    |:-----------:|:-------:|
