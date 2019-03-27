@@ -308,6 +308,13 @@ See [Code Page Identifiers](https://msdn.microsoft.com/en-us/library/windows/des
 * **wapi_GetSystemDirectory() *➜* cSystemDirectoryFullPath**     
 retrieves the path of the system directory (f.e. *C:\Windows\system32*)
 
+* **wapi_GetSystemMetrics(`<nIndex>`) *➜* xSystemMetricsValue**     
+Returns the value of the the requested `<nIndex>` system metric or `0` (zero) on failure.   
+See hbwin.ch for available wapi_GetSystemMetrics() parameters. See also [GetSystemMetrics()](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-getsystemmetrics) function doc by MS.
+
+
+If the function fails, the return value is 0. GetLastError does not provide extended error information.
+
 * **wapi_GetVolumeInformation(`<cRootPath>, @<cVolumeName>, @<nVolSerialNumber>, @<nMaxComponentLength>, @<nFileSystemFlags>, @<cFileSystemName>`) ➜ lSuccess**    
 retrieves various info about the file system and volume associated with the root directory specified by `<cRootPath>`.\
 Relevant information is stored to each corresponding parameter that must be passed by reference. 
