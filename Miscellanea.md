@@ -232,7 +232,7 @@
 * [See here](http://browserspy.dk/) how much information can be retrieved from your browser just by visiting a page.
 
 * [Restore Privacy](https://restoreprivacy.com/) (ONLINE PRIVACY RESOURCE CENTER)
-
+* [εxodus - the privacy auditing platform for Android applications](https://exodus-privacy.eu.org/en/)
 ---
 ### Linux learning material
   * [Unix - Linux indroduction](https://bootlin.com/doc/legacy/command-line/unix_linux_introduction.pdf) (pdf file, found [here!](https://bootlin.com/doc/legacy/command-line/))
