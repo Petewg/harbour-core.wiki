@@ -23,6 +23,10 @@
   * [Harbour Users' Mailing List](https://groups.google.com/group/harbour-users/) (English language)   
     ▸ Got questions? you might want to post a message there; chances are you get one or more *good answers.* 🤓   
     ▸ and [**here is**](https://www.mail-archive.com/harbour@harbour-project.org/) the old list on [***Mail-Archive***](https://www.mail-archive.com/harbour@harbour-project.org/), possibly useful when searcing answers for already asked questions... --also there you can read a somehow "intense" [thread](https://www.mail-archive.com/harbour@harbour-project.org/msg31027.html), regarding Harbour documentation (and judging from the nearly `null` result, was not a really productive one). :wink:
+    ▸ Now you can use [Harbour Google Groups Messages Search engine](https://harbour.wiki/index.asp?page=PublicSearchGoogleGroups) to search for messages posted on google mailing list.
+
+#
+
  * [Harbour Developers Mailing List](https://groups.google.com/forum/#!forum/harbour-devel)   
 Mailing list on developing Harbour itself (in English language). No much traffic, nowadays...
 
