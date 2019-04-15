@@ -8,7 +8,7 @@ If `nMode==HB_ZIP_OPEN_CREATE` (value:`0` which is the default), the archive fil
 If `nMode==HB_ZIP_OPEN_CREATEAFTER` (value:`1`) and the archive file `cArchive` exists the zips will be created at the end of the file. (useful if the file contains a self extractor code).   
 If `nMode==HB_ZIP_OPEN_ADDINZIP` (value:`2`), the `cArchive` will be opened for adding new zips (care to not add files that don't exist).   
 The `<cGlobalComment>` (used in case of opening an existing archive) is the variable of general (global) comment and must be passed by reference, in order to obtain an already existing (stored) comment into `cArchive`.   
-Function returns a `hanlde` to created/opened `cArchive`. In opening cases, if `cArchive` does not exist or is invalid, the function returns `NIL`.         
+Function returns a `handle` to created/opened `cArchive`. In opening cases, if `cArchive` does not exist or is invalid, the function returns `NIL`.         
 
 * **hb_zipFileCreate(`<hZip>, <cFileName> [, dDate] [, cTime] [, nInternalAttr, nExternalAttr] [, nMethod ] [, nLevel ] [, cPassword, ulFileCRC32] [, cComment]`) *➜* nError**     
 Creates `<cFileName>` placeholder into `<hZip>` Archive, to be used subsequently by 'hb_zipFileWrite()' for writing the compressed data of that file.
