@@ -14,8 +14,6 @@ aArray := hb_ADel(<aArray> [, <nElement>, <lAutoSize>])
 Deletes *the value* of `<nElement>` of array `<aArray>`, moves all the following values to the previous position, and assigns the last element a `NIL` value. Unlike the legacy `ADel()` function, hb_ADel() provides a third `<lAutoSize>` parameter which if specified `.T.` then the last array element is discarded and _the size of array is decreased by one_, otherwise if `<lAutoSize>` is `.F.` or not passed at all, the size of array remains unchanged.\
 Default values for optional parameters: `<nElement> => 1`, `<lAutoSize> => .F.` 
 
-and a `NIL` value will be stored in the last element (same functionality as in `ADel()` legacy function).\
-
 #
 #### hb_Adler32()
 ```Harbour
