@@ -40,6 +40,7 @@
 ### C-source code snipets etc.
   * [C All-In-One!](http://c-for-dummies.com/caio/sourcecode/)
   * [C For Dummies Source Code](http://c-for-dummies.com/cfordummies/sourcecode/)
+  * [Stb](https://github.com/nothings/stb)
   * **Question:** *"Where is some C code I can study and learn from?"*      
      * Answers:
         - [**Here!**](http://ecomputernotes.com/c-program)
