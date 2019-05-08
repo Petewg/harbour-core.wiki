@@ -1,7 +1,7 @@
 [[Home]]    
 
 * **hb_WAEval( `<pBlock>` ) *➜* NIL**     
-This function evaluates a given `<pBlock>` code-block in each used work area (in other words, the given code-block is evaluated _**iteratively**_ , against **_all_** opened work areas). The iteration is interrupted if `<pBlock>` returns `.F.` (FALSE).
+This function evaluates a given `<pBlock>` code-block in each used work area (in other words, the given code-block is evaluated _**iteratively**_ , against **_all_** opened work areas). If `<pBlock>` return `.F.` (FALSE), the iteration is interrupted otherwise the evaluation continues until all work areas been processed.
 
 * **hb_Week( `<dDate>, [@<nYear>], [@<nDayOfWeek>]` ) -> nWeek**    
 Returns the week number of year, for the given `<dDate>`. Worth to note that the returned value is [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) compliant.\
