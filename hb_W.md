@@ -1,12 +1,12 @@
 [[Home]]    
 
 * **hb_WAEval( `<pBlock>` ) *➜* NIL**     
-evaluates given `<pBlock>` in each used worakrea.
+This function evaluates a given `<pBlock>` code-block in each used work area (in other words, the given code-block is evaluated _**iteratively**_ , against **_all_** opened work areas). The iteration is interrupted if `<pBlock>` returns `.F.` (FALSE).
 
 * **hb_Week( `<dDate>, [@<nYear>], [@<nDayOfWeek>]` ) -> nWeek**    
 Returns the week number of year, for the given `<dDate>`. Worth to note that the returned value is [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) compliant.\
 With this function can also obtained the year and/or the day-number of the week, into `<nYear>` and `<nDayOfWeek>` optional parameters, provided they've been passed by reference.    
-**WARNING!** 1st day of the week according to ISO 8601 is _Monday_ (and not _Sunday_, as it's widely regarded to be). This may lead to inaccurate/confusing results when the number returned into `<nDayOfWeek>` is being used as an argument on calling non-ISO 8601-conforming date functions like, for example, **hb_CDay()**. In such cases, either use _Dow()_ to determine the day number of the week or alternatively _increment by `1`_ the `<nDayOfWeek>` value (or pre-increment it with `++` operator).\
+**WARNING!** 1st day of the week according to ISO 8601 is _Monday_ (and not _Sunday_, as it's widely regarded to be). This may lead to inaccurate/confusing results when the number returned into `<nDayOfWeek>` is being used as an argument on calling non-ISO 8601-conforming date functions like, for example, **hb_CDay()**. In such cases, either use _Dow()_ to determine the day number of the week or alternatively _increment by `1`_ the `<nDayOfWeek>` value or pre-increment it with `++` operator, i.e.: **hb_CDay( ++nDayOfWeek )**.\
 *:new: <u>Note:</u> this is a new function available after [2017-02-08 19:36 UTC+0100 commit by Przemyslaw Czerpak](https://github.com/harbour/core/commit/459cd1a2c5a0820e094b3d1fd773405801d46f25)*
 
 * **hb_WildMatch( `<cPattern>, <cValue> [, <lExact>]` ) *➜* lMatch**     
