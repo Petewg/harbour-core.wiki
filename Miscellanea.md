@@ -309,6 +309,16 @@
   * [Common Errors in English Usage](https://brians.wsu.edu/common-errors/)
 
 #
+
+### some food for thought (possibly...)
+  * [P2P and Utopia](https://vimeo.com/31495896)
+  * [The P2P Lab is an interdisciplinary research collective focused on the commons.](http://www.p2plab.gr/en/)
+  * [The P2P Foundation](https://p2pfoundation.net/the-p2p-foundation/about-the-p2p-foundation)
+  * [The Commons Transition Primer](https://primer.commonstransition.org/)
+    * [Commons Based Peer Production in a Nutshell](https://primer.commonstransition.org/4-more/commons-based-peer-production-in-a-nutshell)
+
+
+#
 :back: [[References]]
 
 <!--
