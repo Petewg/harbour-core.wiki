@@ -146,12 +146,12 @@ Syntax:`
 ```
   The above example is preprocessed into:
 ```Harbour
-  v:=[This is 'example' text with ''""[] embedded and C-language \n new line sequence]
+  v:=[This is 'example' text with ''""[] embedded and C-language \n new line sequence!]
   QOut(v)
 ```
   and at runtime the following is printed:\
   ***This is 'example' text with ''""[] embedded and C-language\
-    new line sequence sequence***\
+    new line sequence!***\
 (note, in the above output, the line break, as a result of embedded `\n` sequence)
 
 #pragma __endtext
