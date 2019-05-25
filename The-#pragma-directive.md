@@ -59,9 +59,6 @@ This is the list of the supported commands and switches:
   NOTE: You can use the abbreviated command mode by typing only the
         first eight chars.
 
-
-
-
 #### EXAMPLES
 ```Harbour
 #pragma linenumber=off /* #pragma -l */
@@ -69,6 +66,7 @@ This is the list of the supported commands and switches:
 This is the same as calling Harbour with the `-l` switch in the command-line,
 but with the great benefit that if you forgot to pass the switch, it will
 be used *anyway* and *always*, because it is included inside the source.
+#
 
 SPECIAL PRAGMAS
 ===============
@@ -76,8 +74,7 @@ SPECIAL PRAGMAS
 the preprocessor. The special handling is done with a text enclosed
 between the `'#pragma <type>'` and `'#pragma __endtext'`
 
-#pragma __text
---------------
+### #pragma __text
 Syntax:\
   `#pragma __text '|' [LineOutputCode] '|' [FinallyCode] '|' [StartupCode]`
 
@@ -99,8 +96,8 @@ Syntax:\
   #xcommand TEXT INTO <v> => #pragma __text|<v>+=%s+hb_eol();<v>:=""
 ```
 
-#pragma __stream
-----------------
+#
+### #pragma __stream
 Syntax:\
   `#pragma __stream '|' [JoinLineCode] '|' [EndingCode] '|' [StartingCode]`
 
@@ -111,22 +108,25 @@ Syntax:\
   For example:
 ```Harbour
   #command TEXT TO VAR <var> => ;
-           #pragma __stream|%s||<var>:=
+           #pragma __stream|<var>:=%s
 
   #xcommand TEXT TO VAR <var> => #pragma __stream|<var>:=%s
-
 
   TEXT TO VAR v
   This is 'example' text with ''""[] embedded
   ENDTEXT
+  ? v
 ```
   The above example is preprocessed into:
 ```Harbour
-  v:=[This is 'example' text with ''""[] embedded]
+  v:=e"This is 'example' text with ''\"\"[] embedded\n"
+  QOut( v )
 ```
+  and at runtime the following is printed:\
+  **This is 'example' text with ''""[] embedded**
 
-#pragma __cstream
-----------------
+#
+### #pragma __cstream
 Syntax:`
   `#pragma __cstream '|' [JoinLineCode] '|' [EndingCode] '|' [StartingCode]`
 
@@ -135,31 +135,32 @@ Syntax:`
 
   For example:
 ```Harbour
-  #command TEXT TO VAR <var> => ;
-           #pragma __cstream|%s||<var>:=
+   #command TEXT TO VAR <var> => ;
+            #pragma __cstream|<var>:=%s
 
-  TEXT TO VAR v
-  This is 'example' text with ''""[] embedded and C-language \n
-  sequence
-  ENDTEXT
-  ? v
+   #xcommand TEXT TO VAR <var> => #pragma __cstream|<var>:=%s
+
+   TEXT TO VAR v
+   This is 'example' text with ''""[] embedded and C-language\n sequence
+   ENDTEXT
+   ? v
 ```
   The above example is preprocessed into:
 ```Harbour
-  v:=[This is 'example' text with ''""[] embedded and C-language \n new line sequence!]
-  QOut(v)
+  v:=e"This is 'example' text with ''\"\"[] embedded and C-language\n sequence\n"
+  QOut( v )
 ```
   and at runtime the following is printed:\
-  ***This is 'example' text with ''""[] embedded and C-language\
-    new line sequence!***\
+  **This is 'example' text with ''""[] embedded and C-language\
+      new line sequence!**\
 (note, in the above output, the line break, as a result of embedded `\n` sequence)
 
-#pragma __endtext
------------------
+#
+### #pragma __endtext
 Syntax:\
   `#pragma __endtext`
 
-  This pragma is used to *finish* the special processing defined with
+  This pragma is used to *finish* the special processing defined with above mentioned pragmas:\
   `#pragma [__text | __stream | __cstream]`
 
   The following command is hardcoded in the preprocessor:
@@ -167,8 +168,8 @@ Syntax:\
   #xcommand ENDTEXT => #pragma __endtext
 ```
 
-#pragma RECURSELEVEL
---------------------
+#
+### #pragma RECURSELEVEL
 Syntax:\
   `#pragma RECURSELEVEL <nNumberOfIterations>`
 
