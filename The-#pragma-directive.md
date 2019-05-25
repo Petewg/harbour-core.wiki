@@ -65,13 +65,13 @@ This is the list of the supported commands and switches:
 #### EXAMPLES
 ***`#pragma linenumber=off /* #pragma -l */`***
 
-This is the same as calling Harbour with the -l switch in the command-line,
+This is the same as calling Harbour with the `-l` switch in the command-line,
 but with the great benefit that if you forgot to pass the switch, it will
-be used anyway because it is included inside the source.
+be used *anyway* and *always*, because it is included inside the source.
 
 SPECIAL PRAGMAS
 ===============
-  These pragmas allows to control the processing of PRG source within
+  These pragmas allows to control the processing of `PRG` source within
 the preprocessor. The special handling is done with a text enclosed
 between the `'#pragma <type>'` and `'#pragma __endtext'`
 
@@ -81,10 +81,10 @@ Syntax:\
   `#pragma __text '|' [LineOutputCode] '|' [FinallyCode] '|' [StartupCode]`
 
   Every line of text is stringified using '[' and ']' markers and is
-  passed to 'LineOutputCode' using C '%s' formatting code. The result
-  text is passed further to the syntax analyzer. The 'StartupCode'
-  is returned at the very beginning of processing. The 'FinallyCode'
-  is returned at the end. If 'LineOutputCode' is omitted then all
+  passed to *'LineOutputCode'* using C `'%s'` formatting code. The result
+  text is passed further to the syntax analyzer. The *'StartupCode'*
+  is returned at the very beginning of processing. The *'FinallyCode'*
+  is returned at the end. If *'LineOutputCode'* is omitted then all
   lines are ignored.
 
   For example, this pragma is used to implement `TEXT/ENDTEXT` command
@@ -94,11 +94,8 @@ Syntax:\
            #pragma __text|QOut(%s)|__TextRestore()|__TextSave("PRINTER")
   #command TEXT TO FILE <file> => ;
            #pragma __text|QOut(%s)|__TextRestore()|__TextSave(<"file">)
-
-
-  ?
+ 
   #xcommand TEXT INTO <v> => #pragma __text|<v>+=%s+hb_eol();<v>:=""
-  ? 
 ```
 
 #pragma __stream
@@ -107,16 +104,16 @@ Syntax:\
   `#pragma __stream '|' [JoinLineCode] '|' [EndingCode] '|' [StartingCode]`
 
   All lines are joined together. The result text is stringified and is
-  appended to 'StartingCode'. Finally the 'EndingCode' is appended.
+  appended to *'StartingCode'*. Finally the *'EndingCode'* is appended.
   The resulting text is returned for further syntax analysis.
 
   For example:
 ```Harbour
   #command TEXT TO VAR <var> => ;
            #pragma __stream|%s||<var>:=
-  ?
+
   #xcommand TEXT TO VAR <var> => #pragma __stream|<var>:=%s
-  ?
+
 
   TEXT TO VAR v
   This is 'example' text with ''""[] embedded
@@ -158,7 +155,7 @@ Syntax:`
 Syntax:\
   `#pragma __endtext`
 
-  This pragma is used to finish the special processing defined with
+  This pragma is used to *finish* the special processing defined with
   `#pragma [__text | __stream | __cstream]`
 
   The following command is hardcoded in the preprocessor:
