@@ -63,8 +63,9 @@ This is the list of the supported commands and switches:
 
 
 #### EXAMPLES
-***`#pragma linenumber=off /* #pragma -l */`***
-
+```Harbour
+#pragma linenumber=off /* #pragma -l */
+```
 This is the same as calling Harbour with the `-l` switch in the command-line,
 but with the great benefit that if you forgot to pass the switch, it will
 be used *anyway* and *always*, because it is included inside the source.
@@ -120,7 +121,9 @@ Syntax:\
   ENDTEXT
 ```
   The above example is preprocessed into:
-  `v:=[This is 'example' text with ''""[] embedded]`
+```Harbour
+  v:=[This is 'example' text with ''""[] embedded]
+```
 
 #pragma __cstream
 ----------------
@@ -143,12 +146,13 @@ Syntax:`
 ```
   The above example is preprocessed into:
 ```Harbour
-  v:=[This is 'example' text with ''""[] embedded and C-language \n sequence]
+  v:=[This is 'example' text with ''""[] embedded and C-language \n new line sequence]
   QOut(v)
 ```
   and at runtime the following is printed:\
-  *This is 'example' text with ''""[] embedded and C-language\
-  sequence*
+  ***This is 'example' text with ''""[] embedded and C-language\
+    new line sequence sequence***\
+(note, in the above output, the line break, as a result of embedded `\n` sequence)
 
 #pragma __endtext
 -----------------
