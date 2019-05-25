@@ -1,6 +1,6 @@
 
 #### INTRODUCTION
-This file explains what is and how to use the `#pragma` directive
+This text explains what is and how to use the `#pragma` directive
 with Harbour. Primarily, it gives you control over the compiler's
 command-line switches within your source code.
 
