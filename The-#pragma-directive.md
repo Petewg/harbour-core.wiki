@@ -175,7 +175,7 @@ Syntax:\
 
   This pragma sets the maximum number of pre-process iterations during
   the source code translation. The default value is 1024.
-  This is the same as `/r=` command-line switch
+  This is the same as `-r:<max>` command-line switch
 
   For example:
 ```Harbour
