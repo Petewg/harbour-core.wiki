@@ -9,16 +9,8 @@ Returns a timestamp value from the supplied day, month, year, hour, minute, seco
  * **[hb_db\*\*\*()](./db/) function family**   
    All __`hb_db***()`__ functions, along with respective, legacy __`db***()`__ clipper functions, have been grouped in a separate page. Follow [**this link**](./db/) to move there.
 #
-
-* **hb_DtoC(`<dDate>|<tTimeStamp> [, <cDateFormat>]`) *➜* cDate**      
-Harbour extension to the DtoC() function. It converts a date value `<dDate>` (or the date value of `<tTimeStamp>`) to a string. If no date format is supplied the `_SET_DATEFORMAT` format will be used.
-
-* **hb_DtoT(`<dDate> [, <cnTime>]`) *➜* tTimeStamp**     
-returns a `timestamp` from the date and time values. `<dDate>` is a date value and `<cnTime>` is the time part and could be a number (as from Seconds()) or a string (as from Time()), (see time string format).
-
 * **hb_Default(`<@xVar>, [<xValue>]`) *➜* NIL**      
 Sets the value of variable `<xVar>` to `<xValue>` **when either** the current `<xVar>` value is NIL or its type is different than `<xValue>`. If no `<xValue>` specified then, evidently, the `<xVar>` becomes `NIL`. If `<xVar>` has already a value of same type with `<xValue>`, **no change** is done! Note: `<xVar>` must be passed by reference and be an **existing** variable (if not exists an RTE occurs).
-
 
 * **hb_DefaultValue(`<xValue>, <xDefaultValue>`) *➜* xReturn**      
 returns `<xDefaultValue>` if `<xValue>` is NIL or different type of `<xDefaultValue>`, otherwise returns `<xValue>`. It's similar to hb_Default() but **not** modifying the variable.
@@ -77,7 +69,6 @@ attempts to remove `<cDir>` and all subdirectories inside it.
 the operation acts down-to-top, i.e. at first, attempts to delete the lowermost subdirectory. If succeeds, will continue deleting upper directories until either all subdirectories (including topmost) have been deleted, in which case it will return `.T.`, or until a subdirectory cannot be deleted, for some reason (e.g. because it is not empty or is read-only et.c.) and hence it will return `.F.`      
 (might be seen as the inverse of hb_DirBuild())
 
-
 * <a name="diskspace"></a>**hb_DiskSpace([`<cDrive>|<nDrive>`] [,`<nType>`]) *➜* nDiskbytes**       
 returns the free space (in bytes) of `<cDrive>` (default: current working drive) or **the type** of space specified by `<nType>`.   
 If `<nDrive>` is used, then `1 is A:` .. `3 is C:` and so on.   
@@ -102,5 +93,11 @@ Is not affected by `SET ALTERNATE` setting, which means that output is always di
 
 * **hb_DispOutAtBox(`<nRow>, <nCol>, <expression> [, <cColor>]`) *➜* NIL**        
 Same as hb_DispOutAt(), but draws with the attribute HB_GT_ATTR_BOX, so we can use it to draw graphical elements.
+
+* **hb_DtoC(`<dDate>|<tTimeStamp> [, <cDateFormat>]`) *➜* cDate**      
+Harbour extension to the DtoC() function. It converts a date value `<dDate>` (or the date value of `<tTimeStamp>`) to a string. If no date format is supplied the `_SET_DATEFORMAT` format will be used.
+
+* **hb_DtoT(`<dDate> [, <cnTime>]`) *➜* tTimeStamp**     
+returns a `timestamp` from the date and time values. `<dDate>` is a date value and `<cnTime>` is the time part and could be a number (as from Seconds()) or a string (as from Time()), (see time string format).
 
 :back: [[Home]]    
