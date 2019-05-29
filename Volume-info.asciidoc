@@ -14,7 +14,8 @@ PROCEDURE Main
 	FOR n := 65 to (65 + 26)
       
       IF wapi_GetVolumeInformation( chr(n) +":\", @cVolumeName, @nSerial, ;
-                                    @nMaxComponentLenght, @nFileSystemFlags, @cFileSystemName )
+                                    @nMaxComponentLenght, @nFileSystemFlags, ;
+                                    @cFileSystemName )
          ? "Disk " + chr(n)
          ? "----------- "
          ? "Volume name         :", ltrim( hb_valtostr( cVolumeName ) )
