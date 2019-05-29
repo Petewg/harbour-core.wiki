@@ -1,12 +1,13 @@
 ```Harbour
 /*
 * File    : volume.prg
-* Purpose : prints (display) disk(s) volume info
+* Purpose : prints disk(s)'s  volume info
 * Compile : hbmk2 -w3 -es2 -gtwvt -run volume hbwin.hbc
 * Copyright 2014 Pete D. 
 * LGPL & CC Attribution-ShareAlike 4.0 International License.
 */
-PROCEDURE Main
+
+PROCEDURE Main()
    LOCAL cVolumeName, nSerial, nMaxComponentLenght, ;
          nFileSystemFlags, cFileSystemName, n
 
@@ -14,7 +15,6 @@ PROCEDURE Main
    CLS
    
    FOR n := 65 to (65 + 26)
-      
       IF wapi_GetVolumeInformation( chr(n) +":\", @cVolumeName, @nSerial, ;
                                     @nMaxComponentLenght, @nFileSystemFlags, ;
                                     @cFileSystemName )
@@ -26,20 +26,13 @@ PROCEDURE Main
          ? "File System Flags   :", ltrim( hb_valtostr( nFileSystemFlags ) )
          ? "File System Name    :", ltrim( hb_valtostr( cFileSystemName ) )
          ?
-         
          nLine += 8
          IF nLine > 16
-            WAIT
-            CLS
-            nLine := 0
+            WAIT ; CLS ; nLine := 0
          ENDIF
-         
       ENDIF
-	
    NEXT
-   
    WAIT
-   
    RETURN
 ```
 
