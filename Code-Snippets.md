@@ -1,6 +1,6 @@
 :back: [[Home]]
 
 ### <u>**Code snippets**</u> 
-  [[Hello World]]
+  - [[Hello World]]
 
 #
