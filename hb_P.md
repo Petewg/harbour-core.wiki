@@ -8,6 +8,11 @@ otherwise,
 otherwise,     
 *returns:* `<cPathAbsolute>` properly joined with the `<cPathRelelative>` at the end. Both paths should be ending with path-separators, in order to be joined correctly. (to ensure this, use hb_DirSepAdd() if needed).
 
+* **hb_PathNormalize(`<cPath>`) *➜* cNormalizedPath**    
+
+* **hb_PathRelativize(`<cPathBase>, <cPathTarget>, <lForceRelative>`) *➜* cRelativizedPath**    
+ 
+
 * **hb_PCodeVer()*➜* cPCodeVersion**         
 compatibility function. please see/use [**hb_Version( HB_VERSION_PCODE_VER )**](./hb_V/).
 
