@@ -8,7 +8,7 @@
 */
 PROCEDURE Main()
    ? "Hello World!"
-   RETURN 0
+   RETURN
 ```   
 #
 Back to [[Code-Snippets]]
