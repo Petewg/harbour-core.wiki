@@ -11,7 +11,7 @@ PROCEDURE Main
    SetColor( "g++/n" )
    CLS
    
-	FOR n := 65 to (65 + 26)
+   FOR n := 65 to (65 + 26)
       
       IF wapi_GetVolumeInformation( chr(n) +":\", @cVolumeName, @nSerial, ;
                                     @nMaxComponentLenght, @nFileSystemFlags, ;
@@ -34,7 +34,7 @@ PROCEDURE Main
          
       ENDIF
 	
-	NEXT
+   NEXT
    
    WAIT
    
