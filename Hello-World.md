@@ -11,7 +11,5 @@ PROCEDURE Main()
    ? "Hello 
    RETURN 0
 ```   
-
 #
-
-[[Code-Snippets]]
+Back to [[Code-Snippets]]
