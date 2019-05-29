@@ -5,14 +5,16 @@
   Compile : hbmk2 -w3 -es2 -gtwvt -run volume hbwin.hbc
 */
 PROCEDURE Main
-   LOCAL cVolumeName, nSerial, nMaxComponentLenght, nFileSystemFlags, cFileSystemName, n
+   LOCAL cVolumeName, nSerial, nMaxComponentLenght, ;
+         nFileSystemFlags, cFileSystemName, n
 
    SetColor( "g++/n" )
    CLS
    
 	FOR n := 65 to (65 + 26)
       
-      IF wapi_GetVolumeInformation( chr(n) +":\", @cVolumeName, @nSerial, @nMaxComponentLenght, @nFileSystemFlags, @cFileSystemName )
+      IF wapi_GetVolumeInformation( chr(n) +":\", @cVolumeName, @nSerial, ;
+                                    @nMaxComponentLenght, @nFileSystemFlags, @cFileSystemName )
          ? "Disk " + chr(n)
          ? "----------- "
          ? "Volume name         :", ltrim( hb_valtostr( cVolumeName ) )
