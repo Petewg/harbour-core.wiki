@@ -1,6 +1,7 @@
 ```Harbour
 /*
   File    : volume.prg
+  Copyright 2014 Pete D. - LGPL & CC Attribution-ShareAlike 4.0 International License.
   Purpose : prints (display) disk(s) volume info
   Compile : hbmk2 -w3 -es2 -gtwvt -run volume hbwin.hbc
 */
