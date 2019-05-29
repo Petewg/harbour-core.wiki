@@ -10,4 +10,4 @@ PROCEDURE Main()
    ? "Hello 
    RETURN 0
 ```
- Back to [[Code Snippets]]
+ Back to [[Code-Snippets]]
