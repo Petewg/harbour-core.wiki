@@ -2,7 +2,7 @@
 ### HBWIN library documentation   
 For a complete list of available functions (names only), see [hbwin.hbx](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/hbwin.hbx), --unfortunately, currently, not all of them are documented here. However, given that most of these functions are actually wrappers for namesake [WinAPI](https://en.wikipedia.org/wiki/Windows_API) functions, searching at various [MS docs](https://docs.microsoft.com/en-us/) sites (f.e.: [here](https://social.msdn.microsoft.com/Search/en-US) or [here](https://docs.microsoft.com/en-us/windows/desktop/api/)) can provide helpful info about their usage. _Update:_ here is an <s>interesting</s> repository of [**Windows classic samples**](https://github.com/Microsoft/Windows-classic-samples) "that demonstrate the API used in Windows classic desktop applications."
 #
-###### <sub>win_bitmapIsSupported()</sub> 
+
 * **wapi_AddFontResourceEx(`<cFontFile>, <nLoadFlag>`) *➜* nResult**   
 adds (loads) the font resource(s) from the specified `<cFontFile>` file to the system. Fonts added with this function can be marked as private and not enumerable by utilizing `<nLoadFlag>`.  
 Supported font files are: `.fon, .fnt, .ttf, .ttc, .fot, .otf, .mmm, .pfb, .pfm`   
@@ -421,6 +421,6 @@ Possible values acquired via passed by reference `<nRPCStatus>` include:
 
 #
 
-[:top:](https://github.com/Petewg/harbour-core/wiki/HBWIN#HBWIN library documentation)   
+[:top:](https://github.com/Petewg/harbour-core/wiki/HBWIN)   
 
 :back: **[[Home]]**   
