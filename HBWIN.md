@@ -1,16 +1,200 @@
  :back:**[[Home]]**    
-### HBWIN library documentation.   
+### HBWIN library documentation   
 For a complete list of available functions (names only), see [hbwin.hbx](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/hbwin.hbx), --unfortunately, currently, not all of them are documented here. However, given that most of these functions are actually wrappers for namesake [WinAPI](https://en.wikipedia.org/wiki/Windows_API) functions, searching at various [MS docs](https://docs.microsoft.com/en-us/) sites (f.e.: [here](https://social.msdn.microsoft.com/Search/en-US) or [here](https://docs.microsoft.com/en-us/windows/desktop/api/)) can provide helpful info about their usage. _Update:_ here is an <s>interesting</s> repository of [**Windows classic samples**](https://github.com/Microsoft/Windows-classic-samples) "that demonstrate the API used in Windows classic desktop applications."
 #
 ###### <sub>win_bitmapIsSupported()</sub> 
+* **wapi_AddFontResourceEx(`<cFontFile>, <nLoadFlag>`) *➜* nResult**   
+adds (loads) the font resource(s) from the specified `<cFontFile>` file to the system. Fonts added with this function can be marked as private and not enumerable by utilizing `<nLoadFlag>`.  
+Supported font files are: `.fon, .fnt, .ttf, .ttc, .fot, .otf, .mmm, .pfb, .pfm`   
+Value of `<nLoadFlag>` can be either: FR_PRIVATE (0x10) or  FR_NOT_ENUM (0x20) or the sum of them. (Detailed documentation by MS [***here***](https://msdn.microsoft.com/en-us/library/dd183327(v=vs.85).aspx)).  
+Function returns the number of fonts added or zero on failure.    
+*IMPORTANT NOTE*: When the added font resource(s) are no more needed, must be removed by calling the `wapi_RemoveFontResourceEx()` function (see below).   
+
+* **wapi_CopyFile(`<cSourceFileName>, <cDestinationFileName>, [<lNoOverwrite>]`) *➜* lResult**  
+This function attempts to copy an existing file to a new one.   
+\- `<cSourceFileName>` is the name of an existing file to be copied. If it doesn't exist the function fails and wapi_GetLastError() returns ERROR_FILE_NOT_FOUND.  
+\- `<cDestinationFileName>` is the name of the new file.  
+\- If `<lNoOverwrite>` is FALSE (or not passed at all) and the new file specified by `<cDestinationFileName>` already exists, the function **overwrites** the existing file. If it's TRUE and the new file already exists, the function fails. 
+In any case (and regardless of `<lNoOverwrite>`), if the destination file already exists and has the FILE_ATTRIBUTE_HIDDEN or FILE_ATTRIBUTE_READONLY attribute set, the function will fail with ERROR_ACCESS_DENIED.   
+\- Returns `.T.` on success or `.F.` on failure. Use wapi_GetLastError() to retrieve a specific error description.  
+:exclamation:NOTE: *this function is available on [Harbour 3.4 fork](https://vszakats.github.io/harbour-core/) only! (I've put it here because it's a nice function :-) and should be adapted for and merged into 3.2)*     
+
+* **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
+
+* **wapi_DrawText(`<hDC>, <cText>, <ahRECT>, [<nFormatMethod>]`) *➜* nHeight**   
+Draws formatted text in the specified rectangle. It formats the text according to the specified format (i.e. expanding tabs, justifying characters, breaking lines, et.c.). See [**hbwin.ch**](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#L277) and [**DrawText**](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-drawtext) documentation at MS, for available formats (they can be used in any valid combination).    
+`<ahRECT>` is an array or hash table with structure ['left', 'top', 'right', 'bottom'] that specifies the rectangle in logical coordinates, in which the text is to be formatted. Note that upon successful termination of function, this array / hash shall contain the rectangle coordinates used (or going to be used (in case empty array/hash passed)) for text drawing (also note that on function failure, these values shall be zero!).
+If the function succeeds, the return value is the height of the text in logical units. If WIN_DT_VCENTER or WIN_DT_BOTTOM is specified with `<nFormatMethod>`, the return value is the offset from 'top' to the 'bottom' of the drawn text. If the function fails, the return value is zero.
+
+* **wapi_FindWindow(`[cClassName], [cWindowName]`) *➜* hWnd**    
+ returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
+:exclamation:<u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (`valtype == P`).   
+Use [win_P2N()](./HBWIN/#win_P2N) , **if it's needed**, (as it is the case in [MiniGUI library](http://hmgextended.com/home.html), for example) to convert it to a usable numeric handler (and **win_N2P()** to convert back a numeric handler to a pointer).   
+**This remark may apply for all functions of the HBWIN library that use and/or return *handles*.** (particularly, if `hb-3.4 fork` is used).
+
+* **wapi_FreeLibrary(`[<hLib>]`) *➜* lSucces**   
+   Frees (unloads) a previously loaded dynamic-link library (DLL) module.   
+   `<hLib>` is the handle that had been returned by a previously invoked `wapi_LoadLibrary(Ex)` function.   
+   Returns `TRUE` on success, otherwise `FALSE`.
+
+* **wapi_GetACP() *➜* nCodePage**    
+Returns the current Windows ANSI [Code Page Identifier](https://msdn.microsoft.com/en-us/library/windows/desktop/dd317756(v=vs.85).aspx) for the operating system. (Returned value can be used, f.e., to translate text to or from Unicode). 
+
+* **wapi_GetActiveWindow() *➜* hWnd**      
+
+* **wapi_GetLastError() *➜* nErrorCode**      
+returns the calling thread's last-error code value. 
+ As stated [by MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms679360(v=vs.85).aspx) "The last-error code is maintained on a per-thread basis. Multiple threads do not overwrite each other's last-error code." 
+
+* **wapi_GetLongPathName(`<cShortPath>, [@cLongPath] [, nLengthLimit]`) *➜* nLongLength**      
+Converts the specified `<cShortPath>` path to its long form.   
+
+* **wapi_GetModuleHandle(`[<cModuleName>]`) *➜* hModuleHandle**      
+Returns a module handle for the specified `<cModuleName>` module. If no module specified, returns a handle to the executable file itself. If the function fails, the return value is NULL. To get extended error information, use wapi_GetLastError().   
+
+* **wapi_GetProcAddress(`<hModuleHandle>, <cFuncName>|nPos>`) *➜* pAddress**     
+Returns the address of an exported function or variable from a DLL specified by its handle.\
+`<hModuleHandle>` is the handle to the DLL module that contains the function or variable, (this handle can be obtained, f.e., by wapi_LoadLibrary() or wapi_GetModuleHandle() functions that return such a suitable handles).\
+`<cFuncName>|nPos>` is the function or variable name, or the function's ordinal value.\
+If the function fails, the return value is NULL. Use wapi_GetLastError() to get error information.\
+
+
+* **wapi_GetOEMCP() *➜* nOEMCodePageID**   
+Returns the current *OEM* code page identifier for the operating system.\
+See [Code Page Identifiers](https://msdn.microsoft.com/en-us/library/windows/desktop/dd317756(v=vs.85).aspx) at MS.
+
+* **wapi_GetShortPathName(`<cLongPath>, [@cShortPath] [, nLengthLimit]`) *➜* nShortLenght**     
+   Retrieves the short path form of the specified `<cLongPath>` path.
+
+* **wapi_GetSystemDirectory() *➜* cSystemDirectoryFullPath**     
+retrieves the path of the system directory (f.e. *C:\Windows\system32*)
+
+* **wapi_GetSystemMetrics(`<nParam>`) *➜* xSystemMetricsValue**     
+Returns the value of the the requested `<nParam>` system metric or `0` (zero) on failure.   
+See hbwin.ch for available wapi_GetSystemMetrics() parameters (#defined constants). See also [GetSystemMetrics()](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-getsystemmetrics) function doc by MS.
+
+* **wapi_GetVolumeInformation(`<cRootPath>, @<cVolumeName>, @<nVolSerialNumber>, @<nMaxComponentLength>, @<nFileSystemFlags>, @<cFileSystemName>`) ➜ lSuccess**    
+retrieves various info about the file system and volume associated with the root directory specified by `<cRootPath>`.\
+Relevant information is stored to each corresponding parameter that must be passed by reference. 
+
+
+* **wapi_GetWindowsDirectory() *➜* cWindowsDirectoryFullPath**    
+retrieves the path of the windows directory (f.e. *C:\Windows*)
+
+* **wapi_IsIconic(`<hWnd>`) *➜* .T.|.F.**      
+
+* **wapi_IsUserAnAdmin() *➜* .T.|.F.**    
+
+* **wapi_IsWindow(`<hWnd>`) *➜* .T.|.F.**     
+
+* **wapi_IsZoomed(`<hWnd>`) *➜* .T.|.F.**     
+
+* **wapi_LoadImage(`[<hInstance>], <cName>, [<nType>], [<nWidth>], [<nHeight>], [<nFlags>]`) *➜* hImage**   
+
+* **wapi_LoadLibraryEx(`[<cDllName>], NIL, [<nFlags>]`) *➜* hLib**   
+   Returns a handle (pointer) to the loaded `<cDllName>` module. If the function fails, the return value is `NIL`.   
+   For `<nFlags>` possible values and meaning, see [this MS page.](https://msdn.microsoft.com/en-us/library/windows/desktop/ms684179(v=vs.85).aspx)
+
+* **wapi_LoadLibrary(`[<cDllName>]`) *➜* hLib**   
+   Returns a handle (pointer) to the loaded `<cDllName>` module. If the function fails, the return value is `NIL`.   
+   For more details see [this MS page.](https://msdn.microsoft.com/en-us/library/windows/desktop/ms684175(v=vs.85).aspx)
+
+* **wapi_MessageBeep(`<nType>`) *➜* lOk**   
+Plays a waveform sound of a certain type. refer to `hbwin.ch` for nTypes.
+
+* **wapi_MessageBox(`[<hWnd>], [<cMessageText>], [<cCaption>], [<nType>]`) *➜* nButtonClicked**    
+returns the **constant** integer value, assigned to button clicked.
+NOTE:  this value is not the positional (ordinal) number of the button (as is f.e. in Alert() function).   
+   - refer to [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ms645505(v=vs.85).aspx) for more. 
+Also, refer to [`hbwin.ch`](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#L687) for supported `nTypes`. 
+
+* **wapi_MessageBoxTimeout(`<phWnd>,<cText>,<cCaption>,<nType>,<nLangId>,<nTimeout>`) *➜* nButtonClicked | WIN_MB_TIMEDOUT**   
+similar to above function, but with timeout option.
+
+* **wapi_MulDiv(`<nNumber>, <nNumerator>, <nDenominator>`) *➜* nResult**   
+Multiplies two 32-bit values (`<nNumber>, <nNumerator>`) and then divides the 64-bit result by a third 32-bit value (`<nDenominator>`).\
+If the function succeeds, the return value is the result of the multiplication and division, **rounded** to the nearest integer. If either an overflow occurred or `nDenominator` was `0` (zero), the return value is -1.\
+Remark: Chances are this function is **buggy?!** Try this:
+  ```Harbour
+  ? 1234567890 * 3 / 1              // --> 3703703670.00
+  ? wapi_MulDiv( 1234567890, 3, 1 ) // --> -1
+  ```
+  Given that the function is an one-line-wrapper for [MulDiv()](https://msdn.microsoft.com/en-us/library/windows/desktop/aa383718(v=vs.85).aspx), seems that the "bug" isn't actually originating from HBWIN library.
+
+* **wapi_PlaySound(`<cSound>, <hModule>, <nFlags>`) *➜* .T.|.F.**   
+This function plays a sound specified by the given `<cSound>` which can be either a system event sound (e.g.: "SoundExclamation") or a file name (e.g.: "mysound.wav") or a sound resource contained in executable file pointed by  `<hModule>`.    
+Returns TRUE if successful or FALSE otherwise. See [MSDN](https://msdn.microsoft.com/en-us/library/dd743680(v=vs.85).aspx) for detailed documentation, as well as, [`hbwin.ch`](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#L577) for supported `<nFlags>`.\
+example usage:
+  ```Harbour
+   #include "hbwin.ch"
+   // play the system event `Exclamation` sound
+   wapi_PlaySound( "SystemExclamation", 0, WIN_SND_ALIAS + WIN_SND_ASYNC ) 
+   // play a wave sound file
+   wapi_PlaySound("mySound.wav", 0, WIN_SND_FILENAME + WIN_SND_ASYNC )
+  ```
+
+* **wapi_QueryDosDevice( `<cDeviceName>` ) *➜* aResults**   
+Retrieves information about MS-DOS device names. 
+
+* <a name="PerformanceCounter"></a> **wapi_QueryPerformanceCounter( `<@nCounter>` ) *➜* lSuccess**   
+«Retrieves the current value of the performance counter, which is a high resolution time stamp (with an accuracy of less than [**1 μs**](https://en.wikipedia.org/wiki/Microsecond)) that can be used for time-interval measurements».([reference: MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644904(v=vs.85).aspx)) 
+
+* **wapi_QueryPerformanceFrequency( `<@nFrequency>` ) *➜* lSuccess**   
+«Retrieves the frequency of the performance counter. The frequency of the performance counter is fixed at system boot and is consistent across all processors. Therefore, the frequency need only be queried upon application initialization, and the result can be cached». ([reference: MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644905(v=vs.85).aspx)) 
+
+* **wapi_RemoveFontResourceEx(`<cFontFile>, <nLoadFlag>`) *➜* nResult**   
+removes, from the system font table, font resources (previously added by `wapi_AddFontResourceEx()`).   
+parameter arguments (`<cFontFile>, <nLoadFlag>`) must be the same as those that have been used when the font resources added with `wapi_AddFontResourceEx()` (see above).   
+If the function succeeds, the return value is nonzero, otherwise (on failure) it's zero.   
+
+* **wapi_SetErrorMode(`<nErrorMode>`) *➜* nPrevSetting**   
+Controls whether the system will handle the specified types of serious errors or whether the process will handle them.
+Returns the previous setting of the error-mode. See more at [this MSDN article](https://msdn.microsoft.com/en-us/library/windows/desktop/ms680621(v=vs.85).aspx).
+
+* **wapi_SetFocus(`<hWnd>`) *➜* prevhWnd**  
+Sets the keyboard focus to the specified window. Returns the handle to the window that 
+previously had the keyboard focus. If the `hWnd` parameter is invalid or the window is not attached 
+to the calling thread's message queue, the return value is NULL.
+
+* **wapi_SetLastError(`<nErrorCode>`) *➜* NIL**   
+Sets the last-error code for the calling thread.
+
+* **wapi_ShellExecute(`[<hWnd>], [<cOperation>], [<cFile>], [<cParameters>], [<cWorkDirectory>], [<nShowCmd>]`) *➜* nResult**    
+(shell) performs the `cOperation` on `cFile`. `cParameters` are optional parameters that are passed to operation.   
+Returns a value `>=32` on success, or `<32` on failure.    
+Possible values for `<cOperation>` is 'edit', 'explore', 'open', 'print', 'play(?)', 'properties(?)'.   
+See complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb762153(v=vs.85).aspx)
+
+* **wapi_ShowWindow(`<hWnd>, [<nShowCmd>]`) *➜* lPrevShowState**    
+Sets the show state of the the window pointed out by `<hWnd>`, according to `<nShowCmd>` parameter.
+Possible values for `<nShowCmd>` are *SW_HIDE, SW_NORMAL, SW_MINIMIZE, SW_MAXIMIZE, SW_RESTORE* etc.\
+The function returns `TRUE` if the window was previously visible, otherwise `FALSE`(if window was hidden). Use *wapi_GetLastError()* to determine whether the function succeeded or not to set the new show state.\
+:exclamation:NOTE: *this function is new, provided with [this Dec 29, 2018](https://github.com/harbour/core/commit/039fb78b466ebdc6c6e4177d4f2c45d34c857243) commit, therefore is not available in earlier versions*.\
+See also: [ShowWindow function](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-showwindow) at MSDN.
+
+
+
+* **wapi_Sleep(`<nMilliseconds>`) *➜* NIL**    
+suspends the execution of the current thread until the `<nMilliseconds>` (expressed in [milliseconds](https://en.wikipedia.org/wiki/Millisecond)) time-out interval elapsing.
+
+#
+
+* **__wapi_DEVMODE_Get(`<pDEVMODE>, <hashToReadInto>`) *➜* NIL**    
+
+* **__wapi_DEVMODE_New(`<cDeviceName>`) *➜* pDEVMODE**    
+Returns pointer to a [DEVMODE](https://docs.microsoft.com/en-us/windows/desktop/api/Wingdi/ns-wingdi-_devicemodea) structure for the device (printer or screen) `<cDeviceName>` specified.\
+Note that not all members (fields) of this quite big `DEVMODE` structure are supported. Currently the supported fields include: *"dmOrientation", "dmPaperSize", "dmPaperLength", "dmPaperWidth", "dmScale", "dmCopies", "dmDefaultSource", "dmPrintQuality", "dmDuplex"*.       
+
+
+* **__wapi_DEVMODE_Set(`<pDEVMODE>, <hashToWriteFrom>`) *➜* NIL**    
+Note: for a sample code showing the usage of above "wapi_DEVMODE_***" functions, see [**this** hbwin test program](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/tests/prngdi.prg)   
+
 - **win_bitmapIsSupported(`<hDC>, <cBMPbuffer>`) *➜* nRetval**   
 returns `0` if supported, `< 0` otherwise.
 
-###### <sub>win_bitmapType()
 - **win_bitmapType(`<cBMPbuffer>`) *➜* nType**      
 returned values: `1=BMP, 2=JPEG, 3=PNG, 0=UNKNOWN`.   
 
-###### <sub>win_DrawBitmap()
 * **win_DrawBitmap(`<hDC>, <cBMPbuffer>, nLeft, nTop, nRight, nBottom, nWidth, nHeight`) *➜* lSuccess**   
    *(TODO!)*
 
@@ -237,193 +421,6 @@ Possible values acquired via passed by reference `<nRPCStatus>` include:
 
 #
 
-* **wapi_AddFontResourceEx(`<cFontFile>, <nLoadFlag>`) *➜* nResult**   
-adds (loads) the font resource(s) from the specified `<cFontFile>` file to the system. Fonts added with this function can be marked as private and not enumerable by utilizing `<nLoadFlag>`.  
-Supported font files are: `.fon, .fnt, .ttf, .ttc, .fot, .otf, .mmm, .pfb, .pfm`   
-Value of `<nLoadFlag>` can be either: FR_PRIVATE (0x10) or  FR_NOT_ENUM (0x20) or the sum of them. (Detailed documentation by MS [***here***](https://msdn.microsoft.com/en-us/library/dd183327(v=vs.85).aspx)).  
-Function returns the number of fonts added or zero on failure.    
-*IMPORTANT NOTE*: When the added font resource(s) are no more needed, must be removed by calling the `wapi_RemoveFontResourceEx()` function (see below).   
-
-* **wapi_RemoveFontResourceEx(`<cFontFile>, <nLoadFlag>`) *➜* nResult**   
-removes, from the system font table, font resources (previously added by `wapi_AddFontResourceEx()`).   
-parameter arguments (`<cFontFile>, <nLoadFlag>`) must be the same as those that have been used when the font resources added with `wapi_AddFontResourceEx()` (see above).   
-If the function succeeds, the return value is nonzero, otherwise (on failure) it's zero.   
-
-* **wapi_CopyFile(`<cSourceFileName>, <cDestinationFileName>, [<lNoOverwrite>]`) *➜* lResult**  
-This function attempts to copy an existing file to a new one.   
-\- `<cSourceFileName>` is the name of an existing file to be copied. If it doesn't exist the function fails and wapi_GetLastError() returns ERROR_FILE_NOT_FOUND.  
-\- `<cDestinationFileName>` is the name of the new file.  
-\- If `<lNoOverwrite>` is FALSE (or not passed at all) and the new file specified by `<cDestinationFileName>` already exists, the function **overwrites** the existing file. If it's TRUE and the new file already exists, the function fails. 
-In any case (and regardless of `<lNoOverwrite>`), if the destination file already exists and has the FILE_ATTRIBUTE_HIDDEN or FILE_ATTRIBUTE_READONLY attribute set, the function will fail with ERROR_ACCESS_DENIED.   
-\- Returns `.T.` on success or `.F.` on failure. Use wapi_GetLastError() to retrieve a specific error description.  
-:exclamation:NOTE: *this function is available on [Harbour 3.4 fork](https://vszakats.github.io/harbour-core/) only! (I've put it here because it's a nice function :-) and should be adapted for and merged into 3.2)*     
-
-* **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
-
-* **wapi_DrawText(`<hDC>, <cText>, <ahRECT>, [<nFormatMethod>]`) *➜* nHeight**   
-Draws formatted text in the specified rectangle. It formats the text according to the specified format (i.e. expanding tabs, justifying characters, breaking lines, et.c.). See [**hbwin.ch**](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#L277) and [**DrawText**](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-drawtext) documentation at MS, for available formats (they can be used in any valid combination).    
-`<ahRECT>` is an array or hash table with structure ['left', 'top', 'right', 'bottom'] that specifies the rectangle in logical coordinates, in which the text is to be formatted. Note that upon successful termination of function, this array / hash shall contain the rectangle coordinates used (or going to be used (in case empty array/hash passed)) for text drawing (also note that on function failure, these values shall be zero!).
-If the function succeeds, the return value is the height of the text in logical units. If WIN_DT_VCENTER or WIN_DT_BOTTOM is specified with `<nFormatMethod>`, the return value is the offset from 'top' to the 'bottom' of the drawn text. If the function fails, the return value is zero.
-
-* **wapi_FindWindow(`[cClassName], [cWindowName]`) *➜* hWnd**    
- returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
-:exclamation:<u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (`valtype == P`).   
-Use [win_P2N()](./HBWIN/#win_P2N) , **if it's needed**, (as it is the case in [MiniGUI library](http://hmgextended.com/home.html), for example) to convert it to a usable numeric handler (and **win_N2P()** to convert back a numeric handler to a pointer).   
-**This remark may apply for all functions of the HBWIN library that use and/or return *handles*.** (particularly, if `hb-3.4 fork` is used).
-
-* **wapi_FreeLibrary(`[<hLib>]`) *➜* lSucces**   
-   Frees (unloads) a previously loaded dynamic-link library (DLL) module.   
-   `<hLib>` is the handle that had been returned by a previously invoked `wapi_LoadLibrary(Ex)` function.   
-   Returns `TRUE` on success, otherwise `FALSE`.
-
-* **wapi_GetACP() *➜* nCodePage**    
-Returns the current Windows ANSI [Code Page Identifier](https://msdn.microsoft.com/en-us/library/windows/desktop/dd317756(v=vs.85).aspx) for the operating system. (Returned value can be used, f.e., to translate text to or from Unicode). 
-
-* **wapi_GetActiveWindow() *➜* hWnd**      
-
-* **wapi_GetLastError() *➜* nErrorCode**      
-returns the calling thread's last-error code value. 
- As stated [by MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms679360(v=vs.85).aspx) "The last-error code is maintained on a per-thread basis. Multiple threads do not overwrite each other's last-error code." 
-
-* **wapi_GetLongPathName(`<cShortPath>, [@cLongPath] [, nLengthLimit]`) *➜* nLongLength**      
-Converts the specified `<cShortPath>` path to its long form.   
-
-* **wapi_GetModuleHandle(`[<cModuleName>]`) *➜* hModuleHandle**      
-Returns a module handle for the specified `<cModuleName>` module. If no module specified, returns a handle to the executable file itself. If the function fails, the return value is NULL. To get extended error information, use wapi_GetLastError().   
-
-* **wapi_GetProcAddress(`<hModuleHandle>, <cFuncName>|nPos>`) *➜* pAddress**     
-Returns the address of an exported function or variable from a DLL specified by its handle.\
-`<hModuleHandle>` is the handle to the DLL module that contains the function or variable, (this handle can be obtained, f.e., by wapi_LoadLibrary() or wapi_GetModuleHandle() functions that return such a suitable handles).\
-`<cFuncName>|nPos>` is the function or variable name, or the function's ordinal value.\
-If the function fails, the return value is NULL. Use wapi_GetLastError() to get error information.\
-
-
-* **wapi_GetOEMCP() *➜* nOEMCodePageID**   
-Returns the current *OEM* code page identifier for the operating system.\
-See [Code Page Identifiers](https://msdn.microsoft.com/en-us/library/windows/desktop/dd317756(v=vs.85).aspx) at MS.
-
-* **wapi_GetShortPathName(`<cLongPath>, [@cShortPath] [, nLengthLimit]`) *➜* nShortLenght**     
-   Retrieves the short path form of the specified `<cLongPath>` path.
-
-* **wapi_GetSystemDirectory() *➜* cSystemDirectoryFullPath**     
-retrieves the path of the system directory (f.e. *C:\Windows\system32*)
-
-* **wapi_GetSystemMetrics(`<nParam>`) *➜* xSystemMetricsValue**     
-Returns the value of the the requested `<nParam>` system metric or `0` (zero) on failure.   
-See hbwin.ch for available wapi_GetSystemMetrics() parameters (#defined constants). See also [GetSystemMetrics()](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-getsystemmetrics) function doc by MS.
-
-* **wapi_GetVolumeInformation(`<cRootPath>, @<cVolumeName>, @<nVolSerialNumber>, @<nMaxComponentLength>, @<nFileSystemFlags>, @<cFileSystemName>`) ➜ lSuccess**    
-retrieves various info about the file system and volume associated with the root directory specified by `<cRootPath>`.\
-Relevant information is stored to each corresponding parameter that must be passed by reference. 
-
-
-* **wapi_GetWindowsDirectory() *➜* cWindowsDirectoryFullPath**    
-retrieves the path of the windows directory (f.e. *C:\Windows*)
-
-* **wapi_IsIconic(`<hWnd>`) *➜* .T.|.F.**      
-
-* **wapi_IsUserAnAdmin() *➜* .T.|.F.**    
-
-* **wapi_IsWindow(`<hWnd>`) *➜* .T.|.F.**     
-
-* **wapi_IsZoomed(`<hWnd>`) *➜* .T.|.F.**     
-
-* **wapi_LoadImage(`[<hInstance>], <cName>, [<nType>], [<nWidth>], [<nHeight>], [<nFlags>]`) *➜* hImage**   
-
-* **wapi_LoadLibraryEx(`[<cDllName>], NIL, [<nFlags>]`) *➜* hLib**   
-   Returns a handle (pointer) to the loaded `<cDllName>` module. If the function fails, the return value is `NIL`.   
-   For `<nFlags>` possible values and meaning, see [this MS page.](https://msdn.microsoft.com/en-us/library/windows/desktop/ms684179(v=vs.85).aspx)
-
-* **wapi_LoadLibrary(`[<cDllName>]`) *➜* hLib**   
-   Returns a handle (pointer) to the loaded `<cDllName>` module. If the function fails, the return value is `NIL`.   
-   For more details see [this MS page.](https://msdn.microsoft.com/en-us/library/windows/desktop/ms684175(v=vs.85).aspx)
-
-* **wapi_MessageBeep(`<nType>`) *➜* lOk**   
-Plays a waveform sound of a certain type. refer to `hbwin.ch` for nTypes.
-
-* **wapi_MessageBox(`[<hWnd>], [<cMessageText>], [<cCaption>], [<nType>]`) *➜* nButtonClicked**    
-returns the **constant** integer value, assigned to button clicked.
-NOTE:  this value is not the positional (ordinal) number of the button (as is f.e. in Alert() function).   
-   - refer to [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ms645505(v=vs.85).aspx) for more. 
-Also, refer to [`hbwin.ch`](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#L687) for supported `nTypes`. 
-
-* **wapi_MessageBoxTimeout(`<phWnd>,<cText>,<cCaption>,<nType>,<nLangId>,<nTimeout>`) *➜* nButtonClicked | WIN_MB_TIMEDOUT**   
-similar to above function, but with timeout option.
-
-* **wapi_MulDiv(`<nNumber>, <nNumerator>, <nDenominator>`) *➜* nResult**   
-Multiplies two 32-bit values (`<nNumber>, <nNumerator>`) and then divides the 64-bit result by a third 32-bit value (`<nDenominator>`).\
-If the function succeeds, the return value is the result of the multiplication and division, **rounded** to the nearest integer. If either an overflow occurred or `nDenominator` was `0` (zero), the return value is -1.\
-Remark: Chances are this function is **buggy?!** Try this:
-  ```Harbour
-  ? 1234567890 * 3 / 1              // --> 3703703670.00
-  ? wapi_MulDiv( 1234567890, 3, 1 ) // --> -1
-  ```
-  Given that the function is an one-line-wrapper for [MulDiv()](https://msdn.microsoft.com/en-us/library/windows/desktop/aa383718(v=vs.85).aspx), seems that the "bug" isn't actually originating from HBWIN library.
-
-* **wapi_PlaySound(`<cSound>, <hModule>, <nFlags>`) *➜* .T.|.F.**   
-This function plays a sound specified by the given `<cSound>` which can be either a system event sound (e.g.: "SoundExclamation") or a file name (e.g.: "mysound.wav") or a sound resource contained in executable file pointed by  `<hModule>`.    
-Returns TRUE if successful or FALSE otherwise. See [MSDN](https://msdn.microsoft.com/en-us/library/dd743680(v=vs.85).aspx) for detailed documentation, as well as, [`hbwin.ch`](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#L577) for supported `<nFlags>`.\
-example usage:
-  ```Harbour
-   #include "hbwin.ch"
-   // play the system event `Exclamation` sound
-   wapi_PlaySound( "SystemExclamation", 0, WIN_SND_ALIAS + WIN_SND_ASYNC ) 
-   // play a wave sound file
-   wapi_PlaySound("mySound.wav", 0, WIN_SND_FILENAME + WIN_SND_ASYNC )
-  ```
-
-* **wapi_QueryDosDevice( `<cDeviceName>` ) *➜* aResults**   
-Retrieves information about MS-DOS device names. 
-
-* <a name="PerformanceCounter"></a> **wapi_QueryPerformanceCounter( `<@nCounter>` ) *➜* lSuccess**   
-«Retrieves the current value of the performance counter, which is a high resolution time stamp (with an accuracy of less than [**1 μs**](https://en.wikipedia.org/wiki/Microsecond)) that can be used for time-interval measurements».([reference: MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644904(v=vs.85).aspx)) 
-
-* **wapi_QueryPerformanceFrequency( `<@nFrequency>` ) *➜* lSuccess**   
-«Retrieves the frequency of the performance counter. The frequency of the performance counter is fixed at system boot and is consistent across all processors. Therefore, the frequency need only be queried upon application initialization, and the result can be cached». ([reference: MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644905(v=vs.85).aspx)) 
-
-
-* **wapi_SetErrorMode(`<nErrorMode>`) *➜* nPrevSetting**   
-Controls whether the system will handle the specified types of serious errors or whether the process will handle them.
-Returns the previous setting of the error-mode. See more at [this MSDN article](https://msdn.microsoft.com/en-us/library/windows/desktop/ms680621(v=vs.85).aspx).
-
-* **wapi_SetFocus(`<hWnd>`) *➜* prevhWnd**  
-Sets the keyboard focus to the specified window. Returns the handle to the window that 
-previously had the keyboard focus. If the `hWnd` parameter is invalid or the window is not attached 
-to the calling thread's message queue, the return value is NULL.
-
-* **wapi_SetLastError(`<nErrorCode>`) *➜* NIL**   
-Sets the last-error code for the calling thread.
-
-* **wapi_ShellExecute(`[<hWnd>], [<cOperation>], [<cFile>], [<cParameters>], [<cWorkDirectory>], [<nShowCmd>]`) *➜* nResult**    
-(shell) performs the `cOperation` on `cFile`. `cParameters` are optional parameters that are passed to operation.   
-Returns a value `>=32` on success, or `<32` on failure.    
-Possible values for `<cOperation>` is 'edit', 'explore', 'open', 'print', 'play(?)', 'properties(?)'.   
-See complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb762153(v=vs.85).aspx)
-
-* **wapi_ShowWindow(`<hWnd>, [<nShowCmd>]`) *➜* lPrevShowState**    
-Sets the show state of the the window pointed out by `<hWnd>`, according to `<nShowCmd>` parameter.
-Possible values for `<nShowCmd>` are *SW_HIDE, SW_NORMAL, SW_MINIMIZE, SW_MAXIMIZE, SW_RESTORE* etc.\
-The function returns `TRUE` if the window was previously visible, otherwise `FALSE`(if window was hidden). Use *wapi_GetLastError()* to determine whether the function succeeded or not to set the new show state.\
-:exclamation:NOTE: *this function is new, provided with [this Dec 29, 2018](https://github.com/harbour/core/commit/039fb78b466ebdc6c6e4177d4f2c45d34c857243) commit, therefore is not available in earlier versions*.\
-See also: [ShowWindow function](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-showwindow) at MSDN.
-
-
-
-* **wapi_Sleep(`<nMilliseconds>`) *➜* NIL**    
-suspends the execution of the current thread until the `<nMilliseconds>` (expressed in [milliseconds](https://en.wikipedia.org/wiki/Millisecond)) time-out interval elapsing.
-
-#
-
-* **__wapi_DEVMODE_Get(`<pDEVMODE>, <hashToReadInto>`) *➜* NIL**    
-
-* **__wapi_DEVMODE_New(`<cDeviceName>`) *➜* pDEVMODE**    
-Returns pointer to a [DEVMODE](https://docs.microsoft.com/en-us/windows/desktop/api/Wingdi/ns-wingdi-_devicemodea) structure for the device (printer or screen) `<cDeviceName>` specified.\
-Note that not all members (fields) of this quite big `DEVMODE` structure are supported. Currently the supported fields include: *"dmOrientation", "dmPaperSize", "dmPaperLength", "dmPaperWidth", "dmScale", "dmCopies", "dmDefaultSource", "dmPrintQuality", "dmDuplex"*.       
-
-
-* **__wapi_DEVMODE_Set(`<pDEVMODE>, <hashToWriteFrom>`) *➜* NIL**    
-Note: for a sample code showing the usage of above "wapi_DEVMODE_***" functions, see [**this** hbwin test program](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/tests/prngdi.prg)   
-
-[:top:](https://github.com/Petewg/harbour-core/wiki/HBWIN#win_bitmapissupported)   
+[:top:](https://github.com/Petewg/harbour-core/wiki/HBWIN#HBWIN library documentation)   
 
 :back: **[[Home]]**   
