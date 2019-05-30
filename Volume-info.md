@@ -9,11 +9,12 @@
 
 PROCEDURE Main()
    LOCAL cVolumeName, nSerial, nMaxComponentLenght, ;
-         nFileSystemFlags, cFileSystemName, n
+         nFileSystemFlags, cFileSystemName
+   LOCAL nLine, n
 
    SetColor( "g++/n" )
    CLS
-   
+   nLine := 0   
    FOR n := 65 to (65 + 26)
       IF wapi_GetVolumeInformation( chr(n) +":\", @cVolumeName, @nSerial, ;
                                     @nMaxComponentLenght, @nFileSystemFlags, ;
