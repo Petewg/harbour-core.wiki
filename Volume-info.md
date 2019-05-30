@@ -7,6 +7,8 @@
 * LGPL & CC Attribution-ShareAlike 4.0 International License.
 */
 
+#require "hbwin"
+
 PROCEDURE Main()
    LOCAL cVolumeName, nSerial, nMaxComponentLenght, ;
          nFileSystemFlags, cFileSystemName
