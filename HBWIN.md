@@ -75,9 +75,9 @@ See hbwin.ch for available wapi_GetSystemMetrics() parameters (#defined constant
 
 * **wapi_GetVolumeInformation(`<cRootPath>, @<cVolumeName>, @<nVolSerialNumber>, @<nMaxComponentLength>, @<nFileSystemFlags>, @<cFileSystemName>`) ➜ lSuccess**    
 Retrieves various info about the file system and volume associated with the root directory specified by `<cRootPath>` 
-It can be `NULL`, in which case the root of the current directory is used. (Usually, it's given as `X:\`, where `X` is the drive letter for which infos are inquired).\
+If `<cRootPath>` is not specified the root of the current directory is used. Normally, should be given as `X:\`, where `X` is the letter assigned to logical disk drive which is examined.\
 Relevant information is stored to each corresponding parameter that must be passed by reference.\
-NOTE: Windows API function [_GetVolumeInformation()_](https://docs.microsoft.com/en-us/windows/desktop/api/FileAPI/nf-fileapi-getvolumeinformationa) offers two more parameters: `nVolumeNameSize` and `nFileSystemNameSize` that are not supported in this _wapi_GetVolumeInformation()_ function!
+See also: Windows API function [_GetVolumeInformation()_](https://docs.microsoft.com/en-us/windows/desktop/api/FileAPI/nf-fileapi-getvolumeinformationa).
 
 
 * **wapi_GetWindowsDirectory() *➜* cWindowsDirectoryFullPath**    
