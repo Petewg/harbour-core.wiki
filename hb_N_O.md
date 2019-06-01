@@ -48,7 +48,10 @@ Returns either "stringified" (converted to string) `<nValue>` or a **null string
 converts the given numeric time-value `nValue` (which, supposedly, is a [Unix time](https://en.wikipedia.org/wiki/Unix_time) value) to a timestamp (i.e. `valtype == T`).
 
 * **hb_NumToHex(` <nDecNumber> [, <nHexDigits> ] `) *➜* cHexNumber**      
-converts a decimal number into a hexadecimal number. You can specify the length of the resulting hexadecimal number with `<nHexDigits>`.
+Transforms a decimal numeric value (or pointer) to a hexadecimal format (string). 
+The length of the resulting string can be defined by `<nHexDigits>`, 
+However, care must be taken to avoid truncating the returned string that shall happen if the given `<nHexDigits>` is less than the actual length of the transformed number. On the other hand, if no `<nHexDigits>` specified,
+the resulting string _**is not** left-padded with leading zeros_ (as is the conventional hexadecimal representation format, where a number of zeros, necessary to complete a total length of 8 or 16 and rarely 32 digits, are added to the left of hexadecimal value), which thing, in some specific cases, can be annoying/unwanted. (It's possible, for example, the returned string to have odd number length, which in case you want to parse it into pairs of two will produce unsuitable results).
 
 
 -------
