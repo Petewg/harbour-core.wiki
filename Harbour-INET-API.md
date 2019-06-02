@@ -2,7 +2,8 @@
 :back: **[[Home]]**
 
 ### Harbour INET API functions
-
+hb_inet***() function family consists of core harbour function, i.e., they do not included in a separate contrib libray.
+ 
 * **hb_inetAccept( `<socket>` ) *➜* SOCKET**   
 Arguments:  `<socket>` An INET socket.   
 Waits until a connection is available on a socket created with hb_inetServer(), returns a socket that can be used to communicate with the incoming client.
