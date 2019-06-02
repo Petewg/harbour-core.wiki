@@ -2,7 +2,7 @@
 :back: **[[Home]]**
 
 ### Harbour INET API functions
-NOTE: hb_inet***() function family are part of core harbour functions, that is, they do not belong in a separate external library, hence, are _transparently_ linked into applications, when needed. 
+NOTE: hb_inet***() function family are part of core harbour functions, (they do not belong in a separate external library), hence, are _transparently_ linked into applications, when needed. 
  
 * **hb_inetAccept( `<socket>` ) *➜* SOCKET**   
 Arguments:  `<socket>` An INET socket.   
