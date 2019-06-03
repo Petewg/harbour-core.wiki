@@ -26,6 +26,11 @@ Draws formatted text in the specified rectangle. It formats the text according t
 `<ahRECT>` is an array or hash table with structure ['left', 'top', 'right', 'bottom'] that specifies the rectangle in logical coordinates, in which the text is to be formatted. Note that upon successful termination of function, this array / hash shall contain the rectangle coordinates used (or going to be used (in case empty array/hash passed)) for text drawing (also note that on function failure, these values shall be zero!).
 If the function succeeds, the return value is the height of the text in logical units. If WIN_DT_VCENTER or WIN_DT_BOTTOM is specified with `<nFormatMethod>`, the return value is the offset from 'top' to the 'bottom' of the drawn text. If the function fails, the return value is zero.
 
+* **wapi_ExtTextOut(`<hDC>, [nPosX, nPosY, fuOptions, aRect, cString, aFontWidths]`) *➜* lSuccess**   
+(to do!) This function draws text on specified `<hDC>` device, using the currently selected font, background color and text color.\
+(See [MS documentation](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-exttextouta))
+
+
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) *➜* hWnd**    
  returns a handle to the top-level window whose window name (i.e. title) match the `cWindowName`.   
 :exclamation:<u>**IMPORTANT REMARK:**</u> The `hWnd` returned by this function is a pointer (`valtype == P`).   
@@ -178,6 +183,10 @@ See also: [ShowWindow function](https://docs.microsoft.com/en-us/windows/desktop
 
 * **wapi_Sleep(`<nMilliseconds>`) *➜* NIL**    
 suspends the execution of the current thread until the `<nMilliseconds>` (expressed in [milliseconds](https://en.wikipedia.org/wiki/Millisecond)) time-out interval elapsing.
+
+* **wapi_TextOut(`<hDC>, [<nPosX>], [<nPosY], [<cString>]`) *➜* lSuccess**   
+This function draws a string on specified `<hDC>` device at a given [x,y] position, using the currently selected font, background and text color.\
+(For more, see [MS documentation](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-textouta)) 
 
 #
 
