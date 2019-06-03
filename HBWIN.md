@@ -27,8 +27,7 @@ Draws formatted text in the specified rectangle. It formats the text according t
 If the function succeeds, the return value is the height of the text in logical units. If WIN_DT_VCENTER or WIN_DT_BOTTOM is specified with `<nFormatMethod>`, the return value is the offset from 'top' to the 'bottom' of the drawn text. If the function fails, the return value is zero.
 
 * **wapi_ExtTextOut(`<hDC>, [nPosX, nPosY, fuOptions, aRect, cString, aFontWidths]`) *➜* lSuccess**   
-(to do!) This function draws text on specified `<hDC>` device, using the currently selected font, background color and text color.\
-(See [MS documentation](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-exttextouta))
+(to do!) This function draws text on specified `<hDC>` device, using the currently selected font, background color and text color. (See also, [MS documentation](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-exttextouta))
 
 
 * **wapi_FindWindow(`[cClassName], [cWindowName]`) *➜* hWnd**    
