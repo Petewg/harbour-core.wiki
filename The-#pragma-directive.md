@@ -51,7 +51,8 @@ This is the list of the supported commands and switches:
  | #pragma TEXTHIDDEN          =\<On/Off> |
  | #pragma TRACE               =\<On/Off> | #pragma -p+
  | #pragma WARNINGLEVEL        =\<nLevel> | #pragma -w\<nLevel>
- | #pragma TRACEPRAGMAS<br>This command shows pragma activity<br>at compile time when enabled.
+ | #pragma TRACEPRAGMAS<br>               | This command shows pragma activity<br>at compile time when enabled.
+ | #pragma RECURSELEVEL `<nIterations>`| This is the same as **`-r:<max>`** _command-line_ switch.<br>Sets the maximum number of pre-process iterations during the source code translation.
 
 
   The switches have the same behavior as the corresponding compiler ones
@@ -61,9 +62,12 @@ This is the list of the supported commands and switches:
 
 #### EXAMPLES
 ```Harbour
-#pragma linenumber=off /* #pragma -l */
+// command mode pragma
+#pragma linenumber=off 
+// same pragma in switch mode
+#pragma -l 
 ```
-This is the same as calling Harbour with the `-l` switch in the command-line,
+The above usage is the same as calling Harbour with the `-l` switch in the command-line,
 but with the great benefit that if you forgot to pass the switch, it will
 be used *anyway* and *always*, because it is included inside the source.
 #
