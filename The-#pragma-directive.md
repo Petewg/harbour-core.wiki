@@ -75,8 +75,8 @@ be used *anyway* and *always*, because it is included inside the source.
 
 SPECIAL PRAGMAS
 ===============
-  These pragmas allows to control the processing of `PRG` source within
-the preprocessor. The special handling is done with a text enclosed
+  These pragmas allow to control the processing of `PRG` source within
+the pre-processor. The special handling is done with a text enclosed
 between the `'#pragma <type>'` and `'#pragma __endtext'`
 
 ### #pragma __text
@@ -90,7 +90,7 @@ Syntax:\
   is returned at the end. If *'LineOutputCode'* is omitted then all
   lines are ignored.
 
-  For example, this pragma is used to implement `TEXT/ENDTEXT` command
+  For example, this pragma is used to implement `TEXT/ENDTEXT` command:
 ```Harbour
   #command TEXT => #pragma __text|QOut(%s)|QQOut()
   #command TEXT TO PRINTER => ;
