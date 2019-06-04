@@ -2,7 +2,7 @@
 #### INTRODUCTION
 This text explains what is and how to use the `#pragma` directive
 with Harbour. Primarily, it gives you control over the compiler's
-command-line switches within your source code.
+command-line switches within your source code. Furthermore, some [special pragmas]./# have been implemented that introduce some interesting features, like incorporating text and/or binary data into executable, mixing C-code into .prg source files, et.c. 
 
 
 #### WHAT IS
@@ -167,6 +167,38 @@ Syntax:\
 ```Harbour
   #xcommand ENDTEXT => #pragma __endtext
 ```
+
+#
+### #pragma begindump ...  #pragma enddump
+It is possible to encapsulate pure C-code into a Harbour .prg source file using a `begindump ... enddump` special #pragma pair!\
+for example:
+```Harbour
+   PROCEDURE Main()
+
+   // convert given acres to square meters
+   ? Acre2Meter( 2.6 ) // -->  10521.83
+
+
+   /*
+     Encapsulated C-code that implements the function Acre2Meter()
+   */
+   #pragma begindump
+   #include "hbapi.h"
+   HB_FUNC( ACRE2METER ) /* Acres to Square Meters conversion */
+   {	
+      if( HB_ISNUM( 1 ) )
+      {
+         double dAcres = hb_parnd( 1 );
+	 hb_retnd( dAcres * 4046.8564224 );
+      }
+      else
+      {
+         hb_errRT_BASE_SubstR( EG_ARG, 1097, NULL, HB_ERR_FUNCNAME, HB_ERR_ARGS_BASEPARAMS );
+      }
+   }
+   #pragma enddump
+```
+Please note that this method of mixing «Harbor» and «C»  code into same source file, is not encouraged by Harbour guru-developers and can hardly be considered a good programming practice! It's generally better to keep different languages code into separate files but exploiting this #prgama won't practically hurt the compiler. Harbour compiles happily the above sample and produces working executable. :-)
 
 #
 ### #pragma RECURSELEVEL
