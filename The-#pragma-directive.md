@@ -1,8 +1,8 @@
 
 #### INTRODUCTION
 This text explains what is and how to use the `#pragma` directive
-with Harbour. Primarily, it gives you control over the compiler's
-command-line switches within your source code. Furthermore, some [special pragmas](./The-%23pragma-directive#special-pragmas) have been implemented that introduce some interesting features, like incorporating text and/or binary data into executable, mixing C-code into .prg source files, et.c. 
+with Harbour. Primarily, a `#pragma` directive gives control over the compiler's
+command-line switches within source code. Besides this functionality, there are the so called [special pragmas](./The-%23pragma-directive#special-pragmas) which introduce some interesting build features, like f.e., incorporating/attaching text and/or binary data into executable, mixing C-code into .prg source files, et.c. 
 
 
 
