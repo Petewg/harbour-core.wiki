@@ -1,5 +1,6 @@
 #### Harbour Libraries summary
-(page just started. TODO! add description about each library scope and functionality and ..)\
+(page just started!\
+ TODO: add description about each library scope and functionality.)\
 * List of Harbour **core** libraries:
 
          hbcommon
