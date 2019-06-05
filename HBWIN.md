@@ -25,12 +25,18 @@ creates a device context (DC) for a device using the specified name.\
 ➡️  `<cDeviceName>`, is string that specifies the name of the specific output device being used, as shown by the Print Manager, f.e., `Epson FX-80` (it is not the printer model name). If `<cDriver>` is *"DISPLAY"*, then `<cDeviceName>` must be `NIL`, so that a DC is created for the primary display device.\
 ➡️ `<cOUtput>`, this is a compatibility parameter, it is ignored and should be NIL.\
 ➡️  `<pDeviceMode>`, pointer to a DEVMODE structure containing device-specific initialization data for the device driver.
-Use *__wapi_DEVMODE_New()* to initialize (create) the structure, *__wapi_DEVMODE_Set()* to populate it with the proper values and *__wapi_DEVMODE_Get()* to retrieve set values. Must be NIL, if `<cDriver>` is *"DISPLAY"*. **Hint:** study [this sample](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/tests/prngdi.prg) found into  `/hbwin/tests/` folder, to see how to use these functions.\
+Use *__wapi_DEVMODE_New()* to initialize (create) the structure, *__wapi_DEVMODE_Set()* to populate it with the proper values and *__wapi_DEVMODE_Get()* to retrieve set values. Must be NIL, if `<cDriver>` is *"DISPLAY"*. **Hint:** study [**this sample**](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/tests/prngdi.prg), found into  `/hbwin/tests/` folder, to see how to use these functions.\
 If the function succeeds, the return value is the handle to a DC for the specified device, otherwise, the return value is NIL.
 
-* **__wapi_DEVMODE_New(`<cPrinterName>`) *➜* pDEVMODE**   
-* **__wapi_DEVMODE_Set(`<pDEVMODE>, <hashToWriteFrom>`) *➜* NIL**   
+* **__wapi_DEVMODE_New(`<cDeviceName>`) *➜* pDEVMODE**    
+Returns pointer to a [DEVMODE](https://docs.microsoft.com/en-us/windows/desktop/api/Wingdi/ns-wingdi-_devicemodea) structure for the device (printer or screen) `<cDeviceName>` specified.\
+Note that not all members (fields) of this quite big `DEVMODE` structure are supported. Currently the supported fields include: *"dmOrientation", "dmPaperSize", "dmPaperLength", "dmPaperWidth", "dmScale", "dmCopies", "dmDefaultSource", "dmPrintQuality", "dmDuplex"*.
+
+* **__wapi_DEVMODE_Set(`<pDEVMODE>, <hashToWriteFrom>`) *➜* NIL**    
+sets values for specific members (see above) of `<pDEVMODE>` structure.
+
 * **__wapi_DEVMODE_Get(`<pDEVMODE>, <hashToReadInto>`) *➜* NIL**   
+retrieves values of specific members of `<pDEVMODE>` structure.
 
 * **wapi_ResetDC(`<hDC>, <pDeviceMode>`) *➜* lResult**   
 This function updates the specified (printer or plotter) device context `<hDC>` using the specified `<pDeviceMode>` information. Returns TRUE on success, FALSE otherwise.
@@ -205,16 +211,6 @@ This function draws a string on specified `<hDC>` device at a given [x,y] positi
 (For more, see [MS documentation](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-textouta)) 
 
 #
-
-* **__wapi_DEVMODE_Get(`<pDEVMODE>, <hashToReadInto>`) *➜* NIL**    
-
-* **__wapi_DEVMODE_New(`<cDeviceName>`) *➜* pDEVMODE**    
-Returns pointer to a [DEVMODE](https://docs.microsoft.com/en-us/windows/desktop/api/Wingdi/ns-wingdi-_devicemodea) structure for the device (printer or screen) `<cDeviceName>` specified.\
-Note that not all members (fields) of this quite big `DEVMODE` structure are supported. Currently the supported fields include: *"dmOrientation", "dmPaperSize", "dmPaperLength", "dmPaperWidth", "dmScale", "dmCopies", "dmDefaultSource", "dmPrintQuality", "dmDuplex"*.       
-
-
-* **__wapi_DEVMODE_Set(`<pDEVMODE>, <hashToWriteFrom>`) *➜* NIL**    
-Note: for a sample code showing the usage of above "wapi_DEVMODE_***" functions, see [**this** hbwin test program](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/tests/prngdi.prg)   
 
 - **win_bitmapIsSupported(`<hDC>, <cBMPbuffer>`) *➜* nRetval**   
 returns `0` if supported, `< 0` otherwise.
