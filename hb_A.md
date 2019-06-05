@@ -38,7 +38,7 @@ The optional `cColorNorm` is a color pair for painting box, message and options,
 returns an array with the parameters passed to a function. `<nLevel>` lets you obtain the parameter list of the caller functions up in the call tree.\
 § *NOTE: returns current value of parameters which might have been changed by user code, so potentially they may be different than original parameters passed to given function.*
 #
-#### hb_argc() *➜* nArgs     
+#### hb_argC() *➜* nArgs     
 returns the number of command line arguments passed to the application, including the internal arguments;   
 Note: the number returned doesn't include the hb_argv(0) (i.e. the name of executable).
 #
