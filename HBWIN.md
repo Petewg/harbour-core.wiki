@@ -20,6 +20,23 @@ In any case (and regardless of `<lNoOverwrite>`), if the destination file alread
 :exclamation:NOTE: *this function is available on [Harbour 3.4 fork](https://vszakats.github.io/harbour-core/) only! (I've put it here because it's a nice function :-) and should be adapted for and merged into 3.2)*     
 
 * **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
+creates a device context (DC) for a device using the specified name.\
+➡️  `<cDriver>`, is a string that specifies either *"DISPLAY"* or the name of a specific display device. According to [MS documentation](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-createdca) for printing, it is  recommended this  argument to be NIL because GDI ignores `<cDriver>` for printer devices.\
+➡️  `<cDeviceName>`, is string that specifies the name of the specific output device being used, as shown by the Print Manager, f.e., `Epson FX-80` (it is not the printer model name). If `<cDriver>` is *"DISPLAY"*, then `<cDeviceName>` must be `NIL`, so that a DC is created for the primary display device.\
+➡️ `<cOUtput>`, this is a compatibility parameter, it is ignored and should be NIL.\
+➡️  `<pDeviceMode>`, pointer to a DEVMODE structure containing device-specific initialization data for the device driver.
+Use *__wapi_DEVMODE_New()* to initialize (create) the structure, *__wapi_DEVMODE_Set()* to populate it with the proper values and *__wapi_DEVMODE_Get()* to retrieve set values. Must be NIL, if `<cDriver>` is *"DISPLAY"*. **Hint:** study [this sample](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/tests/prngdi.prg) found into  `/hbwin/tests/` folder, to see how to use these functions.\
+If the function succeeds, the return value is the handle to a DC for the specified device, otherwise, the return value is NIL.
+
+* **__wapi_DEVMODE_New(`<cPrinterName>`) *➜* pDEVMODE**   
+* **__wapi_DEVMODE_Set(`<pDEVMODE>, <hashToWriteFrom>`) *➜* NIL**   
+* **__wapi_DEVMODE_Get(`<pDEVMODE>, <hashToReadInto>`) *➜* NIL**   
+
+* **wapi_ResetDC(`<hDC>, <pDeviceMode>`) *➜* lResult**   
+This function updates the specified (printer or plotter) device context `<hDC>` using the specified `<pDeviceMode>` information. Returns TRUE on success, FALSE otherwise.
+
+
+   
 
 * **wapi_DrawText(`<hDC>, <cText>, <ahRECT>, [<nFormatMethod>]`) *➜* nHeight**   
 Draws formatted text in the specified rectangle. It formats the text according to the specified format (i.e. expanding tabs, justifying characters, breaking lines, et.c.). See [**hbwin.ch**](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#L277) and [**DrawText**](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-drawtext) documentation at MS, for available formats (they can be used in any valid combination).    
