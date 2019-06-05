@@ -71,7 +71,9 @@ converts array into list of items which can be used as function parameters, arra
 #
 <a name="hbascan"></a>
 #### hb_AScan(`<aArray>, <uValue> [, <nStart>, <nCount>, <lExact> ]`) *➜* nPosition     
-Scans (left to right) for `<uValue>` into `<aArray>` and returns `nPosition` of found or `zero` if nothing found. If `<lExact>` is given, overrides the `_SET_EXACT` setting.
+Scans the array `<aArray>` (left to right) trying to locate the `<uValue>` value. Scanning starts from either the `<nStart>` element or the 1st element of array, if no starting point specified, and comparison proceeds up to the next `<nCount>` elements or up to the last element if no `<nCount>` specified. If the boolean flag `<lExact>` is specified 
+overrides the `_SET_EXACT` setting, which means it directly affects the comparison exactness.
+The function returns the (numeric) position of first located element inside the array, otherwise, if no matching element found, the function returns `zero`.
 #
 <a name="hb_At"></a>
 #### hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition | 0  
