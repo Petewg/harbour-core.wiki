@@ -63,7 +63,7 @@ updates the parameters list (that are retrieved/utilized by 'hb_arg*()' family f
   ? hb_argString("SWITCH3") // --> "" (null string, SWITCH3 is not set)
   ```
 #
-#### hb_argv(`[<nArg>]`) *➜* cArg     
+#### hb_argV(`[<nArg>]`) *➜* cArg     
 returns the `<nArg>`-th command line argument passed to the application. Calling it with the parameter `zero` (or no parameter at all) it will return the name of the executable, as written in the command line (including full path).   
 #
 #### hb_ArrayToParams(`<aValue>`) *➜* aValue[ 1 ] [, aValue[ N ] ]    
