@@ -3,8 +3,7 @@
 ```Harbour
 aArray := hb_ACmdLine()
 ```
-It returns array with all command line parameters. Unlike 'hb_AParams(__dbgProcLevel() - 1)', 
-hb_ACmdLine() returns all parameters also hidden ones, just like 'hb_CmdLine()' function and 'hb_argv()/hb_argc()'.
+It returns an array with all command line parameters. This function returns all parameters, also hidden ones, just like *hb_CmdLine()* and *hb_argV()/hb_argC()* functions, (and unlike *hb_AParams(__dbgProcLevel() - 1)*).
 #
 <a name="hb_adel"></a>
 #### hb_ADel() 
@@ -36,7 +35,7 @@ The optional `cColorNorm` is a color pair for painting box, message and options,
 -->
 #### hb_AParams(`[<nUpLevel>]`) *➜* aParamList     
 returns an array with the parameters passed to a function. `<nLevel>` lets you obtain the parameter list of the caller functions up in the call tree.\
-§ *NOTE: returns current value of parameters which might have been changed by user code, so potentially they may be different than original parameters passed to given function.*
+§ *NOTE: returns the current values of parameters, which might have been changed by user code, hence and they may be different than original arguments, that had been passed to the given function upon invocation.*
 #
 #### hb_argC() *➜* nArgs     
 returns the number of command line arguments passed to the application, including the internal arguments;   
