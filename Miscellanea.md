@@ -12,8 +12,7 @@
 ***    
 
 ### C reading material
-*  **[The Descent to C](https://www.chiark.greenend.org.uk/~sgtatham/cdescent/)**\
- *"... an introduction to C for people coming to it from higher-level languages, intended to warn you in advance about the likely culture shocks"*. 
+*  **[The Descent to C](https://www.chiark.greenend.org.uk/~sgtatham/cdescent/)** : *"... an introduction to C for people coming to it from higher-level languages, intended to warn you in advance about the likely culture shocks"*. 
 
   * **[C Programming Language](https://devdocs.io/c/)** at [DevDocs](https://devdocs.io/) : "fast, organized, and searchable interface", highly recommended!)
   * [**C Tutorials**](https://www.codingunit.com/category/c-tutorials) at [CodingUnit Programming Tutorials](https://www.codingunit.com/) : another very well organized site, along with a quite complete [C Language Reference](https://www.codingunit.com/category/c-language-reference), that "may inspire you to write some good programs"; highly recommended too!
