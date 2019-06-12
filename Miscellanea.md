@@ -236,7 +236,10 @@
 
 * [Restore Privacy](https://restoreprivacy.com/) (ONLINE PRIVACY RESOURCE CENTER)
 * [εxodus - the privacy auditing platform for Android applications](https://exodus-privacy.eu.org/en/)
----
+#
+* [How to import saved passwords from old version Firefox to a new one?](https://support.mozilla.org/en-US/questions/1210910)
+#
+- - -
 ### Linux learning material
   * [Unix - Linux indroduction](https://bootlin.com/doc/legacy/command-line/unix_linux_introduction.pdf) (pdf file, found [here!](https://bootlin.com/doc/legacy/command-line/))
   * [GNU/Linux Summary of most useful commands](https://bootlin.com/doc/legacy/command-line/command_memento.pdf) (nicely grouped summary, in a handy 1-page pdf file, from the [same source](https://bootlin.com/doc/legacy/command-line/)).
