@@ -322,6 +322,9 @@
   * [The Commons Transition Primer](https://primer.commonstransition.org/)
     * [Commons Based Peer Production in a Nutshell](https://primer.commonstransition.org/4-more/commons-based-peer-production-in-a-nutshell)
 
+- - - -
+
+#### [De-google-ify Internet](https://degooglisons-internet.org/en/)
 
 #
 :back: [[References]]
