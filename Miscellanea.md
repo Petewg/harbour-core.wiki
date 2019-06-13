@@ -71,7 +71,8 @@
 
         - [**GeeksforGeeks - A computer science portal for geeks** (seems good!)](http://www.geeksforgeeks.org/c/)
 
-        - [The International Obfuscated C Code Contest](http://www.ioccc.org/years.html) "..And they lived happily ever after. The End." (or a good way to (over)reach boiling limit of your brain while you still think you're learning C-programming or something...) :grin:
+        - [The International Obfuscated C Code Contest](http://www.ioccc.org/years.html) "..And they lived happily ever after. The End."\
+ (a good way to outreach your brain's boiling limits, while you still think you're learning C-programming or something...:grin:)
 
         - [Pastebin.com](https://pastebin.com/archive/c) (see and [this](https://pastebin.com/search?q=C))
 
@@ -237,11 +238,13 @@
 * [Restore Privacy](https://restoreprivacy.com/) (ONLINE PRIVACY RESOURCE CENTER)
 * [εxodus - the privacy auditing platform for Android applications](https://exodus-privacy.eu.org/en/)
 #
+* [Threatpost](https://threatpost.com/) "independent news site which is a leading source of information about IT and business security"
+- - -
+### How-To’s
 * [How to import saved passwords from old version Firefox to a new one?](https://support.mozilla.org/en-US/questions/1210910)
 
-* [Threatpost](https://threatpost.com/) "independent news site which is a leading source of information about IT and business security"
-#
 - - -
+
 ### Linux learning material
   * [Unix - Linux indroduction](https://bootlin.com/doc/legacy/command-line/unix_linux_introduction.pdf) (pdf file, found [here!](https://bootlin.com/doc/legacy/command-line/))
   * [GNU/Linux Summary of most useful commands](https://bootlin.com/doc/legacy/command-line/command_memento.pdf) (nicely grouped summary, in a handy 1-page pdf file, from the [same source](https://bootlin.com/doc/legacy/command-line/)).
