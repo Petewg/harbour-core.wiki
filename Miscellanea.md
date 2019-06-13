@@ -238,6 +238,8 @@
 * [εxodus - the privacy auditing platform for Android applications](https://exodus-privacy.eu.org/en/)
 #
 * [How to import saved passwords from old version Firefox to a new one?](https://support.mozilla.org/en-US/questions/1210910)
+
+* [Threatpost](https://threatpost.com/) "independent news site which is a leading source of information about IT and business security"
 #
 - - -
 ### Linux learning material
