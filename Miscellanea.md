@@ -295,7 +295,7 @@
 
 
 ### A few (totally irrelevant and, occasionally, funny) links.
-  * ["dad jokes"](https://icanhazdadjoke.com/)   
+  * ["dad jokes"](https://icanhazdadjoke.com/) self-advertised as "..the Internet's largest selection of dad jokes", yet it's not clear if it's about wild kids (with failed dads) or desperate dads (with "smarty" kids); probably both! :-)    
   * [The best way to write secure and reliable applications 😂 ](https://github.com/kelseyhightower/nocode)   
   * [wtf?!](https://feross.org/hacks/ahh-windows/) :see_no_evil: (don't panic! it's a prank --kind of..)
   * [Mind uploading](https://en.wikipedia.org/wiki/Mind_uploading)
