@@ -32,8 +32,8 @@ returns a copy of `<cString>` where all `CR/LF` (carriage return / line feed) pa
 
 * **MemoWrit( `<cFileName>, <cString>` ) *➜* lSuccess**      
 writes (or save) a memo field or character string to a text file on disk. If not specified a path, `<cFileName>` is  written to the current directory (ignores SET DEFAULT). If `<cFileName>` already exists, it is overwritten.\
-*NOTE: this function* **always** *adds an EOF `Chr( 26 )` character at the end of the created file. In most cases this redundant char could cause troubles, particularly when restoring the original string by using newer Harbour function `hb_MemoRead()`*.\
-Hint: Use either the legacy `MemoWrit() / MemoRead()` pair of functions or, *preferably*, the new Harbour functions `hb_MemoWrit() / hb_MemoRead()` **but do never mix them up!** If you do it, be prepared for unexpected behavior...
+*NOTE: this function* **always** *adds an {**EOF**} character (`Chr(26)`) at the end of the created file. In some cases this redundant char could cause troubles, particularly when restoring the original string by using newer Harbour function `hb_MemoRead()`*.\
+Hint: Use either the legacy `MemoWrit() / MemoRead()` pair of functions or, *preferably*, the new Harbour functions `hb_MemoWrit() / hb_MemoRead()` **but never a mixture of them!** They're not safely interchangeable, due to their mentioned incompatibility.
 
 * **MemvarBlock(`<cMemvarName>`) *➜* bMemvarBlock**       
 returns a set-get code block for a given memory variable.
