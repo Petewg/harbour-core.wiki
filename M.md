@@ -22,7 +22,7 @@ The `<cEOL>|acEOLs>` and  `<lPad>` parameters are Harbour extensions.
 
 
 * **MemoRead( `<cFileName>` ) *➜* cString**       
-Returns the contents of `<cFileName>` (file of any size limited only by system memory rersouces) as a character string or empty string if `<cFileName>` not found. If `<cFileName>` does not contain a path, **only** the current directory is searched, (SET DEFAULT or SET PATH are ignored).
+Returns the contents of `<cFileName>` (file of any size limited only by system memory rersouces) as a character string or empty string if `<cFileName>` not found. If `<cFileName>` does not contain a path, **only** the current directory is searched, (SET DEFAULT or SET PATH are ignored). NOTE: `{EOF}` character, if it exists into the read `<cFileName>` file, is ignored (i.e. it does not attached at the end of restored cString)
 
 * **Memory( `<nType>` ) *➜* nKBytes**     
 returns an integer value representing (in Kbytes) the amount of memory used/available. The returned memory type, is determined by `<nType>`. Constants for various memory types, are  defined into [`hbmem.ch`](https://raw.githubusercontent.com/harbour/core/master/include/hbmemory.ch) header file. Note that some of the defined types, may not supported on all platforms.
@@ -31,7 +31,9 @@ returns an integer value representing (in Kbytes) the amount of memory used/avai
 returns a copy of `<cString>` where all `CR/LF` (carriage return / line feed) pairs are replaced. If `<cReplaceHardCR>` not specified defaults to semicolon. If `<cReplaceSoftCR>` not specified, defaults to single space.
 
 * **MemoWrit( `<cFileName>, <cString>` ) *➜* lSuccess**      
-writes (or save) a memo field or character string to a text file on disk. If not specified a path, `<cFileName>` is  written to the current directory (ignores SET DEFAULT). If `<cFileName>` already exists, it is overwritten. *NOTE: this function* **always** *adds an EOF `Chr( 26 )` character at the end of the created file.*
+writes (or save) a memo field or character string to a text file on disk. If not specified a path, `<cFileName>` is  written to the current directory (ignores SET DEFAULT). If `<cFileName>` already exists, it is overwritten.\
+*NOTE: this function* **always** *adds an EOF `Chr( 26 )` character at the end of the created file. In most cases this redundant char could cause troubles, particularly when restoring the original string by using newer Harbour function `hb_MemoRead()`*.\
+Hint: Use either the legacy `MemoWrit() / MemoRead()` pair of functions or, *preferably*, the new Harbour functions `hb_MemoWrit() / hb_MemoRead()` **but do never mix them up!** If you do it, be prepared for unexpected behavior...
 
 * **MemvarBlock(`<cMemvarName>`) *➜* bMemvarBlock**       
 returns a set-get code block for a given memory variable.
