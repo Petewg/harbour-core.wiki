@@ -1,8 +1,6 @@
 [[Home]]    
 
-||
-|:----|   
-|##### hb_WAEval( `<pBlock>` ) ➡️ NIL     |
+##### hb_WAEval( `<pBlock>` ) ➡️ NIL     
 This function evaluates a given `<pBlock>` code-block in each used work area (in other words, the given code-block is evaluated _**iteratively**_ , against **_all_** opened work areas). If `<pBlock>` return `.F.` (FALSE), the iteration is interrupted otherwise the evaluation continues until all work areas been processed.
 
 ##### hb_Week( `<dDate>, [@<nYear>], [@<nDayOfWeek>]` ) ➡️ nWeek
