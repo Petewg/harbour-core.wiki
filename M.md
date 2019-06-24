@@ -74,4 +74,10 @@ returns the mouse cursor's screen row position.
 * **MRightDown() *➜* lIsPressed**
 returns true if the mouse's right button is currently pressed, otherwise, false.
 
+* **MSetCursor(`[<lVisible>]`) ➜ lIsVisible**   
+Sets/Gets mouse visibility. The value of optional argument `<lVisible>` affects the visibilit of mouse cursor; if it's TRUE
+(`.T.`) the cursor is shown otherwise if it's FALSE (`.F.`) the mouse cursor is hidden.
+Returns the previous (or current, if no change made) visibility state of mouse cursor.
+
+
 Back to [[Home]]              
