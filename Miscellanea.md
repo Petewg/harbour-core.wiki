@@ -327,6 +327,11 @@
   * [The Commons Transition Primer](https://primer.commonstransition.org/)
     * [Commons Based Peer Production in a Nutshell](https://primer.commonstransition.org/4-more/commons-based-peer-production-in-a-nutshell)
 
+### Web Services
+  * [**wttr.in**](https://wttr.in/) — «…the right way to check the weather!»\
+(see also, [the project's repository](https://github.com/chubin/wttr.in) in github)
+
+
 - - - -
 
 #### [De-google-ify Internet](https://degooglisons-internet.org/en/)
