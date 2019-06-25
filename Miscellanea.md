@@ -332,7 +332,8 @@
     - (see also, [the project's repository](https://github.com/chubin/wttr.in) in github)
   * [icanhazdadjoke](https://icanhazdadjoke.com/api) offers an API to fetch a `'dad'` joke upon request.   
     - here is a simple way to exploit it, using cURL: `curl -s "Accept: text/plain" https://icanhazdadjoke.com/`
-
+#
+  * [Public APIs](https://github.com/public-apis/public-apis#weather) "A collective list of free APIs for use in software and web development."
 
 - - - -
 
