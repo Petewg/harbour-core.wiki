@@ -328,8 +328,10 @@
     * [Commons Based Peer Production in a Nutshell](https://primer.commonstransition.org/4-more/commons-based-peer-production-in-a-nutshell)
 
 ### Web Services
-  * [**wttr.in**](https://wttr.in/) — «…the right way to check the weather!»\
-(see also, [the project's repository](https://github.com/chubin/wttr.in) in github)
+  * [**wttr.in**](https://wttr.in/) — «…the right way to check the weather!»   
+    - (see also, [the project's repository](https://github.com/chubin/wttr.in) in github)
+  * [icanhazdadjoke](https://icanhazdadjoke.com/api) offers an API to fetch a `'dad'` joke upon request.   
+    - here is a simple way to exploit it, using cURL: `curl -s "Accept: text/plain" https://icanhazdadjoke.com/`
 
 
 - - - -
