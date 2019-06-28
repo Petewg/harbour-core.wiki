@@ -1,5 +1,5 @@
 # ![id0](https://harbour.github.io/art/harbour-button.png) **Harbour Functions Dictionary**<img src="https://harbour.github.io/images/harbour.svg" alt="Harbour logo" width="64" height="48"> 
-<sup>If you find this 'Wiki' useful, you have to click the button <sub>[<img src="https://img.shields.io/badge/Say%20Thanks-!-1EAEDB.svg" alt="click to say thanks" title="click to say 'thanks'" width="74" height="16" />](https://saythanks.io/to/Petewg)</sub>  :-).</sup> 
+<sup>If you find this 'Wiki' useful, click the button --> <sub>[<img src="https://img.shields.io/badge/Say%20Thanks-!-1EAEDB.svg" alt="click to say thanks" title="click to say 'thanks'" width="74" height="16" />](https://saythanks.io/to/Petewg)</sub>  :-).</sup> 
 
 
 #### This is an ***alphabetical***<sup>[1]</sup> list of [**Harbour programming language**](https://github.com/harbour/core) [functions](http://foldoc.org/functions), along with a *brief* syntax description, created with the primary aim to be used as a **quick reference** by Harbour programmers.    
