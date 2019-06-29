@@ -338,7 +338,7 @@
 - - - -
 
 #### [De-google-ify Internet](https://degooglisons-internet.org/en/)
-
+##### [Your Online Choices](http://www.youronlinechoices.com/), a guide to online behavioural advertising.
 #
 :back: [[References]]
 
