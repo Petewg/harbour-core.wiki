@@ -14,7 +14,7 @@
 
 ---
 
-FOR EACH  ...  NEXT
+[FOR EACH  ...  NEXT](https://en.wikipedia.org/wiki/Foreach_loop)
 =========
 - Harbour supports `For Each ... Next` enumeration loop with the following syntax:
    ```Harbour
