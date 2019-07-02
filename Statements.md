@@ -30,10 +30,10 @@ FOR EACH  ...  NEXT
            <code...>
         NEXT
    ```
-- enumerator variable `<expr1>` can be a string, an array, an hash array or an object with
+- traversed value `<expr1>` can be a string, an array, an hash array or an object with
    custom `FOR EACH` action
 
-- enumerator variable `<varN>` stores _a reference_ to the element of an hash or array specified by `<exprN>` and thus assignments to the enumerator changes the value of given element of iterated item. (however, this not apply to strings, unless they have passed explicitly by reference. --see bellow) 
+- enumerator variable `<var1>` stores _a reference_ to the element of an hash or array specified by `<expr1>` and thus assignments to the enumerator changes the value of given element of iterated item. (however, this not apply to strings, unless they have passed explicitly by reference. --see bellow) 
 - Up to 255 `<var>` `<exp>` pairs can be used.
 
 - the enumerator variable supports the following properties:
