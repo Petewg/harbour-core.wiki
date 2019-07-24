@@ -181,9 +181,19 @@ releases all file and record locks, in the current work area.
 * **dbUnlockAll() *➜* NIL**         
 releases all file and record locks, in all opened work areas.
 
-* <a name="dbUseArea"></a>**dbUseArea(`[<lNewArea>], [<cRddName>], <cDatabase>, [<cAlias>], [<lShared>], [<lReadOnly>], [cCodePage], [nConnection]`) *➜* lSuccess**         
-This function is same, in functionality, with the standard `USE` command but quite more efficient.
-Returns `.T.` on sucess, otherwise `.F.`
+* <a name="dbUseArea"></a>**dbUseArea(`[<lNewArea>], [<cRddName>], <cDatabase>, [<cAlias>], [<lShared>], [<lReadOnly>], [<cCodePage>], [<nConnection>]`) *➜* lSuccess**         
+Attempts to open a database file and returns true (`.T.`) on success, otherwise false (`.F.`).  
+This function is same, in functionality, as the standard **`USE`** command, yet more flexible.   
+If `<lNewArea>` specified true (`.T.`) the file is opened in a new work area otherwise if is false (.F.) or omitted, 
+the current area is used, which means any dbf that already is opened in the area will close.   
+`<cRddName>` is optional name of the database driver which will be used.  If omitted, the current default driver is used.   
+`<cDatabase>` is the name of the database (`.dbf`) file to be opened.   
+`<xcAlias>` is optional character value that defines the alias to be associated with the work area. If omitted, the filename **without** path and extension is used.   
+`<lShared>` is optional logical value that specifies whether the file will be shareable to other users or not. If omitted, the current global _SET_EXCLUSIVE setting is used.
+`<lReadonly>` is the optional logical value that specifies whether the work area and the dbf file is writable or not. If omitted, it defaults to false (`.F.`), i.e., the file can be updated.   
+`<cCodePage>` is the Harbour CP to be used by the work area.   
+`[<nConnection>` (TODO!)   
+
 
 Harbour db\* extensions
 ----
