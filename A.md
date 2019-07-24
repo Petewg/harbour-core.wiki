@@ -51,7 +51,8 @@ the function returns a numeric value indicating which option was chosen. If the 
 
 * **Alias(`[<nWorkarea>]`) *➜* cAlias | ""**       
 returns the alias of the `<nWorkArea>` or the alias of the current work area if `<nWorkArea>` is not provided.
-If no database file is opened in current or given work area, it returns `null` string.
+If no database file is opened in current or given work area, it returns `null` string.   
+(NOTE: if no explicit alias specified during opening, the default alias of the opened dbf, is the filename **without** path and extension.)
 
 * **AllTrim( `<cString>` ) *➜* cTrimString**       
 removes leading and trailing spaces from `<cString>`.
