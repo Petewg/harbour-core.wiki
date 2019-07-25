@@ -95,8 +95,11 @@ Returns `.T.` (true) on success or `.F.` (false) otherwise.
 This function allows to make a non-unique order look like a unique order. Each time it's used, record pointer is moving to the next (or previous) unique key exactly as if was skipping through a unique order. This function eliminates the problems associated with maintaining a unique order, while provides fast access to unique keys.
 
 * **ordWildSeek( `<cWildCardString>, [<lCurrentRec>], [<lBackwards>]` ) *➜* lFound**       
-returns `.T.` if a record matching `<cWildCardString>` found in the controlling index, or `.F.` otherwise.   
-*NOTE: This function is a new Harbour function (does not exist in the original CA-Cl\*pper).*
+Searches the controlling index for a given string pattern and returns `.T.` if a record matching the ` <cWildCardString>` was found or `.F.` if nothing found.   
+As implied by its name, the searched `<cWildCardString>` can contain wildcard characters (such as the question mark `?`, that matches exactly one character in the position it is placed and the asterisk character `*`, that matches zero or more characters from the position it is put and forward). Worth to noted that in case of no matching key found, the record pointer is **always** moved to the `ghost record` (i.e., beyond end of file) ignoring the `SOFTSEEK` setting. We'd say that ordWildSeek() performs a "HARDSEEK", unlike the regular dbSeek() function which honors the global `SOFTSEEK` setting and also offers a separate parameter to suitably adapt the pointer positioning.   
+Optional parameter `<lCurrentRec>` specifies whether the search shall start from the current record (when `.T.`) or from the first (or last, see below `<lBackwards>`) record. Default is `.F.`, i.e. start from top (or bottom).   
+`<lBackwards>` flag determines the direction the lookup is performed. If it's `.F.` (which is the default value) the search goes forwards up to the end of file, if it's `.T.`, the search is backward, i.e., towards the beginning of file.   
+*NOTE: This function is a Harbour extension (does not exist in the original CA-Cl\*pper).*
 
 #
 * **OS() *➜* cOSName**       
