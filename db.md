@@ -209,7 +209,7 @@ Before detaching, all relations (parent and child) to detached workarea are clea
 Deletes database files and/or indexes. To delete a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
 
 * **hb_dbExists(`<cDbf>, [<cIndex>], [<cRDD>], [<nConnection>]`) *➜* lExist**     
-Checks if `<cDbf>` and/or `<cIndex.` exists. To check for a `<cIndex>` only, the 1st argument `<cDbf>` must be specified as empty string `""`, otherwise, if completely omitted (in which case it'll be `NIL`) an RTE (run-time error) occurs. (note : including an extension to `<cDbf>` or `<cIndex>` filenames is optional; if no extension defined then assumed the default extension of the current RDD).
+Checks if the given `<cDbf>` and/or `<cIndex>` exists. To check the existence of a `<cIndex>` only, the 1st argument `<cDbf>` must be specified/passed as empty string `""`, otherwise, if completely omitted or left uninitialized (i.e., `NIL`) then a "bad parameter" runtime error occurs. (note : including an extension to `<cDbf>` or `<cIndex>` filenames is optional; if no extension defined then assumed the default extension used by the current RDD).
 
 * **hb_dbGetFilter() *➜* bCode|NIL**      
 returns `codeblock` used as work area filter or `NIL` if no filter is active.
