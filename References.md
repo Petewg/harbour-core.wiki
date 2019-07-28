@@ -8,7 +8,7 @@
     ▸  Harbour is 100% backward compatible with Clipper, which means it includes all legacy functions with identical names, same syntax and functionality. Hence, this online *Guide To CA-Clipper* is a good way to get help for all those functions. *EDIT: seems that the site is inaccessible! see below for alternatives.*   
     ▸  Alternatively, [***here***](http://www.itlnet.net/programming/program/) or [***here***](http://x-hacker.org/ng/) you can find *Clipper 5.3* ng docs, as well as, other useful content for *CA-Clipper Tools*, *Nanform Toolkit* and more.   
  * [**Harbour for beginners**](http://www.kresin.ru/en/hrbfaq_3.html) (by Alexander Kresin)   
-    ▸ don't be misled by the "beginners" in the title! that's an essential **"must-read!"**, for any serious harbour programmer. 
+    ▸ don't be misled by the "beginners" of the title! Alexander's page is an essential **"must-read!"**, for any serious harbour programmer. 
  * [**Sandbox**](https://github.com/zgamero/sandbox/wiki) (by Juan Luis Gamero)    
     ▸ *full of valuable docs, highly recommended!* In fact, it was the spark-lit that motivated the creation of this dictionary, as well as, a rich source of documentation resources, parts of which have been used here.
  * [**"Welcome to Harbour"**](https://github.com/vszakats/harbour-core#welcome-to-harbour) (by Viktor Szakats)       
