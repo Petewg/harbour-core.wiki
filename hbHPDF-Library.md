@@ -1,7 +1,7 @@
 :back: [[Home]]    
 
-Harbour's *hbHPDF* contrib library includes one-to-one wrappers, with identical names, of (almost) all functions of the [Haru Free PDF Library](https://github.com/libharu/libharu).
-See the quite complete [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wiki/API%3A-Document) for details on parameters, returned values and syntax of these functions.
+The [**hbhpdf**](https://github.com/harbour/core/tree/master/contrib/hbhpdf) contrib library (a blessed work by Pritpal Bedi) is a Harbour wrapper library for the [Haru Free PDF Library](https://github.com/libharu/libharu). It includes a great set of functions which are one-to-one bindings to (almost) all HaruPDF functions, using exactly the same name for convenience.
+See the quite complete [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wiki/API%3A-Document)  for detailed reference on syntax, parameters and returned values of these functions (also, take a look at the [old documentation](http://libharu.sourceforge.net/api_reference.html)). Although a very basic C knowledge required (basically about C-datatypes and calling convention), the content is quite easily understandable and conceptually transportable to Harbour. Get consume it freely; no fear! :grin: : 
 
 A probably important note (made by Maurizio la Cecilia in [this post](https://groups.google.com/forum/#!topic/harbour-devel/CzEiQI3cygQ)) regarding hbHPDF library usage: *"... if **hbhpdf** is linked with **hbwin** and/or **xhb** it needs that hbhpdf is referenced **before** each of the latter in hbp/hbc file."*
 
@@ -9,6 +9,7 @@ A probably important note (made by Maurizio la Cecilia in [this post](https://gr
 ### <u>Reference list of the available functions in **hbhpdf** library.</u>   
 - **[HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) ➜ hPdf**    
   *syntax:*    **`hPdf := HPDF_New()`**   
+  *returns:* **handler** to created PDF doc or errorcode on failure.
 
 - **[HPDF_AddPage(`<hPdf>`)](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_AddPage) ➜ hPage**   
   *syntax:*    **`hPage := HPDF_AddPage( hPdf )`**   
@@ -59,7 +60,7 @@ returns zero (`0`) on success, non-zero value on error.
 - HPDF_Font_TextWidth
 
 - **[HPDF_Free(`<hPdf>`)](https://github.com/libharu/libharu/wiki/API%3A-Document#hpdf_free) ➜ NIL**\
-this function **must** be called **always** when the `hPdf` document object is no more needed, in order to free all resources that were allocated for it. 
+this function **must** be called **always** when the `hPdf` document object is no more needed, in order to free all resources that had been allocated for it. 
 
 - HPDF_FreeDoc
 - HPDF_FreeDocAll
