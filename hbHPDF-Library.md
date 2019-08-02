@@ -7,7 +7,7 @@ A probably important note (made by Maurizio la Cecilia in [this post](https://gr
 
 
 ### <u>Reference list of the available functions in **hbhpdf** library.</u>   
-- **[HPDF_New()](https://github.com/libharu/libharu/wiki/API%3A-Document#HPDF_New) ➜ hPdf**    
+- **[HPDF_New()](https://github.com/harbour/core/blob/068a923d6f9b2edebac5bfec9ced2334ac887223/contrib/hbhpdf/core.c#L78) ➜ hPdf**    
   *syntax:*    **`hPdf := HPDF_New()`**   
   *returns:* **handler** to created PDF doc or errorcode on failure.
 
