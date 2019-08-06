@@ -4,7 +4,7 @@
 returns a randomly grabbed integer between `0` and `0xFFFFFFFF` inclusive. - (0xFFFFFFFF = 4.294.967.295)
 
 * **hb_randInt(`[<x> [, <y>]]`) *➜* nRandomInt**     
-returns an **integer **random number which, if no parameter argument passed, is `0` or `1`, 
+returns an **integer** random number which, if no parameter argument passed, is `0` or `1`, 
 or between `0` and `<x>` or between `<x>` and `<y>`, if relevant params passed.   
 
 * **hb_randNum(`[<x> [, <y>]]`) *➜* nRandom**     
