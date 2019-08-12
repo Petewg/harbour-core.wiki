@@ -4,10 +4,10 @@
 ![](https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png)  \* Copyright © 2016–present Pete D.</sub> 
 
 
-<!-- -->
+<!-- 
 - - - - - 
 <a href="https://info.flagcounter.com/II5u"><img src="https://s01.flagcounter.com/count/II5u/bg_FFFFFF/txt_000000/border_CCCCCC/columns_3/maxflags_12/viewers_readers+so+far/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
-
+-->
 
 
 
