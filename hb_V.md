@@ -132,7 +132,7 @@ attempts to open `<cFileName>` for I/O operation(s) that are specified by `<nMod
 If `<cFileName>` cannot be found (f.e. when it doesn't exist) and `HB_FO_CREAT` is specified in `<nModeAttr>` the file is created/<strike>opened</strike> otherwise (file doesn't exist and no `HB_FO_CREAT` is specified) the function fails and returns `NIL`.        
 If `<cFileName>` parameter has been passed by reference then the function honors SET DEFAULT and/or SET PATH settings (if any), otherwise it seeks for the file either into the directory specified by `<cFileName>` (if it includes one) or  into the current directory (if `<cFileName>` does not not include a path).    
 The function returns a handle (pointer) to the newly opened file; if the file couldn't be opened `NIL` is returned.   
-NOTE: according to my experience, if `<nModeAttr>` includes `HB_FO_CREAT` the fiel created but **not* opened. It needs a subsequent hb_vfOpen() call to open it.
+NOTE: according to my experience, if `<nModeAttr>` includes `HB_FO_CREAT` the file may (or may not) be created but **not* opened. It needs a subsequent hb_vfOpen() call to open it.
 
 * **hb_vfRead( `<pHandle>, @<cBuff>, [ <nToRead> ], [ <nTimeOut> ]` ) *➜* nRead**        
 
