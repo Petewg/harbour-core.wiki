@@ -127,11 +127,12 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
     **Return value:** `0` on success, `-1` on failure. (Use [FError()](./F/#FError) to determine the reason of failure)   
     <u>**NOTE:**</u> this is a new function, that's been added with [`2017-03-15 09:50 UTC+0100` commit](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) (it's **not** available on earlier versions).
 
-* **hb_vfOpen( `[@]<cFileName>, [ <nModeAttr> ]` ) *➜* pHandle | NIL**   
+* **hb_vfOpen(`[@]<cFileName>, [<nModeAttr>]`) *➜* pHandle | NIL**   
 attempts to open `<cFileName>` for I/O operation(s) that are specified by `<nModeAttr>` (see [`\include\fileio.ch`](https://raw.githubusercontent.com/harbour/core/master/include/fileio.ch) for available opening flags).   
-If `<cFileName>` cannot be found (f.e. when it doesn't exist) and `HB_FO_CREAT` is specified in `<nModeAttr>` the file is created/opened otherwise (file doesn't exist and no `HB_FO_CREAT` is specified) the function fails and returns `NIL`.        
-If `<cFileName>` parameter has been passed by reference then the function honors SET DEFAULT and/or SET PATH settings (if any), otherwise it seeks for the file only in the current directory (if `<cFileName>` not includes a path).    
-The function returns a handle (pointer) to the newly opened file; if the file couldn't be opened `NIL` is returned.  
+If `<cFileName>` cannot be found (f.e. when it doesn't exist) and `HB_FO_CREAT` is specified in `<nModeAttr>` the file is created/<strike>opened</strike> otherwise (file doesn't exist and no `HB_FO_CREAT` is specified) the function fails and returns `NIL`.        
+If `<cFileName>` parameter has been passed by reference then the function honors SET DEFAULT and/or SET PATH settings (if any), otherwise it seeks for the file either into the directory specified by `<cFileName>` (if it includes one) or  into the current directory (if `<cFileName>` does not not include a path).    
+The function returns a handle (pointer) to the newly opened file; if the file couldn't be opened `NIL` is returned.   
+NOTE: according to my experience, if `<nModeAttr>` includes `HB_FO_CREAT` the fiel created but **not* opened. It needs a subsequent hb_vfOpen() call to open it.
 
 * **hb_vfRead( `<pHandle>, @<cBuff>, [ <nToRead> ], [ <nTimeOut> ]` ) *➜* nRead**        
 
