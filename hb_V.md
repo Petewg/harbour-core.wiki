@@ -132,7 +132,8 @@ attempts to open `<cFileName>` for I/O operation(s) that are specified by `<nMod
 If `<cFileName>` cannot be found (f.e. when it doesn't exist) and `HB_FO_CREAT` is specified in `<nModeAttr>` the file is created/<strike>opened</strike> otherwise (file doesn't exist and no `HB_FO_CREAT` is specified) the function fails and returns `NIL`.        
 If `<cFileName>` parameter has been passed by reference then the function honors SET DEFAULT and/or SET PATH settings (if any), otherwise it seeks for the file either into the directory specified by `<cFileName>` (if it includes one) or  into the current directory (if `<cFileName>` does not not include a path).    
 The function returns a handle (pointer) to the newly opened file; if the file couldn't be opened `NIL` is returned.   
-NOTE: according to my experience, if `<nModeAttr>` includes `HB_FO_CREAT` the file may (or may not) be created but **not* opened. It needs a subsequent hb_vfOpen() call to open it.
+*NOTE: avoid `HB_FO_CREAT` **and** `HB_FO_EXCL` combination, i.e., hb_vfOpen(`<cFile>`, `HB_FO_CREAT` + `HB_FO_EXCL`),
+ because, if the the file fails to be opened, the actual reason is not clear (was it due to file creation failure or because the file already exists?). Using of `hb_vfExists()` to check if the file exists and then hb_vfOpen(`<cFile>` ) or  hb_vfOpen(`<cFile>`, `HB_FO_CREAT`) to create it if needed, is much more unambiguous and secure.* 
 
 * **hb_vfRead( `<pHandle>, @<cBuff>, [ <nToRead> ], [ <nTimeOut> ]` ) *➜* nRead**        
 
