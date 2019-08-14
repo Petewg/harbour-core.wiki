@@ -2,9 +2,16 @@ Back to [[Home]]
 
 Database functions ( `db***()` and `hb_db***()` ) 
 ----
-* **dbAppend( `[<lUnLockAll>]` ) *➜* `<lSuccess>`**        
+* **dbAppend(`[<lUnLockAll>]`) *➜* `<lSuccess>`**        
 adds a new empty record to the end of the database in the current or aliased work area. By default
 `[<lUnLockAll>]` is .T. which means that all pending locks are released.
+
+* **__dbApp(`<cNameName>, [<aFields>], [<bFor>], [<bWhile>], [<nNext>],` ;\
+            `[<nRecord>], [<lRest>], [<cRDD>], [<nConnection>], [<cCodePage>],` ;\
+            `[<xDelimiter>]`) *➜* `<lSuccess>`**   
+This function is the "functionalized" counterpart of **`APPEND FROM`** command. 
+In fact, the **`APPEND FROM`** command is transcribed as a call to this function via a **`#command`** found into [`/include/std.ch`](https://github.com/harbour/core/blob/edbafd4e1dad68784566dbbd48c9068ba772bf63/include/std.ch#L427)
+header file, which file is automatically included/preprocessed by compiler on every compilation.
 
 * **dbClearFilter() *➜* NIL**        
 clears any active filter condition for the current or aliased work area.
@@ -27,6 +34,13 @@ NOTE: using this function as soon as possible after updating a database file, en
 
 * **dbCommitAll() *➜* NIL**        
 Flushes the memory buffer and performs a hard-disk write for all work areas. IOW, it's same as above but affects ALL work areas.
+
+* **__dbCoppy(`<cNameName>, [<aFields>], [<bFor>], [<bWhile>], [<nNext>], [<nRecord>], [<lRest>],` ;\
+              `[<cRDD>], [<nConnection>], [<cCodePage>], [<xDelimiter>]`) *➜* `<lSuccess>`**   
+This function is the "functionalized" counterpart of **`COPY TO`** command. 
+In fact, the **`COPY TO`** command is transcribed as a call to this function via a **`#command`** found into [`/include/std.ch`](https://github.com/harbour/core/blob/edbafd4e1dad68784566dbbd48c9068ba772bf63/include/std.ch#L395)
+header file, which file is automatically included/preprocessed by compiler on every compilation. It has the advantage that it can be used in expressions, where the command cannot.
+
 
 * **dbCreate(`<cFileName>,<aStruct>,[<cRDD>],[<lKeepOpen>],[<cAlias>],[<cDelimArg>],[<cCodePage>],[<nConnection>]`) *➜* `<lSuccess>`**        
 Create a database file (a dbf) from a database structure array.\
