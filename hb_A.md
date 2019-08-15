@@ -24,9 +24,9 @@ Calculates and returns the checksum of `<cValue>` using the [*Adler-32*](https:/
 #### hb_AIns(`<aArray> [, <nPos>, <uValue>, <lAutoSize>]` ) *➜* aArray    
 Inserts `<uValue>` in the `<nPos>` position of the array, moving all the items to the next position. If `<lAutoSize>` is .T., a new element will be added, making room for the previous last element, else the size of `<aArray>` won't change and the last item of `<aArray>` will be lost. Default values for optional parameters: `<nPos>` = 1, `<uValue>` = NIL, `<lAutoSize>` = .F. 
 #
-#### hb_Alert(`[xMessage], <aOptions>, [<cColorNorm>] [, <nDelay>]`) *➜* nSelection   
+#### hb_Alert(`[cMessage|aMessage], <aOptions>, [<cColorNorm>] [, <nDelay>]`) *➜* nSelection   
 returns the `nSelection`, which is the ordinal position of the selected option into `aOptions[...]` array, or `0` if `Esc` key has pressed, or `1` if the `nDelay` seconds has passed without user action.\
-`xMessage` is the displayed message and can be either a string or an 1-dim array filled with values of **any type**. This way, in the alert message can be displayed data of all valid types, recognized by Harbour (e.g. numbers, dates, et.c.).\
+First argument is the displayed message and can be either a string or an 1-dim array filled with values of **any type**. This way, in the alert message can be displayed data of all valid types, recognized by Harbour (e.g. numbers, dates, et.c.).\
 The optional `cColorNorm` is a color pair for painting box, message and options.\
 The optional `nDelay` when specified actuates the \`time-out\` functionality; it defines the number of seconds waiting the user to make a choice and when this time's passing with no response the hb_Alert() **aborts!** (default `nDelay` value is `0`, i.e., \`wait forever\`). Please note that if the user do use the right or left arrow key to move between available options, the `nDelay` shall be reset to `0`, which, as mentioned, means "wait forever", that is, the \`time-out\` functionality is canceled.
 #
