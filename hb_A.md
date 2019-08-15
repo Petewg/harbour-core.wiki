@@ -27,7 +27,8 @@ Inserts `<uValue>` in the `<nPos>` position of the array, moving all the items t
 #### hb_Alert(`[xMessage], <aOptions>, [<cColorNorm>] [, <nDelay>]`) *➜* nSelection   
 returns the `nSelection`, which is the ordinal position of the selected option into `aOptions[...]` array, or `0` if `Esc` key has pressed, or `1` if the `nDelay` seconds has passed without user action.\
 `xMessage` is the displayed message and can be either a string or an 1-dim array filled with values of **any type**. This way, in the alert message can be displayed data of all valid types, recognized by Harbour (e.g. numbers, dates, et.c.).\
-The optional `cColorNorm` is a color pair for painting box, message and options, while the `nDelay` is optional number of seconds to wait for user response before **abort** (default value is `0 => wait forever`). Please note that if the user attempts to move-through available options by using right or left arrow key, the `nDelay` shall be reset to `0`, which in fact means "wait forever" and thus voiding the time-outed abort functionality.
+The optional `cColorNorm` is a color pair for painting box, message and options.\
+The optional `nDelay` when specified actuates the \`time-out\` functionality; it defines the number of seconds waiting the user to make a choice and when this time's passing with no response the hb_Alert() **aborts!** (default `nDelay` value is `0`, i.e., \`wait forever\`). Please note that if the user do use the right or left arrow key to move between available options, the `nDelay` shall be reset to `0`, which, as mentioned, means "wait forever", that is, the \`time-out\` functionality is canceled.
 #
 <!-- bellow function is not shown since it's commented
 * **hb_ANSIToOEM() *➜* (depreciated!)**)  
