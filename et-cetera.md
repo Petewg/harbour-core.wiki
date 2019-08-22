@@ -11,6 +11,7 @@
 #
 * [Parameters and Arguments, a terminology clarification](#ParamArg)
 * [Pass-by-value vs Pas-by-reference](#ParamPass)
+* [Understanding arrays](#UnderstandingArrays)
 #
 * [xhb-diff.txt](https://github.com/Petewg/harbour-core/wiki/xhb-diff) ("Must read" #1)
 * [[The #pragma directive]]
@@ -322,6 +323,9 @@ Qout( Add( 1, 7 ) ) // we're calling Add() with the arguments: 1,7
 ```
 ### Pass-by-value vs Pas-by-reference<a name="ParamPass"></a>
 [What's the difference between passing by reference vs. passing by value?](https://stackoverflow.com/questions/373419/whats-the-difference-between-passing-by-reference-vs-passing-by-value)
+
+### Understanding arrays<a name="UnderstandingArrays"></a>
+[Why do we use arrays instead of other data structures?](https://stackoverflow.com/questions/392397/why-do-we-use-arrays-instead-of-other-data-structures)
 
 ⬆️ [Back to Top](#Top)   
 
