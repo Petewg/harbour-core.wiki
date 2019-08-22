@@ -309,17 +309,17 @@ Also, below is an excerpt from [this relevant post.](https://groups.google.com/d
 
 ---
 ### Parameters and Arguments, a terminology clarification<a name="ParamArg"></a>
-A **parameter** of a function or procedure is a defined ordinal placeholder\
-for an *expected value* that will be passed by the caller.\
-An **argument** is the *actual curent value* that is used at a certain time, when the function is called.
+A **parameter** of a function or procedure is a **variable** specified in function definition, 
+acting as placeholder waiting to receive a value been sent (passed) by the caller. Worth to note that such a parameter variable is declared as `LOCAL` in the function, unless it's being created into the body of function using the `PARAMETERS` statement, in which case it is declared as `PRIVATE`.\
+An **argument** is the **actual value** that is passed to above parameter, when the function is called.
 ```Harbour
-// function definition
-// our function designates two parameters: nPar1, nPar2
-Function Add( nPar1, nPar2 )
-   return (par1+par2)
+PROCEDURE Main()
+   LOCAL nSum
+   nSum := Add( 1, 7 ) // we're calling the function Add() with the arguments: 1, 7
 
-// function calling
-Qout( Add( 1, 7 ) ) // we're calling Add() with the arguments: 1,7
+// function definition
+FUNCTION Add( nNum1, nNum2 ) // our function defines two parameters: nNum1, nNum2
+   RETURN ( nNum1 + nNum2 )
 ```
 ### Pass-by-value vs Pas-by-reference<a name="ParamPass"></a>
 [What's the difference between passing by reference vs. passing by value?](https://stackoverflow.com/questions/373419/whats-the-difference-between-passing-by-reference-vs-passing-by-value)
