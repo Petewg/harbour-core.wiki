@@ -5,14 +5,16 @@
 * [Predefined Macros](#dynamic_constants)
 * [Embed C-code into .prg file](#c_code) 
 * [About -gc3 harbour compiler switch](#gc3)
-* [Parameters and Arguments, a terminology clarification](#ParamArg)
 * [Harbour compiler options (switches)](#Switches)
 * [System Error Codes](#DosCodes) (win)
 * [Harbour build settings](./Build-settings/) (envars)
-
+#
+* [Parameters and Arguments, a terminology clarification](#ParamArg)
+* [Pass-by-value vs Pas-by-reference](#ParamPass)
+#
 * [xhb-diff.txt](https://github.com/Petewg/harbour-core/wiki/xhb-diff) ("Must read" #1)
 * [[The #pragma directive]]
-
+#
 * [How to build and use pCode DLL with hbmk2](http://harbour-devel.1590103.n2.nabble.com/How-to-build-and-use-pCode-DLL-with-hbmk2-td4533647.html#none) (an interesting thread in old `harbour-devel` mailing list)
 ---------------------------   
 
@@ -318,7 +320,12 @@ Function Add( nPar1, nPar2 )
 // function calling
 Qout( Add( 1, 7 ) ) // we're calling Add() with the arguments: 1,7
 ```
+### Pass-by-value vs Pas-by-reference<a name="ParamPass"></a>
+[What's the difference between passing by reference vs. passing by value?](https://stackoverflow.com/questions/373419/whats-the-difference-between-passing-by-reference-vs-passing-by-value)
+
 ⬆️ [Back to Top](#Top)   
+
+
 
 ---------------
 ### System Error Codes (win)<a name="DosCodes"></a>
