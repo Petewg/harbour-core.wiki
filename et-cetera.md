@@ -309,9 +309,9 @@ Also, below is an excerpt from [this relevant post.](https://groups.google.com/d
 
 ---
 ### Parameters and Arguments, a terminology clarification<a name="ParamArg"></a>
-A **parameter** of a function or procedure is a **variable** specified in function definition, 
-acting as place-holder waiting to receive a value being sent (passed) by the caller. Worth to note that such a parameter variable is declared as `LOCAL` in the function, (unless it's being created inside the body of function using the `PARAMETERS` statement, in which case it is declared as `PRIVATE` --and for this reason, using PARAMETERS statement isn't a good practice).\
-An **argument** is the **actual value** that is passed to above parameter, when the function is called.
+- A **parameter** of a function or procedure is a **variable** specified in function definition, 
+acting as place-holder waiting to receive a value being sent (passed) by the caller. Worth to note that such a parameter variable is declared as `LOCAL` in the function, (unless it's being created inside the body of function using the `PARAMETERS` statement, in which case it is declared as `PRIVATE` --and for this reason, using PARAMETERS statement isn't a good practice).
+- An **argument** is the **actual value** that is passed to above parameter, when the function is called.
 ```Harbour
 PROCEDURE Main()
    LOCAL nSum
