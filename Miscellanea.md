@@ -207,7 +207,10 @@
 #
  * [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
  * [Minisign](https://github.com/jedisct1/minisign) "A dead simple tool to sign files and verify digital signatures."
- * [**Refactoring!**](https://refactoring.guru/) (improving your and/or others' code).
+#  
+ * Code Refactoring (improving your and/or others' code).
+    * [**Refactoring!**](https://refactoring.guru/refactoring)
+    * [Refactoring-Summary](https://github.com/HugoMatilla/Refactoring-Summary)
 #
  * [The MASM32 SDK](http://masm32.com/) 😵 (!)
  * [Welcome to Sol](http://www.oby.ro/)
