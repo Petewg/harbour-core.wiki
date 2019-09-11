@@ -200,10 +200,14 @@ The function returns `TRUE` if the window was previously visible, otherwise `FAL
 :exclamation:NOTE: *this function is new, provided with [this Dec 29, 2018](https://github.com/harbour/core/commit/039fb78b466ebdc6c6e4177d4f2c45d34c857243) commit, therefore is not available in earlier versions*.\
 See also: [ShowWindow function](https://docs.microsoft.com/en-us/windows/desktop/api/winuser/nf-winuser-showwindow) at MSDN.
 
-
-
 * **wapi_Sleep(`<nMilliseconds>`) *➜* NIL**    
 suspends the execution of the current thread until the `<nMilliseconds>` (expressed in [milliseconds](https://en.wikipedia.org/wiki/Millisecond)) time-out interval elapsing.
+
+* **wapi_StartDoc(`<hDC>, [<hDocInfo>]`) *➜* [nPrintJobID](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/nf-wingdi-startdoca#return-value)**    
+see documentation implemented in [Harbour Enchiridion ](https://github.com/Petewg/TestEnchiridion) ...
+
+
+
 
 * **wapi_TextOut(`<hDC>, [<nPosX>], [<nPosY], [<cString>]`) *➜* lSuccess**   
 This function draws a string on specified `<hDC>` device at a given [x,y] position, using the currently selected font, background and text color.\
