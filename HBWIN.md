@@ -205,6 +205,8 @@ suspends the execution of the current thread until the `<nMilliseconds>` (expres
 
 * **wapi_StartDoc(`<hDC>, [<hDocInfo>]`) *➜* [nPrintJobID](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/nf-wingdi-startdoca#return-value)**    
 documentation in [Harbour Enchiridion ](https://github.com/Petewg/HarbourEnchiridion) ...
+(if 404, then you need access, in which case, follow Luke 11:9 suggestion).
+
 
 
 
