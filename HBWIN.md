@@ -204,7 +204,7 @@ See also: [ShowWindow function](https://docs.microsoft.com/en-us/windows/desktop
 suspends the execution of the current thread until the `<nMilliseconds>` (expressed in [milliseconds](https://en.wikipedia.org/wiki/Millisecond)) time-out interval elapsing.
 
 * **wapi_StartDoc(`<hDC>, [<hDocInfo>]`) *➜* [nPrintJobID](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/nf-wingdi-startdoca#return-value)**    
-see documentation implemented in [Harbour Enchiridion ](https://github.com/Petewg/HarbourEnchiridion) ...
+documentation in [Harbour Enchiridion ](https://github.com/Petewg/HarbourEnchiridion) ...
 
 
 
