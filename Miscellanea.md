@@ -99,6 +99,7 @@
 
 ### C-relaxed
   * [C more or less](https://www.gnu.org/fun/jokes/c+-.html)
+  * For more items like the above, see [**here.**](https://www.gnu.org/fun/humor.html)
 ---
 
 ### C-pointers
