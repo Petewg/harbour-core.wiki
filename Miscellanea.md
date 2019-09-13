@@ -95,6 +95,10 @@
  * Q: Do ['Women Who Code'](https://github.com/WomenWhoCode) write better code?
  * A: [Probably yes!](https://github.com/WomenWhoCode/CProgrammingCurriculum) (and certainly, more cute... :grin:)
 
+#
+
+### C-relaxed
+  * [C more or less](https://www.gnu.org/fun/jokes/c+-.html)
 ---
 
 ### C-pointers
