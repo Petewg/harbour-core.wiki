@@ -299,8 +299,6 @@
 
 ---        
 
-
-
 ### A few (totally irrelevant and, occasionally, funny) links.
   * ["dad jokes"](https://icanhazdadjoke.com/) self-advertised as "..the Internet's largest selection of dad jokes", yet it's not clear if it's about wild kids (with failed dads) or desperate dads (with "smarty" kids); probably both! :-)    
   * [The best way to write secure and reliable applications 😂 ](https://github.com/kelseyhightower/nocode)   
@@ -321,6 +319,7 @@
   * [Saturday Morning Breakfast Cereal](https://www.smbc-comics.com/index.php)
 
 [(more to come..)](http://www.catb.org/jargon/html/graphics/76-05-01.png)   
+[YAGNI](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)
 
 ### Off-topic (<sub><sup>rather uninteresting, out-of-place/context</sup></sub>) links
   * [Common Errors in English Usage](https://brians.wsu.edu/common-errors/)
