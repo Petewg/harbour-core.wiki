@@ -157,6 +157,8 @@
 
   *  [DocOnce](https://hplgit.github.io/doconce/doc/web/index.html) <sub><sup> A lightweight markup language - document once, include anywhere</sup></sub>
 
+  * [**Windows Programming**](https://en.wikibooks.org/wiki/Windows_Programming)
+
 ---
   * [Producing Open Source Software](https://unglue.it/download_ebook/1129/), by Karl Fogel \
 <sup>How to Run a Successful Free Software Project</sup>
