@@ -175,6 +175,13 @@
 <sup>Supposedly, perhaps a prospective successor of C language? </sup>  
     <sup>- (still toughly rivaling **GO** for prevalence in system programming realm, if (and when) such a succession could ever happen) </sup>   
     <sup>- (although wouldn't be a surprise if they both might end up waiting on a shelf close to [**D**](https://dlang.org/) (and deep into the foreseeable future) 😈) </sup>
+  * [Rust and WebAssembly](https://rustwasm.github.io/)
+# 
+  * [The Art of Assembly Language Programming](http://www.plantation-productions.com/Webster/www.artofasm.com/Windows/index.html)
+  * [The MASM32 SDK](http://masm32.com/) 😵 (!)
+#
+
+ * [Welcome to Sol](http://www.oby.ro/)
 
 ---
 ### Software
@@ -183,11 +190,7 @@
 ---
 ### Feeding The Curiosity (do you ever wondered...)  
 * [How to run a program without an operating system?](https://stackoverflow.com/questions/22054578/how-to-run-a-program-without-an-operating-system/32483545#32483545)
-
-* [what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
-   <sup>(sort answers below:)</sup>   
-     - Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
-     - Furthermore, an **\*.bat** file takes execution **precedence**, when inside the hosting folder there exist both a **.bat** and a **.cmd**, with identical filenames. (e.g.: when into the working folder an **xyz.bat** coexists with an **xyz.cmd** then typing just **xyz** it is the **xyz.bat** that will be run. In order to run **xyz.cmd**, requires to type its name along with its extension: **xyz.cmd**.
+* [What about Thunks?](https://en.wikipedia.org/wiki/Thunk)
 
 ---
 ### Frequently Needed (and clicked) Links
@@ -202,6 +205,11 @@
 * [Portable console emulator for Windows](https://cmder.net/)(not tested! yet...)
 * [**SS64** (Command line reference – Database and OS scripting)](https://ss64.com/)
 * [DosTips - The DOS Batch Guide](https://www.dostips.com/)
+* [what's the difference between <u>**.cmd** & **.bat**</u> files?](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd)   
+   <sup>(sort answers below:)</sup>   
+     - Under some circumstances, they're handling **ERRORLEVEL** in a **different** way.
+     - Furthermore, an **\*.bat** file takes execution **precedence**, when inside the hosting folder there exist both a **.bat** and a **.cmd**, with identical filenames. (e.g.: when into the working folder an **xyz.bat** coexists with an **xyz.cmd** then typing just **xyz** it is the **xyz.bat** that will be run. In order to run **xyz.cmd**, requires to type its name along with its extension: **xyz.cmd**.
+
 
 ---
 ### Uncategorized (yet)
@@ -218,9 +226,7 @@
  * Code Refactoring (improving your and/or others' code).
     * [**Refactoring!**](https://refactoring.guru/refactoring)
     * [Refactoring-Summary](https://github.com/HugoMatilla/Refactoring-Summary)
-#
- * [The MASM32 SDK](http://masm32.com/) 😵 (!)
- * [Welcome to Sol](http://www.oby.ro/)
+
 ---
 ###  Security matters 🛡️
 * [**VirusTotal**](https://www.virustotal.com/) (Analyze **on-line** suspicious files and URLs to detect malware)
