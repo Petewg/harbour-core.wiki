@@ -216,8 +216,11 @@
  * [The Jargon File](http://www.catb.org/jargon/html/index.html) (also in a [framed](http://catb.org/jargon/html/frames.html) version).
  * [The Computer Jargon Dictionary](http://www.netmeg.net/)   
  * [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)
+ * [The SSCCE](http://sscce.org/) (Short, Self Contained, Compilable, Example)
+
+#
  * [FOLDOC](http://foldoc.org/) computing dictionary.
- #
+#
  * [Edsger W. Dijkstra Archive](http://www.cs.utexas.edu/users/EWD/welcome.html) The Manuscripts
 #
  * [ ..looking for a free digital certificate? <img src="https://letsencrypt.org/images/letsencrypt-logo-horizontal.svg" width="140" height="18">](https://letsencrypt.org/about/) 
