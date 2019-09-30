@@ -1,2 +1,2 @@
-<s>planned!</s> just started...\
-come back later
+<s>planned!</s> just started!\
+come back later...
