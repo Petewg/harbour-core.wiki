@@ -83,7 +83,7 @@
   <tr>
     <!-- we can use the tag <pre></pre> to allow multi-line or whatever formatting of a cell.
          <pre>HBMXML (<a href="https://www.msweet.org/mxml/index.html">MINIXML</a> wrapper)</pre></td> -->
-    <td><abbr title="planned!(hope it'll be ready soon or later...)">HBMXML</abbr> (<a href="https://www.msweet.org/mxml/index.html">MINIXML</a> wrapper)</td>
+    <td><abbr title="planned!(hope it'll be ready soon or later...)">[[HBMXML]]</abbr> (<a href="https://www.msweet.org/mxml/index.html">MINIXML</a> wrapper)</td>
   <tr>
     <td>[[MultiThreading]]</td>
     <td>[[Statements]]</td>
