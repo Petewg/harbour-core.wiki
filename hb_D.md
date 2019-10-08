@@ -1,14 +1,13 @@
 :back: [[Home]]    
+ ##### NOTE:   All database-handling functions, i.e., these that their names used to begin with [__`hb_db***`__](./db/) and [__`db***`__](./db/), have been grouped in a separate page. Follow [**this link**](./db/) to move there.
+#
+
 * **hb_Date(`[<nYear>, <nMonth>, <nDay>]`) *➜* dDate**    
 Harbour extension to the Date() function that returns a date value from the supplied day, month and year values. If any of them is invalid or missing, an empty date is returned. If none of them is supplied, the current date is returned.
 
 * **hb_DateTime(`[<nYear>, <nMonth>, <nDay>, <nHour>, <nMinute>, <nSecond>, <nFragment>]`) *➜* tTimeStamp**     
 Returns a timestamp value from the supplied day, month, year, hour, minute, second and second-fragment values. If none of them is supplied, the current date and time is returned.
 
-#
- * **[hb_db\*\*\*()](./db/) function family**   
-   All __`hb_db***()`__ functions, along with respective, legacy __`db***()`__ clipper functions, have been grouped in a separate page. Follow [**this link**](./db/) to move there.
-#
 * **hb_Default(`<@xVar>, [<xValue>]`) *➜* NIL**      
 Sets the value of variable `<xVar>` to `<xValue>` **when either** the current `<xVar>` value is NIL or its type is different than `<xValue>`. If no `<xValue>` specified then, evidently, the `<xVar>` becomes `NIL`. If `<xVar>` has already a value of same type with `<xValue>`, **no change** is done! Note: `<xVar>` must be passed by reference and be an **existing** variable (if not exists an RTE occurs).
 
