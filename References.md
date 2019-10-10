@@ -45,6 +45,8 @@ Mailing list on developing Harbour itself (in English language). No much traffic
  * [My journey with Harbour - "From Clipper 87 to Harbour running on… everything"](http://www.mozzarellaincarrozza.it/harbour/converting-a-clipper-87-application-to-harbour/) (by Francesco Perillo)
  * [Programando xBase](https://programandoxbase.wordpress.com/) (lang.: Portuguese)
 
+ * [Guide to Open Source Clipper(s) / Basic Language Tutorial](https://en.wikibooks.org/wiki/Clipper_Tutorial:_a_Guide_to_Open_Source_Clipper(s)/Basic_Language_Tutorial)
+
  #
  * [Viktor's "Automated, reproducible, transparent, Windows builds for curl, nghttp2, brotli, libssh2 and OpenSSL 1.1"](https://github.com/vszakats/curl-for-win), needed to build and/or use the relevant Harbour contrib libraries.
  #
