@@ -35,7 +35,7 @@
   * [awesome-c](https://github.com/aleksandar-todorovic/awesome-c) ("A curated list of C good stuff.")
 ---
   * [GCC online documentation](https://gcc.gnu.org/onlinedocs/) (official gcc online docs)
-  * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-7.2.0/gcc/Invoking-GCC.html#Invoking-GCC). (See also [this](https://github.com/cirosantilli/cpp-cheat/blob/master/gcc/invocation.md))
+  * [GCC Command line Options](https://gcc.gnu.org/onlinedocs/gcc-7.2.0/gcc/Invoking-GCC.html#Invoking-GCC). (See also [this](https://github.com/cirosantilli/cpp-cheat/blob/master/gcc/invocation.md)), (as well as, [this](https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/C-Based_Toolchain_Hardening_Cheat_Sheet.md)  ...and [this](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=836365))
   * [15 Most Frequently Used GCC Compiler Command Line Options](http://www.thegeekstuff.com/2012/10/gcc-compiler-options/)
 
 ---
