@@ -15,14 +15,22 @@ dynamically creates new lang module, translating an existing one then registers 
 
 * **hb_langSelect(` [<cNewLang>][, <cCodepage>] `) *➜* cOldLang**      
 sets `<cNewLang>` as default language module for national messages like date/month names, internal warnings and errors, etc. Before calling the function, the language module `<cNewLang>` must have been REQUESTed (e.g.: REQUEST HB_LANG_PT , for Portuguese), otherwise RTE occurs. `<cCodepage>`  is the optional code-page ID into which the language module strings will be automatically converted (encoded) by Harbour. Returns the previous used language ID.    
-
----
-
+#
 * **hb_LeftEq(` <cString>, <cSubString> `) *➜* lEqual**    
- returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. Basicaly it's equivalent to: `( Left( <cString1>, Len( <cString2> ) ) == <cString2> )`, but faster and shorter. Can be used f.e. to check if `<cString>` *begins with* `<cSubString>`.  **NOTE: Case sensitive!**
+ returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. Basically it's equivalent to: `( Left( <cString1>, Len( <cString2> ) ) == <cString2> )`, but faster and shorter. Can be used f.e. to check if `<cString>` *begins with* `<cSubString>`.  **NOTE: Case sensitive!**
 
 * **hb_LeftEqI(` <cString>, <cSubString> `) *➜* lEqual**      
 returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. Same as 'hb_LeftEq()' but **case insensitive!**
-
-
+#
+(just started...)
+*    hb_libError()
+*    hb_libExt()
+*    hb_libFree()
+*    hb_libGetFunSym()
+*    hb_libLoad()
+*    hb_libName()
+*    hb_libPostfix()
+*    hb_libPrefix()
+*    hb_libSuffix()
+#
 [**:back:Home**](./Home)
