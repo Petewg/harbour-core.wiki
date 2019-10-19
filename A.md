@@ -55,7 +55,11 @@ If no database file is opened in current or given work area, it returns `null` s
 (NOTE: if no explicit alias specified during opening, the default alias of the opened dbf, is the filename **without** path and extension.)
 
 * **AllTrim( `<cString>` ) *➜* cTrimString**       
-removes leading and trailing spaces from `<cString>`.
+removes all the leading and trailing _spaces_ from the `<cString>`.\
+Note: The `carriage return`, `line feed` and `tab`  characters (i.e.  `Chr(13), Chr(10), Chr(9)` respectively)
+are treated as space characters and are removed. However, other non-printable character (i.e. those below ASCII `Chr(32)`) are not affected and this fact may be important, particularly with `Chr(0)`, which might cause "unexpected" behavior when the _supposedly trimmed_ string is passed to functions like `Empty()`.
+
+
 
 * **AltD(`[<nAction>]`) *➜* NIL**       
 Invokes debugger. Optional argument `[<nAction>]` can be `1=enable debuger` or `0=disable debugger`.
