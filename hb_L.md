@@ -22,7 +22,8 @@ sets `<cNewLang>` as default language module for national messages like date/mon
 * **hb_LeftEqI(` <cString>, <cSubString> `) *➜* lEqual**      
 returns .T. when all characters (with the given order) of `<cSubString>` matching to leftmost (same length) part of `<cString>`. Same as 'hb_LeftEq()' but **case insensitive!**
 #
-(just started...)
+(just started...)   
+[s'n'r](https://groups.google.com/d/msg/harbour-users/RaZf0cXG_6k/dnE8eOMVBQAJ)
 *    hb_libError()
 *    hb_libExt()
 *    hb_libFree()
@@ -32,5 +33,6 @@ returns .T. when all characters (with the given order) of `<cSubString>` matchin
 *    hb_libPostfix()
 *    hb_libPrefix()
 *    hb_libSuffix()
+
 #
 [**:back:Home**](./Home)
