@@ -10,7 +10,7 @@
 
 * **[WITH OBJECT ... END](#with-object----endwith)**
 
-* **See also: [New language statements](https://github.com/Petewg/harbour-core/wiki/xhb-diff#new-language-statements) in xhb-dif.txt**
+* **See also: [New language statements](https://github.com/Petewg/harbour-core/wiki/xhb-diff#new-language-statements) in xhb-diff.txt**
 
 ---
 
