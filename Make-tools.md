@@ -5,10 +5,19 @@
 * [HbIDE](https://sourceforge.net/projects/qtcontribs/files/HbIDE/) (Qt based IDE)
 * [**xMate IDE** (binaries)](https://github.com/Petewg/MgM/tree/master/comp/ide) and [users-group at yahoo](https://groups.yahoo.com/neo/groups/xmate_users/info)
 
-* **[DBU binaries](https://github.com/Petewg/harbour-core/tree/master/extras/dbu)**   
+* **DBF TOOLS**
+   * **[DBU binaries](https://github.com/Petewg/harbour-core/tree/master/extras/dbu)**   
+     The well-known old good `dbu` utility from clipper era, patched to work with Harbour.   
+
+   * **[DbcH](http://www.kresin.ru/en/dbc.html)**    
+      Data Base Control (Harbour) is an utility that allows complete multi-user access to xBASE databases and indexes.   
+      Made by Alexander Kresin. **Highly recommended!**
+
+   * **[DBFNavigator](http://www.alxsoft.narod.ru/ENG/dbfnav.htm)**   
+     a quite good windows utility for viewing and editing DBF files. I'm using it for years with no problems.
 
 ---
-#### Editors with Harbour support
+### Editors with Harbour support
 * [Atom](https://atom.io/) editor
    * [language-harbour package](https://github.com/hernad/atom-language-harbour) (by hernad)
    * [linter-harbour](https://github.com/AtomLinter/linter-harbour) 
