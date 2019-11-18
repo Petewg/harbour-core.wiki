@@ -34,7 +34,7 @@ This is an **alphabetical**[<sup>1</sup>] list of [**Harbour programming languag
   </tr>
 </table>
 
-### **Cl\*pper compatible functions**   
+### **Clipper compatible functions**   
 <table>
   <tr>
     <td>[[A]]</td>
