@@ -10,7 +10,7 @@
      The well-known old good `dbu` utility from clipper era, patched to work with Harbour.   
 
    * **[DbcH](http://www.kresin.ru/en/dbc.html)**    
-      Data Base Control (Harbour) is an utility that allows complete multi-user access to xBASE databases and indexes.   
+      Data Base Control (Harbour) is an utility that allows complete multi-user access to xBASE databases and indexes. 
       Made by Alexander Kresin. **Highly recommended!**
 
    * **[DBFNavigator](http://www.alxsoft.narod.ru/ENG/dbfnav.htm)**   
