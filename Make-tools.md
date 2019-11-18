@@ -11,7 +11,7 @@
 
    * **[DbcH](http://www.kresin.ru/en/dbc.html)**    
       Data Base Control (Harbour) is an utility that allows complete multi-user access to xBASE databases and indexes. 
-      Made by Alexander Kresin. **Highly recommended!**
+      Made by Alexander Kresin, *highly recommended!*
 
    * **[DBFNavigator](http://www.alxsoft.narod.ru/ENG/dbfnav.htm)**   
      a quite good windows utility for viewing and editing DBF files. I'm using it for years with no problems.
