@@ -246,7 +246,7 @@ Alternatively, instead of a Boolean flag, this 4-th parameter accepts a numeric 
 
 
 * **hb_dbZap() *➜* NIL**    
-Unconditional (!) and irreversible zapping (i.e., physically clearing all data) of a `.dbf` file, which is open in current work area. The deletion process includes not only the opened dbf file but any related memo and opened indexes files. (Note: Actual function doing the zapping is the `__DBZap()` to which is internally "translated" the `hb_dbZap()`) 
+Unconditional (!) and permanent zapping (i.e., physically clearing all data) of a `.dbf` file, which is open in current work area. The deletion process includes not only the opened dbf file but any related memo and opened indexes files. (Note: Actual function doing the zapping is the `__DBZap()` to which is internally "translated" the `hb_dbZap()`) 
 
 ---
 
