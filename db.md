@@ -229,7 +229,8 @@ Checks if the given `<cDbf>` and/or `<cIndex>` exists. To check the existence of
 returns `codeblock` used as work area filter or `NIL` if no filter is active.
 
 * **hb_dbPack(`[<bBlock>, [<nEvery>]`) *➜* NIL**         
-packs (i.e. physically removes records marked for deletion) a `.dbf` opened in current work area. `<bBlock>` is a code Block to execute after either every record or every `<nEvery>` group of records have already been processed.
+packs (i.e. physically removes records marked for deletion) a `.dbf` opened in current work area. `<bBlock>` is a code Block to execute after either every record or every `<nEvery>` group of records have already been processed. (Note: Actual function doing the zapping is the `__DBPack()` to which is internally "translated" the `hb_dbPack()`) 
+
 
 * **hb_dbRename(`<cDbf>, [<cIndex>], <cNewName> [<cRDD>], [<nConnection>]`) *➜* lSuccess**      
 Renames a .dbf and/or index. To rename a `<cIndex>` only, `<cDbf>` must defined as empty string `""`, otherwise RTE occurs.
@@ -245,7 +246,7 @@ Alternatively, instead of a Boolean flag, this 4-th parameter accepts a numeric 
 
 
 * **hb_dbZap() *➜* NIL**    
-Unconditional (!) zapping (i.e physically removing all existing records of) a `.dbf` file, that's been opened in current work area.
+Unconditional (!) and irreversible zapping (i.e., physically clearing all data) of a `.dbf` file, which is open in current work area. The deletion process includes not only the opened dbf file but any related memo and opened indexes files. (Note: Actual function doing the zapping is the `__DBZap()` to which is internally "translated" the `hb_dbZap()`) 
 
 ---
 
