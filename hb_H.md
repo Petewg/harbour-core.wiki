@@ -4,8 +4,9 @@
 
 * **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hsTable**       
 Creates a hash table and, optionally, populates it with elements (pairs of keys and values).     
-To initialize (create) a hash table, it is recommended to do it in an inline assignment, using the literal `{=>}` instead of hb_Hash() function.   
-e.g.: `hHash := {=>}` or `hHash := {"key1"=>"value1"}`.
+To initialize (create) a hash table, it is recommended to do it in an inline assignment, using the literal `{=>}` instead of hb_Hash() function. For example: `hHash := {=>}` or `hHash := {"key1"=>"value1"}`.   
+**Keys** can be of type: *string, number, date, datetime, pointer*.   
+**Values** can be of type: *string, numeric, date, datetime, logical, pointer, array, hash table, code-block, nil*
 
 * **hb_HAllocate( `<hHash>, <nElements>`)**      
 Pre-allocates space (memory) for `<nElements>` hash items. It's useful when you intend to add a set of new items because you will save time spent in grabbing each new element separately; preallocating elements may improve speed execution of program.   
@@ -83,9 +84,7 @@ The logical flag `<lExact>` determines if an exact matching (or not) shall perfo
 Returns the numeric position of the located value within the hash table, or zero (`0`) if nothing found.
 
 * **hb_HSet(`<hHash>, <Key>, <Value>`) *➜* hHash**       
-Sets (or **adds a new**) key/value pair to `<hHash>` hash table.\
-Keys can be of type: *number, date, datetime, string, pointer*.
-
+Sets (or **adds a new**) key/value pair to `<hHash>` hash table.
 
 * **hb_HSetDef(`<hHash>, <xKey> [, <xDefVal> ]`) *➜* xKeyValue**    
 This function checks if `<xKey>` exists and optionally sets the key-value to `<xDefVal>`.
