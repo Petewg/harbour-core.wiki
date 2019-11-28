@@ -103,41 +103,62 @@ currently the format specifiers that are recognized/processed are: **`%d`, `%f`,
    | `f` | non integer (float) decimal number in normal fixed-point notation. |
    | `x`, `X` | unsigned integer as a hexadecimal number. `x` uses lower-case letters and `X` uses upper-case. |
    | `s` | string |
-   | `c` | ASCII code (numeric) of single character |
+   | `c` | ASCII code (numeric) of single character |   
 
-   example usage: 
-   ````Harbour
-   ? hb_StrDecodEscape( hb_StrFormat( "- an integer:\t %d\n- a float:\t %3.5f\n- a hex:\t %x\n- a HEX:\t %X\n- a string:\t %s \n- a character:\t %c", ;
-   12345, 42.421, 65535, 65535, "Hello harbour!", 122 ) ) 
-
-   ````
+   example usage:
+   ```Harbour
+   cStr := hb_StrFormat( "- an integer:\t %d\n- a float:\t %3.5f\n- a hex:\t %x\n- a HEX:\t %X\n" + ;
+                         "- a string:\t %s \n- a character:\t %c", ;
+                         12345, 42.421, 65535, 65535, "Hello harbour!", 122 )
+   ? hb_StrDecodEscape( cStr ) 
+   ```
 
 
 * **hb_StrIsUTF8( `<cString>` ) *➜* .T|.F.**      
-returns `TRUE` if `<cString>` string is `UTF-8 encoded`, or `FALSE` if `<cString>` is either **not** `UTF-8 encoded` **or** a `NULL` string (empty)!
+returns `.T.` (true), if `<cString>` string is `UTF-8 encoded`.  If `<cString>` is either **not** `UTF-8 encoded` **or** a `NULL` (empty) string, the function returns `.F.` (false)!
 
-* **hb_StrReplace( `<cString>, [<cSource>|<acSource>|<hReplace>, [<cDest>|<acDest>]` ) *➜* cResult**      
-replaces different sub-strings in given string.    
+* **hb_StrReplace( `<cString>, [<cSource>|<acSource>|<hReplace>], [<cDest>|<acDest>]` ) *➜* cResult** 
+replaces different sub-strings (characters) in the given `<cString>`.    
    - If 2nd parameter is a *string* then each character in `<cString>` which exists in `<cSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`.   
    - If 2nd parameter is an *array* then each `<cString>` sub-string which exists in `<acSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If `<n>` is longer then LEN() of `<cDest>` or `<acDest>` then given character/sub-string is removed from result.    
-   - If 2nd parameter is a **hash table** then each sub-string into `<cString>` matching a hash key it's replaced by key-value.   
+   - If 2nd parameter is a **hash table**  (and 3rd parameter is omitted or is NIL) then each sub-string into `<cString>` matching a hash key it's replaced by key-value.   
 Any not matching or non-character key is ignored while a matching key but with improper value (i.e. not character type value) removes the matched sub-string.    
-Example code:   
-      ```Harbour
-      cString := "abcdefghijklmnopqrstuvwxyz0"
-   
-      ? hb_StrReplace( cString, { 'a' => 'A', 'b' => 2, ;
+
+   Example:   
+
+   ```Harbour
+   cString := "abcdefghijklmnopqrstuvwxyz0"
+   ? hb_StrReplace( cString, { 'a' => 'A', 'b' => 2, ;
                                32 => 'X', '0' => '42', ;
                                'f' => 'F', 'm' => 'M', ;
                                'z' => '', 'qr' => '<qrKEYVAL>', ;
                                'ab' => '<abVALUE>' } ) 
-      // result --> `AcdeFghijklMnop<qrKEYVAL>stuvwxy42`
-     ```   
-   - In above code:    
-     - the `'b' => 2` pair has a numeric value so the matched 'b' is removed from `cString`.   
-     - the `32 => 'X'` pair is ignored.   
-     - the `'ab' => '<abVALUE>'` pair fails to match (unlike the `'qr' => '<qrKEYVAL>'` which indeed does) because the 'a' has already become 'A' and the 'b' got already removed.   
-     - all the other are (maybe!) self-explanatory...
+   // result --> `AcdeFghijklMnop<qrKEYVAL>stuvwxy42`
+   ```   
+   In above code:    
+     - the `'b' => 2` pair has a numeric value hence the matched 'b' in `cString`, (being of different type (char)), is removed.   
+     - the `32 => 'X'` pair is ignored (32 is not a character key) .   
+     - the `'ab' => '<abVALUE>'` pair fails to have a match, (unlike the `'qr' => '<qrKEYVAL>'`, which indeed does), 
+although initially the string includes an 'ab', because the 'a' has already become 'A' and the 'b' has already been removed. Worth to note that the case would be totally different had the `'ab' => '<abVALUE>'` been the _first_ pair into the hash table!
+     - all the other are more-or-less self-explanatory...   
+
+   More Examples:   
+   ```Harbour
+   cData := hb_StrReplace( cSource, { "{LI}" => cLIValue, "{FI}" => cFIValue } )
+   // encode XML value
+   cXmlText := hb_StrReplace( cText, "<>&", { "&lt;", "&gt;", "&amp;" } )
+   // now decode it to raw text
+   cText := hb_StrReplace( cXmlText, { "&lt;", "&gt;", "&amp;" }, "<>&" )
+   // strip all digits from string
+   cNoDigit := hb_StrReplace( cText, "0123456789" )
+   // extract all digits from string
+   cDigits := hb_StrReplace( cText, cNoDigit )
+   // convert chosen letters to upper case
+   ? hb_StrReplace( "hello world, "hlwd", "HLWD" )
+   ```
+   See also: StrTran()   
+   Read also: https://groups.google.com/forum/#!msg/harbour-devel/vSzlAkv6h9Y/jkOJhWyDeVEJ   
+
 
 
 * **hb_StrShrink( `<cString> [, <nCount>]` ) *➜* cNewString**        
