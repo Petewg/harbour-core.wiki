@@ -162,7 +162,7 @@ although initially the string includes an 'ab', because the 'a' has already beco
 
 
 * **hb_StrShrink( `<cString> [, <nCount>]` ) *➜* cNewString**        
-Shrinks the string by 'eating' `<nCount>` characters from right side of the string.   
+Shrinks the string `<cString>`, by «eating» (removing) from right side of the string the number of characters specified by  `<nCount>`.   
 It's similar to `Left( cString, Len( cString ) - nCount )` but simpler and faster.  
 If optional parameter `<nCount>` is omitted, it defaults to `1`. If `<nCount>` is equal to or greater than *Len(`<cString>`)* then a null string is returned.
 
