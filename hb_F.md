@@ -91,7 +91,7 @@ After execution and provided that relevant parameters have been passed by refere
 
    NOTE: The validity of `<cFileName>` is not checked, which means incorrectly formed or invalid filenames will give   invalid results (effect mainly seen in cFullPathWithDrive content).
 
-* **hb_ForNext(`[<nStart>], <nEnd>|<bEnd>, <bCode> [, nStep ]`) *➜* NIL|nEnd**        
+* <a name="ForNext"></a>**hb_ForNext(`[<nStart>], <nEnd>|<bEnd>, <bCode> [, nStep ]`) *➜* NIL|nEnd**        
 This function is a "functionification" of the FOR ... NEXT traditional loop.\
 It is similar to `for(initStatement; testExpression; updateStatement)` loop in *C-language* but it's more self-contained, since it includes the processing code that shall be executed during loop.\
 Executes (evaluates) iteratively the `<bCode>` code-block until the iteration counter reaches the `<nEnd>` value, starting from `<nStart>`. The `<bCode>` code-block receives iteratively the successive value of the internal iteration counter as a parameter. If a `bEnd` code-block (instead of `nEnd`) is passed as 2nd parameter, it is evaluated first and the value returned by evaluation is used as `<nEnd>`. This means that `<bEnd>` should return numeric value, otherwise the function will break-exit immediately, without neither warning or error. When needed, the value returned by `hb_ForNext()` can be examined to identify the result of `<bEnd>`.   
