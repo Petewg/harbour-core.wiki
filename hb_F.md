@@ -96,6 +96,7 @@ This function is a "functionification" of the FOR ... NEXT traditional loop.\
 It is similar to `for(initStatement; testExpression; updateStatement)` loop in *C-language* but it's more self-contained, since it includes the processing code that shall be executed during loop.\
 Executes (evaluates) iteratively the `<bCode>` code-block until the iteration counter reaches the `<nEnd>` value, starting from `<nStart>`. The `<bCode>` code-block receives iteratively the successive value of the internal iteration counter as a parameter. If a `bEnd` code-block (instead of `nEnd`) is passed as 2nd parameter, it is evaluated first and the value returned by evaluation is used as `<nEnd>`. This means that `<bEnd>` should return numeric value, otherwise the function will break-exit immediately, without neither warning or error. When needed, the value returned by `hb_ForNext()` can be examined to identify the result of `<bEnd>`.   
     - NOTES:
+      - Reverse iteration is not supported!
       - when the 2nd parameter is numeric (and not a code-block) the hb_ForNext() returns NIL.       
       - If `<nStart>` is NIL or non-numeric, defaults to 0 (zero).
 
