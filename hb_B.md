@@ -14,7 +14,17 @@ returns an *1 byte* string with `<nCode>` value.
 
 * **hb_BCode(`<cText>`) *➜* nCode**      
 returns the value of the **1-st byte** in a given `<cText>` string. (code-page independent byte/binary operation)
-
+#
+<!--
+   hb_bitAnd()
+   hb_bitNot()
+   hb_bitOr()
+   hb_bitReset()
+   hb_bitSet()
+   hb_bitShift()
+   hb_bitTest()
+   hb_bitXor() 
+-->
 * **hb_BitAnd(`<nVal1>, <nVal2> [, <nVal3>, ... ]`) *➜* nResult**    
 performs a bitwise AND operation, same as `&` operator in `C language`.
 
@@ -31,14 +41,15 @@ returns the result of setting the bit `<nBit>` of `<nVal>` to `0`. (`<nBit>` is 
 returns the result of setting the bit `<nBit>` of `<nVal>` to `1` (`<nBit>` is ZERO based).
 
 * **hb_BitShift(`<nVal>, <nBits>`) *➜* nResult**    
-returns `<nVal>` shifted `<nBits>` bits positions, equivalent of `<<` and `>>` operators in `C` language. If `<nBits>` is negative, bits will be shifted to the right, otherwise bits will be shifted to the left.
+returns `<nVal>` shifted `<nBits>` bits positions, equivalent of `<<` and `>>` (LSHIFT/RSHIFT) operators in **``C``**.\
+If `<nBits>` is a **positive** integer, bits are shifted to the **left** (LSHIFT), if is **negative**, bits are shifted to the **right** (RSHIFT).
 
 * **hb_BitTest(`<nVal>, <nBit>`) *➜* lResult**     
 returns .T. if the bit `<nBit>` in `<nVal>` is set. (`<nBit>` is ZERO based).
 
 * **hb_BitXor(`<nVal1>, <nVal2> [, <nVal3>, ... ]`) *➜* nResult**     
 performs a bitwise `XOR` operation, equivalent of  `^` operator in `C` language.
-
+#
 * **hb_BLeft(`<cString>, <nCount>`) *➜* cSubstring**     
 
 * <a name="hbblen"></a>**hb_BLen(`<cText>`) *➜* nBytes**     
