@@ -496,8 +496,8 @@ illustrated by the following example:
          Eval( cb )
       return
 ```
-(*) In the line which initializes `**cb**` code, we are using local variable n
-and field `**f**`. Both are declared below the line in which codeblock is
+(*) In the line which initializes **`cb`** code, we are using local variable n
+and field **`f`**. Both are declared below the line in which codeblock is
 initialized anyhow Clipper does not recognize it as undeclared variables
 and uses their later declarations. If you compile above code using Clipper
 with -n -w -es2 switches, i.e.
