@@ -1,13 +1,11 @@
 :back: [[Home]]    
 
 ##### xhb-diff.txt
-<sup><em>
-"This text describes most important differences between Harbour and xHarbour
+**<sup><em>
+«This text describes most important differences between Harbour and xHarbour
 with some references to Clipper and other compatible compilers like Xbase++,
-CLIP, FlagShip. Many thanks to Pritpal and Viktor for updating this text."   
-Przemek, 
-(Przemyslaw Czerpak, druzus /at/ priv.onet.pl)
-</em></sup>
+CLIP, FlagShip. Many thanks to Pritpal and Viktor for updating this text.»   
+Przemek, \<Przemyslaw Czerpak, druzus /at/ priv.onet.pl\></em></sup>**
 
 ###    NEW LANGUAGE STATEMENTS    ###
 1. **FOR EACH**
@@ -15,7 +13,7 @@ Przemek,
    Harbour supports all xHarbour functionality and it offers also additional
    features which are not available in xHarbour.
 
-   a) it allows to iterate more then one variable
+   a) it allows to iterate more than one variable
       ```Harbour
          FOR EACH a, b, c IN aVal, cVal, hVal
             ? a, b, c
@@ -44,7 +42,7 @@ Przemek,
          ? s      // AbcdEfghIjk
       ```
    e) it gives OOP interface to control enumerator variables what
-      is very important when more then one variable is iterated or
+      is very important when more than one variable is iterated or
       when FOR EACH is called recursively, f.e.:
       ```Harbour
          hVal := { "ABC" => 123, "ASD" => 456, "ZXC" => 789 }
@@ -484,7 +482,7 @@ references by detached locals and add workarounds for it if necessary.
 
 
 ###    DECLARATION AND INITIALIZATION OF VARIABLES    ###
-Clipper parses variable declaration in a little bit different way then
+Clipper parses variable declaration in a little bit different way than
 Harbour and xHarbour. It makes it in two passes. In first pass it collects
 names and scope of all declared variables and then in second pass this
 information is available during variable initialization. This can be
@@ -498,8 +496,8 @@ illustrated by the following example:
          Eval( cb )
       return
 ```
-In the line which initializes cb code (*) we are using local variable n
-and field f. Both are declared below the line in which codeblock is
+(*) In the line which initializes `**cb**` code, we are using local variable n
+and field `**f**`. Both are declared below the line in which codeblock is
 initialized anyhow Clipper does not recognize it as undeclared variables
 and uses their later declarations. If you compile above code using Clipper
 with -n -w -es2 switches, i.e.
@@ -645,7 +643,7 @@ used also in codeblocks, f.e.:
 All parameters can be accessed also using hb_AParams() function but
 in xHarbour it works correctly only for functions which does not use
 any local parameters or declared with variable number of parameters
-or when number of declared parameters is not smaller then number of
+or when number of declared parameters is not smaller than number of
 passed parameters. This code illustrates it:
 ```Harbour
       proc main()
@@ -988,7 +986,7 @@ generates runtime error instead of printing `'        48'`.
 ###    OOP INTERFACE TO HASH ARRAYS    ###
 xHarbour allows to access items in hash array using OOP interface.\
 `hVal[ "ABC" ] := 100` can be alternatively written as `hVal:ABC := 100`.\
-Using OOP interface is slower then `[]` operator but it works for all
+Using OOP interface is slower than `[]` operator but it works for all
 indexes which are valid upper case [x]Harbour identifiers.\
 By default Harbour core code does not give such functionality but
 it has strong enough OOP API to allow adding such extension without
@@ -1125,7 +1123,7 @@ is translated to:
    ? ( f := f - 1 )
    ? g ; g := g + 1
 ```
-As you can see it causes that modified expression is used more then once.
+As you can see it causes that modified expression is used more than once.
 Usually twice but in some cases (i.e. '? g++' in example above) even 3 times.
 For simple expression like variables such internal compile time modification
 is not visible for users and does not create any difference.
@@ -1930,9 +1928,9 @@ or:
 the string inside 's' variable and array inside 'a' variable are not
 resized 256 times but much seldom. It gives noticeable speed improvement
 with the cost of additional memory used by application. Anyhow in Harbour
-internal HVM and item structures are smaller then in xHarbour so usually
+internal HVM and item structures are smaller than in xHarbour, so, usually,
 the total memory usage in Harbour, even with extensive preallocation, is
-smaller then in the same application compiled by xHarbour with disabled
+smaller than in the same application compiled by xHarbour with disabled
 string and array preallocation.
 
 The speed difference can be really huge in some application. It's possible
@@ -2068,12 +2066,12 @@ loading and executing external code like support for thread local public
 symbols. It should greatly help to improve some programs like HTTP
 servers. Probably this code should also help in implementing dynamic
 namespace support so maybe we introduce it but seems that it will be
-completely different thing then namespaces in current xHarbour.
+completely different thing than namespaces in current xHarbour.
 
 
 
 ###    MULTI WINDOW GTs AND RUNTIME GT SWITCHING    ###
-Harbour allows to initialize more then one GT drivers at runtime
+Harbour allows to initialize more than one GT drivers at runtime
 and switch between active GTs in single application. It can be
 done using the following functions:
       hb_gtCreate( <cGtName>, [<nStdIn>], [<nStdOut>], [<nStdErr>] ) -> <pGT>
@@ -2111,8 +2109,8 @@ In Harbour contrib there are some GTs and mixed GT/GUI libraries which
 extensively use multi window functionality like GTWVG, GTQTC.
 
 Not all GTs in Harbour has been adopted to work simultaneously in multi
-thread mode with more then one instance so user should not allocate more
-then one instance of the following GTs GTDOS, GTWIN, GTOS2, GTCRS, GTSLN,
+thread mode with more than one instance so user should not allocate more
+than one instance of the following GTs GTDOS, GTWIN, GTOS2, GTCRS, GTSLN,
 GTPCA.
 
 These GTs are limited by resources or have alternative GT drivers with
@@ -2136,10 +2134,10 @@ not necessary to create separate versions of any other libraries
 or create different .prg code for MT and ST modes.
 The separate ST version of VM can be linked with applications
 which do not create any threads to improve the performance because
-it's a little bit faster then MT VM. The speed difference can be
+it's a little bit faster than MT VM. The speed difference can be
 compared using speedtst.prg (results below). For other platforms/C
 compilers it may be a little bit bigger or smaller anyhow it's
-not very huge and Harbour in MT mode is still much faster then
+not very huge and Harbour in MT mode is still much faster than
 xHarbour in ST mode.
 
 For .prg programmer the only difference between applications linked
@@ -2369,7 +2367,7 @@ such form for the following reasons:
          does not use background tasks
       3. the frequency of executing background task is very irregular
       4. in MT programs background tasks are executed in different way
-         then in ST mode and the frequency depends on number of threads
+         than in ST mode and the frequency depends on number of threads
          and their activity.
       5. in Harbour MT programs such functionality can be very easy
          implemented by user without touching core code.
@@ -2639,11 +2637,11 @@ API so it's portable between different OS-es.
 In Harbour macro compiler supports the same expressions as compiler.
 The only one and documented difference is support for VFP like datetime
 constant values {^...} which are supported only by compiler.
-It's guaranteed that any valid expressions not longer then 8 MiB will be
+It's guaranteed that any valid expressions not longer than 8 MiB will be
 cleanly compiled and executed by Harbour. It's possible to compile and
 execute longer expressions (in practice there is no maximal size limit)
 but in such case it's not guaranteed that all expressions can be compiled,
-f.e. macro expressions containing string constant values longer then 16 MiB
+f.e. macro expressions containing string constant values longer than 16 MiB
 cannot be compiled. It's only guaranteed that if Harbour cannot compile
 macro expression then it generates RT error and never generates broken
 code.
@@ -2651,11 +2649,11 @@ code.
 In xHarbour there are differences between macro compiler and compiler
 and not all expressions supported at compile time can be used in macro
 compiler. The maximum size for valid expressions which are always correctly
-compiled by xHarbour is 32 KiB. Expressions longer then 32 KiB can be compiled
+compiled by xHarbour is 32 KiB. Expressions longer than 32 KiB can be compiled
 without any RT error by xHarbour but it's possible that wrong code will be
 generated for them which may cause any unpredictable behavior so user should
 not use such expressions. There is no clean way in xHarbour to check if macro
-expression longer then 32 KiB will be correctly compiled.
+expression longer than 32 KiB will be correctly compiled.
 
 Just like Clipper neither Harbour nor xHarbour support statements in macro
 compiler so extended codeblocks also cannot be compiled.
@@ -2706,7 +2704,7 @@ is only simple translator of token values between PP and bison terminal
 symbols. For macro compiler Harbour by default uses small lexer (macrolex.c)
 which is optimized for speed but it can also use PP lexer when Harbour is
 compiled with HB_MACRO_PPLEX. All Harbour lexers are fully MT safe without
-any internal locks. They are also much faster then xHarbour ones.
+any internal locks. They are also much faster than xHarbour ones.
 
 
 
@@ -2725,7 +2723,7 @@ be done in xHarbour core code what allow to port some of Harbour contrib
 libraries to xHarbour.
 
 Detail description of contrib libraries needs separate text and will be
-much longer then this whole document and maybe will be created in the
+much longer than this whole document and maybe will be created in the
 future.
 
 
@@ -2738,7 +2736,7 @@ machines, DOS, OS2, Windows (32/64-bit) and WinCE (Harbour only).
 In practice they can be ported quite easy to nearly each OS and hardware
 if it passes two important conditions: it's ASCII based machine and has
 support for 8bit bytes. Due to cleaner code it's easier to port Harbour
-to new platform then xHarbour but the difference seems to not be huge
+to new platform than xHarbour but the difference seems to not be huge
 for someone who has enough knowledge about destination platform.
 Now all popular operating systems are supported by both compilers
 with the exception to WinCE which is not supported by xHarbour yet.
@@ -2771,7 +2769,7 @@ Now if compiled code tries to make something like:
       pszValue[ index ] = 'X';
 ```
 what is illegal in Harbour, xHarbour and also in Clipper for pointers
-returned by `_parc() `function then compiler generate warning or error
+returned by `_parc()` function then compiler generate warning or error
 about writing to read-only location.\
 In summary it means that Harbour forces to keep code clean and use
 more strict declarations but xHarbour and Clipper don't and wrong
@@ -2982,7 +2980,7 @@ Unlike XBSCRIPT the HBRUN does not cause any performance reduction in
 comparison to standalone compilation with Harbour compiler to PCODE
 (-gc[0-2], -gh) because exactly the same PCODE is generated and later
 executed in both cases. Also the compilation phase is many times faster
-then in XBSCRIPT.
+than in XBSCRIPT.
 The commercial version of xBaseScript has some extensions which allows
 to integrate it with IE and/or IIS. HBRUN from Harbour does not have such
 functionality yet.
@@ -3014,7 +3012,7 @@ This tool is unique to Harbour and does not exist in xHarbour.
 Harbour internal structures are optimized for memory usage and are smaller
 than xHarbour ones so total memory usage by Harbour is also smaller.
 The difference depends on type of code but usually Harbour needs about
-20%-25% less memory then xHarbour. The size of final executable is also
+20%-25% less memory than xHarbour. The size of final executable is also
 usually smaller due to reduced dependencies which are necessary for pure
 HVM code though in current days it's less important issue.
 Much bigger difference is in performance.
@@ -3599,7 +3597,7 @@ Clipper allows to compile many .prg modules included by @<name>.clp
 and/or SET PROCEDURE TO ... / DO ... [ WITH ... ] into single output
 object. In such compilation it supports, separated for each .prg file,
 file wide declarations when -n switch is used and allows to use more
-then one static function with the same name if each of them is declared
+than one static function with the same name if each of them is declared
 in different .prg modules. This code illustrates such situation:
 ```Harbour
       /***** t1. prg *****/
