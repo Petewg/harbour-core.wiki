@@ -89,8 +89,12 @@ When the number of elements is decreased, elements are removed from the end of `
 returns reference to sized array.
 
 * **ASort( `<aArray>, [<nStart>], [<nCount>], [<bSort>]` ) *➜* aArray**       
-sorts an array entirely or partially. If the code block `<bSort>` is omitted, the function expects `<aArray>` to be a one dimensional array containing simple data types.   
-**NOTES:**  1) Sorting is **case sensitive** for character elements. 2) Logical value `.F.` is considered smaller than `.T.`
+sorts an array entirely or partially. Usage of the code block `<bSort>` is mandatory when the array is multidimensional, otherwise sorting won't be possible. The code-block, during the sorting process, receives two elements as block parameters and shall return `.T.` when they're in order. Example: `ASort( aArray, {|x,y| x>y} )`   
+   - Sorting is **case sensitive** for character elements. 
+   - Logical value `.F.` is considered smaller than `.T.`
+   - Order of precedence of different data types: 
+      - *objects, arrays, code-blocks, strings, booleans, timestamps, dates, numbers, hash arrays*
+      - :exclamation: usage of code-block for sorting arrays with elements of different data type, shall produce RTE without proper handling of block-parameters (i.e., without conversion to same type).
 
 * **At( `<cSearchFor>, <cIntoString>` ) *➜* nPosition**       
 returns the position in `<cIntoString>` where `<cSearchFor>` is found or `0` (zero) when `<cSearchFor>` is not found. NOTE: Search is *case sensitive!*
