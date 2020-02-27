@@ -137,7 +137,7 @@ NOTE:  this value is not the positional (ordinal) number of the button (as is f.
 Also, refer to [`hbwin.ch`](https://github.com/harbour/core/blob/master/contrib/hbwin/hbwin.ch#L687) for supported `nTypes`. 
 
 * **wapi_MessageBoxTimeout(`<phWnd>,<cText>,<cCaption>,<nType>,<nLangId>,<nTimeout>`) *➜* nButtonClicked | WIN_MB_TIMEDOUT**   
-similar to above function, but with timeout option.
+similar to above function, but with timeout option. `<nTimeout>` is the time to wait, expressed in **milliseconds**, after which the messagebox closes and returns either a MB_TIMEDOUT value, indicating the timeout period was reached, or the **constant** integer value, assigned to button clicked, exactly like to above wapi_MessageBox() function. Note: when a Message Box with only an OK button (MB_OK Flag) is used, the return value is always 1.
 
 * **wapi_MulDiv(`<nNumber>, <nNumerator>, <nDenominator>`) *➜* nResult**   
 Multiplies two 32-bit values (`<nNumber>, <nNumerator>`) and then divides the 64-bit result by a third 32-bit value (`<nDenominator>`).\
