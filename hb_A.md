@@ -71,9 +71,24 @@ converts array into list of items which can be used as function parameters, arra
 #
 <a name="hbascan"></a>
 #### hb_AScan(`<aArray>, <uValue> [, <nStart>, <nCount>, <lExact> ]`) *➜* nPosition     
-Scans the array `<aArray>` (left to right) trying to locate the `<uValue>` value. Scanning starts from either the `<nStart>` element or the 1st element of array, if no starting point specified, and comparison proceeds up to the next `<nCount>` elements or up to the last element if no `<nCount>` specified. If the boolean flag `<lExact>` is specified 
-overrides the `_SET_EXACT` setting, which means it directly affects the comparison exactness.
-The function returns the (numeric) position of first located element inside the array, otherwise, if no matching element found, the function returns `zero`.
+Scans the array `<aArray>` (left to right) trying to locate the `<uValue>`, which can be a simple value or a code block.\
+Scanning starts either from the `1st` or `<nStart>` element of the `<aArray>` and continues up to the next `<nCount>` elements or up to the _last_ element if no `<nCount>` specified. If the _logical_ flag `<lExact>` is specified, 
+overrides the `_SET_EXACT` setting, which means it directly affects the exactness of comparison.
+The function returns the numeric position of the first located element inside the array or `0` (zero), if no matching element found.
+
+     <expSearch> is either a simple value to scan for, or a code block.
+     If <expSearch> is a simple value it can be character, date, logical, or
+     numeric type.
+
+     <nStart> is the starting element of the scan.  If this argument is
+     not specified, the default starting position is one.
+
+     <nCount> is the number of elements to scan from the starting
+     position.  If this argument is not specified, all elements from the
+     starting element to the end of the array are scanned.
+
+
+
 #
 <a name="hb_At"></a>
 #### hb_At(`<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]`) *➜* nPosition | 0  
