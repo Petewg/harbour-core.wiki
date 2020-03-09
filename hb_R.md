@@ -10,10 +10,11 @@ or between `0` and `<x>` or between `<x>` and `<y>`, if relevant params passed.
 * **hb_randNum(`[<x> [, <y>]]`) *➜* nRandom**     
 returns a **floating point** random number which is between `0` and `1`, when no parameter argument passed, 
 or between `0` and `<x>` or between `<x>` and `<y>` when one or two arguments used respectively.   
-   
- *NOTE:
-   <font size="8">From what I can see, after reading source code (into their relevant source files), the above two functions use [ARC4 based PRNG](https://github.com/harbour/core/blob/master/src/rtl/arc4.c) (Pseudo Random Number Generator) to generate randomness, while the two below use a Harbour own algorithm (time & stack based). Now, which one of the two methods is more effective (i.e. which one produces the most random results) remains to be proved during real-life usage. Either way, the [computational methods](https://en.wikipedia.org/wiki/Random_number_generation#Computational_methods) in generation of "true" random numbers is a quite long-lasting (and debatable) story.</font>*   
+   #
+   *NOTE:
+   <font size="8">As we can see looking into the sources, the above two functions use [ARC4 based PRNG](https://github.com/harbour/core/blob/master/src/rtl/arc4.c) (Pseudo Random Number Generator) to generate randomness, while the two below use a Harbour own algorithm (time & stack based). Now, which one of the two methods is more effective (i.e. which one achieves the better randomness) remains to be proved during real-life usage. Either way, the [computational methods](https://en.wikipedia.org/wiki/Random_number_generation#Computational_methods) in generation of "true" random numbers is a quite long-lasting (and debatable) story.</font>*   
 
+   #
 
 * **hb_Random(`[<x> [, <y>]]`) *➜* nRandomReal**      
 returns a (floating point) number `<n>` so that: `0 <= n < 1` (if no params passed), or `0 <= n < x` (if only `<x>` passed), or `x <= n < y` (if `<x>, <y>` passed). **Note:** value of `<y>` (if any), is **NOT** included in values returned.
@@ -32,7 +33,8 @@ returns a string of `<nChars>` random characters.
 ---
 
 * **hb_RAScan( `<aArray>, <uValue> [, <nStart>, <nCount>, <lExact>]` ) *➜* nPosition**     
-scans (right to left) for `<uValue>` into `<aArray>` and returns `<nPosition>` of found or `<zero>` if nothing found.
+Scans (right to left) for `<uValue>` into `<aArray>` and returns `<nPosition>` of found or `<zero>` if nothing found.
+It's same to `hb_AScan(...)` but it starts scanning reversely, from **right to left** (or bottom to top.)
 
 * **hb_RAt( `<cSearchFor>, <cIntoString>, [<nStart>], [<nEnd>]` ) *➜* nPosition**       
 It finds the last (rightmost) match of `<cSearchFor>` into `<cIntoString>` in the range `<nStart>`-`<nEnd>`. IOW, the search is performed from the right to left.
