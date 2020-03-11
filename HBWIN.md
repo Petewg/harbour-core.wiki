@@ -429,7 +429,8 @@ Windows registry functions (incomplete...)\
 * **win_regWrite( cRegPath, xValue, nType, nRegSam ) *➜* lResult** 
 #
 * **win_serviceControl**
-* **win_serviceDelete**
+
+* **win_serviceDelete(`cServiceName, lStop`) *➜* lResult**
 
 * **win_serviceGetStatus *➜* nStatus**    
 returns current status of service. See below possible return values as defined in `hbwin.ch`
