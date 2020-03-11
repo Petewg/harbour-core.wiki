@@ -445,8 +445,9 @@ returns current status of service. See below possible return values as defined i
    WIN_SERVICE_PAUSE_PENDING    |      6
    WIN_SERVICE_PAUSED           |      7
 
+* **win_serviceInstall(`cServiceName, cDisplayName, cPath, nStartType, cAccountName, cPassword`) *➜* lSuccess**
 
-* **win_serviceInstall**
+
 * **win_serviceRun**
 * **win_serviceSetExitCode**
 * **win_serviceSetStatus**
