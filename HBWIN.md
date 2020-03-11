@@ -428,12 +428,34 @@ Windows registry functions (incomplete...)\
 
 * **win_regWrite( cRegPath, xValue, nType, nRegSam ) *➜* lResult** 
 #
+* **win_serviceControl**
+* **win_serviceDelete**
+
+* **win_serviceGetStatus *➜* nStatus**    
+returns current status of service. See below possible return values as defined in `hbwin.ch`
+
+   MACRO | VALUE (nStatus)
+   :-----|:-----------------:
+   WIN_SERVICE_NO_CHANGE        |      0xFFFFFFFF
+   WIN_SERVICE_STOPPED          |      1
+   WIN_SERVICE_START_PENDING    |      2
+   WIN_SERVICE_STOP_PENDING     |      3
+   WIN_SERVICE_RUNNING          |      4
+   WIN_SERVICE_CONTINUE_PENDING |      5
+   WIN_SERVICE_PAUSE_PENDING    |      6
+   WIN_SERVICE_PAUSED           |      7
+
+
+* **win_serviceInstall**
+* **win_serviceRun**
+* **win_serviceSetExitCode**
+* **win_serviceSetStatus**
+* **win_serviceStart**
+* **win_serviceStop**
+#
+
 
 * **win_ShellNotifyIcon(`[<hWnd>], [<nUID>], [<nMessage>], [<hIcon>], [<cTooltip>], [<lAddDel>]`) *➜* lOK**    
-
-* **win_StartDoc(`<hDC>, [<cDocName>]`) *➜* lResult**    
-documentation in [Harbour Enchiridion ](https://github.com/Petewg/HarbourEnchiridion) ...
-(if 404, read access may required).
 
 * **win_SysRefresh(`<nMilisecs>`) *➜* 0**     
 Forces system events processing which may means that it "dispatches incoming sent messages, checks the thread message queue for a posted message, and retrieves the message (if any exist)" (MS). Can (must?) be used/invoked inside heavy processing loops to avoid the application stops responding. (That's my best I figured out, after investigating function's core-source code :-) --any better documentation is welcome).
