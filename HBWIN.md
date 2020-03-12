@@ -2,7 +2,7 @@
 ### HBWIN library documentation   
 For a complete list of available functions (names only), see [hbwin.hbx](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/hbwin.hbx), -- currently, not all of them are documented here. Most of **`hbwin library`** functions are actually wrappers for namesake [WinAPI](https://en.wikipedia.org/wiki/Windows_API) functions (prefixed by `wapi_` or `win_`), so, looking at relevant [MS Docs](https://docs.microsoft.com/en-us/) sites (f.e.: [here](https://social.msdn.microsoft.com/Search/en-US) or [here](https://docs.microsoft.com/en-us/windows/desktop/api/)) can provide helpful info about their usage.
 - - - -
-- #### wapi_AddFontResourceEx(`<cFontFile>, <nLoadFlag>`) ➜ nResult   
+- ### wapi_AddFontResourceEx(`<cFontFile>, <nLoadFlag>`) ➜ nResult   
    adds (loads) the font resource(s) from the specified `<cFontFile>` file to the system. Fonts added with this function can be marked as private and not enumerable by utilizing `<nLoadFlag>`.  
 Supported font files are: `.fon, .fnt, .ttf, .ttc, .fot, .otf, .mmm, .pfb, .pfm`     
 Value of `<nLoadFlag>` can be either: FR_PRIVATE (0x10) or  FR_NOT_ENUM (0x20) or the sum of them. (Detailed documentation by MS [***here***](https://msdn.microsoft.com/en-us/library/dd183327(v=vs.85).aspx)).   
@@ -18,7 +18,7 @@ In any case (and regardless of `<lNoOverwrite>`), if the destination file alread
 \- Returns `.T.` on success or `.F.` on failure. Use wapi_GetLastError() to retrieve a specific error description.  
 :exclamation:NOTE: *this function is available on [Harbour 3.4 fork](https://vszakats.github.io/harbour-core/) only! (I've put it here because it's a nice function :-) and should be adapted for and merged into 3.2)*     
 
-* **wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) *➜* hDC**   
+* **`wapi_CreateDC(``[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) `--> hDC`**   
 creates a device context (DC) for a device using the specified name.\
 ➡️  `<cDriver>`, is a string that specifies either *"DISPLAY"* or the name of a specific display device. According to [MS documentation](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-createdca) for printing, it is  recommended this  argument to be NIL because GDI ignores `<cDriver>` for printer devices.\
 ➡️  `<cDeviceName>`, is string that specifies the name of the specific output device being used, as shown by the Print Manager, f.e., `Epson FX-80` (it is not the printer model name). If `<cDriver>` is *"DISPLAY"*, then `<cDeviceName>` must be `NIL`, so that a DC is created for the primary display device.\
