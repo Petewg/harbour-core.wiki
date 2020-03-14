@@ -100,7 +100,8 @@ returns the checksum of a string using the `CRC-32` algorithm.
 returns the checksum of a string using CRC-8?, cl*pper tools compatible? or what? (clarification needed...). Anyhow, Przemek suggests to not use it.
 
 * **hb_CStr(`xVal`) *➜* cExp**     
-Converts a value of any type into a string expression. Complex types are converted into a descriptive text.
+Converts a value of any type into a string expression. Complex types are converted into a descriptive text.\
+See also: ***`hb_ValtoExp()`***, ***`hb_ValToStr()`***
 
 * **hb_CtoD(`<cDate> [, <cDateFormat>]`) *➜* dDate**        
 Harbour extension to the CtoD() function. It converts a string `<cDate>` representing a date to a DATE type value. Additionally, the date format used in `<cDate>` can be supplied in `<cDateFormat>`, otherwise the `_SET_DATEFORMAT` format will be used.
