@@ -2,7 +2,7 @@
 
 ### Dynamic symbol table management
 
-Harbour maintains a dynamic symbol table which can store up to **65535** symbols.
+Harbour maintains a dynamic symbol table which can store up to **~~65.535~~** **[4.294.967.295](https://github.com/harbour/core/commit/49a289a1a3d02869a60ed0117fa226f7011f5683)** symbols.
 Each *non-static* **function, object message, alias, field, private and public** name 
 allocates one item in symbol table. _The same names share one symbol._   
 Below, are the available functions that help exporting several info, regarding the dynamic symbol table.   
