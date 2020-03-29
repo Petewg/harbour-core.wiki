@@ -1,6 +1,10 @@
 [**:back:  Home**](./Home)   
 
-* **hb_Scroll( `nTop, nLeft, nBottom, nRight, cnColor, cFillChar` ) *➜* NIL**     
+* **hb_Scroll(`[<nTop>],[<nLeft>],[<nBottom>],[<nRight>],[<nRows>],[<nCols>],[<cnColor>],[<cFillChar>]`) *➜* NIL**   
+scrolls the screen region specified by `{nTop, nLeft, nBottom, nRight} coordinates.     
+`nRows` and `nCols`, if defined, are the number of rows/columns the region will be scrolled and they can be positive or negative to specify the scrolling to be up or down and left or right respectively.    
+`cnColor` is the color designator and `cFillChar` is the character used to fill the scrolled region.    
+All arguments are optional.      
 
 * **hb_Sec(`<tTimeStamp>`) *➜* nSecond**      
 returns the seconds (ss) "member" of a `tTimeStamp`. The returned value is a *floating point* number (`ss.mmm`) where the integer part is seconds while the decimal (fraction) part of it represents milliseconds.
