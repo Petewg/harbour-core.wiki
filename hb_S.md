@@ -1,8 +1,8 @@
 [**:back:  Home**](./Home)   
 
 * **hb_Scroll(`[<nTop>],[<nLeft>],[<nBottom>],[<nRight>],[<nRows>],[<nCols>],[<cnColor>],[<cFillChar>]`) *➜* NIL**   
-scrolls the screen region specified by `{nTop, nLeft, nBottom, nRight} coordinates.     
-`nRows` and `nCols`, if defined, are the number of rows/columns the region will be scrolled and they can be positive or negative to specify the scrolling to be up or down and left or right respectively.    
+scrolls the screen region specified by `{nTop, nLeft, nBottom, nRight}` coordinates.     
+`nRows` and `nCols`, if defined, specify the number of rows/columns the region will be scrolled and they can be positive or negative to force the scrolling to be up or down and left or right respectively.    
 `cnColor` is the color designator and `cFillChar` is the character used to fill the scrolled region.    
 All arguments are optional.      
 
