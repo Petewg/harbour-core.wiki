@@ -79,7 +79,7 @@ Set/get mouse visibility. The value of optional argument `<lVisible>` affects th
 Returns the previous (or current, if no change made) visibility state of mouse cursor.
 
 * **MSetPos(`<nRow>, <nCol>`) ➜ NIL**   
-Moves the screen cursor to the new position specified by `<nRow>` and `<nCol>` arguments.   
+changes the position of the mouse cursor to the new coordinates specified by `<nRow>` and `<nCol>` arguments.   
 It also updates the the values returned by `MRow()` and `MCol()` functions. 
 Visibility of mouse cursor is not affected.
 
