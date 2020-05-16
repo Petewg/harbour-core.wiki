@@ -20,17 +20,17 @@ The optional `[dDate] [cTime] [nInternalAttr, nExternalAttr]` file properties wi
 The function returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
 
 * **hb_zipFileWrite(`<hZip>, <cData> [, <nLen>]`) *➜* nError**     
-compresses and writes (adds) `<cData>` into currently processed file, created by last 'hb_zipFileCreate()' invocation.
-`<hZip>` is the handler of Archive. `<nLen>` is the length of `<cData>` to be compressed/written.
-returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
+compresses and writes (adds) `<cData>` into currently processed file, created by last 'hb_zipFileCreate()' invocation.     
+`<hZip>` is the handler of Archive. `<nLen>` is the length of `<cData>` to be compressed/written.    
+returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error.   
 
 * **hb_zipFileClose(`<hZip>`) *➜* nError**       
 closes the current already compressed/stored file (not the Archive!), created by last 'hb_zipFileCreate()' invocation.    
-`<hZip>` is the handler of Archive, into which has been stored the file that is being closed.
-returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error. 
+`<hZip>` is the handler of Archive, into which has been stored the file that is being closed.     
+returns `nError == ZIP_OK (0)` on success, or `nError != 0` on error.    
 
 * **hb_zipStoreFile(`<hZip>, <cFileName>, [ cZipedName ], [ cPassword, cComment ]`) *➜* nError**     
-directly compresses and stores entire content of `<cFileName>` file into opened Archive.
+directly compresses and stores entire content of `<cFileName>` file into opened Archive.   
 `<hZip>` is handle to Archive.       
 `<cFileName>` is the name of file to be compressed/stored.       
 `<cZipedName>` is optional filename by which the compressed content will be (re)named into Archive. If omitted, `<cFileName>` will be used.     
@@ -87,7 +87,7 @@ returns a descriptive abbreviation of `nError`, that is somehow useful to get a 
 
 * **hb_unzipFilePos(`hUnzip`) *➜* nPosition**         
 
-* **hb_unzipFileRead(`hUnzip, @cBuf [, nLen ]`) *➜* nRead**
+* **hb_unzipFileRead(`hUnzip, @cBuf [, nLen ]`) *➜* nRead**   
 reads out and stores into `cBuff` the content of current compressed file in the archive.     
 NOTE: before and after read, have to be invoked the functions hb_unzipFileOpen() and hb_unzipFileClose(), respectively.        
 
