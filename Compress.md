@@ -88,8 +88,6 @@ returns a descriptive abbreviation of `nError`, that is somehow useful to get a 
 * **hb_unzipFilePos(`hUnzip`) *➜* nPosition**         
 
 * **hb_unzipFileRead(`hUnzip, @cBuf [, nLen ]`) *➜* nRead**   
-reads out and stores into `cBuff` the content of current compressed file in the archive.     
-NOTE: before and after read, have to be invoked the functions hb_unzipFileOpen() and hb_unzipFileClose(), respectively.        
 
 * **hb_unzipGlobalInfo(`hUnzip, @nEntries, @cGlobalComment`) *➜* nError**          
 
