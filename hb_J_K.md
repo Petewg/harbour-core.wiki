@@ -16,10 +16,11 @@ encodes `<xValue>` to JSON format. `<lHuman>` if set to .T., makes the output st
 * **hb_keyClear() *➜* NIL**       
 clears all pending keys from keyboard buffer; equivalent to "CLEAR TYPEAHEAD" command.
 
-* **hb_keyCode(`<cChar>`) *➜* nExtKey**       
+* **hb_keyCode(`<cChar>`) ➜ nExtCode**       
 It helps replacing Asc() calls in Unicode apps where it's used to convert characters (f.e. hotkeys) to keyboard codes.
 
-* **hb_keyExt()**         
+* **hb_keyExt()** ➜ nExtKey        
+extract function/edit key code value HB_KX_* from Harbour extended key code.
 
 * **hb_keyIns(`<xValue>`)**        
 works like *hb_KeyPut()* (see below) but numeric key values are placed at the beginning of keyboard buffer.\
@@ -41,7 +42,9 @@ can be used instead of KEYBOARD/__KEYBOARD(), for adding Inkey() codes to the ke
 * **hb_keySetLast(`<nKeyCode>`)**       
 
 * **hb_keyStd(`<nExtKey>`) *➜* nClipKey**         
+converts Harbour extended key code to Cl*pper inkey code.
 
 * **hb_keyVal(`<nExtKey>`) *➜* nKeyVal | nCharVal**        
+extracts key/character code from Harbour extended key code.
 
 :back: [[Home]]
