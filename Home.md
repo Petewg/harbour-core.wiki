@@ -72,7 +72,7 @@ This is an **alphabetical**[<sup>1</sup>] list of [**Harbour programming languag
 ### **Harbour supplemental libraries (contrib) and tool-set**
 <table>
   <tr>
-    <td>[[HBWIN]] (Windows API)</td>
+    <td><b>[[HBWIN]] (Windows API)</b></td>
     <td>[[Compress]] 🗜️ </td>
     <td>[[Harbour Socket API]]</td>
   </tr>
@@ -85,6 +85,7 @@ This is an **alphabetical**[<sup>1</sup>] list of [**Harbour programming languag
     <!-- we can use the tag <pre></pre> to allow multi-line or whatever formatting of a cell.
          <pre>HBMXML (<a href="https://www.msweet.org/mxml/index.html">MINIXML</a> wrapper)</pre></td> -->
     <td><abbr title="planned!(hope it'll be ready soon or later...)">[[HBMXML]]</abbr> (<a href="https://www.msweet.org/mxml/index.html">MINIXML</a> wrapper)</td>
+     <td>[[HBCT]] (Harbour Tools (aka CA-Tools) library) </td>
   <tr>
     <td>[[MultiThreading]]</td>
     <td>[[Statements]]</td>
