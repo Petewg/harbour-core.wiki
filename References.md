@@ -88,7 +88,6 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
      * [**GuiServer**](http://www.kresin.ru/en/guisrv.html) :new: \
        A server application, providing GUI service.
 
-
    * **QtContribs - Harbour Qt Projects**
      * [Sourceforge repository](https://sourceforge.net/projects/qtcontribs/)
      * [Users-group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/qtcontribs)
@@ -96,7 +95,12 @@ as well as, **every `.txt`** found into `Harbour/doc/*` and into `Harbour/contri
    * **HBUI**
      * [Multi-platform, lightweight GUI library for Harbour](https://github.com/rjopek/hbui)
  (wrapper for [libui](https://github.com/andlabs/libui))
+#
+   * **Web based UI**
+     * [**HBUltralight**](https://github.com/APerricone/HBUltralight) (by Antonino Perricone)   
+       Harbour binding for [Ultralight UI](https://ultralig.ht/)
 
+#
    * **Marinas-GUI**
      * [Web site (documentation)](http://www.marinas-gui.org/projects/marinas-gui/_Index_help_marinas-gui.htm)
      * [Users-group](https://ar.groups.yahoo.com/neo/groups/marinas-gui/info)
