@@ -22,7 +22,7 @@ returns Harbour version info. where `<n>` might be:
 -------
 
 #### [Harbour FILE IO functions](https://github.com/harbour/core/blob/master/src/rtl/vfile.c) 
-  <sup>-according to this [opinion](https://groups.google.com/d/msg/harbour-users/lsRaB6cXC2Y/bcyL6uNzAQAJ) the `vf` infix stands for `virtual file` (though, I couldn't find a relevant explicit reference by the FILE IO author himself, confirming this 'interpretation')-</sup>
+  <sup>[according to this [opinion](https://groups.google.com/d/msg/harbour-users/lsRaB6cXC2Y/bcyL6uNzAQAJ) the «vf» prefix stands for (**v**)irtual (**f**)ile, (even though I couldn't find a relevant explicit reference by the `FILE IO` author himself confirming this assertion, it is a very reasonable «reading»)]</sup>
 * **hb_vfAttrGet( `<cFileName>, [@<nAttr>]` ) *➜* lOk**  
 retrieves the file attributes of `<cFileName>` and store them into `<nAttr>` variable that must be passed by reference.   
 This `<nAttr>` value is a bitwise combination of all file attribute flags that have been set for the file.
@@ -40,8 +40,8 @@ returns `.T.` on success, `.F.` on failure. Using invalid `<pHandle>` an RTE occ
 permanently writes any pending data (memory buffers) of `<pHandle>` file to disk.
 
 * **hb_vfConfig( `<pHandle>, <nSet>, [ <nParam> ]` ) *➜* xResult**   
-"...is general function which can be used by redirector authors to make some special operations which are specific to given device."   
--- for details, please contact the [**author**](https://github.com/druzus) of this comment (Przemek), who happens to be the creator of the function! :-)  
+«...is general function which can be used by redirector authors to make some special operations which are specific to given device.»   
+-- for details, please contact the [**author**](https://github.com/druzus) of this remark, who happens to be the creator of the function, as well as, of the entire «vf» squad! :-)  
 
 * **hb_vfCopyFile( `<cFileSrc>, <cFileDst>` ) *➜* nResult**        
 attempts to copy `<cFileSrc>` source file to `<cFileDst>` destination file. Both arguments can contain full path designator. Wildcard characters are not allowed.\
