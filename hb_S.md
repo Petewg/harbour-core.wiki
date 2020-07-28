@@ -1,5 +1,13 @@
 [**:back:  Home**](./Home)   
 
+* **hb_ScrMaxCol() ➜ nMaxCol**      
+returns the maximum **screen** column number. (It's zero origin, which means for a `80` columns screen it shall return `79`).
+
+* **hb_ScrMaxRow() ➜ nMaxRow**      
+returns the maximum **screen** row number. (It's zero origin, which means for a `25` rows screen it shall return `24`).   
+Main difference of the above two functions compared to traditional `MaxRow()/MaxCol()`, is that the `hb_ScrMaxCol()/hb_ScrMaxRow()` shall always return the max Column/Row numbers of the **main** window of the application (*window 0*). By contrast, the `MaxRow()/MaxCol()` return the *current window's* max Column/Row numbers, i.e. the Columns/Rows of the window where they're called from.
+
+
 * **hb_Scroll(`[<nTop>],[<nLeft>],[<nBottom>],[<nRight>],[<nRows>],[<nCols>],[<cnColor>],[<cFillChar>]`) *➜* NIL**   
 scrolls the screen region specified by `{nTop, nLeft, nBottom, nRight}` coordinates.     
 `nRows` and `nCols`, if defined, specify the number of rows/columns the region will be scrolled and they can be positive or negative to force the scrolling to be up or down and left or right respectively.    
