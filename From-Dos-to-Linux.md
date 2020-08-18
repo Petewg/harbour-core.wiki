@@ -10,14 +10,14 @@ Closes prompt window | exit | exit | exit
 Displays or sets date | date | date | date
 Deletes files | del | rm | rm thisfile.txt
 "Echoes" output on the screen | echo | echo | echo this message
-Edits files with simple text editor | edit | pico([a](#a)) | pico thisfile.txt
+Edits files with simple text editor | edit | pico [[1]](#notes) | pico thisfile.txt
 Compares the contents of files | fc | diff | diff file1 file2
 Finds a string of text in a file | find |  | grep | grep this word or phrase thisfile.txt
-Formats a diskette | format a: (if diskette is in A:) | mke2fs or mformat([b]) /sbin/mke2fs/dev/fd0 (/dev/fd0 is the Linux equivalent of A:)
-Displays command help | command /? | man([c]) | man command
+Formats a diskette | format a: (if diskette is in A:) | mke2fs or mformat [[2]](#notes) /sbin/mke2fs/dev/fd0 (/dev/fd0 is the Linux equivalent of A:)
+Displays command help | command /? | man [[3]](#notes) | man command
 Creates a directory | mkdir | mkdir | mkdir directory
-View a file | more | less([d]) | less thisfile.txt
-Renames a file | ren | mv | mv thisfile.txt thatfile.txt([e])
+View a file | more | less [[4]](#notes) | less thisfile.txt
+Renames a file | ren | mv | mv thisfile.txt thatfile.txt [[5]](#notes)
 Displays your location in the file system | chdir | pwd | pwd
 Changes directories with a specified path (absolute path) | cd pathname | cd pathname | cd /directory/directory
 Changes directories with a relative path | cd .. | cd .. | cd ..
@@ -25,11 +25,9 @@ Displays the time | time | date | date
 Shows amount of RAM and use | mem | free | free
 
 
-Notes:
-
-#a "Pico is a simple text editor; other editors you can use in place of Pico include Emacs and vi."
-
-- [b] This formats a disk for the DOS filesystem.
-- [c] You can also use info for some commands.
-- [d] The more pager can also be used to page through a file a screen at a time.
-- [e] The mv command can both move a file and, if you want to rename a file in the same directory, you "move" that file to the same directory with a new name, as in this example
+##### Notes
+- [1] Pico is a simple text editor; other editors you can use in place of Pico include Emacs and vi.
+- [2] This formats a disk for the DOS filesystem.
+- [3] You can also use info for some commands.
+- [4] The more pager can also be used to page through a file a screen at a time.
+- [5] The mv command can both move a file and, if you want to rename a file in the same directory, you "move" that file to the same directory with a new name, as in this example
