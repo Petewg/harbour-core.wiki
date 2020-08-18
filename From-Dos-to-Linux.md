@@ -25,9 +25,9 @@ Displays the time | time | date | date
 Shows amount of RAM and use | mem | free | free
 
 
-##### Notes
-- [1] Pico is a simple text editor; other editors you can use in place of Pico include Emacs and vi.
-- [2] This formats a disk for the DOS filesystem.
-- [3] You can also use info for some commands.
-- [4] The more pager can also be used to page through a file a screen at a time.
-- [5] The mv command can both move a file and, if you want to rename a file in the same directory, you "move" that file to the same directory with a new name, as in this example
+#### Notes:
+1. `Pico` is a simple text editor; other editors you can use in place of `Pico` include `Emacs` and `vi`.
+2. This formats a disk for the DOS filesystem.
+3. You can also use `info` for some commands.
+4. The `more pager` can also be used to page through a file a screen at a time.
+5. The `mv` command can both move a file and, if you want to rename a file in the same directory, you "move" that file to the same directory with a new name, as in the given example.
