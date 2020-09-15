@@ -12,7 +12,18 @@ returns the name of a month from a date. If `<dDate>` is an empty date, the func
 returns an integer numeric value in the range 0 to Maxcol(), representing the current column position of the cursor. 
 
 * **ColorSelect( `<nColorIndex>` ) *➜* NIL**          
-activates the specified color pair from the current list of color attributes (established by SETCOLOR()). see Color.ch for `<nColorIndex>` values.
+Selects the given `<nIndexColor>` color pair (foreground/background) from the current *`list of color attributes,`* as it's been set by a `SETCOLOR("...")` or by default.  Result is that any subsequent screen-output created by a  `?` or `SAY` commands will be displayed with the selected color pair.   
+Constants for `<nColorIndex>` are defined into [Color.ch](https://raw.githubusercontent.com/harbour/core/master/include/color.ch) as follow:
+
+     |Constant      |Value|
+     |:-------------|:----:|
+     |CLR_STANDARD  |   0  |
+     |CLR_ENHANCED  |   1  |
+     |CLR_BORDER    |   2  |
+     |CLR_BACKGROUND|   3  |
+     |CLR_UNSELECTED|   4  |
+
+   The `ColorSelect()` function is similar (yet more powerful) to the functions `Enhanced(), Standard(), Unselected()` included in the `HBCT` library. Notable difference is that the later ones return a `null string` while this one returns `NIL.`
 
 * **CtoD( `<cDateString>` ) *➜* dDate**          
 converts a character string into a Date value.  If `<cDateString>` is not a valid date string or is empty, an empty date is returned.   
