@@ -1,9 +1,10 @@
 :back: [[Home]]    
 
 The [**hbhpdf**](https://github.com/harbour/core/tree/master/contrib/hbhpdf) contrib library (a blessed work by Pritpal Bedi) is a Harbour wrapper library for the [Haru Free PDF Library](https://github.com/libharu/libharu). It includes a great set of functions which are one-to-one bindings to (almost) all HaruPDF functions, using exactly the same name for convenience.
-See the quite complete [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wiki/API%3A-Document)  for detailed reference on syntax, parameters and returned values of these functions (also, take a look at the [old documentation](http://libharu.sourceforge.net/api_reference.html)). Although a very basic C knowledge required (basically about C-datatypes and calling convention), the content is quite easily understandable and conceptually transportable to Harbour. Get consume it freely; no fear! :grin: : 
-
+See the quite complete [**official Haru Documentation wiki**](https://github.com/libharu/libharu/wiki/API%3A-Document) for detailed reference on syntax, parameters and returned values of these functions (also, take a look at the [old documentation](http://libharu.sourceforge.net/api_reference.html)). Although a very basic C knowledge required (basically about C-datatypes and calling convention), the content is quite easily understandable and conceptually applicable to Harbour.   
 A probably important note (made by Maurizio la Cecilia in [this post](https://groups.google.com/forum/#!topic/harbour-devel/CzEiQI3cygQ)) regarding hbHPDF library usage: *"... if **hbhpdf** is linked with **hbwin** and/or **xhb** it needs that hbhpdf is referenced **before** each of the latter in hbp/hbc file."*
+
+
 
 
 ### <u>Reference list of the available functions in **hbhpdf** library.</u>   
@@ -103,7 +104,26 @@ this function **must** be called **always** when the `hPdf` document object is n
 - HPDF_LoadPngImageFromMem
 - HPDF_LoadRawImageFromFile
 - HPDF_LoadRawImageFromMem
-- HPDF_LoadTTFontFromFile
+
+#
+- **HPDF_LoadTTFontFromFile(`<hPdf>, <cFontFileName>, <lEmbedded>`) ➜ cFontName**\
+Loads a truetype font **`(.ttf)`** to be used in the created document.
+   - `<hPdf>`, hanlde to pdf document
+   - `<cFontFileName>`, complete (with path and extention) filename of font to be loaded.
+   - `<lEmbedded>`, boolean flag specifying whether the subset loaded font will be embedded into pdf document or not.\
+   Important: to embed correctly non-latin fonts (Greek, Cyrilic etc.) use `UTF-8` encoding, like this:
+   ```Harbour      
+      HPDF_UseUTFEncodings( hPdf )
+      HPDF_SetCurrentEncoder( hPdf, "UTF-8" )
+      cFontName := HPDF_LoadTTFontFromFile( hPdf, "/fonts/arial.ttf", HPDF_TRUE)
+      hFont := HPDF_GetFont ( hPdf, cFontName, "UTF-8"`)
+      hPage := HPDF_AddPage( hPdf )
+      HPDF_Page_SetFontAndSize ( hPage, hFont, 10) // (10=size)
+     // Of course, the text to be stored in the PDF document, must also be "UTF-8" encoded! (use hb_Translate() if needed..)
+   ```
+   
+#
+
 - HPDF_LoadTTFontFromFile2
 - HPDF_LoadType1FontFromFile
 - HPDF_MarkupAnnot_SetCloudEffect
