@@ -30,8 +30,7 @@ If the function succeeds, the return value is the handle to a [DC (device contex
 
 * **wapi_CreateFont(`[nHeight, nWidth, nEscapement, nOrientation, nWeight, lItalic, lUnderline, lStrikeOut, nCharSet, nOutputPrecision, nClipPrecision, nQuality, nPitchAndFamily, cFontFaceName]`)  ➜ hFont**   
 This function "creates a logical font with the specified characteristics. The logical font can subsequently be selected as the font for any device."
-Worth noting that all the above (fourteen!) parameters are optional; even if `<cFontFaceName>` is NIL or empty string, the first font that matches the other specified attributes is used.\
-(and what if no other attributes specified? ;-))\
+Worth noting that all the above (fourteen!) parameters are optional; even if `<cFontFaceName>` is NIL or empty string, the first font that matches the other specified attributes is used. (and what if no other attributes specified? ;-))\
 The function returns a `handle` to a logical font on success, or `NIL` on failure.\
 See detailed documentation by MS [**here**](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/nf-wingdi-createfonta#syntax), also (non-MS) [**here.**](http://winapi.freetechsecrets.com/win32/WIN32CreateFont.htm)
 
