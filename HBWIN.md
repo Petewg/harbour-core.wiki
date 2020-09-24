@@ -20,12 +20,24 @@ In any case (and regardless of `<lNoOverwrite>`), if the destination file alread
 
 - #### wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) ➜ hDC` 
    creates a device context (DC) for a device using the specified name.\
-➡️  `<cDriver>`, is a string that specifies either *"DISPLAY"* or the name of a specific display device. According to [MS documentation](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-createdca) for printing, it is  recommended this  argument to be NIL because GDI ignores `<cDriver>` for printer devices.\
-➡️  `<cDeviceName>`, is string that specifies the name of the specific output device being used, as shown by the Print Manager, f.e., `Epson FX-80` (it is not the printer model name). If `<cDriver>` is *"DISPLAY"*, then `<cDeviceName>` must be `NIL`, so that a DC is created for the primary display device.\
-➡️ `<cOUtput>`, this is a compatibility parameter, it is ignored and should be NIL.\
-➡️  `<pDeviceMode>`, pointer to a DEVMODE structure containing device-specific initialization data for the device driver.
-Use *__wapi_DEVMODE_New()* to initialize (create) the structure, *__wapi_DEVMODE_Set()* to populate it with the proper values and *__wapi_DEVMODE_Get()* to retrieve set values. Must be NIL, if `<cDriver>` is *"DISPLAY"*. **Hint:** study [**this sample**](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/tests/prngdi.prg), found into  `/hbwin/tests/` folder, to see how to use these functions.\
-If the function succeeds, the return value is the handle to a DC for the specified device, otherwise, the return value is NIL.
+   `<cDriver>`, is a string that specifies either *"DISPLAY"* or the name of a specific display device. According to [MS documentation](https://docs.microsoft.com/en-us/windows/desktop/api/wingdi/nf-wingdi-createdca) for printing, it is  recommended this  argument to be NIL because GDI ignores `<cDriver>` for printer devices.\
+  `<cDeviceName>`, is string that specifies the name of the specific output device being used, as shown by the Print Manager, f.e., `Epson FX-80` (it is not the printer model name). If `<cDriver>` is *"DISPLAY"*, then `<cDeviceName>` must be `NIL`, so that a DC is created for the primary display device.\
+ `<cOUtput>`, this is a compatibility parameter, it is ignored and should be NIL.\
+  `<pDeviceMode>`, pointer to a DEVMODE structure containing device-specific initialization data for the device driver.
+Use *__wapi_DEVMODE_New()* to initialize (create) the structure, *__wapi_DEVMODE_Set()* to populate it with the proper values and *__wapi_DEVMODE_Get()* to retrieve set values. Must be NIL, if `<cDriver>` is *"DISPLAY"*.\
+If the function succeeds, the return value is the handle to a [DC (device context)](https://docs.microsoft.com/en-us/windows/win32/gdi/device-contexts) for the specified device, otherwise, the return value is NIL.\
+ **Hint:** study [**this sample**](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/tests/prngdi.prg), found into  `/hbwin/tests/` folder, to see how to use these functions.   
+
+* **wapi_CreateFont(`[nHeight, nWidth, nEscapement, nOrientation, nWeight, lItalic, lUnderline, lStrikeOut, nCharSet, nOutputPrecision, nClipPrecision, nQuality, nPitchAndFamily, cFontFaceName]`)  ➜ hFont**   
+This function "creates a logical font with the specified characteristics. The logical font can subsequently be selected as the font for any device."
+Worth noting that all the above (fourteen!) parameters are optional; even if `<cFontFaceName>` is NIL or empty string, the first font that matches the other specified attributes is used.\
+(and what if no other attributes specified? ;-))\
+The function returns a `handle` to a logical font on success, or `NIL` on failure.\
+See detailed documentation by MS [**here**](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/nf-wingdi-createfonta#syntax), also (non-MS) [**here.**](http://winapi.freetechsecrets.com/win32/WIN32CreateFont.htm)
+
+* **wapi_CreateFontIndirect(`[<hHash>|<aArray>]`)  ➜ hFont**   
+Similar to the above function. Difference is that, instead of individual parameters, the font attributes must be passed either as a hash table or array with structure identical to [**LOGFONT**](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-logfonta) structure, as it has been defined by the MS.
+
 
 * **__wapi_DEVMODE_New(`<cDeviceName>`) *➜* pDEVMODE**    
 Returns pointer to a [DEVMODE](https://docs.microsoft.com/en-us/windows/desktop/api/Wingdi/ns-wingdi-_devicemodea) structure for the device (printer or screen) `<cDeviceName>` specified.\
