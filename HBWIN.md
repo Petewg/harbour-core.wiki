@@ -1,7 +1,9 @@
  :back:**[[Home]]**    
 ### HBWIN library documentation   
-For a complete list of available functions (names only), see [hbwin.hbx](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/hbwin.hbx), -- currently, not all of them are documented here. Most of **`hbwin library`** functions are actually wrappers for namesake [WinAPI](https://en.wikipedia.org/wiki/Windows_API) functions (prefixed by `wapi_` or `win_`), so, looking at relevant [MS Docs](https://docs.microsoft.com/en-us/) sites (f.e.: [here](https://social.msdn.microsoft.com/Search/en-US) or [here](https://docs.microsoft.com/en-us/windows/desktop/api/)) can provide helpful info about their usage.
+For a complete catalog of available functions (names only), see [hbwin.hbx](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/hbwin.hbx). Currently, not all of these functions are documented here (nor in any other site, as far as I know). However, most of **`hbwin`** library functions are actually wrappers for [WinAPI](https://en.wikipedia.org/wiki/Windows_API) functions (conventionally prefixed by `wapi_` or `win_`), so, taking a look at relevant [MS Docs](https://docs.microsoft.com/en-us/) sites (f.e.: [here](https://social.msdn.microsoft.com/Search/en-US) or [here](https://docs.microsoft.com/en-us/windows/desktop/api/)) can provide helpful documentation about their usage.
+
 - - - -
+
 - #### wapi_AddFontResourceEx(`<cFontFile>, <nLoadFlag>`) ➜ nResult   
    adds (loads) the font resource(s) from the specified `<cFontFile>` file to the system. Fonts added with this function can be marked as private and not enumerable by utilizing `<nLoadFlag>`.  
 Supported font files are: `.fon, .fnt, .ttf, .ttc, .fot, .otf, .mmm, .pfb, .pfm`     
