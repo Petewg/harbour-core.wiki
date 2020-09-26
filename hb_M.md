@@ -1,7 +1,7 @@
 [**:back:  Home**](./Home)   
 
 * **hb_macroBlock(`<cExpr>`) ➜ bCodeBlock**   
-converts the `<cExpr>` macro expression to codeblock. The new codeblock does NOT inherit scope and/or attributes of the caller.
+converts the `<cExpr>` macro expression to codeblock. The created `bCodeBlock` codeblock does NOT inherit scope and/or attributes of the caller.
 
 * **hb_MD5(`<cString>, [<lBin>]`) ➜ cMD5**      
 calculates and returns the [MD5 checksum](https://en.wikipedia.org/wiki/MD5) of `<cString>`. On error, i.e. wrong params etc., it returns null (empty) string.   
