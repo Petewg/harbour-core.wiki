@@ -7,8 +7,25 @@ Note that the presence of the 2nd argument (or at least the comma next to the 1s
 * **Abs( `<nExp>` ) *➜* nPositive**       
 returns the absolute value of the passed argument. The result is always greater than or equal to `0` (zero).
 
-* **AChoice(`<nTop>, <nLeft>, <nBottom>, <nRight>, <acMenuItems>, [<alSelectableItems>/<lSelectableItems>], [<cUserFunction>/<bUserBlock>], [<nInitialItem>], [<nWindowRow>]`) *➜* nItemSelected**       
-displays a pop-up menu with selectable menu-items. Returns the n-MenuItem selected, or `0` (zero) if no selection  made (e.g. the `Esc` key pressed).
+  #
+* **AChoice(`<nTop>,<nLeft>,<nBottom>,<nRight>,<acItems>,[<xSelect>],[<xUserFunc>],[<nPos>],[<nHiLiteRow>]`) *➜* nItemSelected**     
+displays a [Pop-up](https://en.wikipedia.org/wiki/Context_menu) menu with selectable menu items, waiting for a selection by user. Returns the index number of the selected item, which is the ordinal position of the item into the <acItems> array; if no selection made (when for example, the Esc key pressed) the value returned is 0 (zero).   
+  - `<acItems>` is an array of character strings to display as the menu items.
+  - **`<xSelect>`** is used to determine whether one or more menu items will be selectable or not! It can be either: 
+     - a parallel array of logical or character values, one element for each item in `<acMenuItems>`. If the element is a character string, 
+       it is evaluated as a *macro expression* which should evaluate to a logical data type. 
+     - or a single logical value, in which case all menu items will be either available when `.T.` or unavailable when `.F.`; 
+       default  is `.T.` (i.e., all items be available).   
+     - or codeblocks, function pointers or character expression, being supplied both 'as is' or 'as an array'.
+       When passed as a single value and the next parameter `<cUserFunction>` is empty, it's being used as `<cUserFunction>` (surrogate) while all
+       the items become selectable. *This is a new Harbour extension!*
+  - `<xUserFunc>` is the name of a user-defined function or a function Symbol or a Codeblock that executes when an unrecognizable key is pressed. 
+     Must be noted that the behavior of Achoice() is significantly affected by the presence or not of this argument. Refer to [Clipper Reference Guide](https://harbour.github.io/doc/clc53.html#achoice) for more...
+  - `<nPos>` is the position in the `<acMenuItems>` array of the item that will be highlighted when the menu is initially displayed.
+  - `<nHiLiteRow>` is the [zero-based](https://en.wikipedia.org/wiki/Zero-based_numbering) number of the window row on which the initial menu 
+    item will appear.
+  #
+
 
 * **AClone( `<aSource>` ) *➜* aDuplicate**       
 duplicates an array. Works with multidimensional arrays.
