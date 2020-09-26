@@ -9,7 +9,7 @@ returns the absolute value of the passed argument. The result is always greater 
 
   #
 * **AChoice(`<nTop>,<nLeft>,<nBottom>,<nRight>,<acMenuItems>,[<xSelect>],[<xUserFunction>],[<nPos>],[<nHiLiteRow>]`) *➜* nItemSelected**     
-displays a [Pop-up](https://en.wikipedia.org/wiki/Context_menu) menu with selectable menu items, waiting for a selection by user. Returns the index number of the selected item, which is the ordinal position of the item into the <acMenuItems> array; if the selection aborted, (when for example, the Esc key pressed) the value returned is `0` (zero).   
+displays a [Pop-up](https://en.wikipedia.org/wiki/Context_menu)-like menu with selectable menu items, waiting for a selection by user. Returns the index number of the selected item, which is the ordinal position of the item into the <acMenuItems> array; if the selection aborted, (when for example, the Esc key pressed) the value returned is `0` (zero).   
   - `<acMenuItems>` is an array of character strings to display as the menu items.
   - **`<xSelect>`** is used to determine whether one or more menu items will be selectable or not! It can be either: 
      - a parallel array of logical or character values, one element for each item in `<acMenuItems>`. If the element is a character string, 
