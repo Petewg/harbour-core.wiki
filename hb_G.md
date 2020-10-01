@@ -85,7 +85,7 @@ Just note that *not all* settings are supported by *all GT* drivers.
 
 * **hb_gtLock() ➜ lSuccess**     
 Locks the current GT console to permit output only from current process (thread), which means that console output from any other thread is blocked.   
-NOTE: be careful using them and always unlock locked GT!
+NOTE: be careful using GT lock and ***always unlock*** locked GT!
 
 * **hb_gtReload(`<cGtName>`) ➜ lSuccess**   
 By default new thread inherits console Window from parent thread. But each thread can allocate its own console window
