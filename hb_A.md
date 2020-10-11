@@ -3,7 +3,7 @@
 ```Harbour
 aArray := hb_ACmdLine()
 ```
-It returns an array with all command line parameters. This function returns all parameters, also hidden (internals) ones, just like *hb_CmdLine()* and *hb_argV()/hb_argC()* functions, (and unlike *hb_AParams(__dbgProcLevel() - 1)*).
+It returns an array with all _**command line**_ parameters. This function returns all parameters, also hidden (internals) ones, just like *hb_CmdLine()* and *hb_argV()/hb_argC()* functions, (and unlike *hb_AParams(__dbgProcLevel() - 1)*).
 #
 <a name="hb_adel"></a>
 #### hb_ADel() 
@@ -39,7 +39,7 @@ returns an array with the parameters passed to a function. `<nLevel>` lets you o
 § *NOTE: returns the current values of parameters, which might have been changed by user code, hence and they may be different than original arguments, that had been passed to the given function upon invocation.*
 #
 #### hb_argC() *➜* nArgs     
-returns the number of command line arguments passed to the application, including the internal arguments;   
+returns the number of _**command line**_ arguments passed to the application, including the internal arguments;   
 Note: the number returned doesn't include the hb_argv(0) (i.e. the name of executable).
 #
 #### hb_argCheck(`<cArg>`) *➜* lSet      
@@ -64,7 +64,7 @@ updates the parameters list (that are retrieved/utilized by 'hb_arg*()' family f
   ```
 #
 #### hb_argV(`[<nArg>]`) *➜* cArg     
-returns the `<nArg>`-th command line argument passed to the application. Calling it with the parameter `zero` (or no parameter at all) it will return the name of the executable, as written in the command line (including full path).   
+returns the `<nArg>`-th _**command line**_ argument passed to the application. Calling it with the parameter `zero` (or no parameter at all) it will return the name of the executable, as written in the command line (including full path).   
 #
 #### hb_ArrayToParams(`<aValue>`) *➜* aValue[ 1 ] [, aValue[ N ] ]    
 converts array into list of items which can be used as function parameters, array-values or array-indexes in the same way as `...` operator.
