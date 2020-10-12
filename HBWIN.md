@@ -200,6 +200,17 @@ to the calling thread's message queue, the return value is NULL.
 * **wapi_SetLastError(`<nErrorCode>`) *➜* NIL**   
 Sets the last-error code for the calling thread.
 
+<!--
+# TODO!
+* **wapi_SetTimer()  *➜* nTimerID**  
+
+* **wapi_KillTimer(`<hWnd>, <nTimerID>`) *➜* prevhWnd**    
+- hWnd is handle to the window associated with the specified timer and must be the same as the hWnd value passed to the `wapi_SetTimer()` (see above) that created the timer.
+- nTimerID is the timer to be destroyed. If the window handle passed to SetTimer is valid, this parameter must be the same as the nIDEvent
+value passed to SetTimer. If the application calls SetTimer with hWnd set to NULL, this parameter must be the timer identifier returned by SetTimer. If the function succeeds, the return value is nonzero, otherwise the return value is zero. To get extended error information, call `wapi_GetLastError()`.
+#
+-->
+
 * **wapi_ShellExecute(`[<hWnd>], [<cOperation>], [<cFile>], [<cParameters>], [<cWorkDirectory>], [<nShowCmd>]`) *➜* nResult**    
 (shell) performs the `cOperation` on `cFile`. `cParameters` are optional parameters that are passed to operation.   
 Returns a value `>=32` on success, or `<32` on failure.    
