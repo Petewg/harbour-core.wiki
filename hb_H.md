@@ -142,7 +142,17 @@ returns array of functions defined into p-code that has been loaded in memory po
 For available `<nType>` types, see HB_HRB_FUNC_* constants defined into `hbhrb.ch`.
 
 * **hb_hrbGetFunSym(`<pHRB>, <cFuncName>`) *➜* sFuncName**        
-returns symbolic name (type="S") of a function contained into `<pHRB>` p-code, that is, the 'cFuncName' itself with a prefix '@' and suffix `()`. e.g: "myFunc" *➜* `@MyFunc()`
+returns symbolic name (type="S") of a function contained into `<pHRB>` p-code, that is, the 'cFuncName' itself with a prefix '@' and suffix `()`, e.g.: "myFunc" =\> `@MyFunc()`.   
+The returned symbol can be executed using either of the *messages* `sFuncName:EVAL(...)` or `sFuncName:EXEC(...)` or the function `Eval( sFuncName, ... )`.   
+If the given function name cannot be found, `NIL` is returned. 
+
+
+This function looks for <cFuncName> in HRB module pointed by
+<pHrb> and returns symbol item which refers to this function
+or NIL if function cannot be found.
+
+Functions referred by symbol items can be executed using :EVAL()
+or EXEC() messages, f.e.:
 
 * **hb_hrbLoad(`[ <nOptions>, ] <cHrbFileName> [, <xparamList...> ]`) *➜* pHbPCode**        
 loads `<cHrbFileName>` and returns a <u>pointer</u> that can be passed to 'hb_hrbDo()' to execute loaded p-code. 
