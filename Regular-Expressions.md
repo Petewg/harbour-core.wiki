@@ -2,7 +2,7 @@
 
 ### Harbour Regular Expressions <a name="TopOfPage"></a>
 
-**Note:** functions listed below, came from Juan Gamero's site and are cited here to be used *as a quick reference.*    Should you be interested for an extensive documentation about Harbour Regular Expressions, then it's preferable (and strongly recommended) to visit [his page!](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) You can, also, take a look at this [Regular Expressions quick reference](https://www.regular-expressions.info/refquick.html). 
+**Note:** functions listed below, came from Juan Gamero's site and are cited here to be used *as a quick reference.*    Should you be interested for an extensive documentation about Harbour Regular Expressions, then it's preferable (and strongly recommended) to visit [his page!](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) You can, also, take a look at this [Regular Expressions quick reference](https://www.regular-expressions.info/refquick.html). And here is another one, quite good, [List of Regular Expressions](https://help.libreoffice.org/6.2/en-US/text/shared/01/02100001.html?&DbPAR=WRITER&System=WIN)
 
 ---
 
