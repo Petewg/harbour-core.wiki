@@ -50,7 +50,7 @@ If destination file `<cFileDst>` exists, it will be overwritten, unless it is _r
 see also: `hb_FCopy()`
 
 
-* **hb_vfDirectory( `[<cDirSpec>], [<cAttr>]` ) *➜* aDirectory**      
+* <a name="vfDirectory"></a> **hb_vfDirectory( `[<cDirSpec>], [<cAttr>]` ) *➜* aDirectory**      
 returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if any) filters. The structure of array is  identical to that of Directory() except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in Directory() it is a `date` (`D`).
 
 * **hb_vfDirExists( `<cDirName>` ) *➜* lExists**     
