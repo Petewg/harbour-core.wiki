@@ -33,7 +33,7 @@ attempt to delete `<cDir>`. returns `0` on success, or a `nFError` code on failu
 
 * <a name="hb_Directory"></a>**hb_Directory(`<cDirSpec>, [<cAttributes>]`) *➜* aDirectory**      
 Returns an array of files matching the `<cDirspec>` and `<cAttributes>` (if any) filters. The structure of array is identical to that of [*Directory()*](./D#directory) function, except of the `F_DATE` element, which here is a `timestamp` value (valtype: `T`) whereas in *Directory()* value is a `date` (valtype: `D`).\
-See also [**hb_DirScan()**](./hb_D/#hb_DirScan) function, which scans recursively entire working directory tree including subdirectories that may exist inside (or below) it.
+See also [hb_vfDirectory()](./hb_V/#vfDirectory) and [**hb_DirScan()**](./hb_D/#hb_DirScan) function, which scans recursively entire working directory tree including subdirectories that may exist inside (or below) it.
 
 * **hb_DirExists(`<cDir>`) *➜* lExists**          
 checks if `<cDir>` exists. Note: it won't work with wild-cards.       
@@ -41,11 +41,10 @@ returns `.T.` if `<cDir>` exists, otherwise `.F.`
 
 * **hb_DirRemoveAll(`<cDir>`) *➜* lResult**     
 This function attempts to remove entire `<cDir>` directory.    
-<u>❗️**Warning**❗️</u> Since this function removes recursively whole directories along with their contents, be extremely careful while using it.   
-   For example, invoking this function like:   
+<u>❗️**Warning**❗️</u> Since this function removes recursively whole directories along with their contents, be extremely careful while using it. For example, invoking this function like:
    ```Harbour
        hb_DirRemoveAll( hb_ps() )
-   ```    
+   ```
    can remove all files and directories (**even those marked as *hidden, system or read-only***) from current working disk! 
 
 * <a name="hb_DirScan"></a>**hb_DirScan(`<cPath>, [<cFileMask>], [<cAttr>]`) *➜* aFiles**        
