@@ -15,6 +15,12 @@ creates an order in an order-bag for the database open in the current work area.
 `<lUnique>` is an optional logical value that specifies whether a unique order is to be created. If omitted, defaults to the current global _SET_UNIQUE.   
 **NOTE:** this function accepts an other four (undocumented) arguments! To the best of my knowledge, they're used for [`Relational integrity constraint`](http://www.computerbusinessresearch.com/Home/database/relational-integrity-constraint), perhaps intended to RDDs (?) that support  such functionality; I've put it here, just as a reference: cConstrName --\> Name of relational integrity constraint, cTargetName --\> Name of target relation table, aRelationKey --\> Array of columns in source table to match target primary key, lEnabled --\> Is constraint enabled? That's all I was able to decipher after reading the sources!   
 
+* **ordDescend(`[<cOrder>|<nPosition>],[<cIndexFile>],[<lNewDescend>]`) ➜ lCurrentDescend**   
+this function enables (when `lNewDescend==.T.`) or disables (`lNewDescend==.F.`) the descending seeking in an order/index *during runtime*; 
+does not affect the *actual* descending *flag* created by the indexing processes which flag is 'physically' stored into the index file.   
+If an invalid value for `<cOrder>|<nPosition>` is specified or the `<cIndexFile>` (if passed) is not open, a run-time error occurs. All arguments are optional.   
+the function always returns the current state, i.e. the state before any change.
+
 
 * **ordIsUnique(`[<cOrder> | <nPosition>], [<cIndexFile>]`) *➜* lUnique**   
 The function returns the status of the indicated order's unique flag as a logical value.   
