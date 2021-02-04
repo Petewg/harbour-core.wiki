@@ -189,7 +189,7 @@ converts a string `cTimeStamp` to `tTimeStamp` timestamp value. The `<cTimeStamp
 
 * **hb_strToUTF8( `<cStr> [, <cCPID> ]` ) *➜* cUTF8Str**     
 converts ("translate") `<cStr>` to UTF-8. It's similar to 'hb_Translate( cStr, cFromCPID, cToCPID )'.
-`<cCPID>` is Harbour codepage id, f.e.: "EN", "ES", "ESWIN" in which `<cStr>` is currently encoded and will be used as basis for translation and if not given then default HVM codepage (set by hb_cdpSelect()) is used.
+`<cCPID>` is Harbour codepage id, f.e.: "EN", "ES", "ESWIN" in which `<cStr>` is currently encoded and will be used as basis for translation and if not given then default HVM codepage (set by hb_cdpSelect()) is used. See also, **hb_Translate()**.
 
 * **hb_StrXor( `<cString>, <cnBytes>` ) *➜* cResult**      
 Performs a XOR operation in each character of `<cString>` with the string or number supplied in `<cnBytes>`.
