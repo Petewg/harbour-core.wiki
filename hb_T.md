@@ -18,7 +18,8 @@ returns the first token found in a string. First, it will search for a token sep
 * **<a name="translate"></a>hb_Translate( `<cString>, [<FromCodePageID>], [<ToCodePageID>]` ) *➜* cConvertedString**        
 changes character encoding of given string from one code-page to the other.   
 If either of `<FromCodePageID>` or `<ToCodePageID>` is ommited then current (hb_vmCDP) codepage is used. If none of them is specified or is invalid or not available, an RTE occurs, which means that before invoking the function, the code page module(s) needed for conversion must have been linked (using a *`REQUEST HB_CODEPAGE_XXXXX`* statement).   
-For a complete list of code-pages supported by Harbour see [hb_cdpList()](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpList) function.   
+For a complete list of code-pages supported by Harbour see [hb_cdpList()](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpList) function. See also, [**hb_strToUTF8()**](https://github.com/Petewg/harbour-core/wiki/hb_S#str2utf) similar function.
+  
      
     hb_Translate() example usage:
 ```Harbour   
