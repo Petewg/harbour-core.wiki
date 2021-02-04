@@ -187,9 +187,10 @@ converts a string (or buffer) into a string of it's corresponding hexadecimal va
 * **hb_StrToTS( `<cTimeStamp>` ) *➜* tTimeStamp**        
 converts a string `cTimeStamp` to `tTimeStamp` timestamp value. The `<cTimeStamp>` must have the format: `YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]` or `YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`. See also the  inverse 'hb_TSToStr()' function.
 
-* **<a name="str2utf"></a>hb_strToUTF8( `<cStr> [, <cCPID> ]` ) *➜* cUTF8Str**     
-converts ("translate") `<cStr>` to UTF-8. It's similar to 'hb_Translate( cStr, cFromCPID, cToCPID )'.
-`<cCPID>` is Harbour codepage id, f.e.: "EN", "ES", "ESWIN" in which `<cStr>` is currently encoded and will be used as basis for translation and if not given then default HVM codepage (set by hb_cdpSelect()) is used. See also, [**hb_Translate()**](https://github.com/Petewg/harbour-core/wiki/hb_T#translate).
+* **<a name="str2utf"></a>hb_strToUTF8(`<cStr> [,<cCPID>]`) *➜* cUTF8Str**     
+converts ("translates") a given string to UTF-8 format. It is similar to '*hb_Translate(cStr, cFromCPID, cToCPID*', yet  dedicated to convert strings exclusively to [**UTF-8**](https://en.wikipedia.org/wiki/UTF-8) encoding.   
+`<cCPID>` is the Harbour code-page id, (f.e.: "EN", "ES", "ESWIN") in which the string `<cStr>` is currently encoded, and will be used as basis for the conversion. If no `<cCPID>` is given, then the default HVM code-page or the one set by hb_cdpSelect() function is used.   
+See also, [**hb_Translate()**](https://github.com/Petewg/harbour-core/wiki/hb_T#translate).
 
 * **hb_StrXor( `<cString>, <cnBytes>` ) *➜* cResult**      
 Performs a XOR operation in each character of `<cString>` with the string or number supplied in `<cnBytes>`.
