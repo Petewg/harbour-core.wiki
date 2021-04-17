@@ -53,6 +53,8 @@ see also: `hb_FCopy()`
 * <a name="vfDirectory"></a> **hb_vfDirectory( `[<cDirSpec>], [<cAttr>]` ) *➜* aDirectory**      
 returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if any) filters. The structure of array is  identical to that of Directory() except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in Directory() it is a `date` (`D`).
 
+* <a name="vfDirBuild"></a> **hb_vfDirBuild(`<cDir>`) ➜ lSuccess**     
+
 * **hb_vfDirExists( `<cDirName>` ) *➜* lExists**     
 checks if a directory specified by `<cDirName>` exists.    
 
@@ -69,6 +71,8 @@ Returns space info for the given `<cDirName>`.\
 If no `<nInfoType>` supplied it defaults to `HB_DISK_AVAIL` (i.e. returns available free space).\
 Other `<nInfoType>` specifiers are `HB_DISK_FREE`, `HB_DISK_USED`and `HB_DISK_TOTAL`.      
 See also: [hb_DiskSpace()](./hb_D/#diskspace/)
+
+* <a name="vfDirUnBuild"></a> **hb_vfDirUnbuild(`<cDir>`) ➜ lSuccess**     
 
 * **hb_vfEof( `<pHandle>` ) *➜* lEOF**        
 returns `.T.` if the seeking pointer has reached the end of file (`EOF`), otherwise `.F.`   
@@ -109,7 +113,6 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
 **NOTE 1:** Symbolic Link creation under MS Windows OS, is supported only on Vista and later versions.    
 **NOTE 2:** Application must be run with *Administrator* privileges, otherwise the function will fail to create symbolic link.   
 
-
 * **hb_vfLoad( `<cFileName>, [ <nMaxSize> ]` ) *➜* cFileBody | NIL**        
 
 * **hb_vfLock( `<pHandle>, <nStart>, <nLen>, [ <nType> ]` ) *➜* lOk**     
@@ -126,6 +129,8 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
     If it fails then tries to copy the file to `<cFileDst>` and remove the source `<cFileSrc>`.    
     **Return value:** `0` on success, `-1` on failure. (Use [FError()](./F/#FError) to determine the reason of failure)   
     <u>**NOTE:**</u> this is a new function, that's been added with [`2017-03-15 09:50 UTC+0100` commit](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) (it's **not** available on earlier versions).
+
+* <a name="vfNameExists"></a> **hb_vfNameExists(`<cName>`) ➜ lExists**   
 
 * **hb_vfOpen(`[@]<cFileName>, [<nModeAttr>]`) *➜* pHandle | NIL**   
 attempts to open `<cFileName>` for I/O operation(s) that are specified by `<nModeAttr>` (see [`\include\fileio.ch`](https://raw.githubusercontent.com/harbour/core/master/include/fileio.ch) for available opening flags).   
