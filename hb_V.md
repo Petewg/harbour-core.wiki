@@ -74,6 +74,7 @@ Other `<nInfoType>` specifiers are `HB_DISK_FREE`, `HB_DISK_USED`and `HB_DISK_TO
 See also: [hb_DiskSpace()](./hb_D/#diskspace/)
 
 * <a name="vfDirUnBuild"></a> **hb_vfDirUnbuild(`<cDir>`) ➜ lSuccess**     
+see [**hb_DirUnBuild()**](https://github.com/Petewg/harbour-core/wiki/hb_D#hbDirUnBuild)
 
 * **hb_vfEof( `<pHandle>` ) *➜* lEOF**        
 returns `.T.` if the seeking pointer has reached the end of file (`EOF`), otherwise `.F.`   
