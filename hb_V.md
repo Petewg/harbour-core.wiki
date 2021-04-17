@@ -133,6 +133,8 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
     <u>**NOTE:**</u> this is a new function, that's been added with [`2017-03-15 09:50 UTC+0100` commit](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) (it's **not** available on earlier versions).
 
 * <a name="vfNameExists"></a> **hb_vfNameExists(`<cName>`) ➜ lExists**   
+see [*hb_FNameExists()*](./hb_F/#hbFNameExists)
+
 
 * **hb_vfOpen(`[@]<cFileName>, [<nModeAttr>]`) *➜* pHandle | NIL**   
 attempts to open `<cFileName>` for I/O operation(s) that are specified by `<nModeAttr>` (see [`\include\fileio.ch`](https://raw.githubusercontent.com/harbour/core/master/include/fileio.ch) for available opening flags).   
