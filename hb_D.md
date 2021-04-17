@@ -21,7 +21,7 @@ The optional parameters `<cCdpIN>` and `<cCdpOUT>`, if defined, are used for cod
 * **hb_DirBase() *➜* cDirName**        
 returns the application's executable base directory (program statrtup directory).
 
-* **hb_DirBuild(`<cDir>`) *➜* lSuccess**      
+* <a name="hbDirBuild"></a> **hb_DirBuild(`<cDir>`) *➜* lSuccess**      
 attempts to create (or to validate the existence of) the given `<cDir>` directory hierarchy, by recursively adding (if it doesn't already exist) a new path after creating the parent directory. f.e.: *`hb_DirBuild("sub1/sub2/sub3/")`* will create successively, "sub1" (if it doesn't exist), afterwards "sub2" under (or inside)  "sub1", afterwards "sub3" under "sub2".    
 It returns `.T.` when the directory hierarchy, either exists or was successfully created. Otherwise returns `.F.`   
 
@@ -62,7 +62,7 @@ replaces the path separators (if any) into `<cFileName>` with appropriate ones f
 * **hb_DirTemp() *➜* tempDir**       
 returns the full name of temp dir including drive letter and a trailing path-separator (similar to *'hb_GetEnv("temp")'* which has no trailing path-separator).
 
-* **hb_DirUnbuild(`<cDir>`) *➜* lSuccess**         
+* <a name="hbDirUnBuild"></a> **hb_DirUnbuild(`<cDir>`) *➜* lSuccess**         
 attempts to remove `<cDir>` and all subdirectories inside it.      
 the operation acts down-to-top, i.e. at first, attempts to delete the lowermost subdirectory. If succeeds, will continue deleting upper directories until either all subdirectories (including topmost) have been deleted, in which case it will return `.T.`, or until a subdirectory cannot be deleted, for some reason (e.g. because it is not empty or is read-only et.c.) and hence it will return `.F.`      
 (might be seen as the inverse of hb_DirBuild())
