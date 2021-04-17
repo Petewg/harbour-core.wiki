@@ -54,7 +54,9 @@ see also: `hb_FCopy()`
 returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if any) filters. The structure of array is  identical to that of Directory() except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in Directory() it is a `date` (`D`).
 
 * <a name="vfDirBuild"></a> **hb_vfDirBuild(`<cDir>`) ➜ lSuccess**     
-see [**hb_DirBuild()**](https://github.com/Petewg/harbour-core/wiki/hb_D#hbDirBuild)
+see [**hb_DirBuild()**](https://github.com/Petewg/harbour-core/wiki/hb_D#hbDirBuild)    
+Note: new function, available after 2021-04-14 commit.
+
 
 * **hb_vfDirExists( `<cDirName>` ) *➜* lExists**     
 checks if a directory specified by `<cDirName>` exists.    
