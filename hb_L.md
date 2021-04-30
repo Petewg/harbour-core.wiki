@@ -16,7 +16,7 @@ dynamically creates new lang module, translating an existing one then registers 
 * **hb_langSelect(` [<cLangID>][, <cCodepage>] `) *➜* cOldLangID**      
 sets `<cLangID>` as default language module for national messages like date/month names, internal warnings and errors, etc. Before calling the function, the language module `<cLangID>` must have been REQUESTed (e.g.: REQUEST HB_LANG_PT , for Portuguese), otherwise RTE occurs. `<cCodepage>`  is the optional code-page ID into which the language module strings will be automatically converted (encoded) by Harbour.   
 Returns the ***previous*** language ID setting.    
-   #### ***Language List currently supported by Harbour*** (in alphabetic order)   
+   #### ***Language List supported by Harbour*** (in alphabetic order)   
    Display name         |Lang ID  
    :--------------------|:-------:
    Basque               | eu      
