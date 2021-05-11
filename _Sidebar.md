@@ -31,6 +31,7 @@
 |**[HBHPDF Library](https://github.com/Petewg/harbour-core/wiki/hbHPDF-Library)** (Haru)|[**Multi Threading**](https://github.com/Petewg/harbour-core/wiki/MultiThreading)| 
 |**[[Harbour Socket API]]**|[**hbCT**](https://harbour.github.io/doc/#hbct) (Cl\*pper tools)|
 |[**Serial API**](https://github.com/Petewg/harbour-core/wiki/Serial-communication-API)|[**hbNF**](https://harbour.github.io/doc/#hbnf) (NanForum library)|
+|**[[HBCURL]]** **cURL API** Library |
 
 
 #
