@@ -1,10 +1,13 @@
 ## ![id0](https://harbour.github.io/art/harbour-button.png) **Harbour Dictionary of Functions**<img src="https://harbour.github.io/images/harbour.svg" alt="Harbour logo" width="72" height="48"> ![Hits](https://hitcounter.pythonanywhere.com/count/tag.svg?url=https%3A%2F%2Fgithub.com%2FPetewg%2Fharbour-core)
-  
+\- This is an **alphabetical**<sup><b>1</b></sup> list of [**Harbour programming language**](https://github.com/harbour/core) [functions](http://foldoc.org/functions), along with a brief description, created with the primary aim to be used as a **quick reference,** by Harbour programmers.    
 
-This is an **alphabetical**[<sup>1</sup>] list of [**Harbour programming language**](https://github.com/harbour/core) [functions](http://foldoc.org/functions), along with a brief description, created with the primary aim to be used as a **quick reference,** by Harbour programmers.    
+\- In case you found errors or have suggestions, please create an [**issue**](https://github.com/Petewg/harbour-core/issues) and/or drop a message.\
+\- Then, if you think this wiki is helpful in your work, you might want to make a _donation via_ <sub><a href="https://www.paypal.com/signin?locale.x=en_US&langTgl=en"><img src="https://github.com/Petewg/HarbourEnchiridion/blob/master/images/donate-with-paypal-button.png" /></a></sub>. If you wish to do so, please, hover your mouse [___here___][id1]  to see my e-mail, which can be used on PayPal to send your donation; sometimes donations do increase the motivation of updating and improving free content wikis, like this one. ;-)
+
+[id1]: // "pete_westg@protonmail.com"
 
 \_____________________________________   
-[<sup>1</sup>] see also: *[[Functions by Category]]*
+<b><sup>1</sup> see also: *[[Functions by Category]]*</b>
 
 ---
 ### **Harbour specific core functions**
@@ -86,6 +89,7 @@ This is an **alphabetical**[<sup>1</sup>] list of [**Harbour programming languag
          <pre>HBMXML (<a href="https://www.msweet.org/mxml/index.html">MINIXML</a> wrapper)</pre></td> -->
     <td><abbr title="planned!(hope it'll be ready soon or later...)">[[HBMXML]]</abbr> (<a href="https://www.msweet.org/mxml/index.html">MINIXML</a> wrapper)</td>
      <td>[[HBCT]] (Harbour Tools (aka CA-Tools) library) </td>
+     <td><b>[[HBCURL]] (cURL API)</b></td>
   <tr>
     <td>[[MultiThreading]]</td>
     <td>[[Statements]]</td>
