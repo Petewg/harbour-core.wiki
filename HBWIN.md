@@ -213,9 +213,25 @@ value passed to SetTimer. If the application calls SetTimer with hWnd set to NUL
 
 * **wapi_ShellExecute(`[<hWnd>], [<cOperation>], [<cFile>], [<cParameters>], [<cWorkDirectory>], [<nShowCmd>]`) *➜* nResult**    
 (shell) performs the `cOperation` on `cFile`. `cParameters` are optional parameters that are passed to operation.   
-Returns a value `>=32` on success, or `<32` on failure.    
 Possible values for `<cOperation>` is 'edit', 'explore', 'open', 'print', 'play(?)', 'properties(?)'.   
-See complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb762153(v=vs.85).aspx)
+(Read complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb762153(v=vs.85).aspx))   
+Returns a value `>32` on success, or `<=32` on failure; (see below table of possible errors)     
+
+	#DEFINE            |VALUE |DESCRIPTION
+	:------------------|:----:|:------------
+	|                  |0     | The operating system is out of memory or resources. 
+	SE_ERR_FNF         | 2    | The specified file was not found. 
+	SE_ERR_PNF         | 3    | The specified path was not found. 
+	SE_ERR_ACCESSDENIED| 5    | The operating system denied access to the specified file. 
+	SE_ERR_OOM         | 8    | There was not enough memory to complete the operation. 
+	SE_ERR_SHARE       | 26   | A sharing violation occurred. 
+	SE_ERR_ASSOCINCOMPLETE|27 | The file name association is incomplete or invalid. 
+	SE_ERR_DDETIMEOUT  | 28   | The DDE transaction could not be completed because the request timed out. 
+	SE_ERR_DDEFAIL     | 29   | The DDE transaction failed. 
+	SE_ERR_DDEBUSY     | 30   | The DDE transaction could not be completed because other DDE transactions were being processed.
+	SE_ERR_NOASSOC     | 31   | There is no application associated with the given file name extension. This error will also be returned if you attempt to print a file that is not printable.
+	SE_ERR_DLLNOTFOUND | 32   | The specified DLL was not found.
+#
 
 * **wapi_ShowWindow(`<hWnd>, [<nShowCmd>]`) *➜* lPrevShowState**    
 Sets the show state of the the window pointed out by `<hWnd>`, according to `<nShowCmd>` parameter.
