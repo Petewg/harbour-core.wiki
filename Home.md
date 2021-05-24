@@ -2,7 +2,7 @@
 \- This is an **alphabetical**<sup><b>1</b></sup> list of [**Harbour programming language**](https://github.com/harbour/core) [functions](http://foldoc.org/functions), along with a brief description, created with the primary aim to be used as a **quick reference,** by Harbour programmers.    
 
 \- In case you found errors or have suggestions, please create an [**issue**](https://github.com/Petewg/harbour-core/issues) and/or drop a message.\
-\- Then, if you think this wiki is helpful in your work, you might want to make a _donation via_ <sub><a href="https://www.paypal.com/signin?locale.x=en_US&langTgl=en"><img src="https://github.com/Petewg/HarbourEnchiridion/blob/master/images/donate-with-paypal-button.png" /></a></sub>. If you wish to do so, please, hover your mouse [___here___][id1]  to see my e-mail, which can be used on PayPal to send your donation; sometimes donations do increase the motivation of updating and improving free content wikis, like this one. ;-)
+\- Then, if you think this wiki is helpful in your work, you might want to make a _donation _ <sub><a href="https://www.paypal.com/signin?locale.x=en_US&langTgl=en"><img src="https://github.com/Petewg/HarbourEnchiridion/blob/master/images/donate-with-paypal-button.png" /></a></sub>. If you wish to do so, please, hover your mouse [___here___][id1]  to see my e-mail, which can be used on PayPal to send your donation; sometimes donations do increase the motivation of updating and improving free content wikis, like this one. ;-)
 
 [id1]: // "pete_westg@protonmail.com"
 
