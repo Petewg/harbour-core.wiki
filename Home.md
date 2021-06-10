@@ -3,8 +3,8 @@
 
 \- In case you found errors or have suggestions, please create an [**issue**](https://github.com/Petewg/harbour-core/issues) and/or drop a message.\
 
-<--! \- Then, if you think this wiki is helpful in your work, you might want to make a _donation_ <sub><a href="https://www.paypal.com/signin?locale.x=en_US&langTgl=en"><img src="https://github.com/Petewg/harbour-core/blob/master/bin/paypal.png" /></a></sub>. If you wish to do so, please, hover your mouse [___here___][id1]  to see my e-mail, which can be used on PayPal to send your donation; sometimes donations do increase the motivation of updating and improving free content wikis, like this one. ;-) -->
-[id1]: // "pete_westg@protonmail.com"
+<!-- \- Then, if you think this wiki is helpful in your work, you might want to make a _donation_ <sub><a href="https://www.paypal.com/signin?locale.x=en_US&langTgl=en"><img src="https://github.com/Petewg/harbour-core/blob/master/bin/paypal.png" /></a></sub>. If you wish to do so, please, hover your mouse [___here___][id1]  to see my e-mail, which can be used on PayPal to send your donation; sometimes donations do increase the motivation of updating and improving free content wikis, like this one. ;-)
+[id1]: // "pete_westg@protonmail.com" -->
 
 \_____________________________________   
 <b><sup>1</sup> see also: *[[Functions by Category]]*</b>
