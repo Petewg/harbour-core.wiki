@@ -193,16 +193,16 @@ BEGIN SEQUENCE  ...  END [SEQUENCE]
 
          END [ SEQUENCE ]      
    ```
-Is guaranteed that, as the word "ALWAYS" explicitly implies, the code found inside the `<alwaysCode>` segment shall be, __ always __, executed, even if inside the `<code>` or `<recoverCode>` code-segments appear some new exceptions like `RETURN`, `BREAK` or `QUIT`.\
+Is guaranteed that, as the word "ALWAYS" explicitly denotes, the code found inside the `<alwaysCode>` segment will be executed __«always!»__, (including any case of abnormal event such as runtime errors). The lines into  `<alwaysCode>` will be processed __even if__ inside the `<code>` or `<recoverCode>` code-segments appear some _'escape'_ statements or commands like: `RETURN`, `BREAK` or `QUIT`.\
 Please note that when the following code is executed:
    ```Harbour
       BEGIN SEQUENCE
          <code>
       ALWAYS
          <alwaysCode>
-      END   
+      END SEQUENCE
    ```
-*without RECOVER clause*, then `BREAK` exception inside `<code>` is not recovered, `<alwaysCode>` is executed and then `BREAK` exception is passed to outer `BEGIN SEQUENCE` (i.e., program execution jumps to the code line(s) found under the `END` statement, if any). This is the same semantic as used in `TRY / [ CATCH ] / FINALLY / END`.   
+*without RECOVER clause*, then `BREAK` exception inside `<code>` is not recovered, `<alwaysCode>` is executed and then `BREAK` exception is passed to outer `BEGIN SEQUENCE` (i.e., program execution jumps to the code line(s), if any, found under the `END SEQUENCE` statement). This is the same semantic as used in `TRY / [ CATCH ] / FINALLY / END`.   
 
 Those who prefer to use `TRY / CATCH / FINALLY / END` instead  of `BEGIN SEQUENCE / RECOVER / ALWAYS / END` can simply add to their source code:
    ```Harbour
