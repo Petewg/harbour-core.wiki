@@ -1,8 +1,8 @@
 :back: [[Home]]   
 
-* **hb_jsonDecode(`<cJSON>, <@xValue>, [<cdpID>]` ) *➜* nLengthDecoded**     
-decodes the `<cJSON>` encoded string and stores decoded values into the `<xValue>` variable (usually a [hash array](./hb_H/#hashes)), which must be passed by reference. Returns the number of processed symbols.   
-*Note: (2020/05/20: this entry is under reworking due to several mistakes! a revision is coming soon..)*
+* **hb_jsonDecode(`<cJSON>, <[@]xValue>, [<cdpID>]` ) *➜* nLengthDecoded|DecodedData**     
+decodes the `<cJSON>` encoded string and stores decoded values into the `<xValue>` variable (usually a [hash array](./hb_H/#hashes)), when passed by reference, in which case returns the number of processed symbols. If `<xValue>` is not passed by reference (or not passed at all), the function returns the decoded (original) data. The optional third parameter `<cdpID>` allows to pass explicitly codepage used for strings decoded from
+JSON data. If this parameter is NULL then strings are decoded in raw form and unicode character with code over `255` are converted to `?` char!
 
 * **hb_jsonEncode(`<xValue>, [<lHuman> | <nIndent>], [<cDestCP>]` ) *➜* cJSONString**          
 encodes `<xValue>` to JSON format. `<lHuman>` if set to .T., makes the output string more human-readable, (default is .F.). Alternatively, if numeric `<nIndent>` is used then a value **greater than zero** defines number of spaces used for indenting, **0** (zero ) disables indenting and **-1** means `TAB` (ASCII:9). Code-blocks are stored as "null", object as arrays (methods are not recorded).   
