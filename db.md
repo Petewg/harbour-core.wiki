@@ -35,7 +35,7 @@ NOTE: using this function as soon as possible after updating a database file, en
 * **dbCommitAll() *➜* NIL**        
 Flushes the memory buffer and performs a hard-disk write for all work areas. IOW, it's same as above but affects ALL work areas.
 
-* **__dbCoppy(`<cNameName>, [<aFields>], [<bFor>], [<bWhile>], [<nNext>], [<nRecord>], [<lRest>],` ;\
+* **__dbCopy(`<cNameName>, [<aFields>], [<bFor>], [<bWhile>], [<nNext>], [<nRecord>], [<lRest>],` ;\
               `[<cRDD>], [<nConnection>], [<cCodePage>], [<xDelimiter>]`) *➜* `<lSuccess>`**   
 This function is the "functionalized" counterpart of **`COPY TO`** command. 
 In fact, the **`COPY TO`** command is transcribed as a call to this function via a **`#command`** found into [`/include/std.ch`](https://github.com/harbour/core/blob/edbafd4e1dad68784566dbbd48c9068ba772bf63/include/std.ch#L395)
