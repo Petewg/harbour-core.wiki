@@ -501,6 +501,11 @@ returns current status of service. See below possible return values as defined i
                         [<cInfo>], [<nInfoTimeOut>], [<cInfoTitle>], [<nInfoFlags>]`) ➜ lOK**\
 Sends a message to the taskbar's status area.
 
+* **win_SHFileOperation(`[<hWnd>], [<nFunction>], [<cFrom>|<aFrom>], [<cTo>|<aTo>],
+                        [<nFlags>], [<@lAnyOperationAborted>],
+                        [<aNameMappings>], [<cProgressTitle>]`) ➜ nResult**\
+Performs ordinary O/S level file manipulation operations like copy, move, rename, delete.
+
 * **win_SysRefresh(`<nMilisecs>`) *➜* 0**     
 Forces system events processing which may means that it "dispatches incoming sent messages, checks the thread message queue for a posted message, and retrieves the message (if any exist)" (MS). Can (must?) be used/invoked inside heavy processing loops to avoid the application stops responding. (That's my best I figured out, after investigating function's core-source code :-) --any better documentation is welcome).
 
