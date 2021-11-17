@@ -1,7 +1,9 @@
 ## ![id0](https://harbour.github.io/art/harbour-button.png) **Harbour Dictionary of Functions**<img src="https://harbour.github.io/images/harbour.svg" alt="Harbour logo" width="72" height="48"> ![Hits](https://hitcounter.pythonanywhere.com/count/tag.svg?url=https%3A%2F%2Fgithub.com%2FPetewg%2Fharbour-core)
 \- This is an **alphabetical**<sup><b>1</b></sup> list of [**Harbour programming language**](https://github.com/harbour/core) [functions](http://foldoc.org/functions), along with a brief description, created with the primary aim to be used as a **quick reference,** by Harbour programmers.    
 
-\- In case you found errors or have suggestions, please create an [**issue**](https://github.com/Petewg/harbour-core/issues) and/or drop a message.\
+\- In case you found errors or have suggestions, please create an [**issue**](https://github.com/Petewg/harbour-core/issues) and/or drop a message.
+
+ ★ _«Documenting is very, very hard; it’s time-consuming. To do it right, you’ve got to do it like programming. You’ve got to deconstruct it, put it together in nice ways, rewrite it when it’s wrong. People don’t do that.»_ — [Ken Thompson](https://en.wikipedia.org/wiki/Ken_Thompson)
 
 <!-- \- Then, if you think this wiki is helpful in your work, you might want to make a _donation_ <sub><a href="https://www.paypal.com/signin?locale.x=en_US&langTgl=en"><img src="https://github.com/Petewg/harbour-core/blob/master/bin/paypal.png" /></a></sub>. If you wish to do so, please, hover your mouse [___here___][id1]  to see my e-mail, which can be used on PayPal to send your donation; sometimes donations do increase the motivation of updating and improving free content wikis, like this one. ;-)
 [id1]: // "pete_westg@protonmail.com" -->
