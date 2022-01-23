@@ -20,11 +20,11 @@ compatibility function. please see/use [**hb_Version( HB_VERSION_PCODE_VER )**](
 * **hb_PIsByRef( `<nParam>` ) *➜* lIsByRef**         
 returns `.T.` if the `nParam` is passed by reference. `nParam` is the number indicating the position of a parameter in the parameter list passed to the function where the check is being done. 
 
+---
+
 * **hb_PRead( `<nPipeHandle>, <@cBuffer>, [<nBytes>], [<nTimeOut>]` ) *➜* nBytesRead**        
 It can be used for unblocking read from pipes, i.e. using handles returned by `hb_processOpen()` function. `<nPipeHandle>` is pipe read handle, `<cBuffer>` is string variable passed by reference with read buffer, `<nBytes>` is maximum number of bytes which can be read, `<nTimeOut>` is timeout in milliseconds to wait for data to read;      
 this function returns when at least one byte can be read. Returned `<nBytesRead>` is number of bytes read from the pipe. On error return `-1`.
-
----
 
 * **hb_processClose( `<hProcess> , [lGentle]` ) *➜* lSuccess**        
 closes an opened process.
