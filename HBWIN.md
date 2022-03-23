@@ -226,6 +226,7 @@ Returns a value `>32` on success, or `<=32` on failure; (see below table of poss
 	SE_ERR_PNF         | 3    | The specified path was not found. 
 	SE_ERR_ACCESSDENIED| 5    | The operating system denied access to the specified file. 
 	SE_ERR_OOM         | 8    | There was not enough memory to complete the operation. 
+	ERROR_BAD_FORMAT   | 11   | The .exe file is invalid (non-Win32 .exe or error in .exe image).
 	SE_ERR_SHARE       | 26   | A sharing violation occurred. 
 	SE_ERR_ASSOCINCOMPLETE|27 | The file name association is incomplete or invalid. 
 	SE_ERR_DDETIMEOUT  | 28   | The DDE transaction could not be completed because the request timed out. 
