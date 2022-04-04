@@ -132,7 +132,8 @@ retrieves the path of the windows directory (f.e. *C:\Windows*)
 
 * **wapi_IsZoomed(`<hWnd>`) *➜* .T.|.F.**     
 
-* **wapi_LoadImage(`[<hInstance>], <cName>, [<nType>], [<nWidth>], [<nHeight>], [<nFlags>]`) *➜* hImage**   
+* **wapi_LoadImage(`[<hInstance>],<cName>,[<nType>],[<nWidth>],[<nHeight>],[<nFlags>]`) *➜* hImage**   
+Loads an icon, cursor, animated cursor, or bitmap. For more about specific parameters, please refer [**MS documentation.**](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-loadimagea#parameters) 
 
 * **wapi_LoadLibraryEx(`[<cDllName>], NIL, [<nFlags>]`) *➜* hLib**   
    Returns a handle (pointer) to the loaded `<cDllName>` module. If the function fails, the return value is `NIL`.   
