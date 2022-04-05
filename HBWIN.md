@@ -83,6 +83,12 @@ Returns the current Windows ANSI [Code Page Identifier](https://msdn.microsoft.c
 
 * **wapi_GetActiveWindow() *➜* hWnd**      
 
+* **wapi_GetCurrentProcess() *➜* hProcess**   
+Returns a pseudo handle to the current process. See more [here...](https://docs.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getcurrentprocess)
+
+* **wapi_GetCurrentProcessId() *➜* nProcID**   
+Returns the process identifier (integer) of the calling process, which uniquely identifies it throughout the system, until it's termination.
+
 * **wapi_GetLastError() *➜* nErrorCode**      
 returns the calling thread's last-error code value. 
  As stated [by MS](https://msdn.microsoft.com/en-us/library/windows/desktop/ms679360(v=vs.85).aspx) "The last-error code is maintained on a per-thread basis. Multiple threads do not overwrite each other's last-error code." 
