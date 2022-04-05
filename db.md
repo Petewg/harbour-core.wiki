@@ -211,8 +211,8 @@ the current area is used, which means any dbf that already is opened in the area
 
 Harbour db\* extensions
 ----
-* **hb_dbCreateTemp(`<cAlias>, <aStruct>, <cRDD>, <cCodePage>, <nConnection>`) *➜* lSuccess**        
-Generates and opens a new `.dbf` file with a temporary filename in exclusive mode, deletes it automatically when closed. All indexes created for this table, should ideally have the temporary flag on, so those get deleted too, when closed.
+* **hb_dbCreateTemp(`<cAlias>, <aStruct>, [<cRDD>], [<cCodePage>], [<nConnection>]`) *➜* lSuccess**        
+Creates a new *temporary* `.dbf` file, with structure specified by `<aStruct>`. The file is being created inside the temporary folder designated by the %temp%  environment variable. After successful creation, it is opened, in **exclusive** mode, with the given `cAlias` alias and eventually, is deleted automatically, upon closing. All indexes created for this table, should ideally have the temporary flag on, so those get deleted too, when they closed.
 
 * **hb_dbDetach(`[<nWorkArea>|<cAlias>], [<xCargo>]`) *➜* lSuccess**     
 the function detaches a work-area from current thread and move it to special hidden holder. 
