@@ -20,7 +20,7 @@ Function returns the number of fonts added or zero on failure.
 \- If `<lNoOverwrite>` is FALSE (or not passed at all) and the new file specified by `<cDestinationFileName>` already exists, the function **overwrites** the existing file. If it's TRUE and the new file already exists, the function fails. 
 In any case (and regardless of `<lNoOverwrite>`), if the destination file already exists and has the FILE_ATTRIBUTE_HIDDEN or FILE_ATTRIBUTE_READONLY attribute set, the function will fail with ERROR_ACCESS_DENIED.   
 \- Returns `.T.` on success or `.F.` on failure. Use wapi_GetLastError() to retrieve a specific error description.  
-:exclamation:NOTE: *this function is available on [Harbour 3.4 fork](https://vszakats.github.io/harbour-core/) only! (I've put it here because it's a nice function :-) and should be adapted and merged into 3.2)*     
+:exclamation:NOTE: *this function is available in [Harbour 3.4 fork](https://github.com/vszakats/hb) only! I'm citing it here because **a)** it's a nice function --I do use it already in my personal hb 3.2 build 🙂 and **b)** it should be adapted and merged into official Harbour 3.2*     
 
 - #### wapi_CreateDC(`[<cDriver>], [<cDeviceName>], [<cOUtput>], <pDeviceMode>`) ➜ hDC` 
    creates a device context (DC) for a device using the specified name.\
