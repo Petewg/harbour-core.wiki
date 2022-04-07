@@ -478,6 +478,30 @@ Windows registry functions (incomplete...)\
 
 * **win_regWrite( cRegPath, xValue, nType, nRegSam ) *➜* lResult** 
 #
+
+* **win_ReportEvent(`[cUNCServerName],<cSourceName>,<nType>,<nCategory>,<nEventID>,<cMessage|acMessages>,[cRawData]`) *➜* lResult**    
+"Writes an entry at the end of the specified event log."   
+`cUNCServerName`: The Universal Naming Convention (UNC) name of the remote server on which this operation is to be performed. If this parameter is NULL, the local computer is used.   
+`cSourceName`: The name of the event source whose handle is to be retrieved. The source name must be a subkey of a log under the Eventlog registry key. Note that the Security log is for system use only.   
+`nType`: The type of event to be logged. This parameter can be one of the following values.   
+ 				
+  #Macro             |Value |Meaning
+  :------------------|:----:|:------------
+  WIN_EVENTLOG_SUCCESS | 0x0000 | Information event
+  WIN_EVENTLOG_AUDIT_FAILURE | 0x0010	| Failure Audit event
+  WIN_EVENTLOG_AUDIT_SUCCESS | 0x0008 | Success Audit event
+  WIN_EVENTLOG_ERROR_TYPE    | 0x0001  | Error event
+  WIN_EVENTLOG_INFORMATION_TYPE | 0x0004 | Information event
+  WIN_EVENTLOG_WARNING_TYPE | 0x0002 | Warning event 
+
+  `nCategory`: The event category. This is source-specific information; the category can have any value. For more information, see Event Categories.   
+  `nEventID` : The event identifier. The event identifier specifies the entry in the message file associated with the event source. For more information, see Event Identifiers.   
+  `cMessage|acMessages`: String or array of strings that will be displayed to the user by Windows Event Viewer.   
+  `cRawData`: buffer containing the binary data. (optional)   
+   **example usage:** ` lSuccess := win_ReportEvent( NIL, "MyApplication", WIN_EVENTLOG_SUCCESS, 0, 0, { "Stop running", "Start diving" } ) `   
+
+
+#
 * **win_serviceControl**
 
 * **win_serviceDelete(`cServiceName, lStop`) *➜* lResult**
