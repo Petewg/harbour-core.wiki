@@ -502,7 +502,10 @@ Windows registry functions (incomplete...)\
 
 
 #
-* **win_serviceControl**
+* **win_serviceControl(`<cServiceName>, <nControlCode>`) *➜* lResult**   
+Sends a control code to a service.   
+`cServiceName`: The name of the service to send the control-code. This is the ServiceName used to install the service by `win_serviceInstall()`.   
+`nControlCode`: The control-code to be send. See [**here**](https://docs.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-controlservice#parameters) possible values of control codes.  
 
 * **win_serviceDelete(`cServiceName, lStop`) *➜* lResult**
 
