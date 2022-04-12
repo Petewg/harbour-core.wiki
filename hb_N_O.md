@@ -48,7 +48,7 @@ converts any numeric value to a string, trimming all the surplus spaces, equival
 Returns either "stringified" (converted to string) `<nValue>` or a **null string**, if the `<nValue>` passed is not numeric or NIL (i.e.: not passed). Worth noting that **no** RTE occurs when improper values passed.     
 
 * **hb_NtoT(`<nValue>`) *➜* tTimeStamp**      
-converts the given `nValue` (which, presumably is the numeric value obtained by a previous call of function `hb_TtoN()`) to a timestamp (`valtype == T`).
+converts to a *timestamp* the given `nValue`, which is a *numeric* value that might have been obtained by a previous call of counterpart function `hb_TtoN()`.
 
 * **hb_NumToHex(` <nDecNumber> [, <nHexDigits> ] `) *➜* cHexNumber**      
 Transforms a decimal numeric value (or pointer) to a hexadecimal format (string). 
