@@ -47,8 +47,8 @@ Returns "stringified" value of `<nValue>`, preserving all (or at least
 converts any numeric value to a string, trimming all the surplus spaces, equivalent to 'LTrim(Str( nNumber ))'.   
 Returns either "stringified" (converted to string) `<nValue>` or a **null string**, if the `<nValue>` passed is not numeric or NIL (i.e.: not passed). Worth noting that **no** RTE occurs when improper values passed.     
 
-* **hb_NtoT(` <nValue> `) *➜* tTimeStamp**      
-converts the given numeric time-value `nValue` (which, supposedly, is a [Unix time](https://en.wikipedia.org/wiki/Unix_time) value) to a timestamp (i.e. `valtype == T`).
+* **hb_NtoT(`<nValue>`) *➜* tTimeStamp**      
+converts the given `nValue` (which, presumably is the numeric value obtained by a previous call of function `hb_TtoN()`) to a timestamp (`valtype == T`).
 
 * **hb_NumToHex(` <nDecNumber> [, <nHexDigits> ] `) *➜* cHexNumber**      
 Transforms a decimal numeric value (or pointer) to a hexadecimal format (string). 
