@@ -3,7 +3,7 @@
 * **[[Harbour Make Tool|Make tools#Harbour Make Tool \(hbmk2 3\.2\.0dev r2013\-04\-03 03:33\)]] (scroll/read further down in this page)**
 * [Harbour Make Tool (hb 3.4 fork)](https://github.com/vszakats/harbour-core/blob/master/utils/hbmk2/doc/hbmk2.en.md)
 * [HbIDE](https://sourceforge.net/projects/qtcontribs/files/HbIDE/) (Qt based IDE)
-* [**xMate IDE** (binaries)](https://github.com/Petewg/MgM/tree/master/comp/ide) and [users-group at yahoo](https://groups.yahoo.com/neo/groups/xmate_users/info)
+* [**xMate IDE** (binaries)](https://github.com/Petewg/MgM/tree/master/comp/ide) and <s>users-group at yahoo (https://groups.yahoo.com/neo/groups/xmate_users/info)</s> (dead link! --along with other "old good things" at yahoo; decided to left it here just "for the record"...)
 
 * <u>**DB\* Tools**</u>
    * **[DBU binaries](https://github.com/Petewg/harbour-core/tree/master/extras/dbu)**   
