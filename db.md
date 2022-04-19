@@ -111,6 +111,15 @@ Move to the first logical record.
 return and optionally change information about a database file opened in a work area.\
 The `<nInfoType>` argument determines the type of information, as specified by constants defined in the [**dbinfo.ch**](https://raw.githubusercontent.com/harbour/core/master/include/dbinfo.ch) header file. Worth to note that not all those constants (and the supplied by them info) are supported on all RDDs.
 
+* **__dbLocate(`<bFor>,[<bWhile>],[<nNext>],[<nRecno>],[<lRest>]`) *➜* NIL**         
+This is the "functionalized" version of `LOCATE` command.    
+   ```Harbour
+      (alias)->( __dbLocate( {|| (alias)->Fieldname == xVal } ) )
+   ```
+   Suggested for use in cases where the relevant command is not convenient or applicable, f.e. into code-blocks or in expressions, 
+--not to mention that it'd possibly be an attractive option for any 'command-haters' out there... :-)
+
+
 * **dbOrderInfo(`<nInfoType>, [<cIndexFile>], [<cOrder> | <nPosition>], [<expNewSetting>]`) *➜* uCurrentSetting**         
 return and optionally change information about orders and index files. Refer to 'dbinfo.ch' header file for more.
 
