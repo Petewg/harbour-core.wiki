@@ -245,8 +245,7 @@ Returns a value `>32` on success, or `<=32` on failure; (see below table of poss
 
 * **wapi_ShellExecute_Wait(`[<hWnd>],[<cOperation>],[<cFile>],[<cParameters>],[<cWorkDirectory>],[<nShowCmd>]`) *➜* nResult**    
 The function acts just like *wapi_ShellExecute()* (see above), but it ***waits*** **for the completion** of `<cOperation>` before returning to caller.
-The program flow is suspended until the process, that been initiated by this function, is signaled, which practically happens upon its termination,  
-(although, such a suspension may have undesirable impact on the smooth functionality of application).   
+The program flow is suspended until the process, that been initiated by this function, is signaled, which practically happens upon its termination (although, such a suspension may have undesirable impact on the smooth functionality of application).   
 #
 
 * **wapi_ShowWindow(`<hWnd>, [<nShowCmd>]`) *➜* lPrevShowState**    
