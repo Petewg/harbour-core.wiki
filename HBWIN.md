@@ -244,8 +244,8 @@ Returns a value `>32` on success, or `<=32` on failure; (see below table of poss
 	SE_ERR_DLLNOTFOUND | 32   | The specified DLL was not found.
 
 * **wapi_ShellExecute_Wait(`[<hWnd>],[<cOperation>],[<cFile>],[<cParameters>],[<cWorkDirectory>],[<nShowCmd>]`) *➜* lSuccess**    
-The function similarly to *wapi_ShellExecute()* (see above), but it ***waits*** **for the completion** of `<cOperation>` before returning to caller.
-The program flow is suspended until the asked operation, that been initiated by this function, is signaled, which practically happens upon its termination (this does not necessarily means and the termination of any other process triggered by the operation, f.e., the termination of an editor opened to edit the `cFile`).   
+The function is similar to *wapi_ShellExecute()* (see above), but it ***waits*** **for the completion** of `<cOperation>` before returning to caller.
+The program flow is suspended until the asked operation, that been initiated by this function, is signaled, which practically happens upon its termination (this does not necessarily means and the completion/termination of any other process triggered by the operation, f.e., the termination of an editor opened to edit the `cFile`).   
 #
 
 * **wapi_ShowWindow(`<hWnd>, [<nShowCmd>]`) *➜* lPrevShowState**    
