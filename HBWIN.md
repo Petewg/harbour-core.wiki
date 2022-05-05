@@ -220,8 +220,9 @@ value passed to SetTimer. If the application calls SetTimer with hWnd set to NUL
 #
 -->
 
-* **wapi_ShellExecute(`[<hWnd>], [<cOperation>], [<cFile>], [<cParameters>], [<cWorkDirectory>], [<nShowCmd>]`) *➜* nResult**    
-(shell) performs the `cOperation` on `cFile`. `cParameters` are optional parameters that are passed to operation.   
+* **wapi_ShellExecute(`[<hWnd>],[<cOperation>],[<cFile>],[<cParameters>],[<cWorkDirectory>],[<nShowCmd>]`) *➜* nResult**    
+(shell) performs the `cOperation` on `cFile`.    \
+`cParameters` are optional parameters that are passed to operation.   
 Possible values for `<cOperation>` is 'edit', 'explore', 'open', 'print', 'play(?)', 'properties(?)'.   
 (Read complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb762153(v=vs.85).aspx))   
 Returns a value `>32` on success, or `<=32` on failure; (see below table of possible errors)     
@@ -241,6 +242,10 @@ Returns a value `>32` on success, or `<=32` on failure; (see below table of poss
 	SE_ERR_DDEBUSY     | 30   | The DDE transaction could not be completed because other DDE transactions were being processed.
 	SE_ERR_NOASSOC     | 31   | There is no application associated with the given file name extension. This error will also be returned if you attempt to print a file that is not printable.
 	SE_ERR_DLLNOTFOUND | 32   | The specified DLL was not found.
+
+* **wapi_ShellExecute_Wait(`[<hWnd>],[<cOperation>],[<cFile>],[<cParameters>],[<cWorkDirectory>],[<nShowCmd>]`) *➜* nResult**    
+The function acts just like *wapi_ShellExecute()* (see above), but it ***waits*** **for the completion** of `<cOperation>` before returning to caller.
+Practically this means, the program flow is suspended until the process, that been initiated by this function, is finished, failed, abandoned or timeout-ed.    
 #
 
 * **wapi_ShowWindow(`<hWnd>, [<nShowCmd>]`) *➜* lPrevShowState**    
