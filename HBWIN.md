@@ -2,7 +2,7 @@
 ### HBWIN library documentation   
 For a complete catalog of available functions (names only), see [hbwin.hbx](https://raw.githubusercontent.com/harbour/core/master/contrib/hbwin/hbwin.hbx). Currently, not all of these functions are documented here (nor in any other site, as far as I know). However, most of **`hbwin`** library functions are actually wrappers for [WinAPI](https://en.wikipedia.org/wiki/Windows_API)<sup><em><b>\[1\]</b></em></sup> functions (conventionally prefixed by `wapi_` or `win_`), so, taking a look at relevant [MS Docs](https://docs.microsoft.com/en-us/) sites (f.e.: [here](https://social.msdn.microsoft.com/Search/en-US) or [here](https://docs.microsoft.com/en-us/windows/desktop/api/)) can provide helpful documentation about their usage.   
 
-<sup><em><b>\[1\]</b></em></sup>Since Windows10 release, the WinAPI has significantly evolved. Here is an interesting article about "[Upgrade your code to the Universal CRT](https://docs.microsoft.com/en-us/cpp/porting/upgrade-your-code-to-the-universal-crt?view=msvc-160)" that might worth a read.
+<sup><em><b>\[1\]</b></em></sup>Since Windows10 release, the WinAPI has significantly evolved. Here is an interesting article about "[Upgrade your code to the Universal CRT](https://docs.microsoft.com/en-us/cpp/porting/upgrade-your-code-to-the-universal-crt?view=msvc-160)" that might be worth reading.
 
 - - - -
 
