@@ -84,9 +84,14 @@ same as 'Stuff()' but applicable to UTF8 encoded text.
 * **hb_utf8SubStr() *➜* cString**        
 same as 'SubStr()' but applicable to UTF8 encoded text.
 
-* **hb_utf8ToStr( `<cUTF8Str> [, <cCPID>]` ) *➜* cStr**       
+* **hb_utf8ToStr(`<cUTF8Str> [, <cCPID>]`) *➜* cStr**       
 it performs "translation" from UTF-8 to `<cCPID>` Harbour codepage id, f.e.: "EN", "ES", "ESWIN" etc.   
 `<cUTF8Str>` supposed to be a UTF-8 encoded string.   
 When `<cCPID>` is not given then the default HVM codepage (i.e. that set by hb_cdpSelect()) is used.
+
+* **hb_UTF8ToStrBox(`<cUTF8String>`) ➜ <cBoxCharsStringEncodedIn_GT_BOXCP**    
+returns a string consisted of box characters, trans-coded from *`UTF-8`*  to *`GT_BOXCP`* code-page, which may differ from the main code-page.
+In other words, this is a trans-code function specific to 'Box characters', needed because `hb_utf8ToStr()` (see above) will convert the given UTF-8 string to *main* or *given* code-page, while the code-page of box drawing characters might have been setup **differently**, with `HB_GTI_BOXCP` (see `hb_gtInfo()` function). This function will take into account that setting, which may or may not be the same as the main used code-page.
+
 
 [**:back:  Home**](./Home)   
