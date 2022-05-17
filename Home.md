@@ -1,4 +1,7 @@
-## ![id0](https://harbour.github.io/art/harbour-button.png) **Harbour Dictionary of Functions**<img src="https://harbour.github.io/images/harbour.svg" alt="Harbour logo" width="72" height="48"> ![Hits](https://hitcounter.pythonanywhere.com/count/tag.svg?url=https%3A%2F%2Fgithub.com%2FPetewg%2Fharbour-core)
+## ![id0](https://harbour.github.io/art/harbour-button.png) **Harbour Dictionary of Functions**<img src="https://harbour.github.io/images/harbour.svg" alt="Harbour logo" width="72" height="48"> [![Hits](https://hits.sh/github.com/Petewg/harbour-core/wiki.svg?extraCount=23408&color=379dfe&logo=42)](https://hits.sh/github.com/Petewg/harbour-core/wiki/)
+<!--
+![Hits](https://hitcounter.pythonanywhere.com/count/tag.svg?url=https%3A%2F%2Fgithub.com%2FPetewg%2Fharbour-core)
+-->
 \- This is an **alphabetical**<sup><b>1</b></sup> list of [**Harbour programming language**](https://github.com/harbour/core) [functions](http://foldoc.org/functions), along with a brief description, created with the primary aim to be used as a **quick reference,** by Harbour programmers.    
 
 \- In case you found errors or have suggestions, please create an [**issue**](https://github.com/Petewg/harbour-core/issues) and/or drop a message.
