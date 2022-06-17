@@ -63,13 +63,13 @@ retruns the value of the `<cEnvVar>` environment variable or `<cDefaultValue>` o
 * **hb_GetStdIn()**   
 
 * **hb_GetStdOut()**   
-   
+
+#
+
 * **hb_gtAlert(cMessage, [aOptions|"Ok"],[cColorNorm],[cColorHigh],[nDelay]) ➜ nSelection**   
 same as [hb_Alert()](../hb_A#hb_alert/) with an additional parameter to define hi-light color of displayed option(s).   
 In fact, the `hb_Alert()` invokes this very function to perform the `Alert` service.
 
-
-#
 * **hb_gtCreate(`<cGtName>`) ➜ pGT**   
 Creates a new graphic terminal window; this way an application can create many different windows (even in single thread programs) and switch between them by applying their pointers to `hb_gtSelect()` (see below).   
 `<cGtName>` is the literal name of a GT that have such capabilities, like f.e., `GTXWC` (XWindow Console) or `GTWVT` (Windows GUI console).   
