@@ -53,6 +53,8 @@ Below is a sample code utilizing `hb_Get()` to create a password-like Get object
       RETURN RTrim( cPass )
    ```
 
+* **hb_GetEnv(`<cEnvVar>, [<cDefaultValue>]`) *➜* cValue**        
+retruns the value of the `<cEnvVar>` environment variable or `<cDefaultValue>` or an empty string if `<cEnvVar>` does not exist and no `<cDefaultValue>` specified.   
 
 * **hb_GetReadVar()**   
 
@@ -62,13 +64,9 @@ Below is a sample code utilizing `hb_Get()` to create a password-like Get object
 
 * **hb_GetStdOut()**   
    
-* **hb_GetEnv(`<cEnvVar>, [<cDefaultValue>]`) *➜* cValue**        
-retruns the value of the `<cEnvVar>` environment variable or `<cDefaultValue>` or an empty string if `<cEnvVar>` does not exist and no `<cDefaultValue>` specified.   
-
 * **hb_gtAlert(cMessage, [aOptions|"Ok"],[cColorNorm],[cColorHigh],[nDelay]) ➜ nSelection**   
 same as [hb_Alert()](../hb_A#hb_alert/) with an additional parameter to define hi-light color of displayed option(s).   
 In fact, the `hb_Alert()` invokes this very function to perform the `Alert` service.
-
 
 
 #
