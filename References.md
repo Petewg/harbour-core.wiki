@@ -6,7 +6,8 @@
     ▸  *it's not complete, (it hardly could be, given the great volume of harbour-project, i.e., language elements, commands/fucntions, preprocessor, compiler, contrib libriaries, make tool, et.c.) but finally is there, and after a heavy re-engineering by Viktor, now it has some very nice features one of which is the ability for volunteers to create new (or edit the existing) documentation...*    
 
  * [**Clipper - Norton Guides**](http://www.x-hacker.org/ng/53guide/index.html)   
-    ▸  Harbour is 100% backward compatible with Clipper, which means it includes all legacy functions with identical names, same syntax and functionality. Hence, this online *Guide To CA-Clipper* is a good way to get help for all those functions. Alternatively, look [***here***](https://www.itlnet.net/programming/program/Reference/c53g01c/menu.html).   
+    ▸  Harbour is 100% backward compatible with Clipper, which means it includes all legacy functions with identical names, same syntax and functionality. Hence, this online *Guide To CA-Clipper* is a good way to get help for all those functions.    
+    ▸  Alternatively, look [***here***](https://www.itlnet.net/programming/program/Reference/c53g01c/menu.html).   
     ▸  Also, [***here***](http://www.x-hacker.org/ng/) you can find plenty of useful content for __[*CA-Clipper Tools*](http://www.x-hacker.org/ng/tools1-3/index.html), [*Nanform Toolkit*](http://www.x-hacker.org/ng/nanfor/index.html)__ and more...   
  * [**Harbour for beginners**](http://www.kresin.ru/en/hrbfaq_3.html) (by Alexander Kresin)   
     ▸ don't be misled by the "beginners" of the title! Alexander's page is an essential **"must-read!"**, for any serious harbour programmer. 
