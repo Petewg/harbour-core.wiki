@@ -284,8 +284,16 @@ does not affect the *actual* descending *flag* created by the indexing processes
 If an invalid value for `<cOrder>|<nPosition>` is specified or the `<cIndexFile>` (if passed) is not open, a run-time error occurs. All arguments are optional.   
 the function always returns the current state, i.e. the state before any change.
 
+* **ordDestroy(`<cOrderName>|<nOrderNum>[,<cOrderBagName>]`) ➜ lResult**   
+this functions destroys (i.e. physically removes) the specified order from the current or from the given orderBag.   
+`<cOrderName>|<nOrderNum>` is the name or the ordinal number of the order to be removed from the current
+or specified work area.   
+`<cOrderBagName>` is the name of a disk file containing the orders.  It might be specified as the file name with or
+without the path name. If no extension included, the default extension of the current RDD is used.   
+**Warning:** in [**Harbour Reference Guide**](https://harbour.github.io/doc/clc53.html#orddestroy) it is, *incorrectly*, pointed out that *"ordDestroy() is not supported for `DBFNDX` and `DBFNTX`"*. I do not know about `DBFNDX` (never have used it), but in `DBFNTX` rdd, this function **is perfectly supported!**. Also, the returned value of ordDestroy() is Boolean (true or false, denoting, obvioulsy, the result of the operation) and not NIL as it is noted there. (TODO: try to edit the content in there!)
 
-* **ordIsUnique(`[<cOrder> | <nPosition>], [<cIndexFile>]`) *➜* lUnique**   
+
+* **ordIsUnique(`[<cOrder> | <nPosition>], [<cIndexFile>]`) ➜ lUnique**   
 The function returns the status of the indicated order's unique flag as a logical value.   
 `<cOrder> | <nPosition>` is either the name of the order or its position in the order list. If omitted or NIL, the controlling
 order is assumed. Specifying an invalid order will raise a runtime error.
@@ -293,12 +301,12 @@ order is assumed. Specifying an invalid order will raise a runtime error.
 drive and directory (no extension should be specified). If `<cIndexFile>` is not open by the current process, a runtime error is raised. Use this argument with `<cOrder>` to remove ambiguity when there are two or more orders with the same name in different index files.
 
 
-* **ordKey( `<cOrderName>|<nOrder> [, <cOrderBagName>]` ) *➜* cIndexKey**     
+* **ordKey( `<cOrderName>|<nOrder> [, <cOrderBagName>]` ) ➜ cIndexKey**     
 returns the key expression of an order.      
 `<cOrderName>` is the name of the order or alternatively `<nOrder>` is the position in the order list.      
 `<cOrderBagName>` is the name of index file in the disk that contains one or more orders. Is required only when multiple index files are opened and contain indexes with the same `<cOrderName>`.      
 
-* **ordKeyAdd(`[<cOrder>|<nPosition>],[<cIndexFile>],[<expKeyValue>]`) *➜* lOk**     
+* **ordKeyAdd(`[<cOrder>|<nPosition>],[<cIndexFile>],[<expKeyValue>]`) ➜ lOk**     
 adds keys to a custom built order which is an order that is
      not automatically maintained by the DBFCDX driver.  You can determine if
      an order is custom built using DBORDERINFO(DBOI_CUSTOM, ...).  When you
