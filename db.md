@@ -2,7 +2,7 @@ Back to [[Home]]
 
 ### Database handling functions  `db***()` , `hb_db***()`, f***() & `ord***()`
 
-#### Database functions
+### Database functions
 * **dbAppend(`[<lUnLockAll>]`) *➜* `<lSuccess>`**        
 adds a new empty record to the end of the database in the current or aliased work area. By default
 `[<lUnLockAll>]` is .T. which means that all pending locks are released.
@@ -256,7 +256,7 @@ Alternatively, instead of a Boolean flag, this 4-th parameter accepts a numeric 
 Unconditional (!) and permanent zapping (i.e., physically clearing all data) of a `.dbf` file, which is open in current work area. The deletion process includes not only the opened dbf file but any related memo and opened indexes files. (Note: Actual function doing the zapping is the `__DBZap()` to which is internally "translated" the `hb_dbZap()`) 
 
 
-#### Field handling functions
+### Field handling functions
 * **FCount() *➜* nFields**         
 Returns the number of fields in the current work area.
 
@@ -292,9 +292,8 @@ returns a code block accessing the field variable `<cFieldName>` in the `<nWorkA
 returns .T. if the last search operation in a work area was successful. Returns .F. if nothing found or no work area is used.   
 See also: *dbSeek(), __dbSeek()* and *__dbLocate()*   
 #
-   
-   
-#### Order management functions
+      
+### Order management functions
 * **ordCondSet( `[<cForCondition>], [<bForCondition>], [<lAllRecords>], [<bWhileCondition>], [<bEval>], [<nInterval>], [<nStart>], [<nNext>], [<nRecord>], [<lRest>], [<lDescend>], [<reserved>], [<lAdditive>], [<lCurrent>], [<lCustom>], [<lNoOptimize>], [<cWhileCondition>], [<lTemporary>], [<lUseFilter>], [<lExclusive>]`) *➜* lSucces**     
 set the condition and scope for an order and returns true on success, false on error. 
 
