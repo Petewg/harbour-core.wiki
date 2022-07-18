@@ -1,6 +1,6 @@
 Back to [[Home]]   
 
-# Database handling functions  `db***()` , `hb_db***()`, `ord***()`
+## Database handling functions  `db***()` , `hb_db***()`, `ord***()`
  
 
 Database functions
@@ -43,7 +43,6 @@ Flushes the memory buffer and performs a hard-disk write for all work areas. IOW
 This function is the "functionalized" counterpart of **`COPY TO`** command. 
 In fact, the **`COPY TO`** command is transcribed as a call to this function via a **`#command`** found into [`/include/std.ch`](https://github.com/harbour/core/blob/edbafd4e1dad68784566dbbd48c9068ba772bf63/include/std.ch#L395)
 header file, which file is automatically included/preprocessed by the compiler on every compilation. It has the advantage that it can be used in expressions, where the command cannot.
-
 
 * **dbCreate(`<cFileName>,<aStruct>,[<cRDD>],[<lKeepOpen>],[<cAlias>],[<cDelimArg>],[<cCodePage>],[<nConnection>]`) *➜* `<lSuccess>`**        
 Create a database file (a dbf) from a database structure array.\
@@ -258,7 +257,7 @@ Alternatively, instead of a Boolean flag, this 4-th parameter accepts a numeric 
 
 * **hb_dbZap() *➜* NIL**    
 Unconditional (!) and permanent zapping (i.e., physically clearing all data) of a `.dbf` file, which is open in current work area. The deletion process includes not only the opened dbf file but any related memo and opened indexes files. (Note: Actual function doing the zapping is the `__DBZap()` to which is internally "translated" the `hb_dbZap()`) 
-#
+
 
 Field handling functions
 ---
@@ -293,14 +292,13 @@ see hb_FieldType()
 
 * **FieldWBlock(`<cFieldName>, <nWorkArea>`) *➜* bFieldWBlock**         
 returns a code block accessing the field variable `<cFieldName>` in the `<nWorkArea>`, or `NIL` when an illegal parameter is passed. The code block accepts one parameter used to assign a value to the field.
-
 #
 * **Found() *➜* lSuccess**         
-returns .T. if the last search operation in a work area was successful. Returns .F. if nothing found or no work area is used. 
-
+returns .T. if the last search operation in a work area was successful. Returns .F. if nothing found or no work area is used.   
+See also: *dbSeek(), __dbSeek()* and *__dbLocate()*   
 #
-
-
+   
+   
 Order management functions
 ---
 * **ordCondSet( `[<cForCondition>], [<bForCondition>], [<lAllRecords>], [<bWhileCondition>], [<bEval>], [<nInterval>], [<nStart>], [<nNext>], [<nRecord>], [<lRest>], [<lDescend>], [<reserved>], [<lAdditive>], [<lCurrent>], [<lCustom>], [<lNoOptimize>], [<cWhileCondition>], [<lTemporary>], [<lUseFilter>], [<lExclusive>]`) *➜* lSucces**     
