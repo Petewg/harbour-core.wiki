@@ -1,7 +1,6 @@
 Back to [[Home]]   
 
 # Database handling functions  `db***()` , `hb_db***()`, `ord***()`
-
  
 
 Database functions
@@ -87,7 +86,8 @@ returns the alias name of the currently selected work area. Compatibility functi
 
 * **dbFieldInfo(`<nInfoType>, <nFieldPos>`) -*➜* xFieldInfo**         
 returns a field information from the replaceable database driver (RDD).\
-Refer to [**dbinfo.ch**](https://raw.githubusercontent.com/harbour/core/master/include/dbinfo.ch) and [**dbstruct.ch**](https://raw.githubusercontent.com/harbour/core/master/include/dbstruct.ch) header files for available `<nInfoTypes>`.
+Refer to [**dbinfo.ch**](https://raw.githubusercontent.com/harbour/core/master/include/dbinfo.ch) and [**dbstruct.ch**](https://raw.githubusercontent.com/harbour/core/master/include/dbstruct.ch) header files for available `<nInfoTypes>`.   
+See also Field Handling Legacy functions down this page
 
 * **dbFileGet(`<nFieldPos>, <cTargetFile>, <nMode>`) *➜* lSuccess**         
 `<nFieldPos>` is the position of the field in the database file, `<cTargetFile>` is the name of the file where the field data will be written, including an optional drive, directory and extension. If `<cTargetFile>` does not exist, it is created. If it exists and can be opened in exclusive mode the file is written to without warning or error. (check NetErr()).      
@@ -221,7 +221,6 @@ the current area is used, which means any dbf that already is opened in the area
 `<cCodePage>` is the Harbour CP to be used by the work area.   
 `[<nConnection>` (TODO!)   
 
-
 Harbour db_\* extensions
 ----
 * **hb_dbCreateTemp(`<cAlias>, <aStruct>, [<cRDD>], [<cCodePage>], [<nConnection>]`) *➜* lSuccess**        
@@ -259,6 +258,47 @@ Alternatively, instead of a Boolean flag, this 4-th parameter accepts a numeric 
 
 * **hb_dbZap() *➜* NIL**    
 Unconditional (!) and permanent zapping (i.e., physically clearing all data) of a `.dbf` file, which is open in current work area. The deletion process includes not only the opened dbf file but any related memo and opened indexes files. (Note: Actual function doing the zapping is the `__DBZap()` to which is internally "translated" the `hb_dbZap()`) 
+#
+Filed handling functions
+---
+
+* **FCount() *➜* nFields**         
+Returns the number of fields in the current work area.
+
+* **FieldBlock(`<cFieldName>`) *➜* bFieldBlock**         
+returns a code block that, when evaluated, sets or gets the value of the given field. If `<cFieldName>` does
+not exist in the specified work area, it returns an empty block.
+
+* **FieldDec()**         
+see hb_FieldDec()
+
+* **FieldGet(`<nFieldPos>`) *➜* xFieldValue|NIL**         
+returns the value of the field in the `<nFieldPos>` position or NIL for invalid <nFieldPos>. 
+
+* **FieldLen()**         
+see hb_FieldLen()
+
+* **FieldName(`<nFieldPos>`) *➜* cFieldName**         
+returns the name of the field in the <nFieldPos> position as a character string, or a null string ("") for invalid `<nFieldPos>`. 
+
+* **FieldPos(`<cFieldName>`) *➜* nFieldPos**         
+returns the ordinal position of the field `<cFieldName>` in the work area. If there is no field with this name returns `0`.
+
+* **FieldPut(`<nFieldPos>, <expAssign>`) *➜* ValueAssigned**         
+returns the value assigned to the specified field, or NIL for invalid `<nFieldPos>`.
+ 
+* **FieldType()**         
+see hb_FieldType()
+
+* **FieldWBlock(`<cFieldName>, <nWorkArea>`) *➜* bFieldWBlock**         
+returns a code block accessing the field variable `<cFieldName>` in the `<nWorkArea>`, or `NIL` when an illegal parameter is passed. The code block accepts one parameter used to assign a value to the field.
+
+#
+* **Found() *➜* lSuccess**         
+returns .T. if the last search operation in a work area was successful. Returns .F. if nothing found or no work area is used. 
+
+#
+
 
 Order management functions
 ---
@@ -379,7 +419,6 @@ Optional parameter `<lCurrentRec>` specifies whether the search shall start from
 `<lBackwards>` flag determines the direction the lookup is performed. If it's `.F.` (which is the default value) the search goes forwards up to the end of file, if it's `.T.`, the search is backward, i.e., towards the beginning of file.   
 *NOTE: This function is a Harbour extension (does not exist in the original CA-Cl\*pper).*
  
-
 ---
 
 
