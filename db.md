@@ -1,10 +1,8 @@
 Back to [[Home]]   
 
-## Database handling functions  `db***()` , `hb_db***()`, `ord***()`
- 
+### Database handling functions  `db***()` , `hb_db***()`, f***() & `ord***()`
 
-Database functions
----
+#### Database functions
 * **dbAppend(`[<lUnLockAll>]`) *➜* `<lSuccess>`**        
 adds a new empty record to the end of the database in the current or aliased work area. By default
 `[<lUnLockAll>]` is .T. which means that all pending locks are released.
@@ -220,8 +218,7 @@ the current area is used, which means any dbf that already is opened in the area
 `<cCodePage>` is the Harbour CP to be used by the work area.   
 `[<nConnection>` (TODO!)   
 
-Harbour db_\* extensions
-----
+#### Harbour db_\* extensions
 * **hb_dbCreateTemp(`<cAlias>, <aStruct>, [<cRDD>], [<cCodePage>], [<nConnection>]`) *➜* lSuccess**        
 Creates a new *temporary* `.dbf` file, with structure specified by `<aStruct>`. The file is being created inside the temporary folder designated by the %temp%  environment variable. After successful creation, it is opened, in **exclusive** mode, with the given `cAlias` alias and eventually, is deleted automatically, upon closing. All indexes created for this table, should ideally have the temporary flag on, so those get deleted too, when they closed.
 
@@ -259,9 +256,7 @@ Alternatively, instead of a Boolean flag, this 4-th parameter accepts a numeric 
 Unconditional (!) and permanent zapping (i.e., physically clearing all data) of a `.dbf` file, which is open in current work area. The deletion process includes not only the opened dbf file but any related memo and opened indexes files. (Note: Actual function doing the zapping is the `__DBZap()` to which is internally "translated" the `hb_dbZap()`) 
 
 
-Field handling functions
----
-
+#### Field handling functions
 * **FCount() *➜* nFields**         
 Returns the number of fields in the current work area.
 
@@ -299,8 +294,7 @@ See also: *dbSeek(), __dbSeek()* and *__dbLocate()*
 #
    
    
-Order management functions
----
+#### Order management functions
 * **ordCondSet( `[<cForCondition>], [<bForCondition>], [<lAllRecords>], [<bWhileCondition>], [<bEval>], [<nInterval>], [<nStart>], [<nNext>], [<nRecord>], [<lRest>], [<lDescend>], [<reserved>], [<lAdditive>], [<lCurrent>], [<lCustom>], [<lNoOptimize>], [<cWhileCondition>], [<lTemporary>], [<lUseFilter>], [<lExclusive>]`) *➜* lSucces**     
 set the condition and scope for an order and returns true on success, false on error. 
 
