@@ -87,7 +87,7 @@ returns the alias name of the currently selected work area. Compatibility functi
 * **dbFieldInfo(`<nInfoType>, <nFieldPos>`) -*➜* xFieldInfo**         
 returns a field information from the replaceable database driver (RDD).\
 Refer to [**dbinfo.ch**](https://raw.githubusercontent.com/harbour/core/master/include/dbinfo.ch) and [**dbstruct.ch**](https://raw.githubusercontent.com/harbour/core/master/include/dbstruct.ch) header files for available `<nInfoTypes>`.   
-See also Field Handling Legacy functions down this page
+See also [Field Handling Legacy](https://github.com/Petewg/harbour-core/wiki/db#field-handling-functions) functions down this page
 
 * **dbFileGet(`<nFieldPos>, <cTargetFile>, <nMode>`) *➜* lSuccess**         
 `<nFieldPos>` is the position of the field in the database file, `<cTargetFile>` is the name of the file where the field data will be written, including an optional drive, directory and extension. If `<cTargetFile>` does not exist, it is created. If it exists and can be opened in exclusive mode the file is written to without warning or error. (check NetErr()).      
@@ -259,7 +259,8 @@ Alternatively, instead of a Boolean flag, this 4-th parameter accepts a numeric 
 * **hb_dbZap() *➜* NIL**    
 Unconditional (!) and permanent zapping (i.e., physically clearing all data) of a `.dbf` file, which is open in current work area. The deletion process includes not only the opened dbf file but any related memo and opened indexes files. (Note: Actual function doing the zapping is the `__DBZap()` to which is internally "translated" the `hb_dbZap()`) 
 #
-Filed handling functions
+
+Field handling functions
 ---
 
 * **FCount() *➜* nFields**         
