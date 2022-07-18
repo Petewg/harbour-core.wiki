@@ -1,11 +1,13 @@
 Back to [[Home]]   
+
+Note: Functions starting with ***F\*\*\*()***, that is, all functions from ***FCount()*** and ***FieldBlock()*** to ***Found()***, being related with database handling, have been moved in a separate page, grouped together with the [***db\*\*\* functions***](https://github.com/Petewg/harbour-core/wiki/db/). Please click [***here***](https://github.com/Petewg/harbour-core/wiki/db/) to visit that page...
+
+### Legacy File I/O functions
+
 * **FClose(`<nHandle>`) *➜* lError** 
 returns true (.T.) or (.F.) if an error occured (e.g.: when an invalid handle used).
 `<nHandle>` is the file handle obtained previously from 'FOpen() or 'FCreate()'.
         
-* **FCount() *➜* nFields**         
-Returns the number of fields in the current work area.
-
 * **FCreate(`<cFile, [<nAttibute>]`) *➜* nHandle**         
 attempts to create a new binary file. returns the file handle number if succesful or -1 on failure and FError() is set to indicate an error code. `<cFile>` is the name of the file to create. If the file already exists, its length is truncated to zero without warning. `<nAttribute>` is one of the binary file attributes and can be: 0=Create normal read/write file (default), 1=Create read-only file, 2=Create hidden file, 4=Create system file.
 (refer to 'Fileio.ch' for defined constants).
@@ -18,35 +20,6 @@ returns 0 on success or -1 on failure. FError() can be used to determine the nat
 * <a name="FError"></a>**FError() *➜* nErrorCode**         
 returns the DOS error from the last file operation as an integer numeric value. If there is no error, returns zero.
 
-* **FieldBlock(`<cFieldName>`) *➜* bFieldBlock**         
-returns a code block that, when evaluated, sets or gets the value of the given field. If `<cFieldName>` does
-not exist in the specified work area, it returns an empty block.
-
-
-* **FieldDec()**         
-see hb_FieldDec()
-
-* **FieldGet(`<nFieldPos>`) *➜* xFieldValue|NIL**         
-returns the value of the field in the `<nFieldPos>` position or NIL for invalid <nFieldPos>. 
-
-* **FieldLen()**         
-see hb_FieldLen()
-
-* **FieldName(`<nFieldPos>`) *➜* cFieldName**         
-returns the name of the field in the <nFieldPos> position as a character string, or a null string ("") for invalid `<nFieldPos>`. 
-
-* **FieldPos(`<cFieldName>`) *➜* nFieldPos**         
-returns the ordinal position of the field `<cFieldName>` in the work area. If there is no field with this name returns `0`.
-
-* **FieldPut(`<nFieldPos>, <expAssign>`) *➜* ValueAssigned**         
-returns the value assigned to the specified field, or NIL for invalid `<nFieldPos>`.
- 
-* **FieldType()**         
-see hb_FieldType()
-
-* **FieldWBlock(`<cFieldName>, <nWorkArea>`) *➜* bFieldWBlock**         
-returns a code block accessing the field variable `<cFieldName>` in the `<nWorkArea>`, or `NIL` when an illegal parameter is passed. The code block accepts one parameter used to assign a value to the field.
-
 * **File(`<cFileSpec>`) *➜* lExist**         
 checks if a file exists. Supports wildcards, does NOT recognize hidden and/or system files. If the `<cFileName>` does not include a path, then it searches with this order into: the current directory, the directory set with SET DEFAULT, the directories listed in the SET PATH setting.
 
@@ -55,9 +28,6 @@ returns .T. if the entire file in a work area successfully locked, otherwise .F.
 
 * **FOpen(`<cFileName>, [<nMode>]`) *➜* nHandle**         
 returns a `file handle` or `-1` when the operation fails. The cause of failure can be determined by 'FError()'.
-
-* **Found() *➜* lSuccess**         
-returns .T. if the last search operation in a work area was successful. Returns .F. if nothing found or no work area is used. 
 
 * **FRead(`<nFileHandle>, @<cBuffer>, <nBytes>`) *➜* nBytes**         
 reads `<nBytes>` characters from a binary file into `<cBuffer>` variable. Returns the number of bytes read. If the number is less than `<nBytes>` either the end of file is reached, or a file read error ocurred.
