@@ -1,6 +1,6 @@
 Back to [[Home]]   
 
-Note: Functions starting with ***F\*\*\*()*** designated for use on database/fields handling operations, (that is, all functions from ***FCount()*** / ***FieldBlock()*** to ***Found()***) have been moved in a separate page, grouped together with the [***db\*\*\* functions***](https://github.com/Petewg/harbour-core/wiki/db/). Please click [***here***](https://github.com/Petewg/harbour-core/wiki/db/#field-handling-functions) to visit that page...
+Note: Functions starting with ***F\*\*\*()*** designated for use on database/fields handling operations, (that is, all functions from ***FCount()*** / ***FieldBlock()*** to ***Found()***) have been moved in a separate page, grouped together with the [***db\*\*\* functions***](https://github.com/Petewg/harbour-core/wiki/db/). Please click [***here***](https://github.com/Petewg/harbour-core/wiki/db#field-handling-functions) to visit that page...
 
 ### Legacy File I/O functions
 
