@@ -255,7 +255,6 @@ Alternatively, instead of a Boolean flag, this 4-th parameter accepts a numeric 
 * **hb_dbZap() *➜* NIL**    
 Unconditional (!) and permanent zapping (i.e., physically clearing all data) of a `.dbf` file, which is open in current work area. The deletion process includes not only the opened dbf file but any related memo and opened indexes files. (Note: Actual function doing the zapping is the `__DBZap()` to which is internally "translated" the `hb_dbZap()`) 
 
-
 ### Field handling functions
 * **FCount() *➜* nFields**         
 Returns the number of fields in the current work area.
@@ -265,30 +264,48 @@ returns a code block that, when evaluated, sets or gets the value of the given f
 not exist in the specified work area, it returns an empty block.
 
 * **FieldDec()**         
-see hb_FieldDec()
+see hb_FieldDec() downward this page.
 
 * **FieldGet(`<nFieldPos>`) *➜* xFieldValue|NIL**         
 returns the value of the field in the `<nFieldPos>` position or NIL for invalid <nFieldPos>. 
 
 * **FieldLen()**         
-see hb_FieldLen()
+see hb_FieldLen() downward this page.
 
-* **FieldName(`<nFieldPos>`) *➜* cFieldName**         
+* **FieldName(`<nFieldPos>`) ➜ cFieldName**         
 returns the name of the field in the <nFieldPos> position as a character string, or a null string ("") for invalid `<nFieldPos>`. 
 
-* **FieldPos(`<cFieldName>`) *➜* nFieldPos**         
+* **FieldPos(`<cFieldName>`) ➜ nFieldPos**         
 returns the ordinal position of the field `<cFieldName>` in the work area. If there is no field with this name returns `0`.
 
-* **FieldPut(`<nFieldPos>, <expAssign>`) *➜* ValueAssigned**         
+* **FieldPut(`<nFieldPos>, <expAssign>`) ➜ ValueAssigned**         
 returns the value assigned to the specified field, or NIL for invalid `<nFieldPos>`.
  
 * **FieldType()**         
-see hb_FieldType()
+see `hb_FieldType()` downward this page.
 
-* **FieldWBlock(`<cFieldName>, <nWorkArea>`) *➜* bFieldWBlock**         
+* **FieldWBlock(`<cFieldName>, <nWorkArea>`) ➜ bFieldWBlock**         
 returns a code block accessing the field variable `<cFieldName>` in the `<nWorkArea>`, or `NIL` when an illegal parameter is passed. The code block accepts one parameter used to assign a value to the field.
+
+* **hb_FieldDec(`<cField|nField>`) ➜ nDecs**  
+retrieves the number of decimal places of a specified field in current or aliased workarea; it can be passed as field-name (character) or field-position (numeric).
+ 
+* **hb_FieldLen(`<cField|nField>`) ➜ nLenght**   
+retrieves the length of a specified field in current or aliased workarea; it can be passed as field-name (character) or field-position (numeric).
+
+* **hb_FieldType(`<cField|nField>`) ➜ cType**   
+retrieves the data type of a specified field in current or aliased workarea; it can be given as field-name (character) or field-position (numeric).
+
+* **hb_FieldPut(`<nFieldPos>, <expAssign>`) ➜ ValueAssigned**         
+this function is available only in **hb 3.4**, with same functionality as formal *FieldPut()* function (see above).
+
+
 #
-* **Found() *➜* lSuccess**         
+
+* **FLock() ➜ lSuccess**         
+returns .T. if the entire file in a work area successfully locked, otherwise .F.
+
+* **Found() ➜ lSuccess**         
 returns .T. if the last search operation in a work area was successful. Returns .F. if nothing found or no work area is used.   
 See also: *dbSeek(), __dbSeek()* and *__dbLocate()*   
 #
