@@ -23,9 +23,6 @@ returns the DOS error from the last file operation as an integer numeric value. 
 * **File(`<cFileSpec>`) *➜* lExist**         
 checks if a file exists. Supports wildcards, does NOT recognize hidden and/or system files. If the `<cFileName>` does not include a path, then it searches with this order into: the current directory, the directory set with SET DEFAULT, the directories listed in the SET PATH setting.
 
-* **FLock() *➜* lSuccess**         
-returns .T. if the entire file in a work area successfully locked, otherwise .F.
-
 * **FOpen(`<cFileName>, [<nMode>]`) *➜* nHandle**         
 returns a `file handle` or `-1` when the operation fails. The cause of failure can be determined by 'FError()'.   
 `<cFileName>` is the file to be opened while optional param `<nMode>` defines one or more opening modes as defined into [fileio.ch](https://github.com/harbour/core/blob/master/include/fileio.ch#L95)  header file.   
