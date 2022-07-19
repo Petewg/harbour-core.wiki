@@ -27,7 +27,9 @@ checks if a file exists. Supports wildcards, does NOT recognize hidden and/or sy
 returns .T. if the entire file in a work area successfully locked, otherwise .F.
 
 * **FOpen(`<cFileName>, [<nMode>]`) *➜* nHandle**         
-returns a `file handle` or `-1` when the operation fails. The cause of failure can be determined by 'FError()'.
+returns a `file handle` or `-1` when the operation fails. The cause of failure can be determined by 'FError()'.   
+`<cFileName>` is the file to be opened while optional param `<nMode>` defines one or more opening modes as defined into [fileio.ch](https://github.com/harbour/core/blob/master/include/fileio.ch#L95)  header file.   
+For detailed documentation about *FOpen()*, please take a look at [Harbour Reference Guide](https://harbour.github.io/doc/harbour.html#fopen) .
 
 * **FRead(`<nFileHandle>, @<cBuffer>, <nBytes>`) *➜* nBytes**         
 reads `<nBytes>` characters from a binary file into `<cBuffer>` variable. Returns the number of bytes read. If the number is less than `<nBytes>` either the end of file is reached, or a file read error ocurred.
