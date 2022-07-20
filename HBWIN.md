@@ -223,7 +223,7 @@ value passed to SetTimer. If the application calls SetTimer with hWnd set to NUL
 * **wapi_ShellExecute(`[<hWnd>],[<cOperation>],[<cFile>],[<cParameters>],[<cDirectory>],[<nShowCmd>]`) *➜* nResult**    
    Performs an operation on a specified file.   
     *PARAMETERS:*
-    - `hWnd`,          handle to parent window.
+    - `hWnd`,          handle to parent window (can be `0` or `NIL`).
     - `cOperation`,    string, also known as *verb*, that specifies the action to be performed.   
        Valid verbs: *edit*, *explore*, *find*, *open*, *print*, *runas*, *properties(?)*, *NULL*. (The set of available verbs depends on the particular file or folder).
     - `cFile`,         filename or folder name on which operation is performed.
