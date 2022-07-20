@@ -220,16 +220,24 @@ value passed to SetTimer. If the application calls SetTimer with hWnd set to NUL
 #
 -->
 
-* **wapi_ShellExecute(`[<hWnd>],[<cOperation>],[<cFile>],[<cParameters>],[<cWorkDirectory>],[<nShowCmd>]`) *➜* nResult**    
-(shell) performs the `cOperation` on `cFile`.    \
-`cParameters` are optional parameters that are passed to operation.   
-Possible values for `<cOperation>` is 'edit', 'explore', 'open', 'print', 'play(?)', 'properties(?)'.   
-(Read complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb762153(v=vs.85).aspx))   
-Returns a value `>32` on success, or `<=32` on failure; (see below table of possible errors)     
+* **wapi_ShellExecute(`[<hWnd>],[<cOperation>],[<cFile>],[<cParameters>],[<cDirectory>],[<nShowCmd>]`) *➜* nResult**    
+   Performs an operation on a specified file.   
+    *PARAMETERS:*
+    - `hWnd`,          handle to parent window.
+    - `cOperation`,    string (also known as *verb*) that specifies, that specifies the action to be performed.   
+       Valid verbs: *edit*, *explore*, *find*, *open*, *print*, *runas*, *properties(?)*, *NULL*. (The set of available verbs depends on the particular file or folder).
+    - `cFile`,         filename or folder name on which operation is performed.
+    - `cParameters`,   string that specifies executable-file parameters.
+    - `cDirectory`,    string that specifies default (working) directory.
+    - `nShowCmd`       flags determining how the window is shown when opened.
+   
+   (Read complete documentation of [ShellExecute at MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb762153(v=vs.85).aspx))   
+   (Also see the possible values for [`<nShowCmd>`](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-showwindow) flag(s) that specify how an application is to be displayed when it is opened.   
+   Returns a value greater than `32` on success, or an errorcode (less/equal `32`) on failure; (see below table of possible errors)     
 
 	#DEFINE            |VALUE |DESCRIPTION
 	:------------------|:----:|:------------
-	|                  |0     | The operating system is out of memory or resources. 
+	|                  | 0    | The operating system is out of memory or resources. 
 	SE_ERR_FNF         | 2    | The specified file was not found. 
 	SE_ERR_PNF         | 3    | The specified path was not found. 
 	SE_ERR_ACCESSDENIED| 5    | The operating system denied access to the specified file. 
