@@ -5,6 +5,10 @@
 **Note:** functions listed below, came from Juan Gamero's site and are cited here to be used *as a quick reference.*    Should you be interested for an extensive documentation about Harbour Regular Expressions, then it's preferable (and strongly recommended) to visit [his page!](https://github.com/zgamero/sandbox/wiki/X_RegularExpressions) You can, also, take a look at this [Regular Expressions quick reference](https://www.regular-expressions.info/refquick.html). And here is another one, quite good, [List of Regular Expressions](https://help.libreoffice.org/6.2/en-US/text/shared/01/02100001.html?&DbPAR=WRITER&System=WIN)
 
 ---
+* **hb_AtX(`<cRegEx>, <cString>, [<lCaseSensitive>], [@<nStart>], [@<nEnd>]`) *➜* cFoundString|NIL**   
+Searches into `<cString>` string for a sub-string matching with `<cRegEx>` regular expression.
+Returns the **first** sub-string that matches the regex pattern, or `NIL` if no match found.
+The range of search can be limited between `<nStart>` and `<nEnd>` positions inside `<cString>` (defaults are `1` and length of cString); if those params (or any of them) are passed by reference, they will hold the *starting* point of the finding and/or its *length*.   
 
 * **hb_RegExComp( `<cRegExPattern> [, <lCaseSensitive>, <lMultiLine>]` ) *➜* pCompRegex**     
 compiles a regular expression pattern.    
@@ -47,12 +51,8 @@ If `<nMaxMatches>` is not specified, there is no limit for separators matching.
 Returns an array with the first match and the corresponding sub-matches (if any) with the starting 
 and ending position of each one (absolute positions in `<cText>`).
 
-* **hb_AtX(`<cRegEx>, <cString>, [<lCaseSensitive>], [@<nStart>], [@<nLen>]`) *➜* cFoundString|NIL**   
-searches within `<cString>` string for a sub-string matching with `<cRegEx>` regular expression.
-Returns `cFoundString` if found, otherwise `NIL`.   
-
----
-As an example usage of some regex functions, below is code to check validity of a given IP address:
+#
+As an example usage of some regex functions, see below a piece of code, useful to check validity of a given IP address:
    ```Harbour
 /*
  * IP validity check,
