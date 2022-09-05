@@ -83,6 +83,11 @@ The function returns the numeric position of the first located element inside th
 #### hb_AtI(`<cSearch>, <cString>, [<nStart>], [<nEnd>]`) *➜* nPos     
 Same as above `hb_At()`, but, as the `I` suffix hints,  this one is **case-Insensitive**.   
 #
+#### hb_AtX(...)   
+This function belongs to [*Harbour Regular Expressions*](https://github.com/Petewg/harbour-core/wiki/Regular-Expressions) family,
+found [**here.**](https://github.com/Petewg/harbour-core/wiki/Regular-Expressions)     
+
+#
 <a name="atoken"></a>
 #### hb_ATokens(`<cString>, [<cDelimiter>|lEOL], [<lSkipStrings>], [<lDoubleQuoteOnly>]`) *➜* aTokens      
 returns an array filled with all individual [**tokens**](https://en.wikipedia.org/wiki/Lexical_analysis#Tokenization)  of given `<cString>` string, that is, all the separate sub-strings that are delimited by either `<cDelimiter>` or by `EOL` (end of line) if (instead of `<cDelimiter>`) `<lEOL>` has been passed and evaluates to `.T.`   
