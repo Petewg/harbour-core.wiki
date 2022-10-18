@@ -266,8 +266,9 @@ not exist in the specified work area, it returns an empty block.
 * **FieldDec()**         
 see hb_FieldDec() downward this page.
 
-* **FieldGet(`<nFieldPos>`) *➜* xFieldValue|NIL**         
-returns the value of the field in the `<nFieldPos>` position or NIL for invalid <nFieldPos>. 
+* **FieldGet(`<nFieldPos>`) *➜* xFieldValue or NIL**         
+returns the value of the field in the `<nFieldPos>` position or NIL for invalid <nFieldPos>.   
+(see also the *hb_FieldGet()* function, below).   
 
 * **FieldLen()**         
 see hb_FieldLen() downward this page.
@@ -287,8 +288,12 @@ see `hb_FieldType()` downward this page.
 * **FieldWBlock(`<cFieldName>, <nWorkArea>`) ➜ bFieldWBlock**         
 returns a code block accessing the field variable `<cFieldName>` in the `<nWorkArea>`, or `NIL` when an illegal parameter is passed. The code block accepts one parameter used to assign a value to the field.
 
+#### Harbour field_\* extensions
 * **hb_FieldDec(`<cField|nField>`) ➜ nDecs**  
 retrieves the number of decimal places of a specified field in current or aliased workarea; it can be passed as field-name (character) or field-position (numeric).
+
+* **hb_FieldGet(`<cFieldName> | <nFieldPos>`) *➜* xFieldValue or NIL**         
+It's harbour extension (added 2022-10-17) with same functionality as *FieldGet()* (see above), which allows, optionally, the use of field **name** (`<cFieldName>`) instead of field index (`<nFieldPos>`).
  
 * **hb_FieldLen(`<cField|nField>`) ➜ nLenght**   
 retrieves the length of a specified field in current or aliased workarea; it can be passed as field-name (character) or field-position (numeric).
@@ -296,10 +301,10 @@ retrieves the length of a specified field in current or aliased workarea; it can
 * **hb_FieldType(`<cField|nField>`) ➜ cType**   
 retrieves the data type of a specified field in current or aliased workarea; it can be given as field-name (character) or field-position (numeric).
 
-* **hb_FieldPut(`<nFieldPos>, <expAssign>`) ➜ ValueAssigned**         
-this function is available only in **hb 3.4**, with same functionality as formal *FieldPut()* function (see above).
-
-
+* **hb_FieldPut(`<cFieldName> | <nFieldPos>, <expAssign>`) ➜ ValueAssigned or NIL**         
+harbour extension (added 2022-10-17) with with same functionality as legacy *FieldPut()* function (see above) but with the added option to use
+field name instead of field index.
+ 
 #
 
 * **FLock() ➜ lSuccess**         
