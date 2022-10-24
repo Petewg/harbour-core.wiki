@@ -10,7 +10,7 @@
 * [Harbour build settings](./Build-settings/) (envars)
 #
 * [Parameters and Arguments, a terminology clarification](#ParamArg)
-* [Pass-by-value vs Pas-by-reference](#ParamPass)
+* [Pass-by-value vs Pass-by-reference](#ParamPass)
 * [Understanding arrays](#UnderstandingArrays)
 #
 * [xhb-diff.txt](https://github.com/Petewg/harbour-core/wiki/xhb-diff) ("Must read" #1)
