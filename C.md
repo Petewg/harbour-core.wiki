@@ -12,7 +12,7 @@ returns the name of a month from a date. If `<dDate>` is an empty date, the func
 returns an integer numeric value in the range 0 to Maxcol(), representing the current column position of the cursor. 
 
 * **ColorSelect( `<nColorIndex>` ) *➜* NIL**          
-Selects the given `<nIndexColor>` color pair (foreground/background) from the current *`list of color attributes,`* as it's been set by a `SETCOLOR("...")` or by default.  Result is that any subsequent screen-output created by a  `?` or `SAY` commands will be displayed with the selected color pair.   
+Selects the given `<nColorIndex>` color pair (foreground/background) from the current *`list of color attributes,`* as it's been set by a `SETCOLOR("...")` or by default.  Result is that any subsequent screen-output created by a  `?` or `SAY` commands will be displayed with the selected color pair.   
 Constants for `<nColorIndex>` are defined into [Color.ch](https://raw.githubusercontent.com/harbour/core/master/include/color.ch) as follow:
 
      |Constant      |Value|
