@@ -267,7 +267,7 @@ not exist in the specified work area, it returns an empty block.
 see hb_FieldDec() downward this page.
 
 * **FieldGet(`<nFieldPos>`) *➜* xFieldValue or NIL**         
-returns the value of the field in the `<nFieldPos>` position or NIL for invalid <nFieldPos>.   
+returns the value of the field in the `<nFieldPos>` position or NIL for invalid `<nFieldPos>`.   
 (see also the *hb_FieldGet()* function, below).   
 
 * **FieldLen()**         
@@ -279,8 +279,8 @@ returns the name of the field in the <nFieldPos> position as a character string,
 * **FieldPos(`<cFieldName>`) ➜ nFieldPos**         
 returns the ordinal position of the field `<cFieldName>` in the work area. If there is no field with this name returns `0`.
 
-* **FieldPut(`<nFieldPos>, <expAssign>`) ➜ ValueAssigned**         
-returns the value assigned to the specified field, or NIL for invalid `<nFieldPos>`.
+* **FieldPut(`<nFieldPos>, <expAssign>`) ➜ xValueAssigned or NIL**         
+returns the value assigned to the specified field, or NIL for invalid `<nFieldPos>`.  
 (see also the *hb_FieldPut()* function, below).
  
 * **FieldType()**         
