@@ -281,6 +281,7 @@ returns the ordinal position of the field `<cFieldName>` in the work area. If th
 
 * **FieldPut(`<nFieldPos>, <expAssign>`) ➜ ValueAssigned**         
 returns the value assigned to the specified field, or NIL for invalid `<nFieldPos>`.
+(see also the *hb_FieldPut()* function, below).
  
 * **FieldType()**         
 see `hb_FieldType()` downward this page.
@@ -293,7 +294,7 @@ returns a code block accessing the field variable `<cFieldName>` in the `<nWorkA
 retrieves the number of decimal places of a specified field in current or aliased workarea; it can be passed as field-name (character) or field-position (numeric).
 
 * **hb_FieldGet(`<cFieldName> | <nFieldPos>`) *➜* xFieldValue or NIL**         
-It's harbour extension (added 2022-10-17) with same functionality as *FieldGet()* (see above), which allows, optionally, the use of field **name** (`<cFieldName>`) instead of field index (`<nFieldPos>`).
+harbour extension (added 2022-10-17) with same functionality as *FieldGet()* (see above), which allows, optionally, the use of field **name** (`<cFieldName>`) instead of field index (`<nFieldPos>`).
  
 * **hb_FieldLen(`<cField|nField>`) ➜ nLenght**   
 retrieves the length of a specified field in current or aliased workarea; it can be passed as field-name (character) or field-position (numeric).
@@ -302,8 +303,7 @@ retrieves the length of a specified field in current or aliased workarea; it can
 retrieves the data type of a specified field in current or aliased workarea; it can be given as field-name (character) or field-position (numeric).
 
 * **hb_FieldPut(`<cFieldName> | <nFieldPos>, <expAssign>`) ➜ ValueAssigned or NIL**         
-harbour extension (added 2022-10-17) with with same functionality as legacy *FieldPut()* function (see above) but with the added option to use
-field name instead of field index.
+harbour extension (added 2022-10-17) with same functionality as *FieldPut()* (see above), which allows, optionally, the use of field **name** (`<cFieldName>`) instead of field index (`<nFieldPos>`).
  
 #
 
