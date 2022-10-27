@@ -75,7 +75,7 @@ returns CPU clocks converted to seconds.
 * **hb_CmdLine() *➜* cString**        
 returns the full command line, i.e.: all command line arguments (parameters).
 
-* **hb_ColorIndex( `<cColorString>, <nColorIndex>` ) *➜* cColorPair or NIL**
+* **hb_ColorIndex( `<cColorString>, <nColorIndex>` ) *➜* cColorPair or NIL**   
 returns the given `<nColorIndex>` color pair (foreground/background) from `<cColorString>` *`list of color attributes`* in the format of `SETCOLOR("...")` parameter, or NIL in case of invalid parameters. 
 
      Constants for `<nColorIndex>` are defined into [Color.ch](https://raw.githubusercontent.com/harbour/core/master/include/color.ch) as follow:
