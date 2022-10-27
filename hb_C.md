@@ -75,6 +75,19 @@ returns CPU clocks converted to seconds.
 * **hb_CmdLine() *➜* cString**        
 returns the full command line, i.e.: all command line arguments (parameters).
 
+* **hb_ColorIndex( `<cColorString>, <nColorIndex>` ) *➜* cColorPair or NIL**
+returns the given `<nColorIndex>` color pair (foreground/background) from `<cColorString>` *`list of color attributes`* in the format of `SETCOLOR("...")` parameter, or NIL in case of invalid parameters. 
+
+     Constants for `<nColorIndex>` are defined into [Color.ch](https://raw.githubusercontent.com/harbour/core/master/include/color.ch) as follow:
+
+     |Constant      |Value|
+     |:-------------|:----:|
+     |CLR_STANDARD  |   0  |
+     |CLR_ENHANCED  |   1  |
+     |CLR_BORDER    |   2  |
+     |CLR_BACKGROUND|   3  |
+     |CLR_UNSELECTED|   4  |
+
 * **hb_compile(` "harbour", <cFileName>, [<cSwitches>...] `) *➜* nRetCode**     
 compiles the file `cFileName` with compiler switches passed. The result of compilation is a `.c` file.
 
