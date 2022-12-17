@@ -129,7 +129,7 @@ currently the format specifiers that are recognized/processed are: **`%d`, `%f`,
 * **hb_StrIsUTF8( `<cString>` ) *➜* .T|.F.**      
 returns `.T.` (true), if `<cString>` string is `UTF-8 encoded`.  If `<cString>` is either **not** `UTF-8 encoded` **or** a `NULL` (empty) string, the function returns `.F.` (false)!
 
-* **hb_StrReplace( `<cString>, [<cSource>|<acSource>|<hReplace>], [<cDest>|<acDest>]` ) *➜* cResult** 
+* **hb_StrReplace( `<cString>, [<cSource>|<acSource>|<hReplace>], [<cDest>|<acDest>]` ) *➜* cResult**    
 replaces different sub-strings (characters) in the given `<cString>`.    
    - If 2nd parameter is a *string* then each character in `<cString>` which exists in `<cSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`.   
    - If 2nd parameter is an *array* then each `<cString>` sub-string which exists in `<acSource>` at `<n>` position is replaced by corresponding character at `<n>` position in `<cDest>` or string from `<acDest>[<n>]`. If `<n>` is longer then LEN() of `<cDest>` or `<acDest>` then given character/sub-string is removed from result.    
