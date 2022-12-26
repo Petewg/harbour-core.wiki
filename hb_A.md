@@ -8,9 +8,9 @@ It returns an array with all _**command line**_ parameters. This function return
 <a name="hb_adel"></a>
 #### hb_ADel() 
 ```Harbour
-aArray := hb_ADel(<aArray> [, <nElement>, <lAutoSize>])
+aArray := hb_ADel(<aArray> [,<nElement>,<lAutoSize>])
 ```
-Deletes *the value* of `<nElement>` of array `<aArray>`, moves all the following values to the previous position, and assigns the last element a `NIL` value. Unlike the legacy `ADel()` function, hb_ADel() provides a third `<lAutoSize>` parameter which if specified `.T.` then the last array element is discarded and _the size of array is decreased by one_, otherwise if `<lAutoSize>` is `.F.` or not passed at all, the size of array remains unchanged.\
+Deletes *the value* of `<nElement>` of array `<aArray>`, moves all the following values to the previous position, and assigns the last element a `NIL` value. The difference to the legacy `ADel()` function is that hb_ADel() provides a third `<lAutoSize>` parameter which if specified `.T.` then the last array element is removed and _the size of array is decreased by one_, otherwise if `<lAutoSize>` is `.F.` or not passed at all, the size of array remains unchanged --i.e., operates just like ADel().\
 Default values for optional parameters: `<nElement> => 1`, `<lAutoSize> => .F.` 
 
 #
