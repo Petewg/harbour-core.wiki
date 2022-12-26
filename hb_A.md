@@ -3,7 +3,7 @@
 ```Harbour
 aArray := hb_ACmdLine()
 ```
-It returns an array with all _**command line**_ parameters. This function returns all parameters, also hidden (internals) ones, just like *hb_CmdLine()* and *hb_argV()/hb_argC()* functions, (and unlike *hb_AParams(__dbgProcLevel() - 1)*).
+It returns an array with all _**command line**_ parameters. This function returns all parameters, including hidden (internals) ones, just like *hb_CmdLine()* and *hb_argV()/hb_argC()* functions, (and unlike *hb_AParams(__dbgProcLevel() - 1)*).
 #
 <a name="hb_adel"></a>
 #### hb_ADel() 
