@@ -3,7 +3,12 @@
 * **hb_gcAll() *➜* NIL**        
 Scans the memory and releases all garbage memory blocks.
 
-* **hb_gcStep()**   
+* **hb_gcStep() *➜* lResult**        
+this function performs a single-step garbage collection. Returns logical value indicating whether garbage collection of unused memory chunk was performed or not.
+See more details and an example of use [**here.**](https://github.com/Petewg/harbour-core/issues/14)
+Also [**here...**](https://harbour.github.io/doc/harbour.html#the-garbage-collector) is the detailed documentation of the Harbour garbage collection mechanism (mostly internal API).
+
+
 #
 * **hb_Get() *➜* oGet**        
 Creates a new Get object. For more, inspect [**tget.prg**](https://raw.githubusercontent.com/harbour/core/master/src/rtl/tget.prg) and [**tgethb.prg**](https://raw.githubusercontent.com/harbour/core/master/src/rtl/tgethb.prg) Harbour source files.\
