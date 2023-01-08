@@ -11,8 +11,10 @@ NOTE: An important point worth to be remembered is the Harbour data types used f
 #
 * **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hsTable**       
 Creates a hash table and, optionally, populates it with elements (pairs of keys and values).     
-To initialize (create) a hash table, it is recommended to do it in an inline assignment, using the literal `{=>}` instead of hb_Hash() function.   
-For example: `hHash := {=>}` creates an empty hash table, ready to be populated later and `hHash := {"key1"=>"value1"}` which creates a hash table with an initial "key/value" pair (or an "element", to make the analogy to arrays).   
+However, the creation of a hash table is recommended to do be done in an **inline assignment**, using the literal `{=>}` instead of hb_Hash() function.   
+For example:    
+`hHash := {=>}` creates an empty hash table, ready to be populated later    
+`hHash := {"key1"=>"cValue1", "key2"=>dValue1 }` which creates a hash table, initialized with two "key/value" pairs (or two "elements", to get an analogy to arrays).   
 
 
 * **hb_HAllocate( `<hHash>, <nElements>`)**      
