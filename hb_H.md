@@ -1,12 +1,19 @@
 :back: [[Home]]    
 #
-<a name="hashes"></a>*Hash Arrays ([associative arrays](https://rosettacode.org/wiki/Associative_array), also known as "hash tables") manipulation functions*
+<a name="hashes"></a>*Hash Arrays, also known as "hash tables" and "associative arrays", manipulation functions*    
+For a detailed reference about this type of data see [**here**](https://en.wikipedia.org/wiki/Associative_array) and [**here.**](https://rosettacode.org/wiki/Associative_array)    
+
+Basically, a Hash Array is an **array of** `key/value` **pairs**, where the key acts like a named pointer used to obtain the paired value.   
+NOTE: An important point worth to be remembered is the Harbour data types used for key/value pairs:
+ - **Keys** can be of type: *<u>string, number, date, timestamp, and pointer</u>*. Any other type, used as a key, will raise a runtime error!  
+ - **Values** can be of (almost) any type that is supported by Harbour: *string, numeric, date, timestamp, logical, pointer, array, hash table, code-block, NIL.* 
+
 #
 * **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hsTable**       
 Creates a hash table and, optionally, populates it with elements (pairs of keys and values).     
-To initialize (create) a hash table, it is recommended to do it in an inline assignment, using the literal `{=>}` instead of hb_Hash() function. For example: `hHash := {=>}` or `hHash := {"key1"=>"value1"}`.   
-**Keys** can be of type: *<u>string</u>, <u>number</u>, <u>date</u>, <u>timestamp</u>, <u>pointer</u>*.   
-**Values** can be of almost any type that is supported by Harbour: *string, numeric, date, timestamp, logical, pointer, array, hash table, code-block, NIL.*
+To initialize (create) a hash table, it is recommended to do it in an inline assignment, using the literal `{=>}` instead of hb_Hash() function.   
+For example: `hHash := {=>}` creates an empty hash table, ready to be populated later and `hHash := {"key1"=>"value1"}` which creates a hash table with an initial "key/value" pair (or an "element", to make the analogy to arrays).   
+
 
 * **hb_HAllocate( `<hHash>, <nElements>`)**      
 Pre-allocates space (memory) for `<nElements>` hash items. It's useful when you intend to add a set of new items because you will save time spent in grabbing each new element separately; preallocating elements may improve speed execution of program.   
