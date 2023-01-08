@@ -75,8 +75,9 @@ Merges `<hsSource>` hash into `<hsDestination>` hash. With the 3rd parameter can
 * **hb_HPairAt(`<hHash>, <nPosition>`) *➜* aKeyValue**        
  returns a two-dimensional array of the `key/value` pair entry of the hash table.
 
-* **hb_HPos(`<hHash>, <Key>`) *➜* nPosition**        
-returns the position of `<xKey>` in the hash.
+* **hb_HPos(`<hHash>, <xKey>`) *➜* nPosition**        
+returns the position of `<xKey>` within the `<hHash>` hash. If not found it returns zero.\
+**NOTE:** the value type of `<xKey>` must be one of the valid for hash keys types (i.e. string, number, date, timestamp or pointer) otherwise a runtime error occurs, e.g., when the `<xKey>` is `NIL`. 
 
 * **hb_HScan(`<hHash>, <uValue>|<bBlock> [, <nStart>, <nCount>], <lExact>`) *➜* nPosition**         
 Scans the hash table *values* searching for `<uValue>`. Alternatively, you can pass a codeblock `<bBlock>` that receives the key, the value and the position of each element, and should return `.T.` if a match is found. The range of hash table items to be scanned can be limited by the `<nStart>` and `<nCount>` parameters, otherwise all elements are scanned.    
