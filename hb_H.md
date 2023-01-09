@@ -1,23 +1,29 @@
 :back: [[Home]]    
-#
-<a name="hashes"></a>*Hash Arrays, also known as "hash tables" and "associative arrays", manipulation functions*    
-For a detailed reference about this type of data see [**here**](https://en.wikipedia.org/wiki/Associative_array) and [**here.**](https://rosettacode.org/wiki/Associative_array)    
 
-Basically, a Hash Array is an **array of** `key/value` **pairs**, where the key acts like a named pointer used to obtain the paired value.   
-NOTE: An important point worth to be remembered is the Harbour data types used for key/value pairs:
- - **Keys** can be of type: *<u>string, number, date, timestamp, and pointer</u>*. Any other type, used as a key, will raise a runtime error!  
- - **Values** can be of (almost) any type that is supported by Harbour: *string, numeric, date, timestamp, logical, pointer, array, hash table, code-block, NIL.* 
 
 #
+* **<a name="hashes"></a>Hash Arrays (also known as "hash tables" and "associative arrays") functions.**    
+   For a detailed reference about this type of data see [**here**](https://en.wikipedia.org/wiki/Associative_array) and [**here.**](https://rosettacode.org/wiki/Associative_array)    
+   Basically in Harbour, a '*Hash Array*' is an **array of \<key/value> pairs**, where the **key** operates as *named pointer* utilized to uniquely identify and obtain the paired **value**.   
+     An important point, worth to be remembered, is the Harbour data types used for key/value pairs:
+    - ***Keys*** can be of type: *<u>string, number, date, timestamp, and pointer</u>*. Any other type, used as a key, will raise a runtime error!  
+    - ***Values*** can be of (almost) any type that is supported by Harbour: *string, numeric, date, timestamp, logical, pointer, array, hash table, code-block, NIL.*    
+
+   Additional documentation about Harbour hashes can also be found at:\
+      - [Juan Gamero's sandbox](https://github.com/zgamero/sandbox/wiki/2.7-Hashes)          
+      - [Harbour Hash documentation](https://raw.githubusercontent.com/harbour/core/master/doc/en/hashfunc.txt)
+
+
+
 * **hb_Hash(`[ <Key1>, <Value1> ], [ <KeyN>, <ValueN> ], ...`) *➜* hsTable**       
 Creates a hash table and, optionally, populates it with elements (pairs of keys and values).     
 However, the creation of a hash table is recommended to do be done in an **inline assignment**, using the literal `{=>}` instead of hb_Hash() function.   
 For example:    
 `hHash := {=>}` creates an empty hash table, ready to be populated later    
 `hHash := {"key1"=>"cValue1", "key2"=>dValue1 }` which creates a hash table, initialized with two "key/value" pairs (or two "elements", to get an analogy to arrays).   
+   
 
-
-* **hb_HAllocate( `<hHash>, <nElements>`)**      
+* **hb_HAllocate( `<hHash>, <nElements>`) *➜* NIL**      
 Pre-allocates space (memory) for `<nElements>` hash items. It's useful when you intend to add a set of new items because you will save time spent in grabbing each new element separately; preallocating elements may improve speed execution of program.   
 **Note:** this function will not "truncate" or release (delete) items, if the `<nElements>` number is less than the actual item count already into the hash table.
 
@@ -115,7 +121,7 @@ In other words this function it's a combination of `hb_HGetDef()` and `hb_defaul
          RETURN  hHash[ xKey ]
    ```  
    but it is **much faster!**    
-   **NOTE**: that's a 'brand-new' function released with [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), therefore is not available in earlier Harbour 3.2 versions (it doesn't, also, exist in Viktor's (currently archived) fork, Harbour 3.4).
+   **NOTE**: that's a new function released with [this 2018-01-05 14:12 commit.](https://github.com/harbour/core/commit/12880a1b7f1c02e4ec4e8f2eadec1f90754c0eb7), therefore is not available in earlier Harbour 3.2 versions (AFAIK it doesn't, also, exist in Viktor's (<s>currently archived</s> un-archived) fork, Harbour 3.4).
 
 * **hb_HSort(`<hHash>`) *➜* hHash**           
 Marks `<hHash>` hash for sorting. `BINARY` and `CASEMATCH` flags will affect the result.
@@ -125,10 +131,6 @@ Returns the value associated to the key at a given position in a hash table. Opt
 
 * **hb_HValues(`<hHash>`) *➜* aValues**          
 returns an array with all the associated **values** (not the keys) of a hash table.
-
-#### <u>*For additional detailed documentation about Harbour hashes see also:*</u> 
-   - [Harbour Hash documentation](https://raw.githubusercontent.com/harbour/core/master/doc/en/hashfunc.txt)
-   - [Juan Gamero's site](https://github.com/zgamero/sandbox/wiki/2.7-Hashes)     
 
 ---
 
