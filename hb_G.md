@@ -108,8 +108,28 @@ returns GT identifier, e.g.: `WVT`
 
 * **hb_gtExists(`<cGtName>`) ➜ lExists**
 * **hb_gtList() ➜ aGtNames**
+   ```harbour
 
-  **NOTE: see [**this**](https://raw.githubusercontent.com/harbour/core/master/tests/gtwin.prg) and [this](https://raw.githubusercontent.com/harbour/core/master/tests/wvtext.prg) code sample concerning hb_gt\*\*\*() functions usage.**
+   #if ! defined( __HBSCRIPT__HBSHELL ) 
+   request hb_gt_NUL, hb_gt_WIN, hb_gt_GUI
+   request hb_gt_WVT, hb_gt_STD, hb_gt_PCA, hb_gt_CGI
+   #endif   
+
+   PROCEDURE Main()
+      LOCAL aGtNames, cGtName, cList
+      SetColor( "G+/N" )
+   CLS
+   aGtNames := hb_gtList() // -> <aGtNames>
+   cList := "" 
+   for each cGtName in aGtNames
+      cList += cGtName + " " + hb_CStr( hb_gtExists( cGtName ) ) + ", "
+   next
+   ? hb_StrShrink( cList, 2 )
+   RETURN
+   ```
+   result of above code when run as a script via hbrun: `NUL .T., WIN .T., GUI .T., WVT .T., STD .T., PCA .T., CGI .T., CTW .T.`
+
+* **NOTE: see [**this**](https://raw.githubusercontent.com/harbour/core/master/tests/gtwin.prg) and [this](https://raw.githubusercontent.com/harbour/core/master/tests/wvtext.prg) code sample concerning hb_gt\*\*\*() functions usage.**
 
 #
 
