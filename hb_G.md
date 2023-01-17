@@ -80,11 +80,39 @@ Creates a new graphic terminal window; this way an application can create many d
 `<cGtName>` is the literal name of a GT that have such capabilities, like f.e., `GTXWC` (XWindow Console) or `GTWVT` (Windows GUI console).   
 Returns pointer to newly created window or `NIL` on failure.
 
+* **hb_gtExists(`<cGtName>`) ➜ lExists**   
+returns true when the given `<cGtName>` GT driver is available, false otherwise. Note that the GT name has to be designated as a three letter keyword without the GT prefix, e.g.: "WVT" 
+
 * **hb_GtInfo(`<nInfo>, [<xParam1>], [<xParam2>]`) ➜ xResult**        
 returns and/or change many of GT driver settings. This is a sophisticated function with a plethora of accepted values / performed actions. 
    - For a quite long list of **GTI_\*** actions, refer to [/harbour/include/hbgtinfo.ch](https://github.com/harbour/core/blob/master/include/hbgtinfo.ch) header file.       
    - For detailed documentation about this function,  [see this excellent page](https://github.com/zgamero/sandbox/wiki/HB_GT_INFO).   
 Just note that *not all* settings are supported by *all GT* drivers.
+
+* **hb_gtList() ➜ aGtNames**   
+returns array with all available GT drivers, each one as a three letter keyword. See the code below for more...
+
+   ```harbour
+   #if ! defined( __HBSCRIPT__HBSHELL ) 
+   request hb_gt_NUL, hb_gt_WIN, hb_gt_GUI
+   request hb_gt_WVT, hb_gt_STD, hb_gt_PCA, hb_gt_CGI
+   #endif   
+
+   PROCEDURE Main()
+      LOCAL aGtNames, cGtName, cList
+      SetColor( "G+/N" )
+      CLS
+      aGtNames := hb_gtList() // -> <aGtNames>
+      cList := "" 
+      for each cGtName in aGtNames
+         cList += cGtName + " " + hb_CStr( hb_gtExists( cGtName ) ) + ", "
+      next
+      ? hb_StrShrink( cList, 2 )
+      RETURN
+   ```
+   result of above code when run on Windows platform as a script via hbrun: `NUL .T., WIN .T., GUI .T., WVT .T., STD .T., PCA .T., CGI .T., CTW .T.`
+   - remark: If any good reader out there knows what are and how (or when) they could be used the GT drivers: `STD`, `PCA` & `CTW` please be so kind to let us know by opening an issue on this wiki. --thanks!
+
 
 * **hb_gtLock() ➜ lSuccess**     
 Locks the current GT console to permit output only from current process (thread), which means that console output from any other thread is blocked.   
@@ -105,29 +133,6 @@ unlocks previously locked console output.
 
 * **hb_GtVersion() ➜ cGtID**       
 returns GT identifier, e.g.: `WVT`   
-
-* **hb_gtExists(`<cGtName>`) ➜ lExists**
-* **hb_gtList() ➜ aGtNames**
-   ```harbour
-
-   #if ! defined( __HBSCRIPT__HBSHELL ) 
-   request hb_gt_NUL, hb_gt_WIN, hb_gt_GUI
-   request hb_gt_WVT, hb_gt_STD, hb_gt_PCA, hb_gt_CGI
-   #endif   
-
-   PROCEDURE Main()
-      LOCAL aGtNames, cGtName, cList
-      SetColor( "G+/N" )
-   CLS
-   aGtNames := hb_gtList() // -> <aGtNames>
-   cList := "" 
-   for each cGtName in aGtNames
-      cList += cGtName + " " + hb_CStr( hb_gtExists( cGtName ) ) + ", "
-   next
-   ? hb_StrShrink( cList, 2 )
-   RETURN
-   ```
-   result of above code when run as a script via hbrun: `NUL .T., WIN .T., GUI .T., WVT .T., STD .T., PCA .T., CGI .T., CTW .T.`
 
 * **NOTE: see [**this**](https://raw.githubusercontent.com/harbour/core/master/tests/gtwin.prg) and [this](https://raw.githubusercontent.com/harbour/core/master/tests/wvtext.prg) code sample concerning hb_gt\*\*\*() functions usage.**
 
