@@ -103,8 +103,11 @@ selects the window specified by `<pGT>`. Returns pointer of the previous selecte
 * **hb_gtUnlock() *➜* lResult**      
 unlocks previously locked console output.
 
-* **hb_GtVersion() *➜* cGtID**       
+* **hb_GtVersion() ➜ cGtID**       
 returns GT identifier, e.g.: `WVT`   
+
+* **hb_gtExists(`<cGtName>`) ➜ lExists**
+* **hb_gtList() ➜ aGtNames**
 
   **NOTE: see [**this**](https://raw.githubusercontent.com/harbour/core/master/tests/gtwin.prg) and [this](https://raw.githubusercontent.com/harbour/core/master/tests/wvtext.prg) code sample concerning hb_gt\*\*\*() functions usage.**
 
