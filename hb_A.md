@@ -28,7 +28,13 @@ Inserts `<uValue>` in the `<nPos>` position of the array, moving all the items t
 returns the `nSelection`, which is the ordinal position of the selected option into `aOptions[...]` array, or `0` if `Esc` key has pressed, or `1` if the `nDelay` seconds has passed without user action.\
 First argument is the displayed message and can be either a string or an 1-dim array filled with values of **any type**. This way, in the alert message can be displayed data of all valid types, recognized by Harbour (e.g. numbers, dates, et.c.).\
 The optional `cColorNorm` is a color pair for painting box, message and options.\
-The optional `nDelay` when specified actuates the \`time-out\` functionality; it defines the number of seconds waiting the user to make a choice and when this time's passing with no response the hb_Alert() **aborts!** (default `nDelay` value is `0`, i.e., \`wait forever\`). Please note that if the user do use the right or left arrow key to move between available options, the `nDelay` shall be reset to `0`, which, as mentioned, means "wait forever", that is, the \`time-out\` functionality is canceled.
+The optional `nDelay` when specified actuates the \`time-out\` functionality; it defines the number of seconds waiting the user to make a choice and when this time's passing with no response the hb_Alert() **aborts!** (default `nDelay` value is `0`, i.e., \`wait forever\`). Please note that if the user do use the right or left arrow key to move between available options, the `nDelay` shall be reset to `0`, which, as mentioned, means "wait forever", that is, the \`time-out\` functionality is canceled.   
+**UPDATE:** after this \[[2023-01-23 12:28 UTC+0100 Przemyslaw Czerpak](https://github.com/harbour/core/commit/004d53a5942e2a959bf013782d987c8211297f73#diff-32014b232739f72dc136174c502852dccaa83e4370339ddfdbd8c4b4f653e640)\] commit, the parameters for this function can be passed utilizing a hash array like this: 
+```Harbour
+      hb_Alert( { "TXT" => <cMessage>, ;
+                  "BTN" => <aButtons>, ;
+                 ["TIM" => <nTimeOut>] } )
+```
 #
 <!-- bellow function is not shown since it's commented
 * **hb_ANSIToOEM() *➜* (depreciated!)**)  
