@@ -79,7 +79,9 @@ determines if `<xExp>` evaluates to a memo value (valtype "M").
 determines if `<xExp>` evaluates to NIL (valtype "U").
 
 * **hb_IsNull(`<xExp>`) *➜* lResult**          
-determines if the length of `<xExp>`, when is a string, an array or a hash, is zero ( `Len() == 0` ).
+determines if the length of `<xExp>`, when is a string, an array or a hash is zero. It's similar to `Empty(<xExp>)` when applied on those very value types.\
+NOTE: since this function evaluates the length of the given `<xExp>` and not its type, it's obvious that the value being passed must be either *string* or *array* or *hash*, otherwise a runtime error occurs!
+
 
 * **hb_IsNumeric(`<xExp>`) *➜* lResult**          
 determines if `<xExp>` evaluates to a numerical value (valtype "N") (applicable for both integers and floating point numbers).
