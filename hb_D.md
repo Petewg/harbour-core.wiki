@@ -1,5 +1,5 @@
 :back: [[Home]]    
- ##### NOTE:   All database-handling functions, that is, functions whose names used to be prefixed by [__`db***`__](./db/) , [__`hb_db***`__](./db/) and  [__`ord***`__](./db/), have been grouped in a separate page. Follow [**this link**](./db/) to move there.
+ ##### NOTE:   All database-handling functions, that is, functions whose names usually are prefixed by [__`db***`__](./db/) , [__`hb_db***`__](./db/) and  [__`ord***`__](./dB/) , have been grouped in a separate page. Follow [**this link**](./db/) to move there.
 #
 
 * **hb_Date(`[<nYear>, <nMonth>, <nDay>]`) *➜* dDate**    
