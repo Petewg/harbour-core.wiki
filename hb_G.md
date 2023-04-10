@@ -1,6 +1,6 @@
 :back: [[Home]]    
 
-* **hb_gcAll( [<lForce>] ) *➜* NIL**        
+* **hb_gcAll( [`<lForce>`] ) *➜* NIL**        
 Scans the memory and releases all garbage memory blocks. Optional param `<lForce>` will force Garbage Collector activation in Multi Thread mode by temporary suspending all executing threads.
 
 * **hb_gcStep() *➜* lResult**        
