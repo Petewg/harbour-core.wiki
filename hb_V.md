@@ -21,18 +21,18 @@ returns Harbour version info. where `<n>` might be:
 
 -------
 
-#### [Harbour FILE IO functions](https://github.com/harbour/core/blob/master/src/rtl/vfile.c) 
-  <sup>[according to this [opinion](https://groups.google.com/d/msg/harbour-users/lsRaB6cXC2Y/bcyL6uNzAQAJ) the «vf» prefix stands for (**v**)irtual (**f**)ile, (even though I couldn't find a relevant explicit reference by the `FILE IO` author himself confirming this assertion, it is a very reasonable «reading»)]</sup>
+### [Harbour FILE IO functions](https://github.com/harbour/core/blob/master/src/rtl/vfile.c) 
+  <sup>[according to this [opinion](https://groups.google.com/d/msg/harbour-users/lsRaB6cXC2Y/bcyL6uNzAQAJ) the «vf» prefix stands for (**v**)irtual (**f**)ile, (I couldn't find a relevant explicit reference by the `FILE IO` author himself, confirming this assertion, but it is an «expansion» which makes sense).]</sup>
+
 * **hb_vfAttrGet( `<cFileName>, [@<nAttr>]` ) *➜* lOk**  
 retrieves the file attributes of `<cFileName>` and store them into `<nAttr>` variable that must be passed by reference.   
 This `<nAttr>` value is a bitwise combination of all file attribute flags that have been set for the file.
 * **hb_vfAttrSet( `<cFileName>, <nAttr>` ) *➜* lOk**     
 attempts to set the `<nAttr>` flag(s) for file `<cFileName>`. returns TRUE on success, otherwise FALSE (i.e. when failed to set new attributes).   
-     - For a complete list of file attributes supported by both the above functions,   
-             see the section **`/* File attributes flags */`** into [fileio.ch](https://github.com/harbour/core/blob/908527cc877e25c843a74fad533dc2d3bff619fe/include/fileio.ch#L58)   
+*For a complete list of file attributes supported by both the above functions, see the section **`/* File attributes flags */`** into [fileio.ch](https://github.com/harbour/core/blob/908527cc877e25c843a74fad533dc2d3bff619fe/include/fileio.ch#L58)*   
 
 
-* **hb_vfClose( `<pHandle>` ) *➜* lResult**   
+* **hb_vfClose(`<pHandle>`) *➜* lResult**   
 closes a previously opened file, denoted by its `<pHandle>`.
 returns `.T.` on success, `.F.` on failure. Using invalid `<pHandle>` an RTE occurs.        
 
@@ -47,16 +47,19 @@ permanently writes any pending data (memory buffers) of `<pHandle>` file to disk
 attempts to copy `<cFileSrc>` source file to `<cFileDst>` destination file. Both arguments can contain full path designator. Wildcard characters are not allowed.\
 returns `0` on success, `-1` on failure. Use FError() to retrieve exact O/S error code.    
 If destination file `<cFileDst>` exists, it will be overwritten, unless it is _read only_, in which case the function will fail with `-1` and `FError()` should return `05` (Access denied).   
-see also: `hb_FCopy()`
-
+see also: `hb_FCopy()`   
 
 * <a name="vfDirectory"></a> **hb_vfDirectory( `[<cDirSpec>], [<cAttr>]` ) *➜* aDirectory**      
 returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if any) filters. The structure of array is  identical to that of Directory() except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in Directory() it is a `date` (`D`).
 
 * <a name="vfDirBuild"></a> **hb_vfDirBuild(`<cDir>`) ➜ lSuccess**     
-see [**hb_DirBuild()**](https://github.com/Petewg/harbour-core/wiki/hb_D#hbDirBuild)    
-Note: new function, available after 2021-04-14 commit.
+attempts to create (or to validate the existence of) the given <cDir> directory hierarchy.    
+for more, see [**hb_DirBuild()**](https://github.com/Petewg/harbour-core/wiki/hb_D#hbDirBuild)    
 
+* <a name="vfDirUnBuild"></a> **hb_vfDirUnbuild(`<cDir>`) ➜ lSuccess**     
+ attempts to remove <cDir> and all subdirectories inside it.   
+for more, see [**hb_DirUnBuild()**](https://github.com/Petewg/harbour-core/wiki/hb_D#hbDirUnBuild)   
+Note: both above `<Build/Unbuild>` functions are new, available after [2021-04-14 22:25 UTC+0200](https://github.com/harbour/core/commit/3069cd38a2d82859accd9bea74cef7c45254533d) commit.   
 
 * **hb_vfDirExists( `<cDirName>` ) *➜* lExists**     
 checks if a directory specified by `<cDirName>` exists.    
@@ -66,17 +69,14 @@ attempts to create a directory with name `<cDirName>`.
 returns `0` on success, `-1` on failure; invoke [FError()](./F/#FError) to determine exact reason of failure.     
 See also: [hb_DirCreate()](./hb_D/#hb_DirCreate)   
 
-* **hb_vfDirRemove( `<cDirName>` ) *➜* nSuccess**        
-attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1` value is returned and FError() will return exact OS error code. (e.g. If `<cDirName>` is not empty hb_vfDirRemove() will fail with `-1` and FError() shall  return `145`.)
+* **hb_vfDirRemove(`<cDirName>`) ➜ nSuccess**        
+attempts to remove `<cDirName>`. It returns `0` on success otherwise `-1` is returned and [FError()](https://github.com/Petewg/harbour-core/wiki/F#Ferror) will return the exact O/S error code. (e.g., if `<cDirName>` is not empty, hb_vfDirRemove() will fail with `-1` and FError() will return `145`.)
 
 * <a name="dirspace"></a>**hb_vfDirSpace( `<cDirName>, [<nInfoType>]` ) *➜* nFreeSpace**    
 Returns space info for the given `<cDirName>`.\
 If no `<nInfoType>` supplied it defaults to `HB_DISK_AVAIL` (i.e. returns available free space).\
 Other `<nInfoType>` specifiers are `HB_DISK_FREE`, `HB_DISK_USED`and `HB_DISK_TOTAL`.      
 See also: [hb_DiskSpace()](./hb_D/#diskspace/)
-
-* <a name="vfDirUnBuild"></a> **hb_vfDirUnbuild(`<cDir>`) ➜ lSuccess**     
-see [**hb_DirUnBuild()**](https://github.com/Petewg/harbour-core/wiki/hb_D#hbDirUnBuild)
 
 * **hb_vfEof( `<pHandle>` ) *➜* lEOF**        
 returns `.T.` if the seeking pointer has reached the end of file (`EOF`), otherwise `.F.`   
@@ -108,11 +108,11 @@ returns the O/S file handle (numeric) of a previously opened (or created/opened)
 
 * **hb_vfIsLocal(`<cFileName>`) ➜ lLocalFileSystem**   
 returns TRUE if `cFileName>` is not redirected to any Harbour *File IO driver* but access local file system API.   
+(*Note: new function, available after *[2023-04-21 11:45 UTC+0200](https://github.com/harbour/core/commit/ec993d4753bbfddd8344c62be8cc161e9b414e6d)* commit, not available in earlier versions*).
 
 * **hb_vfLink( `<cExistingFileName>, <cNewFileName>` ) *➜* nSuccess**   
-Creates a [Hard Link](https://en.wikipedia.org/wiki/Hard_link) between an existing file and a new file. Under MS Windows, is only supported on the NTFS file system, and only for files, not directories.
+Creates a [Hard Link](https://en.wikipedia.org/wiki/Hard_link) between an existing file and a new file. Under MS Windows, is only supported on the NTFS file system, and only for files, not directories.   
       
-
 * **hb_vfLinkRead( `<cFileName>` ) *➜* cDestFileName> | "" (empty string)**        
 
 * **hb_vfLinkSym( `<cTargetFileName>, <cNewFileName>` ) *➜* nSuccess**         
@@ -135,7 +135,7 @@ Creates a <a href="https://en.wikipedia.org/wiki/Symbolic_link" target="_blank" 
     the function attempts to perform a simple rename operation. 
     If it fails then tries to copy the file to `<cFileDst>` and remove the source `<cFileSrc>`.    
     **Return value:** `0` on success, `-1` on failure. (Use [FError()](./F/#FError) to determine the reason of failure)   
-    <u>**NOTE:**</u> this is a new function, that's been added with [`2017-03-15 09:50 UTC+0100` commit](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) (it's **not** available on earlier versions).
+    (*Note: this is a new function, available after [`2017-03-15 09:50 UTC+0100`](https://github.com/harbour/core/commit/06c1134d2c992b44101c05d6037bb1675baafa98) commit, not available in earlier versions*).
 
 * <a name="vfNameExists"></a> **hb_vfNameExists(`<cName>`) ➜ lExists**   
 see [*hb_FNameExists()*](./hb_F/#hbFNameExists)
