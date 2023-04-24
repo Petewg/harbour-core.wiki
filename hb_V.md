@@ -100,11 +100,14 @@ If `<cFileName>` does not include a path, then tries to locate the file by searc
 
 * **hb_vfFlush( `<pHandle>, [<lDirtyOnly>]` ) *➜* NIL**       
 
-* **hb_vfFromSocket( `<pSocket>` ) *➜* pFile**       
+* **hb_vfFromSocket(`<pSocket>`) *➜* pFile**       
 converts socket created by socket open into TCPIP virtual file which works just like files created by hb_vfOpen( "tcp:...", ... )
 
-* **hb_vfHandle( `<pHandle>` ) *➜* nOsHandle**  
+* **hb_vfHandle(`<pHandle>`) ➜ nOsHandle**   
 returns the O/S file handle (numeric) of a previously opened (or created/opened) file denoted by its `<pHandle>` (pointer). Using invalid `<pHandle>` an RTE occurs.       
+
+* **hb_vfIsLocal(`<cFileName>`) ➜ lLocalFileSystem**   
+returns TRUE if `cFileName>` is not redirected to any Harbour *File IO driver* but access local file system API.   
 
 * **hb_vfLink( `<cExistingFileName>, <cNewFileName>` ) *➜* nSuccess**   
 Creates a [Hard Link](https://en.wikipedia.org/wiki/Hard_link) between an existing file and a new file. Under MS Windows, is only supported on the NTFS file system, and only for files, not directories.
