@@ -360,7 +360,7 @@ The functions referenced in the table below, are used to check whether the Windo
    win_osIs8()| Windows 8
    win_osIs81()| Windows 8.1
    win_osIs10()| Windows 10
-   win_osIsNT()| Windows NT
+   win_osIsNT()| Windows NT or later
    win_osIsNT351()| Windows NT 3.51
    win_osIsNT4()| Windows NT 4.0
    win_osIsTSClient()|Terminal Services client session
