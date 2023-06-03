@@ -81,8 +81,8 @@ Creates a new graphic terminal window; this way an application can create many d
 Returns pointer to newly created window or `NIL` on failure.
 
 * **hb_gtExists(`<cGtName>`) ➜ lExists**   
-returns true when the given `<cGtName>` GT driver is available, false otherwise. Note that the GT name has to be designated as a three letter keyword without the GT prefix, e.g.: "WVT" 
-
+returns true when the given `<cGtName>` GT driver is available, false otherwise. Note that the GT name has to be designated as a three letter keyword without the GT prefix, e.g.: "WVT"\
+   NOTE: This function is not available in [**Harbour 3.2**](https://github.com/harbour/core) before the [**2023-01-15 11:17**](https://github.com/harbour/core/commit/2975eadbba937ba901241f2dca3c62f5b411da42) source-code update.
 * **hb_GtInfo(`<nInfo>, [<xParam1>], [<xParam2>]`) ➜ xResult**        
 returns and/or change many of GT driver settings. This is a sophisticated function with a plethora of accepted values / performed actions. 
    - For a quite long list of **GTI_\*** actions, refer to [/harbour/include/hbgtinfo.ch](https://github.com/harbour/core/blob/master/include/hbgtinfo.ch) header file.       
@@ -110,8 +110,9 @@ returns array with all available GT drivers, each one as a three letter keyword.
       ? hb_StrShrink( cList, 2 )
       RETURN
    ```
-   result of above code when run on Windows platform as a script via hbrun: `NUL .T., WIN .T., GUI .T., WVT .T., STD .T., PCA .T., CGI .T., CTW .T.`
-   - remark: If any good reader out there knows what are and how (or when) they could be used the GT drivers: `STD`, `PCA` & `CTW` please be so kind to let us know by opening an issue on this wiki. --thanks!
+   result of above code when run on Windows platform as a script via hbrun: `NUL .T., WIN .T., GUI .T., WVT .T., STD .T., PCA .T., CGI .T., CTW .T.` (by the way, if any harbour user out there knows sth about the GT drivers: `STD`, `PCA` & `CTW` and how or when they could be used please be so kind to let us know).\
+   NOTE: This function is not available in [**Harbour 3.2**](https://github.com/harbour/core) before the [**2023-01-15 11:17**](https://github.com/harbour/core/commit/2975eadbba937ba901241f2dca3c62f5b411da42) source-code update.
+
 
 
 * **hb_gtLock() ➜ lSuccess**     
