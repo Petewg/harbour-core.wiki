@@ -2,8 +2,8 @@
 
 
 #
-* **<a name="hashes"></a>Hash Arrays (also known as "hash tables" and "associative arrays") functions.**    
-   For a detailed reference about this type of data see [**here**](https://en.wikipedia.org/wiki/Associative_array) and [**here.**](https://rosettacode.org/wiki/Associative_array)    
+* **<a name="hashes"></a>Hash Arrays functions (also known as "hash tables" and "associative arrays").**    
+   For a detailed reference about this type of data structure see [**here**](https://en.wikipedia.org/wiki/Associative_array) and [**here.**](https://rosettacode.org/wiki/Associative_array)    
    Basically in Harbour, a '*Hash Array*' is an **array of \<key/value> pairs**, where the **key** operates as *named pointer* utilized to uniquely identify and obtain the paired **value**.   
      An important point, worth to be remembered, is the Harbour data types used for key/value pairs:
     - ***Keys*** can be of type: *<u>string, number, date, timestamp, and pointer</u>*. Any other type, used as a key, will raise a runtime error!  
