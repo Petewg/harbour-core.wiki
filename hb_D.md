@@ -9,10 +9,15 @@ Harbour extension to the Date() function that returns a date value from the supp
 Returns a timestamp value from the supplied day, month, year, hour, minute, second and second-fragment values. If none of them is supplied, the current date and time is returned.
 
 * **hb_Default(`<@xVar>, [<xValue>]`) *➜* NIL**      
-Sets the value of variable `<xVar>` to `<xValue>` **when either** the current `<xVar>` value is NIL or its type is different than `<xValue>`. If no `<xValue>` specified then, evidently, the `<xVar>` becomes `NIL`. If `<xVar>` has already a value of same type with `<xValue>`, **no change** is done! Note: `<xVar>` must be passed by reference and be an **existing** variable (if not exists an RTE occurs).
+Sets the value of variable `<xVar>` to `<xValue>` when the current `<xVar>` value is of **different type** than `<xValue>`.   
+   - `<xVar>` must be passed by reference.   
+   - If no `<xValue>` specified then the `<xVar>` becomes `NIL`. (expected result, since any omitted arguments are always passed as `NIL` to the respective parameters of the invoked function, and as well known, `NIL` is different of any other value type).   
+   - If `<xVar>` has already a value of same type with `<xValue>` (even empty), it remains untouched!   
+   - `<xVar>` must be an **existing** (already defined) variable, otherwise an RTE (run-time error) occurs.
 
 * **hb_DefaultValue(`<xValue>, <xDefaultValue>`) *➜* xReturn**      
-returns `<xDefaultValue>` if `<xValue>` is NIL or different type of `<xDefaultValue>`, otherwise returns `<xValue>`. It's similar to hb_Default() but **not** modifying the variable.
+returns `<xDefaultValue>` if `<xValue>` is NIL or different type of `<xDefaultValue>`, otherwise returns `<xValue>`.    
+It's similar to hb_Default() but **not** modifying the variable.
 
 * **hb_Deserialize( `<cSerialized>, [<cCdpIN>], [<cCdpOUT>]` ) *➜* xValue**   
 reconstructs the `<cSerialized>` byte sequence, previously created (serialized) by [[hb_Serialize()|hb_S]], and returns the data in their original structure, (f.e. array, timestamp, object etc).   
