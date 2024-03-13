@@ -19,11 +19,10 @@ Scope constants, returned by this function, are defined in [hbmemvar.ch](https:/
    HB_MV_ERROR         |    0 | information cannot be obtained
    HB_MV_PUBLIC        |    1 | PUBLIC variable
    HB_MV_PRIVATE_GLOBAL|    2 | PRIVATE <b>[*]</b> created outside of current function/procedure
-   HB_MV_PRIVATE_LOCAL |    4 | PRIVATE <b>[**]</b> created in current function/procedure 
-   HB_MV_PRIVATE       |    6 | PRIVATE <b>[**]</b> variable 
+   HB_MV_PRIVATE_LOCAL |    4 | PRIVATE <b>[*]</b> created in current function/procedure 
+   HB_MV_PRIVATE       |    6 | PRIVATE <b>[*]</b> variable 
 
-   *<b>[\*]</b> Practically, any value equal to or greater than `2`, may consider denoting a PRIVATE.*\
-   *<b>[\*\*]</b> While testing this function, I didn't managed to see any other value except `2`, no matter what the variable creation area was, that is, inside or outside of testing function/procedure; perhaps the use of those additional #defines (4,6) was planned, but never implemented?*
+   *<b>[\*]</b> Practically, any value equal to or greater than 2, indicates a PRIVATE variable, with values 2 & 4 identifying the creation locality, (and indirectly their visibility scope)*
 
 * **__mvClear() *➜* NIL**     
 this function clean-ups working memory, by *destroying* every memory variable visible. (*see more at [__mvClear()](https://harbour.github.io/doc/harbour.html#__mvclear) entry, in Harbour Reference Guide*).
