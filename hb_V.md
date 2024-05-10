@@ -44,12 +44,17 @@ permanently writes any pending data (memory buffers) of `<pHandle>` file to disk
 -- for details, please contact the [**author**](https://github.com/druzus) of this remark, who happens to be the creator of the function, as well as, of the entire «vf» squad! :-)  
 
 * **hb_vfCopyFile( `<cFileSrc>, <cFileDst>` ) *➜* nResult**        
-attempts to copy `<cFileSrc>` source file to `<cFileDst>` destination file. Both arguments can contain full path designator. Wildcard characters are not allowed.\
+attempts to copy `<cFileSrc>` source file to `<cFileDst>` destination file. Both arguments can contain full path designator. Wildcard characters are **not** allowed.\
 returns `0` on success, `-1` on failure. Use FError() to retrieve exact O/S error code.    
 If destination file `<cFileDst>` exists, it will be overwritten, unless it is _read only_, in which case the function will fail with `-1` and `FError()` should return `05` (Access denied).   
 see also: `hb_FCopy()`   
 
-* **hb_vfCopyFileEx( `<cFileSrc>, <cFileDst>, [<nBufSize>], [<lTimePreserve>=.t.], [<bCallBack>]` ) *➜* nResult**
+* **hb_vfCopyFileEx(`<cFileSrc>, <cFileDst>, [<nBufSize>], [<lTimePreserve>], [<bCallBack>]`) *➜* nResult**   
+This is an 'extended' version of hb_`vfCopyFile()` function which, besides `<cFileSrc>/cFileDst>` (source/destination filenames: see above), provides three additional (optional) arguments. \
+`nBufSize` is the read/write buffer size (the size of memory chunk utilized inside copying loop); the less this size the more the I/O accesses performed which 'translates' to longer time of copy completion. As [suggested by developer](https://github.com/harbour/core/commit/1c70367da5a8f140259bf46f822f0393bdbd65a5), «... For very big files setting `nBufSize` to greater value, i.e. **16777216** may increase performance.»   
+`lTimePreserve` is a flag specifying whether the timestamp of source file will be also retained in copied file or not (in which case the timestamp applied by OS will be used); if omitted, default is TRUE, i.e. the original timestamp will be set to the newly copied file.   
+`bCallBack` is a function symbol or code block which will be executed at the beginning of operation and then on each `nBufSize` bytes written; it receives two parameters: `nBytesWritten` and `nTotalSize`; (there is a warning here: «... nTotalSize could be 0 when non regular files like pipes or sockets are copied.»)   
+(*Note: new function, available after *[2024-05-09 23:23 UTC+0200 Przemyslaw Czerpak](https://github.com/harbour/core/commit/1c70367da5a8f140259bf46f822f0393bdbd65a5)* commit, not available in earlier versions*).
 
 
 * <a name="vfDirectory"></a> **hb_vfDirectory( `[<cDirSpec>], [<cAttr>]` ) *➜* aDirectory**      
