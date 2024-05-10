@@ -49,6 +49,9 @@ returns `0` on success, `-1` on failure. Use FError() to retrieve exact O/S erro
 If destination file `<cFileDst>` exists, it will be overwritten, unless it is _read only_, in which case the function will fail with `-1` and `FError()` should return `05` (Access denied).   
 see also: `hb_FCopy()`   
 
+* **hb_vfCopyFileEx( `<cFileSrc>, <cFileDst>, [<nBufSize>], [<lTimePreserve>=.t.], [<bCallBack>]` ) *➜* nResult**
+
+
 * <a name="vfDirectory"></a> **hb_vfDirectory( `[<cDirSpec>], [<cAttr>]` ) *➜* aDirectory**      
 returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if any) filters. The structure of array is  identical to that of Directory() except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in Directory() it is a `date` (`D`).
 
