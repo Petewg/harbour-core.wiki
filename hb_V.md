@@ -50,10 +50,14 @@ If destination file `<cFileDst>` exists, it will be overwritten, unless it is _r
 see also: `hb_FCopy()`   
 
 * **hb_vfCopyFileEx(`<cFileSrc>, <cFileDst>, [<nBufSize>], [<lTimePreserve>], [<bCallBack>]`) *➜* nResult**   
-This is an 'extended' version of hb_`vfCopyFile()` function which, besides `<cFileSrc>/cFileDst>` (source/destination filenames: see above), provides three additional (optional) arguments. \
-`nBufSize` is the read/write buffer size (the size of memory chunk utilized inside copying loop); the less this size the more the I/O accesses performed which 'translates' to longer time of copy completion. As [suggested by developer](https://github.com/harbour/core/commit/1c70367da5a8f140259bf46f822f0393bdbd65a5), «... For very big files setting `nBufSize` to greater value, i.e. **16777216** may increase performance.»   
-`lTimePreserve` is a flag specifying whether the timestamp of source file will be also retained in copied file or not (in which case the timestamp applied by OS will be used); if omitted, default is TRUE, i.e. the original timestamp will be set to the newly copied file.   
-`bCallBack` is a function-symbol or code-block which will be fired at the beginning of copy operation and then repeatedly executed every time a chunk of `nBufSize` bytes is written. It receives two parameters: `nBytesWritten` and `nTotalSize`; (and there is a warning here: «... nTotalSize could be **0** (zero!) when non regular files like pipes or sockets are copied.»)   
+This is an 'extended' version of hb_`vfCopyFile()` function; supports a [**callback function**](https://stackoverflow.com/a/9652434) (or a code-block) which, if properly utilized, can provide users copy-progress info.\
+Purpose: copy a file from one location to another --or even to the same location but with a different name.\
+\- `<cFileSrc>` is the file-name of the source file being copied. Can contain full path designator, i.e. drive and or folder-name(s). Wildcard characters are **not** allowed.\
+\- `<cFileDst>` the destination file-name. Can contain full path designator. Wildcard characters are **not** allowed.\
+\- `nBufSize` is the read/write buffer size (the size of memory chunk utilized inside copying loop); the less this size the more the I/O accesses performed which 'translates' to longer time of copy completion. As [suggested by developer](https://github.com/harbour/core/commit/1c70367da5a8f140259bf46f822f0393bdbd65a5), «... For very big files setting `nBufSize` to greater value, i.e. **16777216** may increase performance.»   
+\- `lTimePreserve` is a boolean flag specifying whether the timestamp of source file will be preserved to copied file or not; if not specified, default is TRUE, i.e. the newly copied file will retain the original timestamp, otherwise the timestamp applied by OS will be used (normally, the current date-time).\
+\- `bCallBack` is a function-symbol or code-block which will be fired at the beginning of copy operation and then repeatedly executed every time a chunk of `nBufSize` bytes is written. It receives two parameters: `nBytesWritten` and `nTotalSize`; (there is a warning here by author: «... nTotalSize could be **0** (zero!) when non regular files like pipes or sockets are copied.»)\
+\- returns `0` on success, `-1` on failure. Use FError() to retrieve exact O/S error code.\
 (*Note: new function, available after *[2024-05-09 23:23 UTC+0200 Przemyslaw Czerpak](https://github.com/harbour/core/commit/1c70367da5a8f140259bf46f822f0393bdbd65a5)* commit, not available in earlier versions*).
 
 
