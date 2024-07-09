@@ -14,8 +14,8 @@ Also [**here...**](https://harbour.github.io/doc/harbour.html#the-garbage-collec
 set the *frequency* of automatic garbage collection (GC) activation.\
 `<nNewVal>` is the (optional) number, in thousands, of allocated items that when exceeded forces garbage collector's activation; 
 if set to `0` (zero), automatic garbage collection is deactivated! it returns the previously set value.\
-*Normally, the garbage collector is activated during idle states. In cases where a program allocates big number of complex items with cyclic references *without* entering any idle state, then it is necessary programmers to add code invoking the hb_gcAll() function; if the Automatic GC is activated, there's no need of such an extra coding.*\
-NOTE: This function is not available by default in binaries builds being released! To have it included, Harbour must be compiled with setting the relevant build flag:
+*Normally, the garbage collector is activated during idle states. In cases where a program allocates big number of complex items with cyclic references without entering any idle state, then it is necessary programmers to add code invoking the hb_gcAll() function; if the Automatic GC is activated, there's no need of such an extra coding.*\
+NOTE: This function is not included by default in binaries builds being released! To make it available, Harbour must be compiled with setting the relevant build flag:
 `SET HB_USER_CFLAGS=-DHB_GC_AUTO`
 
 #
