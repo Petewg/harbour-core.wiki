@@ -1,7 +1,7 @@
 :back: [[Home]]    
 
 #
-[The Garbage Collector](https://harbour.github.io/doc/harbour.html#the-garbage-collector)
+           [The Garbage Collector](https://harbour.github.io/doc/harbour.html#the-garbage-collector)
 * **hb_gcAll( [`<lForce>`] ) *➜* NIL**        
 Scans the memory and releases all garbage memory blocks. Optional param `<lForce>` will force Garbage Collector activation in Multi Thread mode by temporary suspending all executing threads.
 
