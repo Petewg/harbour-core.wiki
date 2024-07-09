@@ -1,13 +1,22 @@
 :back: [[Home]]    
 
+#
+[The Garbage Collector](https://harbour.github.io/doc/harbour.html#the-garbage-collector)
 * **hb_gcAll( [`<lForce>`] ) *➜* NIL**        
 Scans the memory and releases all garbage memory blocks. Optional param `<lForce>` will force Garbage Collector activation in Multi Thread mode by temporary suspending all executing threads.
 
-* **hb_gcStep() *➜* lResult**        
+* **hb_gcStep() ➜ lResult**        
 this function performs a single-step garbage collection. Returns logical value indicating whether garbage collection of unused memory chunk was performed or not.
 See more details and an example of use [**here.**](https://github.com/Petewg/harbour-core/issues/14)
 Also [**here...**](https://harbour.github.io/doc/harbour.html#the-garbage-collector) is the detailed documentation of the Harbour garbage collection mechanism (mostly internal API).
 
+* **hb_gcSetAuto(`[<nNewVal>]`) ➜ nPrevVal**   
+set the *frequency* of automatic garbage collection (GC) activation.\
+`<nNewVal>` is the (optional) number, in thousands, of allocated items that when exceeded forces garbage collector's activation; 
+if set to `0` (zero), automatic garbage collection is deactivated! it returns the previously set value.\
+*Normally, the garbage collector is activated during idle states. In cases where a program allocates big number of complex items with cyclic references *without* entering any idle state, then it is necessary programmers to add code invoking the hb_gcAll() function; if the Automatic GC is activated, there's no need of such an extra coding.*\
+NOTE: This function is not available by default in binaries builds being released! To have it included, Harbour must be compiled with setting the relevant build flag:
+`SET HB_USER_CFLAGS=-DHB_GC_AUTO`
 
 #
 * **hb_Get() *➜* oGet**        
