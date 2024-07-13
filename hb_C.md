@@ -94,8 +94,10 @@ compiles the file `cFileName` with compiler switches passed. The result of compi
 * <a name="hbcomp"></a>**hb_compileBuf(` "harbour", <cFileName>, [<cSwitches>...] `) *➜* cP-Code**       
 compiles `<cFileName>` into pre-compiled harbour binary (p-code) and returns it, to be used by [hb_hrb***](./hb_H#hbhrb) functions and can be saved as `.hrb` file.
 
-* **hb_compileFromBuff(` <cHrbCode>, "harbour", [<cSwitches>...]`) *➜* cP-Code**       
-compiles `<cHrbCode>` into pre-compiled harbour binary (p-code) and returns it, to be used by [hb_hrb***](./hb_H#hbhrb) functions and be can saved as `.hrb` file. Parameter `<cHrbCode>` must be a string buffer of plain harbour code.
+* **hb_compileFromBuf(` <cHrbCode>, "harbour", [<cSwitches>...]`) *➜* cP-Code**       
+compiles `<cHrbCode>` into pre-compiled harbour binary (p-code) and returns it, to be used by [hb_hrb***](./hb_H#hbhrb) functions and be can saved as `.hrb` file. Parameter `<cHrbCode>` must be a string buffer of plain harbour code.\
+[**Note:** *there is a small typo (hard-coded) inside hbmk2.prg where the name of this function is referred with an extra 'f' at the end, so when you use
+`hbmk2 -find hb_compileFrom` you'll misleadingly get `hb_compileFromBuff` which shall produce an 'undefined reference' error during compile.*] 
 
 * **hb_Compiler() *➜* cCCompiler**        
 returns the `C` compiler, f.e. `MinGW GNU C 5.3 (32-bit)`, used to build Harbour executable binaries.
