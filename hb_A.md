@@ -95,7 +95,7 @@ found [**here.**](https://github.com/Petewg/harbour-core/wiki/Regular-Expression
 
 #
 <a name="atoken"></a>
-#### hb_ATokens(`<cString>, [<cDelimiter>|lEOL], [<lSkipStrings>], [<lDoubleQuoteOnly>]`) *➜* aTokens      
+#### hb_ATokens(`<cString>, [<cDelimiter>|lEOL], [<lSkipStrings>, [<lDoubleQuoteOnly>]]`) ➜ aTokens      
 returns an array filled with all individual [**tokens**](https://en.wikipedia.org/wiki/Lexical_analysis#Tokenization)  of given `<cString>` string, that is, all the separate sub-strings that are delimited by either `<cDelimiter>` or by `EOL` (end of line) if (instead of `<cDelimiter>`) `<lEOL>` has been passed and evaluates to `.T.`   
 If neither `<cDelimiter>` nor `<lEOL>` specified, then as delimiter is used, by default, an empty space (ASCII char 32).   
 If `<lSkipStrings>` is .T. (default=.F.), the quoted sub-strings (if any, inside cString) are not tokenized (i.e. are not searched for `<cDelimiter>`).   
@@ -105,6 +105,6 @@ If `<lDoubleQuoteOnly>` is .T. only the double quote `"` is considered as a quot
       i.  Tokenization is case sensitive, in the (rare) case where `<cDelimiter>` is a letter-character.  
       ii. The delimiters are removed from tokens.   
 
-   - See also: [more tokenization functions](/Home/hb_T/)
+   - See also: [more tokenization functions](../hb_T/)
 
 **◀ [[Home]] ..... [hb_B ](./hb_B/)▶**    
