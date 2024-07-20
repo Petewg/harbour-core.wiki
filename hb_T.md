@@ -2,7 +2,7 @@
 
  <u>  Note: All the **hb_Thread\*\*\*()** functions have been moved in this [**MultiThreading**](https://github.com/Petewg/harbour-core/wiki/MultiThreading) separate page.</u>
 
-* **hb_TokenCount( `<cString> [, <cDelimiter>, <lSkipStrings>, <lDoubleQuoteOnly> ]` ) *➜* nTokens**       
+* **hb_TokenCount(`<cString>, [<cDelimiter>], [<lSkipStrings>, [<lDoubleQuoteOnly>]]`) *➜* nTokens**       
 returns the number of tokens (i.e. number of individual words  in the string, being separated by `<cDelimiter>` or by a space, if no delimiter given).   
 NOTE: If `<cDelimiter>` specified and `<cDelimiter>` not found in `<cString>` this function returns `1`.   
 See also: [**hb_Atokens()**](./hb_A/#atoken) for more detailed info about parameters and default values.
