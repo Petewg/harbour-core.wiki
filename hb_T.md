@@ -1,10 +1,10 @@
 [**:back:  Home**](./Home)   
 
- <u>  Note: All the **hb_Thread\*\*\*()** functions have been moved in this [**MultiThreading**](https://github.com/Petewg/harbour-core/wiki/MultiThreading) separate page.</u>
+<t><u>Note: All the **hb_Thread\*\*\*()** functions have been moved in this [**MultiThreading**](https://github.com/Petewg/harbour-core/wiki/MultiThreading) separate page.</u>
 
 * **hb_TokenCount(`<cString>, [<cDelimiter>], [<lSkipStrings>, [<lDoubleQuoteOnly>]]`) *➜* nTokens**       
 returns the number of tokens (i.e. number of individual words  in the string, being separated by `<cDelimiter>` or by a space, if no delimiter given).   
-NOTE: If `<cDelimiter>` specified and `<cDelimiter>` not found in `<cString>` this function returns `1`.   
+If `<cDelimiter>` specified and `<cDelimiter>` not found in `<cString>` this function returns `1`, that is, entire the `cString` is counted as *one* token, which, depending on occasion, might be not what was expected/aimed to be returned.   
 See also: [**hb_Atokens()**](./hb_A/#atoken) for more detailed info about parameters and default values.
 
 * **hb_TokenGet( `<cString>, <nToken> [, <cDelimiter>, <lSkipStrings>, <lDoubleQuoteOnly>]` ) *➜* cToken**         
@@ -14,20 +14,18 @@ See also: [**hb_Atokens()**](./hb_A/#atoken) for more detailed info about parame
 
 * **hb_TokenPtr( `<cString>, [@]<nPos> [, <cDelim>, <lSkipStrings>, <lDoubleQuoteOnly>]` ) *➜* cToken**        
 returns the first token found in a string. First, it will search for a token separator starting from `<nPos>` character and will return the following token (or portion of it). It is `0-based`, which means you have to pass `<nPos>=0` to get the 1st token. If `<nPos>` is passed by `@reference`, it will hold the position from where the next token search will start.
-
+#
 * **<a name="translate"></a>hb_Translate( `<cString>, [<FromCodePageID>], [<ToCodePageID>]` ) *➜* cConvertedString**        
 changes character encoding of given string from one code-page to the other.   
 If either of `<FromCodePageID>` or `<ToCodePageID>` is ommited then current (hb_vmCDP) codepage is used. If none of them is specified or is invalid or not available, an RTE occurs, which means that before invoking the function, the code page module(s) needed for conversion must have been linked (using a *`REQUEST HB_CODEPAGE_XXXXX`* statement).   
-For a complete list of code-pages supported by Harbour see [hb_cdpList()](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpList) function. See also, [**hb_strToUTF8()**](https://github.com/Petewg/harbour-core/wiki/hb_S#str2utf) similar function.
-  
-     
-    hb_Translate() example usage:
-```Harbour   
+For a complete list of code-pages supported by Harbour see [hb_cdpList()](https://github.com/Petewg/harbour-core/wiki/hb_C#hb_cdpList) function. See also, [**hb_strToUTF8()**](https://github.com/Petewg/harbour-core/wiki/hb_S#str2utf) similar function.\
+    hb_Translate() example of usage:
+   ```Harbour   
       REQUEST hb_codepage_elwin, hb_codepage_utf8ex  
       cUTF8String := hb_Translate( "τα πάντα ρεί", "ELWIN", "UTF8" ) 
      // converts given string from codepage `cp-1253` to `UTF-8`
-```
-
+   ```
+#
 * **hb_TSToStr( `<tTimeStamp> [, <lPacked>]` ) *➜* cTimeStamp**          
 returns `<cTimeStamp>` with the format `YYYY-MM-DD hh:mm:ss.fff`. If `<lPacked>` is .T. empty elements of the timestamp will be stripped out. 
 
