@@ -105,6 +105,6 @@ If `<lDoubleQuoteOnly>` is .T. only the double quote `"` is considered as a quot
       i.  Tokenization is case sensitive, in the (rare) case where `<cDelimiter>` is a letter-character.  
       ii. The delimiters are removed from tokens.   
 
-   - See also: [more tokenization functions](./hb_T/)
+   - See also: [more tokenization functions](/Home/hb_T/)
 
 **◀ [[Home]] ..... [hb_B ](./hb_B/)▶**    
