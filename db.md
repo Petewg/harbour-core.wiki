@@ -5,14 +5,14 @@ Back to [[Home]]
 ### Database functions
 * **dbAppend(`[<lUnLockAll>]`) *➜* `<lSuccess>`**        
 adds a new empty record to the end of the database in the current or aliased work area. By default
-`[<lUnLockAll>]` is .T. which means that all pending locks are released.
+`[<lUnLockAll>]` is .T. which means that all pending locks are released. ("pending locks" include all previously locks made either explicitly by one or more RLock() or by a precedent  dbAppend() call.)
 
 * **__dbApp(`<cNameName>, [<aFields>], [<bFor>], [<bWhile>], [<nNext>],` ;\
             `[<nRecord>], [<lRest>], [<cRDD>], [<nConnection>], [<cCodePage>],` ;\
             `[<xDelimiter>]`) *➜* `<lSuccess>`**   
 This function is the "functionalized" counterpart of **`APPEND FROM`** command. 
-In fact, the **`APPEND FROM`** command is transcribed as a call to this function via a **`#command`** found into [`/include/std.ch`](https://github.com/harbour/core/blob/edbafd4e1dad68784566dbbd48c9068ba772bf63/include/std.ch#L427)
-header file, which file is automatically included/preprocessed by the compiler on every compilation. It has the advantage that it can be used in expressions, where the command cannot.
+In fact, the **`APPEND FROM`** command is literally transcribed by preprocessor as `__dbApp(...)`, via a **`#command`** found into [`/include/std.ch`](https://github.com/harbour/core/blob/edbafd4e1dad68784566dbbd48c9068ba772bf63/include/std.ch#L427)
+header file, which file is automatically included/preprocessed by the compiler on every compilation. It has the advantage that it can be used in  expressions and/or code-blocks as argument, where the command `APPEND FROM` cannot.
 
 * **dbClearFilter() *➜* NIL**        
 clears any active filter condition for the current or aliased work area.
