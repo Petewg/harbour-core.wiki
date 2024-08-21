@@ -70,7 +70,9 @@ updates the parameters list (that are retrieved/utilized by 'hb_arg*()' family f
   ```
 #
 #### hb_argV(`[<nArg>]`) *➜* cArg     
-returns the `<nArg>`-th _**command line**_ argument passed to the application. Calling it with the parameter `zero` (or no parameter at all) it will return the name of the executable, as written in the command line (including full path).   
+returns the value of `<nArg>`-th  argument passed to the application upon startup either from command line or a batch script or a short-cut.\
+The value returned is always of *character* type. If `<nArg>` is `0` (zero) or omitted (not passed at all), the function will return the name of the executable, as it's been written in the command line (including full path).   
+If `<nArg>` is greater than the number of the arguments actually passed, (i.e., when it refers to a nonexistent argument), this function returns an empty (null) string.
 #
 #### hb_ArrayToParams(`<aValue>`) *➜* aValue[ 1 ] [, aValue[ N ] ]    
 converts array into list of items which can be used as function parameters, array-values or array-indexes in the same way as `...` operator.
