@@ -33,11 +33,12 @@ attempts to set the `<nAttr>` flag(s) for file `<cFileName>`. returns TRUE on su
 
 
 * **hb_vfClose(`<pHandle>`) *➜* lResult**   
-closes a previously opened file, denoted by its `<pHandle>`.
+closes a previously opened file, handled by `<pHandle>` [file handle](https://stackoverflow.com/questions/6112703/what-is-a-file-handle-and-where-it-is-useful-for-a-programmer).\
 returns `.T.` on success, `.F.` on failure. Using invalid `<pHandle>` an RTE occurs.        
 
-* **hb_vfCommit( `<pHandle>` ) *➜* NIL**          
-permanently writes any pending data (memory buffers) of `<pHandle>` file to disk.
+* **hb_vfCommit(`<pHandle>`) *➜* NIL**          
+permanently writes to storage media any pending data (cached memory buffers) of the file being processed.\
+`<pHandle>` (required argument) is the handle of the opened file.
 
 * **hb_vfConfig( `<pHandle>, <nSet>, [ <nParam> ]` ) *➜* xResult**   
 «...is general function which can be used by redirector authors to make some special operations which are specific to given device.»   
@@ -66,13 +67,13 @@ Purpose: copy a file from one location to another --or even to the same location
 returns an array of files matching the `<cDirspec>` and `[<cAttributes>]` (if any) filters. The structure of array is  identical to that of Directory() except of the `F_DATE` element, which is a `timestamp` value type (`T`) whereas in Directory() it is a `date` (`D`).
 
 * <a name="vfDirBuild"></a> **hb_vfDirBuild(`<cDir>`) ➜ lSuccess**     
-attempts to create (or to validate the existence of) the given <cDir> directory hierarchy.    
+attempts to create (or to validate the existence of) the given `<cDir>` directory hierarchy.    
 for more, see [**hb_DirBuild()**](https://github.com/Petewg/harbour-core/wiki/hb_D#hbDirBuild)    
 
 * <a name="vfDirUnBuild"></a> **hb_vfDirUnbuild(`<cDir>`) ➜ lSuccess**     
- attempts to remove <cDir> and all subdirectories inside it.   
+attempts to remove the given `<cDir>` directory and all sub-directories inside it.   
 for more, see [**hb_DirUnBuild()**](https://github.com/Petewg/harbour-core/wiki/hb_D#hbDirUnBuild)   
-Note: both above `<Build/Unbuild>` functions are new, available after [2021-04-14 22:25 UTC+0200](https://github.com/harbour/core/commit/3069cd38a2d82859accd9bea74cef7c45254533d) commit.   
+Note: both of the above `<Build/Unbuild>` functions are <del>new</del> available after [2021-04-14 22:25 UTC+0200](https://github.com/harbour/core/commit/3069cd38a2d82859accd9bea74cef7c45254533d) commit.   
 
 * **hb_vfDirExists( `<cDirName>` ) *➜* lExists**     
 checks if a directory specified by `<cDirName>` exists.    
