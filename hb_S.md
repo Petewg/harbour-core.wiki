@@ -185,7 +185,8 @@ converts string item to valid expression which can be compiled by macro compiler
 converts a string (or buffer) into a string of it's corresponding hexadecimal values optionally separated by `<cSeparator>`. f.e.: `hb_StrToHex( "harbour", ":" )` => `"68:61:72:62:6F:75:72"` or => `"686172626F7572"` when no `":"` separator given.
 
 * **hb_StrToTS( `<cTimeStamp>` ) *➜* tTimeStamp**        
-converts a string `cTimeStamp` to `tTimeStamp` timestamp value. The `<cTimeStamp>` must have the format: `YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]` or `YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`.\
+converts a string `cTimeStamp` to `tTimeStamp` timestamp value. The `<cTimeStamp>` must have the format: \
+`YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]` or `YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`.\
 Also, after the [**2025-01-23 17:45 UTC+0100**](https://github.com/harbour/core/commit/b3ee8c65fb87348af14f52f1e0fadca9818eeb01) commit, by  Przemyslaw Czerpak, \
 this function can return UTC time, if the given time-string `<cTimeStamp>` includes a UTC offset, for example:\
 hb_StrToTS( "2025-01-22 00:45 **UTC+0100**" ) returns a timestamp value: 2025-01-21 **23**:45:00.000 \
