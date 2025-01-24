@@ -5,7 +5,10 @@ Back to [[Home]]
 ### Database functions
 * **dbAppend(`[<lUnLockAll>]`) *➜* `<lSuccess>`**        
 this function attempts to add a new *empty* record to the end of the database in the current or aliased work area.\
-By default the `[<lUnLockAll>]` argument is `.T.`, which means that all pending locks are released. In "pending locks" included all previously locks made either explicitly by one or more RLock() or by a precedent dbAppend() call. However, if the work-area is shielded by an `FLock()` or the so-called "ghost record" (`LastRec()+1`), for some inconceivable reason, is locked, the append operation will fail the `dbAppend()` will return `.F.` and `NetErr()` will emit a `.T.`!
+By default the `<lUnLockAll>` argument is `.T.`, which means that **all pending** locks are released. "Pending locks" are all locks made either by one or more *`RLock()`* or by previous *`dbAppend()`* call.\
+To maintain multiple record locks during an appending operation, `<lUnLockAll>` should, *explicitly*, be specified as .F. (FALSE).\
+It is worth noting that if the work-area is locked by an *`FLock()`* or the so-called "ghost record" (`LastRec()+1`) is (for some inconceivable reason) locked, the append operation will **fail**, the `dbAppend()` will return `.F.` and `NetErr()` will report `.T.`!\
+It returns TRUE value on success, FALSE on failure (this is a Harbour extension, while in *Cl\*pper* the same function returns NIL).
 
 * **__dbApp(`<cNameName>, [<aFields>], [<bFor>], [<bWhile>], [<nNext>],` ;\
             `[<nRecord>], [<lRest>], [<cRDD>], [<nConnection>], [<cCodePage>],` ;\
