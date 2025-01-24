@@ -186,8 +186,10 @@ converts a string (or buffer) into a string of it's corresponding hexadecimal va
 
 * **hb_StrToTS( `<cTimeStamp>` ) *➜* tTimeStamp**        
 converts a string `cTimeStamp` to `tTimeStamp` timestamp value. The `<cTimeStamp>` must have the format: `YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]` or `YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`.\
-Also, after the [**2025-01-23 17:45 UTC+0100**](https://github.com/harbour/core/commit/b3ee8c65fb87348af14f52f1e0fadca9818eeb01) commit, by  Przemyslaw Czerpak, this function can return UTC time, if `<cTimeStamp>` includes a UTC offset, for example,\
-hb_StrToTS( "2025-01-22 00:45 **UTC+0100**" ) returns a timestamp value: 2025-01-21 **23**:45:00.000 (note the time shift from '00' to '23' as a result of the specified offset UTC+0100).
+Also, after the [**2025-01-23 17:45 UTC+0100**](https://github.com/harbour/core/commit/b3ee8c65fb87348af14f52f1e0fadca9818eeb01) commit, by  Przemyslaw Czerpak, \
+this function can return UTC time, if the given time-string `<cTimeStamp>` includes a UTC offset, for example:\
+hb_StrToTS( "2025-01-22 00:45 **UTC+0100**" ) returns a timestamp value: 2025-01-21 **23**:45:00.000 \
+(note the time shift from '00' to '23' as a result of the specified offset UTC+0100).
 
 
 * **<a name="str2utf"></a>hb_strToUTF8(`<cStr> [,<cCPID>]`) *➜* cUTF8Str**     
