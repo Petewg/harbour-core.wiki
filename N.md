@@ -9,8 +9,9 @@ or when a file already opened in exclusive mode is attempted to be opened  in an
 * **NextKey( `[<nInputMask>]` ) *➜* nInkeyCode**          
 returns the value of the next key in the buffer without extracting it.
 
-* **NoSnow(<lToggle>) *➜* NIL**        
-('CGA', anyone?)
+* **NoSnow(`<lToggle>`) *➜* NIL**        
+is used to suppress snow on CGA monitors. Typically, use NoSnow() in the configuration section of your application to give the user the option to suppress snow. `<lToggle>` is a logical value that toggles the current state of snow suppression: `.T.` enables the snow suppression on, while `.F.` disables snow suppression.
+
 
 * **NToCDoW( `<nDayOfWeek>` ) *➜* cDay**         
 returns the day name of `<nDayOfWeek>`. returns empty string on empty/invalid (not in range 1-7) `<nDayOfWeek>`.
