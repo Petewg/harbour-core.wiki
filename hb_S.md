@@ -184,14 +184,11 @@ converts string item to valid expression which can be compiled by macro compiler
 * **hb_StrToHex( `<cString> [, <cSeparator> ]` ) *➜* cHexValues**        
 converts a string (or buffer) into a string of it's corresponding hexadecimal values optionally separated by `<cSeparator>`. f.e.: `hb_StrToHex( "harbour", ":" )` => `"68:61:72:62:6F:75:72"` or => `"686172626F7572"` when no `":"` separator given.
 
-* **hb_StrToTS( `<cTimeStamp>` ) *➜* tTimeStamp**        
+* **hb_StrToTS( `<cTimeStamp>[, @<lUTC> ]` ) *➜* tTimeStamp**        
 converts a string `cTimeStamp` to `tTimeStamp` timestamp value. The `<cTimeStamp>` must have the format: \
-`YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]` or `YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`.\
-Also, after the [**2025-01-23 17:45 UTC+0100**](https://github.com/harbour/core/commit/b3ee8c65fb87348af14f52f1e0fadca9818eeb01) commit, by  Przemyslaw Czerpak, \
-this function can return UTC time, if the given time-string `<cTimeStamp>` includes a UTC offset, for example:\
-hb_StrToTS( "2025-01-22 00:45 **UTC+0100**" ) returns a timestamp value: 2025-01-21 **23**:45:00.000 \
-(note the time shift from '00' to '23' as a result of the specified offset UTC+0100).
-
+`YYYY-MM-DD [H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]` or `YYYY-MM-DDT[H[H][:M[M][:S[S][.f[f[f[f]]]]]]] [PM|AM]`. \
+After the [**2025-01-23 17:45 UTC+0100**](https://github.com/harbour/core/commit/b3ee8c65fb87348af14f52f1e0fadca9818eeb01) commit, by  Przemyslaw Czerpak, this function can return UTC time, if the given time-string `<cTimeStamp>` includes a UTC offset, for example: `hb_StrToTS( "2025-01-22 00:45 **UTC+0100**" )` returns a timestamp value: `2025-01-21 **23**:45:00.000` (note the time shift from '00' to '23' as a result of the specified offset UTC+0100). \
+Also, after the [**2025-12-13 19:38 UTC+0100**](https://github.com/harbour/core/commit/1411ce7f9c10289f3bc80ee8fc0d122bd1ad83d7#diff-0f921eda741b33546cece2f7869409c946c019c3b0dc5b065f1cff7fab614a00R46) commit, by Przemyslaw Czerpak, has been added a 2-nd optional parameter to this function which, when passed by reference, retains a logical value indicating whether the time represents UTC time or not.
 
 * **<a name="str2utf"></a>hb_strToUTF8(`<cStr> [,<cCPID>]`) *➜* cUTF8Str**     
 converts ("translates") a given string to UTF-8 format. It is similar to '*hb_Translate(cStr, cFromCPID, cToCPID*', yet  dedicated to convert strings exclusively to [**UTF-8**](https://en.wikipedia.org/wiki/UTF-8) encoding.   
