@@ -44,10 +44,14 @@ Unicode counterpart of 'Staff()'.
 
 * **hb_USubStr( `<cString>, <nStart>, <nCount>` ) *➜* cSubstring**      
 Unicode counterpart of 'SubStr()'.
-
+***
 * **hb_UTCOffset( `[<tLocalTime>]` ) *➜* nSeconds**         
 returns the UTC offset as a signed number of seconds.
 
+* **hb_UTCToTS(`<tUTCTime>[, @<lUTCOffset>`) ➜ tLocalTime**   
+converts an **UTC** time to **local** time.\
+Note: this is a new function, not available in versions/builds prior to *2025-12-12 04:09 UTC+0100* 
+***
 * **hb_utf8Asc(  `<cExp>` ) *➜* nUTF8CharCode**      
 same as 'Asc()' but applicable to UTF8 encoded text. Similar to 'hb_UCode()'.
 
@@ -95,3 +99,4 @@ In other words, this is a trans-code function specific to 'Box characters', need
 
 
 [**:back:  Home**](./Home)   
+
