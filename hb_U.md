@@ -48,7 +48,7 @@ Unicode counterpart of 'SubStr()'.
 * **hb_UTCOffset( `[<tLocalTime>]` ) *➜* nSeconds**         
 returns the UTC offset as a signed number of seconds.
 
-* **hb_UTCToTS(`<tUTCTime>[, @<lUTCOffset>`) ➜ tLocalTime**   
+* **hb_UTCToTS(`<tUTCTime>[, @<nUTCOffset>`) ➜ tLocalTime**   
 converts an **UTC** time to **local** time.\
 Note: this is a new function, not available in versions/builds prior to *2025-12-12 04:09 UTC+0100* 
 ***
