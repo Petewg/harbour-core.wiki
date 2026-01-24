@@ -15,6 +15,10 @@
     ▸ *full of valuable docs, highly recommended!* In fact, it was the spark-lit that motivated the creation of this dictionary, as well as, a rich source of documentation resources, parts of which have been used here.
  * [**"Welcome to Harbour"**](https://github.com/vszakats/harbour-core#welcome-to-harbour) (by Viktor Szakats)       
     ▸ this is a great source of high-quality info about Harbour-project evolution (language & compiler) and deployment (installation/build/usage et.c.), although some of the info cited there may not apply to *official Harbour (3.2)* version.
+
+* [**Harbour Wiki**](https://harbour.wiki/index.asp?page=PublicLinks) (by Eric Lendvai)   
+a lot! of Harbour docs and .not.only.
+
 #
  * [A Harbour Project How-To](http://gnosis.cx/publish/programming/harbour.html)\
     "A gentle introduction to an open-source implementation of the Clipper language"\
@@ -56,8 +60,8 @@ Mailing list on developing Harbour itself (in English language). No much traffic
    *"Publication about Harbour programming language"*, by José Luis Sánchez
 
 ### And don't miss this:
- * [**The Oasis!** (legendary Clipper repository of Phil Barnett (r.i.p.), from the old good times)](https://harbour.github.io/the-oasis/)    
-(transferred, by Viktor, into harbour's github repository!)
+ * <s>[**The Oasis!** (legendary Clipper repository of Phil Barnett (r.i.p.), from the old good times)](https://harbour.github.io/the-oasis/)</s> **Sadly, no more there... (broken link!)**  
+<s>(transferred, by Viktor, into harbour's github repository!)<s>
 
 ---
 ### <u>**_Must read_**</u> documents found into Harbour repository
