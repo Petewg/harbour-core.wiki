@@ -14,6 +14,7 @@
 * [Understanding arrays](#UnderstandingArrays)
 #
 * [xhb-diff.txt](https://github.com/Petewg/harbour-core/wiki/xhb-diff) ("Must read" #1)
+* [Known Quirks and Caveats (and a few tips for avoiding them)](https://github.com/Petewg/harbour-core/wiki/Known%E2%80%90Quirks%E2%80%90and%E2%80%90Caveats)
 * [[The #pragma directive]]
 #
 * [How to build and use pCode DLL with hbmk2](http://harbour-devel.1590103.n2.nabble.com/How-to-build-and-use-pCode-DLL-with-hbmk2-td4533647.html#none) (an interesting thread in old `harbour-devel` mailing list)
