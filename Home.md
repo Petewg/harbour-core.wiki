@@ -96,7 +96,7 @@
          <pre>HBMXML (<a href="https://www.msweet.org/mxml/index.html">MINIXML</a> wrapper)</pre></td> -->
     <td><abbr title="planned!(hope it'll be ready soon or later...)">[[HBMXML]]</abbr> (<a href="https://www.msweet.org/mxml/index.html">MINIXML</a> wrapper)</td>
      <td>[[HBCT]] (Harbour Tools (aka CA-Tools) library) </td>
-     <td><b>[[HBCURL]] (cURL API)</b></td>
+     <td><abbr title="TODO!">[[cURL_API]]</abbr> (<a href="https://everything.curl.dev/">see here official cURL docs</a>)</td>
   <tr>
     <td>[[MultiThreading]]</td>
     <td>[[Statements]]</td>
@@ -107,6 +107,10 @@
     <td> Misc, tips, [[et-cetera]].</td>
     <td> [[Make tools]] (hbmk2 & IDEs) 🛠 </td>
   </tr>
+  <tr> 
+     <td>[[HBBMP]] Library</td>
+  </tr>
+
 </table>
 
 ---
