@@ -51,54 +51,51 @@ release operation by explicit call to hb_bmp_free().
 ### The following PRG functions exist in HBBMP lib:
 ---
 
-#### hb_bmp_new( `<nWidth>, <nHeight>, [<nDepth>=1], [<nDPI>=72], [@<nError>]` ) → pBMP | NIL (error indicator)
-   → Create new BMP in memory, return pointer item or NIL on error.
-
-
-#### hb_bmp_copy( `<pBMPsrc>` ) => pBMPcopy
-   → Make independent copy of memory BMP structures.
-
-
-#### hb_bmp_free( `<pBMP>` ) --> NIL
-   → Free BMP structure from memory.
-
-#### hb_bmp_load(`<cFileName>, [@<nError>]`) => pBMP | NIL
-   → Load BMP image from file, return pointer item BMP image structure or NIL on error
-
-#### hb_bmp_save(`<pBMP>, <cFileName>`) => lOK
-   → Save BMP image into file.
-
-#### hb_bmp_decode(`<cBMPdata>, [@<nError>]`) => pBMP | NIL
-   → Create new BMP image structure from passed BMP file body, return pointer item BMP structure or NIL on error.
-
-#### hb_bmp_encode(`<pBMP>`) => cBMPdata
-   → Create BMP file body from BMP image structure.
-
-#### hb_bmp_width(`<pBMP>`) => nWidth
-   → Get BMP width.
-
-#### hb_bmp_height(`<pBMP>`) => nHeight
-   → Get BMP height.
-
-#### hb_bmp_depth(`<pBMP>`) => nDepth
-   → Get BMP color depth.
-
 #### hb_bmp_color(`<pBMP>, <nRed>, <nGreen>, <nBlue>, <nAlpha>`) => nColor | -1
    → Allocate new color or take index to existing one, or error -1 is returned.
 
 #### hb_bmp_color2rgb(`<pBMP>, <nColor>, @<nRed>, @<nGreen>, @<nBlue>, @<nAlpha>`) => lOK
    → Convert color index to its RGB value, return .T. on success or .F. in case of error.
 
-#### hb_bmp_putpixel(`<pBMP>, <nX>, <nY>, <nColor>`) => lOK
-   → Set pixel using given coordinates and color index.
+#### hb_bmp_copy( `<pBMPsrc>` ) => pBMPcopy
+   → Make independent copy of memory BMP structures.
+
+#### hb_bmp_decode(`<cBMPdata>, [@<nError>]`) => pBMP | NIL
+   → Create new BMP image structure from passed BMP file body, return pointer item BMP structure or NIL on error.
+
+#### hb_bmp_depth(`<pBMP>`) => nDepth
+   → Get BMP color depth.
+
+#### hb_bmp_encode(`<pBMP>`) => cBMPdata
+   → Create BMP file body from BMP image structure.
+
+#### hb_bmp_free( `<pBMP>` ) --> NIL
+   → Free BMP structure from memory.
 
 #### hb_bmp_getpixel(`<pBMP>, <nX>, <nY>`) => nColor
    → Get color index of pixel at given coordinates, on error -1 is returned.
 
+#### hb_bmp_height(`<pBMP>`) => nHeight
+   → Get BMP height.
+
 #### hb_bmp_line(`<pBMP>, <nX1>, <nY1>, <nX2>, <nY2>, <nColor>`) => NIL
    → Draw line from the given starting and ending points and color index.
+
+#### hb_bmp_load(`<cFileName>, [@<nError>]`) => pBMP | NIL
+   → Load BMP image from file, return pointer item BMP image structure or NIL on error
+
+#### hb_bmp_new( `<nWidth>, <nHeight>, [<nDepth>=1], [<nDPI>=72], [@<nError>]` ) → pBMP | NIL (error indicator)
+   → Create new BMP in memory, return pointer item or NIL on error.
+
+#### hb_bmp_putpixel(`<pBMP>, <nX>, <nY>, <nColor>`) => lOK
+   → Set pixel using given coordinates and color index.
 
 #### hb_bmp_rect(`<pBMP>, <nX>, <nY>, <nWidth>, <nHeight>, <nColor>, [<lFill>=.t.]`) => NIL
    → Draw rectangle (filled by default) using given coordinates, size and index color.
 
+#### hb_bmp_save(`<pBMP>, <cFileName>`) => lOK
+   → Save BMP image into file.
+
+#### hb_bmp_width(`<pBMP>`) => nWidth
+   → Get BMP width.
 
