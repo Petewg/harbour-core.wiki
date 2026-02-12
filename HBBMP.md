@@ -1,5 +1,6 @@
-## HBBMP libraray
-Copyright 2025 Przemyslaw Czerpak <druzus /at/ priv.onet.pl>
+## HBBMP libraray 
+Copyright 2025 Przemyslaw Czerpak <druzus /at/ priv.onet.pl>\
+Note: library documentation, provided by author. Reformatted as .md text, to be human-friendly readable (Pete D. 2026-02-12).
 
 HBBMP is small library for Harbour dedicated to create and modify
 BMP images. It has not any 3rd party libs dependencies.
