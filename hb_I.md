@@ -24,8 +24,12 @@ returns a new hash table (array) to be properly populated and potentially saved 
 If the optional `<lAutoMain>` argument is defined as `.T.` (which is the default value, if it is not passed at all) then a "Main" key is added to the hash with value an empty hash, which will be the `[Main]` *section* of `ini` file, if saved.
 
 * **hb_iniRead(`<cFileSpec>, [<lKeyCaseSens>], [<cSplitters]>, [<lAutoMain>]`) *➜* hIni**   
-this function actually calls the below `hb_iniReadStr()` and returns the hash table that recieves from it!\
-`<cFileSpec>` must be either a single `ini` filename or a path-list-separator separated list of `ini` files, in which case the first readable `ini` file, will be used for read.
+This function calls hb_iniReadStr() and returns the hash table received from it, containing all Key/Value pairs. Each SECTION is stored as a (sub)hash.   
+`<cFileSpec>` must be either a single `ini` filename or a path-list-separator separated list of `ini` files, in which case the first readable `ini` file, will be used for read.   
+`<lKeyCaseSens>`, optional flag (default to `.T.`) determines whether hash KEYs are case-sensitive    
+`<cSplitters>`, is the key-value separator  (optional, default to `=` )   
+`<lAutoMain>`, is an optional flag (defaults to .T.) that forces the use of "MAIN" as the key for variables declared without a section (i.e., assuming they are covered by a [MAIN] section, which is typically found at the top of the .ini file). Otherwise, they are stored in the root hash as simple Key/Value pairs.    
+
 
 * **hb_iniReadStr(`[<cData>], [<lKeyCaseSens>], [<cSplitters>], [<lAutoMain>]`) *➜* hIni**   
 
